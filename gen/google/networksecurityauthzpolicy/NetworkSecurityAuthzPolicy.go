@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networksecurityauthzpolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_authz_policy google_network_security_authz_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_security_authz_policy google_network_security_authz_policy}.
 type NetworkSecurityAuthzPolicy interface {
 	cdktf.TerraformResource
 	Action() *string
@@ -30,6 +30,9 @@ type NetworkSecurityAuthzPolicy interface {
 	CreateTime() *string
 	CustomProvider() NetworkSecurityAuthzPolicyCustomProviderOutputReference
 	CustomProviderInput() *NetworkSecurityAuthzPolicyCustomProvider
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -64,6 +67,8 @@ type NetworkSecurityAuthzPolicy interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	NetworkRules() NetworkSecurityAuthzPolicyNetworkRulesList
+	NetworkRulesInput() interface{}
 	// The tree node.
 	Node() constructs.Node
 	PolicyProfile() *string
@@ -139,13 +144,16 @@ type NetworkSecurityAuthzPolicy interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutCustomProvider(value *NetworkSecurityAuthzPolicyCustomProvider)
 	PutHttpRules(value interface{})
+	PutNetworkRules(value interface{})
 	PutTarget(value *NetworkSecurityAuthzPolicyTarget)
 	PutTimeouts(value *NetworkSecurityAuthzPolicyTimeouts)
 	ResetCustomProvider()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetHttpRules()
 	ResetId()
 	ResetLabels()
+	ResetNetworkRules()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -255,6 +263,26 @@ func (j *jsiiProxy_NetworkSecurityAuthzPolicy) CustomProviderInput() *NetworkSec
 	_jsii_.Get(
 		j,
 		"customProviderInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityAuthzPolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityAuthzPolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -440,6 +468,26 @@ func (j *jsiiProxy_NetworkSecurityAuthzPolicy) NameInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_NetworkSecurityAuthzPolicy) NetworkRules() NetworkSecurityAuthzPolicyNetworkRulesList {
+	var returns NetworkSecurityAuthzPolicyNetworkRulesList
+	_jsii_.Get(
+		j,
+		"networkRules",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityAuthzPolicy) NetworkRulesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"networkRulesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NetworkSecurityAuthzPolicy) Node() constructs.Node {
 	var returns constructs.Node
 	_jsii_.Get(
@@ -611,7 +659,7 @@ func (j *jsiiProxy_NetworkSecurityAuthzPolicy) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_authz_policy google_network_security_authz_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_security_authz_policy google_network_security_authz_policy} Resource.
 func NewNetworkSecurityAuthzPolicy(scope constructs.Construct, id *string, config *NetworkSecurityAuthzPolicyConfig) NetworkSecurityAuthzPolicy {
 	_init_.Initialize()
 
@@ -629,7 +677,7 @@ func NewNetworkSecurityAuthzPolicy(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_authz_policy google_network_security_authz_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_security_authz_policy google_network_security_authz_policy} Resource.
 func NewNetworkSecurityAuthzPolicy_Override(n NetworkSecurityAuthzPolicy, scope constructs.Construct, id *string, config *NetworkSecurityAuthzPolicyConfig) {
 	_init_.Initialize()
 
@@ -669,6 +717,17 @@ func (j *jsiiProxy_NetworkSecurityAuthzPolicy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkSecurityAuthzPolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1171,6 +1230,17 @@ func (n *jsiiProxy_NetworkSecurityAuthzPolicy) PutHttpRules(value interface{}) {
 	)
 }
 
+func (n *jsiiProxy_NetworkSecurityAuthzPolicy) PutNetworkRules(value interface{}) {
+	if err := n.validatePutNetworkRulesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"putNetworkRules",
+		[]interface{}{value},
+	)
+}
+
 func (n *jsiiProxy_NetworkSecurityAuthzPolicy) PutTarget(value *NetworkSecurityAuthzPolicyTarget) {
 	if err := n.validatePutTargetParameters(value); err != nil {
 		panic(err)
@@ -1197,6 +1267,14 @@ func (n *jsiiProxy_NetworkSecurityAuthzPolicy) ResetCustomProvider() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetCustomProvider",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkSecurityAuthzPolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1229,6 +1307,14 @@ func (n *jsiiProxy_NetworkSecurityAuthzPolicy) ResetLabels() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetLabels",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkSecurityAuthzPolicy) ResetNetworkRules() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetNetworkRules",
 		nil, // no parameters
 	)
 }

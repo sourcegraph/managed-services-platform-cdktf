@@ -116,6 +116,10 @@ func (j *jsiiProxy_NetworkServicesEndpointPolicy) validateSetCountParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_NetworkServicesEndpointPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NetworkServicesEndpointPolicy) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

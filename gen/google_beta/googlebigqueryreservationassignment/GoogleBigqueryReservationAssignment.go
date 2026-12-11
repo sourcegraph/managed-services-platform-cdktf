@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebigqueryreservationassignment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_reservation_assignment google_bigquery_reservation_assignment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_reservation_assignment google_bigquery_reservation_assignment}.
 type GoogleBigqueryReservationAssignment interface {
 	cdktf.TerraformResource
 	Assignee() *string
@@ -27,6 +27,9 @@ type GoogleBigqueryReservationAssignment interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -55,6 +58,9 @@ type GoogleBigqueryReservationAssignment interface {
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
+	Principal() *string
+	SetPrincipal(val *string)
+	PrincipalInput() *string
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -124,11 +130,13 @@ type GoogleBigqueryReservationAssignment interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleBigqueryReservationAssignmentTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	ResetLocation()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetPrincipal()
 	ResetProject()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
@@ -204,6 +212,26 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -334,6 +362,26 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) Principal() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"principal",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) PrincipalInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"principalInput",
 		&returns,
 	)
 	return returns
@@ -470,7 +518,7 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) TimeoutsInput() interfac
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
 func NewGoogleBigqueryReservationAssignment(scope constructs.Construct, id *string, config *GoogleBigqueryReservationAssignmentConfig) GoogleBigqueryReservationAssignment {
 	_init_.Initialize()
 
@@ -488,7 +536,7 @@ func NewGoogleBigqueryReservationAssignment(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
 func NewGoogleBigqueryReservationAssignment_Override(g GoogleBigqueryReservationAssignment, scope constructs.Construct, id *string, config *GoogleBigqueryReservationAssignmentConfig) {
 	_init_.Initialize()
 
@@ -528,6 +576,17 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment)SetCount(val interface{})
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -588,6 +647,17 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment)SetLocation(val *string) 
 	_jsii_.Set(
 		j,
 		"location",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment)SetPrincipal(val *string) {
+	if err := j.validateSetPrincipalParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"principal",
 		val,
 	)
 }
@@ -997,6 +1067,14 @@ func (g *jsiiProxy_GoogleBigqueryReservationAssignment) PutTimeouts(value *Googl
 	)
 }
 
+func (g *jsiiProxy_GoogleBigqueryReservationAssignment) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleBigqueryReservationAssignment) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1017,6 +1095,14 @@ func (g *jsiiProxy_GoogleBigqueryReservationAssignment) ResetOverrideLogicalId()
 	_jsii_.InvokeVoid(
 		g,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBigqueryReservationAssignment) ResetPrincipal() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetPrincipal",
 		nil, // no parameters
 	)
 }

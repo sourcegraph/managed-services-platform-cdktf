@@ -53,6 +53,9 @@ type GoogleCloudRunServiceTemplateSpecContainersOutputReference interface {
 	ReadinessProbeInput() *GoogleCloudRunServiceTemplateSpecContainersReadinessProbe
 	Resources() GoogleCloudRunServiceTemplateSpecContainersResourcesOutputReference
 	ResourcesInput() *GoogleCloudRunServiceTemplateSpecContainersResources
+	SandboxLauncher() interface{}
+	SetSandboxLauncher(val interface{})
+	SandboxLauncherInput() interface{}
 	StartupProbe() GoogleCloudRunServiceTemplateSpecContainersStartupProbeOutputReference
 	StartupProbeInput() *GoogleCloudRunServiceTemplateSpecContainersStartupProbe
 	// Experimental.
@@ -109,6 +112,7 @@ type GoogleCloudRunServiceTemplateSpecContainersOutputReference interface {
 	ResetPorts()
 	ResetReadinessProbe()
 	ResetResources()
+	ResetSandboxLauncher()
 	ResetStartupProbe()
 	ResetVolumeMounts()
 	ResetWorkingDir()
@@ -377,6 +381,26 @@ func (j *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference) R
 	return returns
 }
 
+func (j *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference) SandboxLauncher() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"sandboxLauncher",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference) SandboxLauncherInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"sandboxLauncherInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference) StartupProbe() GoogleCloudRunServiceTemplateSpecContainersStartupProbeOutputReference {
 	var returns GoogleCloudRunServiceTemplateSpecContainersStartupProbeOutputReference
 	_jsii_.Get(
@@ -558,6 +582,17 @@ func (j *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference)Se
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference)SetSandboxLauncher(val interface{}) {
+	if err := j.validateSetSandboxLauncherParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"sandboxLauncher",
 		val,
 	)
 }
@@ -937,6 +972,14 @@ func (g *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference) R
 	_jsii_.InvokeVoid(
 		g,
 		"resetResources",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleCloudRunServiceTemplateSpecContainersOutputReference) ResetSandboxLauncher() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetSandboxLauncher",
 		nil, // no parameters
 	)
 }

@@ -1,0 +1,6 @@
+package migrationcenterassetsexportjob
+
+
+type MigrationCenterAssetsExportJobRecentExecutionsResultOutputFilesEntries struct {
+}
+

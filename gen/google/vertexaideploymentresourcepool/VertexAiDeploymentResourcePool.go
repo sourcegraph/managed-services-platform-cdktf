@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/vertexaideploymentresourcepool/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/vertex_ai_deployment_resource_pool google_vertex_ai_deployment_resource_pool}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/vertex_ai_deployment_resource_pool google_vertex_ai_deployment_resource_pool}.
 type VertexAiDeploymentResourcePool interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type VertexAiDeploymentResourcePool interface {
 	CreateTime() *string
 	DedicatedResources() VertexAiDeploymentResourcePoolDedicatedResourcesOutputReference
 	DedicatedResourcesInput() *VertexAiDeploymentResourcePoolDedicatedResources
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -121,6 +124,7 @@ type VertexAiDeploymentResourcePool interface {
 	PutDedicatedResources(value *VertexAiDeploymentResourcePoolDedicatedResources)
 	PutTimeouts(value *VertexAiDeploymentResourcePoolTimeouts)
 	ResetDedicatedResources()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -211,6 +215,26 @@ func (j *jsiiProxy_VertexAiDeploymentResourcePool) DedicatedResourcesInput() *Ve
 	_jsii_.Get(
 		j,
 		"dedicatedResourcesInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiDeploymentResourcePool) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiDeploymentResourcePool) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -437,7 +461,7 @@ func (j *jsiiProxy_VertexAiDeploymentResourcePool) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/vertex_ai_deployment_resource_pool google_vertex_ai_deployment_resource_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/vertex_ai_deployment_resource_pool google_vertex_ai_deployment_resource_pool} Resource.
 func NewVertexAiDeploymentResourcePool(scope constructs.Construct, id *string, config *VertexAiDeploymentResourcePoolConfig) VertexAiDeploymentResourcePool {
 	_init_.Initialize()
 
@@ -455,7 +479,7 @@ func NewVertexAiDeploymentResourcePool(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/vertex_ai_deployment_resource_pool google_vertex_ai_deployment_resource_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/vertex_ai_deployment_resource_pool google_vertex_ai_deployment_resource_pool} Resource.
 func NewVertexAiDeploymentResourcePool_Override(v VertexAiDeploymentResourcePool, scope constructs.Construct, id *string, config *VertexAiDeploymentResourcePoolConfig) {
 	_init_.Initialize()
 
@@ -484,6 +508,17 @@ func (j *jsiiProxy_VertexAiDeploymentResourcePool)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_VertexAiDeploymentResourcePool)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -957,6 +992,14 @@ func (v *jsiiProxy_VertexAiDeploymentResourcePool) ResetDedicatedResources() {
 	_jsii_.InvokeVoid(
 		v,
 		"resetDedicatedResources",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiDeploymentResourcePool) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

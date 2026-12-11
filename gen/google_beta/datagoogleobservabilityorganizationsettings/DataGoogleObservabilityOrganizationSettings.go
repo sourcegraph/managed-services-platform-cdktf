@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagoogleobservabilityorganizationsettings/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_observability_organization_settings google_observability_organization_settings}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_observability_organization_settings google_observability_organization_settings}.
 type DataGoogleObservabilityOrganizationSettings interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -352,7 +352,7 @@ func (j *jsiiProxy_DataGoogleObservabilityOrganizationSettings) TerraformResourc
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_observability_organization_settings google_observability_organization_settings} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_observability_organization_settings google_observability_organization_settings} Data Source.
 func NewDataGoogleObservabilityOrganizationSettings(scope constructs.Construct, id *string, config *DataGoogleObservabilityOrganizationSettingsConfig) DataGoogleObservabilityOrganizationSettings {
 	_init_.Initialize()
 
@@ -370,7 +370,7 @@ func NewDataGoogleObservabilityOrganizationSettings(scope constructs.Construct, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_observability_organization_settings google_observability_organization_settings} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_observability_organization_settings google_observability_organization_settings} Data Source.
 func NewDataGoogleObservabilityOrganizationSettings_Override(d DataGoogleObservabilityOrganizationSettings, scope constructs.Construct, id *string, config *DataGoogleObservabilityOrganizationSettingsConfig) {
 	_init_.Initialize()
 

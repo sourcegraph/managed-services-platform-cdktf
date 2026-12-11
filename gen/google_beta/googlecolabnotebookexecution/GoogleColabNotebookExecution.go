@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecolabnotebookexecution/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_colab_notebook_execution google_colab_notebook_execution}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_colab_notebook_execution google_colab_notebook_execution}.
 type GoogleColabNotebookExecution interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type GoogleColabNotebookExecution interface {
 	CustomEnvironmentSpecInput() *GoogleColabNotebookExecutionCustomEnvironmentSpec
 	DataformRepositorySource() GoogleColabNotebookExecutionDataformRepositorySourceOutputReference
 	DataformRepositorySourceInput() *GoogleColabNotebookExecutionDataformRepositorySource
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -98,6 +101,8 @@ type GoogleColabNotebookExecution interface {
 	TerraformResourceType() *string
 	Timeouts() GoogleColabNotebookExecutionTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	WorkbenchRuntime() GoogleColabNotebookExecutionWorkbenchRuntimeOutputReference
+	WorkbenchRuntimeInput() *GoogleColabNotebookExecutionWorkbenchRuntime
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -146,8 +151,10 @@ type GoogleColabNotebookExecution interface {
 	PutDirectNotebookSource(value *GoogleColabNotebookExecutionDirectNotebookSource)
 	PutGcsNotebookSource(value *GoogleColabNotebookExecutionGcsNotebookSource)
 	PutTimeouts(value *GoogleColabNotebookExecutionTimeouts)
+	PutWorkbenchRuntime(value *GoogleColabNotebookExecutionWorkbenchRuntime)
 	ResetCustomEnvironmentSpec()
 	ResetDataformRepositorySource()
+	ResetDeletionPolicy()
 	ResetDirectNotebookSource()
 	ResetExecutionTimeout()
 	ResetExecutionUser()
@@ -161,6 +168,7 @@ type GoogleColabNotebookExecution interface {
 	ResetProject()
 	ResetServiceAccount()
 	ResetTimeouts()
+	ResetWorkbenchRuntime()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -254,6 +262,26 @@ func (j *jsiiProxy_GoogleColabNotebookExecution) DataformRepositorySourceInput()
 	_jsii_.Get(
 		j,
 		"dataformRepositorySourceInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleColabNotebookExecution) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleColabNotebookExecution) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -639,8 +667,28 @@ func (j *jsiiProxy_GoogleColabNotebookExecution) TimeoutsInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleColabNotebookExecution) WorkbenchRuntime() GoogleColabNotebookExecutionWorkbenchRuntimeOutputReference {
+	var returns GoogleColabNotebookExecutionWorkbenchRuntimeOutputReference
+	_jsii_.Get(
+		j,
+		"workbenchRuntime",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_colab_notebook_execution google_colab_notebook_execution} Resource.
+func (j *jsiiProxy_GoogleColabNotebookExecution) WorkbenchRuntimeInput() *GoogleColabNotebookExecutionWorkbenchRuntime {
+	var returns *GoogleColabNotebookExecutionWorkbenchRuntime
+	_jsii_.Get(
+		j,
+		"workbenchRuntimeInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_colab_notebook_execution google_colab_notebook_execution} Resource.
 func NewGoogleColabNotebookExecution(scope constructs.Construct, id *string, config *GoogleColabNotebookExecutionConfig) GoogleColabNotebookExecution {
 	_init_.Initialize()
 
@@ -658,7 +706,7 @@ func NewGoogleColabNotebookExecution(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_colab_notebook_execution google_colab_notebook_execution} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_colab_notebook_execution google_colab_notebook_execution} Resource.
 func NewGoogleColabNotebookExecution_Override(g GoogleColabNotebookExecution, scope constructs.Construct, id *string, config *GoogleColabNotebookExecutionConfig) {
 	_init_.Initialize()
 
@@ -687,6 +735,17 @@ func (j *jsiiProxy_GoogleColabNotebookExecution)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleColabNotebookExecution)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1255,6 +1314,17 @@ func (g *jsiiProxy_GoogleColabNotebookExecution) PutTimeouts(value *GoogleColabN
 	)
 }
 
+func (g *jsiiProxy_GoogleColabNotebookExecution) PutWorkbenchRuntime(value *GoogleColabNotebookExecutionWorkbenchRuntime) {
+	if err := g.validatePutWorkbenchRuntimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putWorkbenchRuntime",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleColabNotebookExecution) ResetCustomEnvironmentSpec() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1267,6 +1337,14 @@ func (g *jsiiProxy_GoogleColabNotebookExecution) ResetDataformRepositorySource()
 	_jsii_.InvokeVoid(
 		g,
 		"resetDataformRepositorySource",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleColabNotebookExecution) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1355,6 +1433,14 @@ func (g *jsiiProxy_GoogleColabNotebookExecution) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleColabNotebookExecution) ResetWorkbenchRuntime() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetWorkbenchRuntime",
 		nil, // no parameters
 	)
 }

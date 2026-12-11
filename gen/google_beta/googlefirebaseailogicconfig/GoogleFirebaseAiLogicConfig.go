@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlefirebaseailogicconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firebase_ai_logic_config google_firebase_ai_logic_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firebase_ai_logic_config google_firebase_ai_logic_config}.
 type GoogleFirebaseAiLogicConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type GoogleFirebaseAiLogicConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -123,6 +126,7 @@ type GoogleFirebaseAiLogicConfig interface {
 	PutTelemetryConfig(value *GoogleFirebaseAiLogicConfigTelemetryConfig)
 	PutTimeouts(value *GoogleFirebaseAiLogicConfigTimeouts)
 	PutTrafficFilter(value *GoogleFirebaseAiLogicConfigTrafficFilter)
+	ResetDeletionPolicy()
 	ResetGenerativeLanguageConfig()
 	ResetId()
 	ResetLocation()
@@ -186,6 +190,26 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -462,7 +486,7 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) TrafficFilterInput() *GoogleFire
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firebase_ai_logic_config google_firebase_ai_logic_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firebase_ai_logic_config google_firebase_ai_logic_config} Resource.
 func NewGoogleFirebaseAiLogicConfig(scope constructs.Construct, id *string, config *GoogleFirebaseAiLogicConfigConfig) GoogleFirebaseAiLogicConfig {
 	_init_.Initialize()
 
@@ -480,7 +504,7 @@ func NewGoogleFirebaseAiLogicConfig(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firebase_ai_logic_config google_firebase_ai_logic_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firebase_ai_logic_config google_firebase_ai_logic_config} Resource.
 func NewGoogleFirebaseAiLogicConfig_Override(g GoogleFirebaseAiLogicConfig, scope constructs.Construct, id *string, config *GoogleFirebaseAiLogicConfigConfig) {
 	_init_.Initialize()
 
@@ -509,6 +533,17 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicConfig)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -986,6 +1021,14 @@ func (g *jsiiProxy_GoogleFirebaseAiLogicConfig) PutTrafficFilter(value *GoogleFi
 		g,
 		"putTrafficFilter",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleFirebaseAiLogicConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -408,6 +408,14 @@ func (j *jsiiProxy_GoogleCloudbuildv2Connection) validateSetCountParameters(val 
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCloudbuildv2Connection) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCloudbuildv2Connection) validateSetDisabledParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

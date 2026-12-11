@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleorganizationserviceidentity/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_organization_service_identity google_organization_service_identity}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_organization_service_identity google_organization_service_identity}.
 type GoogleOrganizationServiceIdentity interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -399,7 +399,7 @@ func (j *jsiiProxy_GoogleOrganizationServiceIdentity) TimeoutsInput() interface{
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_organization_service_identity google_organization_service_identity} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_organization_service_identity google_organization_service_identity} Resource.
 func NewGoogleOrganizationServiceIdentity(scope constructs.Construct, id *string, config *GoogleOrganizationServiceIdentityConfig) GoogleOrganizationServiceIdentity {
 	_init_.Initialize()
 
@@ -417,7 +417,7 @@ func NewGoogleOrganizationServiceIdentity(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_organization_service_identity google_organization_service_identity} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_organization_service_identity google_organization_service_identity} Resource.
 func NewGoogleOrganizationServiceIdentity_Override(g GoogleOrganizationServiceIdentity, scope constructs.Construct, id *string, config *GoogleOrganizationServiceIdentityConfig) {
 	_init_.Initialize()
 

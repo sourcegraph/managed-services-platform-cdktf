@@ -27,6 +27,7 @@ type CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference interface {
 	CreationStack() *[]*string
 	CustomPolicy() CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyList
 	DefaultSettings() CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList
+	FailOpen() cdktf.IResolvable
 	// Experimental.
 	Fqn() *string
 	InternalValue() *CesAppVersionSnapshotGuardrailsLlmPromptSecurity
@@ -123,6 +124,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReferen
 	_jsii_.Get(
 		j,
 		"defaultSettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference) FailOpen() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"failOpen",
 		&returns,
 	)
 	return returns

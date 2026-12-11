@@ -545,6 +545,17 @@ func (g *jsiiProxy_GoogleContainerCluster) validatePutNodeConfigParameters(value
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) validatePutNodeCreationConfigParameters(value *GoogleContainerClusterNodeCreationConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) validatePutNodePoolParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -676,6 +687,17 @@ func (g *jsiiProxy_GoogleContainerCluster) validatePutReleaseChannelParameters(v
 }
 
 func (g *jsiiProxy_GoogleContainerCluster) validatePutResourceUsageExportConfigParameters(value *GoogleContainerClusterResourceUsageExportConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (g *jsiiProxy_GoogleContainerCluster) validatePutRollbackSafeUpgradeParameters(value *GoogleContainerClusterRollbackSafeUpgrade) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -970,7 +992,23 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetDatapathProviderParameters
 	return nil
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) validateSetDataplaneOptimizationModeParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) validateSetDefaultMaxPodsPerNodeParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetDeletionPolicyParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
@@ -999,6 +1037,14 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetDeletionProtectionParamete
 }
 
 func (j *jsiiProxy_GoogleContainerCluster) validateSetDescriptionParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetDesiredEmulatedVersionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
@@ -1234,6 +1280,26 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetIdParameters(val *string) 
 	return nil
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktf.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) validateSetInitialNodeCountParameters(val *float64) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -1415,6 +1481,26 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetRemoveDefaultNodePoolParam
 func (j *jsiiProxy_GoogleContainerCluster) validateSetResourceLabelsParameters(val *map[string]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetSkipNodePoolRefreshParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktf.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
+		}
 	}
 
 	return nil

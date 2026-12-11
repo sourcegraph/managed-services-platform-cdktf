@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computereservation/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_reservation google_compute_reservation}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_reservation google_compute_reservation}.
 type ComputeReservation interface {
 	cdktf.TerraformResource
 	BlockNames() *[]*string
@@ -32,6 +32,9 @@ type ComputeReservation interface {
 	DeleteAtTime() *string
 	SetDeleteAtTime(val *string)
 	DeleteAtTimeInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -59,6 +62,8 @@ type ComputeReservation interface {
 	NameInput() *string
 	// The tree node.
 	Node() constructs.Node
+	Params() ComputeReservationParamsOutputReference
+	ParamsInput() *ComputeReservationParams
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -141,16 +146,19 @@ type ComputeReservation interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutDeleteAfterDuration(value *ComputeReservationDeleteAfterDuration)
+	PutParams(value *ComputeReservationParams)
 	PutReservationSharingPolicy(value *ComputeReservationReservationSharingPolicy)
 	PutShareSettings(value *ComputeReservationShareSettings)
 	PutSpecificReservation(value *ComputeReservationSpecificReservation)
 	PutTimeouts(value *ComputeReservationTimeouts)
 	ResetDeleteAfterDuration()
 	ResetDeleteAtTime()
+	ResetDeletionPolicy()
 	ResetDescription()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetParams()
 	ResetProject()
 	ResetReservationSharingPolicy()
 	ResetShareSettings()
@@ -284,6 +292,26 @@ func (j *jsiiProxy_ComputeReservation) DeleteAtTimeInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ComputeReservation) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeReservation) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeReservation) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -409,6 +437,26 @@ func (j *jsiiProxy_ComputeReservation) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeReservation) Params() ComputeReservationParamsOutputReference {
+	var returns ComputeReservationParamsOutputReference
+	_jsii_.Get(
+		j,
+		"params",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeReservation) ParamsInput() *ComputeReservationParams {
+	var returns *ComputeReservationParams
+	_jsii_.Get(
+		j,
+		"paramsInput",
 		&returns,
 	)
 	return returns
@@ -665,7 +713,7 @@ func (j *jsiiProxy_ComputeReservation) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_reservation google_compute_reservation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_reservation google_compute_reservation} Resource.
 func NewComputeReservation(scope constructs.Construct, id *string, config *ComputeReservationConfig) ComputeReservation {
 	_init_.Initialize()
 
@@ -683,7 +731,7 @@ func NewComputeReservation(scope constructs.Construct, id *string, config *Compu
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_reservation google_compute_reservation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_reservation google_compute_reservation} Resource.
 func NewComputeReservation_Override(c ComputeReservation, scope constructs.Construct, id *string, config *ComputeReservationConfig) {
 	_init_.Initialize()
 
@@ -723,6 +771,17 @@ func (j *jsiiProxy_ComputeReservation)SetDeleteAtTime(val *string) {
 	_jsii_.Set(
 		j,
 		"deleteAtTime",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeReservation)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1192,6 +1251,17 @@ func (c *jsiiProxy_ComputeReservation) PutDeleteAfterDuration(value *ComputeRese
 	)
 }
 
+func (c *jsiiProxy_ComputeReservation) PutParams(value *ComputeReservationParams) {
+	if err := c.validatePutParamsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putParams",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeReservation) PutReservationSharingPolicy(value *ComputeReservationReservationSharingPolicy) {
 	if err := c.validatePutReservationSharingPolicyParameters(value); err != nil {
 		panic(err)
@@ -1252,6 +1322,14 @@ func (c *jsiiProxy_ComputeReservation) ResetDeleteAtTime() {
 	)
 }
 
+func (c *jsiiProxy_ComputeReservation) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeReservation) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1264,6 +1342,14 @@ func (c *jsiiProxy_ComputeReservation) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeReservation) ResetParams() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetParams",
 		nil, // no parameters
 	)
 }

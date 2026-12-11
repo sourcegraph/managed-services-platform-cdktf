@@ -116,6 +116,10 @@ func (j *jsiiProxy_GoogleAlloydbBackup) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_GoogleAlloydbBackup) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleAlloydbBackup) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetCountParamete
 	return nil
 }
 
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetIdParameters(val *string) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetLifecyclePara
 }
 
 func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetLocationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetPrincipalParameters(val *string) error {
 	return nil
 }
 

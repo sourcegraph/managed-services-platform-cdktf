@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googledatafusioninstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_fusion_instance google_data_fusion_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_fusion_instance google_data_fusion_instance}.
 type GoogleDataFusionInstance interface {
 	cdktf.TerraformResource
 	Accelerators() GoogleDataFusionInstanceAcceleratorsList
@@ -33,6 +33,9 @@ type GoogleDataFusionInstance interface {
 	DataprocServiceAccount() *string
 	SetDataprocServiceAccount(val *string)
 	DataprocServiceAccountInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -74,6 +77,9 @@ type GoogleDataFusionInstance interface {
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
 	SetLifecycle(val *cdktf.TerraformResourceLifecycle)
+	MaintenanceEvents() GoogleDataFusionInstanceMaintenanceEventsList
+	MaintenancePolicy() GoogleDataFusionInstanceMaintenancePolicyOutputReference
+	MaintenancePolicyInput() *GoogleDataFusionInstanceMaintenancePolicy
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
@@ -180,11 +186,13 @@ type GoogleDataFusionInstance interface {
 	PutAccelerators(value interface{})
 	PutCryptoKeyConfig(value *GoogleDataFusionInstanceCryptoKeyConfig)
 	PutEventPublishConfig(value *GoogleDataFusionInstanceEventPublishConfig)
+	PutMaintenancePolicy(value *GoogleDataFusionInstanceMaintenancePolicy)
 	PutNetworkConfig(value *GoogleDataFusionInstanceNetworkConfig)
 	PutTimeouts(value *GoogleDataFusionInstanceTimeouts)
 	ResetAccelerators()
 	ResetCryptoKeyConfig()
 	ResetDataprocServiceAccount()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisplayName()
 	ResetEnableRbac()
@@ -193,6 +201,7 @@ type GoogleDataFusionInstance interface {
 	ResetEventPublishConfig()
 	ResetId()
 	ResetLabels()
+	ResetMaintenancePolicy()
 	ResetNetworkConfig()
 	ResetOptions()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -339,6 +348,26 @@ func (j *jsiiProxy_GoogleDataFusionInstance) DataprocServiceAccountInput() *stri
 	_jsii_.Get(
 		j,
 		"dataprocServiceAccountInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -569,6 +598,36 @@ func (j *jsiiProxy_GoogleDataFusionInstance) Lifecycle() *cdktf.TerraformResourc
 	_jsii_.Get(
 		j,
 		"lifecycle",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance) MaintenanceEvents() GoogleDataFusionInstanceMaintenanceEventsList {
+	var returns GoogleDataFusionInstanceMaintenanceEventsList
+	_jsii_.Get(
+		j,
+		"maintenanceEvents",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance) MaintenancePolicy() GoogleDataFusionInstanceMaintenancePolicyOutputReference {
+	var returns GoogleDataFusionInstanceMaintenancePolicyOutputReference
+	_jsii_.Get(
+		j,
+		"maintenancePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance) MaintenancePolicyInput() *GoogleDataFusionInstanceMaintenancePolicy {
+	var returns *GoogleDataFusionInstanceMaintenancePolicy
+	_jsii_.Get(
+		j,
+		"maintenancePolicyInput",
 		&returns,
 	)
 	return returns
@@ -965,7 +1024,7 @@ func (j *jsiiProxy_GoogleDataFusionInstance) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_fusion_instance google_data_fusion_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_fusion_instance google_data_fusion_instance} Resource.
 func NewGoogleDataFusionInstance(scope constructs.Construct, id *string, config *GoogleDataFusionInstanceConfig) GoogleDataFusionInstance {
 	_init_.Initialize()
 
@@ -983,7 +1042,7 @@ func NewGoogleDataFusionInstance(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_fusion_instance google_data_fusion_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_fusion_instance google_data_fusion_instance} Resource.
 func NewGoogleDataFusionInstance_Override(g GoogleDataFusionInstance, scope constructs.Construct, id *string, config *GoogleDataFusionInstanceConfig) {
 	_init_.Initialize()
 
@@ -1023,6 +1082,17 @@ func (j *jsiiProxy_GoogleDataFusionInstance)SetDataprocServiceAccount(val *strin
 	_jsii_.Set(
 		j,
 		"dataprocServiceAccount",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1646,6 +1716,17 @@ func (g *jsiiProxy_GoogleDataFusionInstance) PutEventPublishConfig(value *Google
 	)
 }
 
+func (g *jsiiProxy_GoogleDataFusionInstance) PutMaintenancePolicy(value *GoogleDataFusionInstanceMaintenancePolicy) {
+	if err := g.validatePutMaintenancePolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putMaintenancePolicy",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleDataFusionInstance) PutNetworkConfig(value *GoogleDataFusionInstanceNetworkConfig) {
 	if err := g.validatePutNetworkConfigParameters(value); err != nil {
 		panic(err)
@@ -1688,6 +1769,14 @@ func (g *jsiiProxy_GoogleDataFusionInstance) ResetDataprocServiceAccount() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDataprocServiceAccount",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDataFusionInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1752,6 +1841,14 @@ func (g *jsiiProxy_GoogleDataFusionInstance) ResetLabels() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetLabels",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDataFusionInstance) ResetMaintenancePolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetMaintenancePolicy",
 		nil, // no parameters
 	)
 }

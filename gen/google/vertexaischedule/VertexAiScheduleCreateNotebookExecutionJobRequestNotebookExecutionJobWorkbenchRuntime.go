@@ -1,0 +1,6 @@
+package vertexaischedule
+
+
+type VertexAiScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobWorkbenchRuntime struct {
+}
+

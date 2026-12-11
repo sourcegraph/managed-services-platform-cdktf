@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleComputeRouterRoutePolicy) validateSetCountParameters(va
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeRouterRoutePolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeRouterRoutePolicy) validateSetIdParameters(val *string) error {
 	return nil
 }

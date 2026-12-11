@@ -1,0 +1,6 @@
+package googleagentidentityauthprovider
+
+
+type GoogleAgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProvider struct {
+}
+

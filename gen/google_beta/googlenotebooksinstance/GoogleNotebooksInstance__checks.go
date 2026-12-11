@@ -448,6 +448,14 @@ func (j *jsiiProxy_GoogleNotebooksInstance) validateSetDataDiskTypeParameters(va
 	return nil
 }
 
+func (j *jsiiProxy_GoogleNotebooksInstance) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleNotebooksInstance) validateSetDesiredStateParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

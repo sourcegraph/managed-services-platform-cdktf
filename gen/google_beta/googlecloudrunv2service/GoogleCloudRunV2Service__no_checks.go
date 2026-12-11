@@ -144,6 +144,10 @@ func (j *jsiiProxy_GoogleCloudRunV2Service) validateSetDefaultUriDisabledParamet
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCloudRunV2Service) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCloudRunV2Service) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -193,6 +197,10 @@ func (j *jsiiProxy_GoogleCloudRunV2Service) validateSetProjectParameters(val *st
 }
 
 func (j *jsiiProxy_GoogleCloudRunV2Service) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCloudRunV2Service) validateSetTagsParameters(val *map[string]*string) error {
 	return nil
 }
 

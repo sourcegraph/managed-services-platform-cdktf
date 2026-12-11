@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecontainercluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_container_cluster google_container_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_container_cluster google_container_cluster}.
 type GoogleContainerCluster interface {
 	cdktf.TerraformResource
 	AddonsConfig() GoogleContainerClusterAddonsConfigOutputReference
@@ -58,11 +58,17 @@ type GoogleContainerCluster interface {
 	DatapathProvider() *string
 	SetDatapathProvider(val *string)
 	DatapathProviderInput() *string
+	DataplaneOptimizationMode() *string
+	SetDataplaneOptimizationMode(val *string)
+	DataplaneOptimizationModeInput() *string
 	DefaultMaxPodsPerNode() *float64
 	SetDefaultMaxPodsPerNode(val *float64)
 	DefaultMaxPodsPerNodeInput() *float64
 	DefaultSnatStatus() GoogleContainerClusterDefaultSnatStatusOutputReference
 	DefaultSnatStatusInput() *GoogleContainerClusterDefaultSnatStatus
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -73,12 +79,16 @@ type GoogleContainerCluster interface {
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
+	DesiredEmulatedVersion() *string
+	SetDesiredEmulatedVersion(val *string)
+	DesiredEmulatedVersionInput() *string
 	DisableL4LbFirewallReconciliation() interface{}
 	SetDisableL4LbFirewallReconciliation(val interface{})
 	DisableL4LbFirewallReconciliationInput() interface{}
 	DnsConfig() GoogleContainerClusterDnsConfigOutputReference
 	DnsConfigInput() *GoogleContainerClusterDnsConfig
 	EffectiveLabels() cdktf.StringMap
+	EmulatedVersion() *string
 	EnableAutopilot() interface{}
 	SetEnableAutopilot(val interface{})
 	EnableAutopilotInput() interface{}
@@ -133,6 +143,9 @@ type GoogleContainerCluster interface {
 	IdentityServiceConfig() GoogleContainerClusterIdentityServiceConfigOutputReference
 	IdentityServiceConfigInput() *GoogleContainerClusterIdentityServiceConfig
 	IdInput() *string
+	IgnoreNodeCountChanges() interface{}
+	SetIgnoreNodeCountChanges(val interface{})
+	IgnoreNodeCountChangesInput() interface{}
 	InitialNodeCount() *float64
 	SetInitialNodeCount(val *float64)
 	InitialNodeCountInput() *float64
@@ -192,6 +205,8 @@ type GoogleContainerCluster interface {
 	Node() constructs.Node
 	NodeConfig() GoogleContainerClusterNodeConfigOutputReference
 	NodeConfigInput() *GoogleContainerClusterNodeConfig
+	NodeCreationConfig() GoogleContainerClusterNodeCreationConfigOutputReference
+	NodeCreationConfigInput() *GoogleContainerClusterNodeCreationConfig
 	NodeLocations() *[]*string
 	SetNodeLocations(val *[]*string)
 	NodeLocationsInput() *[]*string
@@ -243,6 +258,8 @@ type GoogleContainerCluster interface {
 	ResourceLabelsInput() *map[string]*string
 	ResourceUsageExportConfig() GoogleContainerClusterResourceUsageExportConfigOutputReference
 	ResourceUsageExportConfigInput() *GoogleContainerClusterResourceUsageExportConfig
+	RollbackSafeUpgrade() GoogleContainerClusterRollbackSafeUpgradeOutputReference
+	RollbackSafeUpgradeInput() *GoogleContainerClusterRollbackSafeUpgrade
 	SecretManagerConfig() GoogleContainerClusterSecretManagerConfigOutputReference
 	SecretManagerConfigInput() *GoogleContainerClusterSecretManagerConfig
 	SecretSyncConfig() GoogleContainerClusterSecretSyncConfigOutputReference
@@ -253,6 +270,9 @@ type GoogleContainerCluster interface {
 	ServiceExternalIpsConfig() GoogleContainerClusterServiceExternalIpsConfigOutputReference
 	ServiceExternalIpsConfigInput() *GoogleContainerClusterServiceExternalIpsConfig
 	ServicesIpv4Cidr() *string
+	SkipNodePoolRefresh() interface{}
+	SetSkipNodePoolRefresh(val interface{})
+	SkipNodePoolRefreshInput() interface{}
 	Subnetwork() *string
 	SetSubnetwork(val *string)
 	SubnetworkInput() *string
@@ -350,6 +370,7 @@ type GoogleContainerCluster interface {
 	PutNetworkPerformanceConfig(value *GoogleContainerClusterNetworkPerformanceConfig)
 	PutNetworkPolicy(value *GoogleContainerClusterNetworkPolicy)
 	PutNodeConfig(value *GoogleContainerClusterNodeConfig)
+	PutNodeCreationConfig(value *GoogleContainerClusterNodeCreationConfig)
 	PutNodePool(value interface{})
 	PutNodePoolAutoConfig(value *GoogleContainerClusterNodePoolAutoConfig)
 	PutNodePoolDefaults(value *GoogleContainerClusterNodePoolDefaults)
@@ -361,6 +382,7 @@ type GoogleContainerCluster interface {
 	PutRbacBindingConfig(value *GoogleContainerClusterRbacBindingConfig)
 	PutReleaseChannel(value *GoogleContainerClusterReleaseChannel)
 	PutResourceUsageExportConfig(value *GoogleContainerClusterResourceUsageExportConfig)
+	PutRollbackSafeUpgrade(value *GoogleContainerClusterRollbackSafeUpgrade)
 	PutSecretManagerConfig(value *GoogleContainerClusterSecretManagerConfig)
 	PutSecretSyncConfig(value *GoogleContainerClusterSecretSyncConfig)
 	PutSecurityPostureConfig(value *GoogleContainerClusterSecurityPostureConfig)
@@ -386,10 +408,13 @@ type GoogleContainerCluster interface {
 	ResetCostManagementConfig()
 	ResetDatabaseEncryption()
 	ResetDatapathProvider()
+	ResetDataplaneOptimizationMode()
 	ResetDefaultMaxPodsPerNode()
 	ResetDefaultSnatStatus()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
+	ResetDesiredEmulatedVersion()
 	ResetDisableL4LbFirewallReconciliation()
 	ResetDnsConfig()
 	ResetEnableAutopilot()
@@ -409,6 +434,7 @@ type GoogleContainerCluster interface {
 	ResetGkeAutoUpgradeConfig()
 	ResetId()
 	ResetIdentityServiceConfig()
+	ResetIgnoreNodeCountChanges()
 	ResetInitialNodeCount()
 	ResetInTransitEncryptionConfig()
 	ResetIpAllocationPolicy()
@@ -429,6 +455,7 @@ type GoogleContainerCluster interface {
 	ResetNetworkPerformanceConfig()
 	ResetNetworkPolicy()
 	ResetNodeConfig()
+	ResetNodeCreationConfig()
 	ResetNodeLocations()
 	ResetNodePool()
 	ResetNodePoolAutoConfig()
@@ -449,10 +476,12 @@ type GoogleContainerCluster interface {
 	ResetRemoveDefaultNodePool()
 	ResetResourceLabels()
 	ResetResourceUsageExportConfig()
+	ResetRollbackSafeUpgrade()
 	ResetSecretManagerConfig()
 	ResetSecretSyncConfig()
 	ResetSecurityPostureConfig()
 	ResetServiceExternalIpsConfig()
+	ResetSkipNodePoolRefresh()
 	ResetSubnetwork()
 	ResetTimeouts()
 	ResetTpuConfig()
@@ -818,6 +847,26 @@ func (j *jsiiProxy_GoogleContainerCluster) DatapathProviderInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) DataplaneOptimizationMode() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataplaneOptimizationMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) DataplaneOptimizationModeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataplaneOptimizationModeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) DefaultMaxPodsPerNode() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -853,6 +902,26 @@ func (j *jsiiProxy_GoogleContainerCluster) DefaultSnatStatusInput() *GoogleConta
 	_jsii_.Get(
 		j,
 		"defaultSnatStatusInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -908,6 +977,26 @@ func (j *jsiiProxy_GoogleContainerCluster) DescriptionInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) DesiredEmulatedVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"desiredEmulatedVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) DesiredEmulatedVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"desiredEmulatedVersionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) DisableL4LbFirewallReconciliation() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -953,6 +1042,16 @@ func (j *jsiiProxy_GoogleContainerCluster) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) EmulatedVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"emulatedVersion",
 		&returns,
 	)
 	return returns
@@ -1333,6 +1432,26 @@ func (j *jsiiProxy_GoogleContainerCluster) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) IgnoreNodeCountChanges() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) IgnoreNodeCountChangesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChangesInput",
 		&returns,
 	)
 	return returns
@@ -1798,6 +1917,26 @@ func (j *jsiiProxy_GoogleContainerCluster) NodeConfigInput() *GoogleContainerClu
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) NodeCreationConfig() GoogleContainerClusterNodeCreationConfigOutputReference {
+	var returns GoogleContainerClusterNodeCreationConfigOutputReference
+	_jsii_.Get(
+		j,
+		"nodeCreationConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) NodeCreationConfigInput() *GoogleContainerClusterNodeCreationConfig {
+	var returns *GoogleContainerClusterNodeCreationConfig
+	_jsii_.Get(
+		j,
+		"nodeCreationConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) NodeLocations() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -2178,6 +2317,26 @@ func (j *jsiiProxy_GoogleContainerCluster) ResourceUsageExportConfigInput() *Goo
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) RollbackSafeUpgrade() GoogleContainerClusterRollbackSafeUpgradeOutputReference {
+	var returns GoogleContainerClusterRollbackSafeUpgradeOutputReference
+	_jsii_.Get(
+		j,
+		"rollbackSafeUpgrade",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) RollbackSafeUpgradeInput() *GoogleContainerClusterRollbackSafeUpgrade {
+	var returns *GoogleContainerClusterRollbackSafeUpgrade
+	_jsii_.Get(
+		j,
+		"rollbackSafeUpgradeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) SecretManagerConfig() GoogleContainerClusterSecretManagerConfigOutputReference {
 	var returns GoogleContainerClusterSecretManagerConfigOutputReference
 	_jsii_.Get(
@@ -2273,6 +2432,26 @@ func (j *jsiiProxy_GoogleContainerCluster) ServicesIpv4Cidr() *string {
 	_jsii_.Get(
 		j,
 		"servicesIpv4Cidr",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) SkipNodePoolRefresh() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"skipNodePoolRefresh",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) SkipNodePoolRefreshInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"skipNodePoolRefreshInput",
 		&returns,
 	)
 	return returns
@@ -2469,7 +2648,7 @@ func (j *jsiiProxy_GoogleContainerCluster) WorkloadIdentityConfigInput() *Google
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_container_cluster google_container_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_container_cluster google_container_cluster} Resource.
 func NewGoogleContainerCluster(scope constructs.Construct, id *string, config *GoogleContainerClusterConfig) GoogleContainerCluster {
 	_init_.Initialize()
 
@@ -2487,7 +2666,7 @@ func NewGoogleContainerCluster(scope constructs.Construct, id *string, config *G
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_container_cluster google_container_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_container_cluster google_container_cluster} Resource.
 func NewGoogleContainerCluster_Override(g GoogleContainerCluster, scope constructs.Construct, id *string, config *GoogleContainerClusterConfig) {
 	_init_.Initialize()
 
@@ -2564,6 +2743,17 @@ func (j *jsiiProxy_GoogleContainerCluster)SetDatapathProvider(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleContainerCluster)SetDataplaneOptimizationMode(val *string) {
+	if err := j.validateSetDataplaneOptimizationModeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dataplaneOptimizationMode",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleContainerCluster)SetDefaultMaxPodsPerNode(val *float64) {
 	if err := j.validateSetDefaultMaxPodsPerNodeParameters(val); err != nil {
 		panic(err)
@@ -2571,6 +2761,17 @@ func (j *jsiiProxy_GoogleContainerCluster)SetDefaultMaxPodsPerNode(val *float64)
 	_jsii_.Set(
 		j,
 		"defaultMaxPodsPerNode",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -2601,6 +2802,17 @@ func (j *jsiiProxy_GoogleContainerCluster)SetDescription(val *string) {
 	_jsii_.Set(
 		j,
 		"description",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerCluster)SetDesiredEmulatedVersion(val *string) {
+	if err := j.validateSetDesiredEmulatedVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"desiredEmulatedVersion",
 		val,
 	)
 }
@@ -2741,6 +2953,17 @@ func (j *jsiiProxy_GoogleContainerCluster)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerCluster)SetIgnoreNodeCountChanges(val interface{}) {
+	if err := j.validateSetIgnoreNodeCountChangesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNodeCountChanges",
 		val,
 	)
 }
@@ -2936,6 +3159,17 @@ func (j *jsiiProxy_GoogleContainerCluster)SetResourceLabels(val *map[string]*str
 	_jsii_.Set(
 		j,
 		"resourceLabels",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerCluster)SetSkipNodePoolRefresh(val interface{}) {
+	if err := j.validateSetSkipNodePoolRefreshParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"skipNodePoolRefresh",
 		val,
 	)
 }
@@ -3645,6 +3879,17 @@ func (g *jsiiProxy_GoogleContainerCluster) PutNodeConfig(value *GoogleContainerC
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) PutNodeCreationConfig(value *GoogleContainerClusterNodeCreationConfig) {
+	if err := g.validatePutNodeCreationConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putNodeCreationConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) PutNodePool(value interface{}) {
 	if err := g.validatePutNodePoolParameters(value); err != nil {
 		panic(err)
@@ -3762,6 +4007,17 @@ func (g *jsiiProxy_GoogleContainerCluster) PutResourceUsageExportConfig(value *G
 	_jsii_.InvokeVoid(
 		g,
 		"putResourceUsageExportConfig",
+		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerCluster) PutRollbackSafeUpgrade(value *GoogleContainerClusterRollbackSafeUpgrade) {
+	if err := g.validatePutRollbackSafeUpgradeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putRollbackSafeUpgrade",
 		[]interface{}{value},
 	)
 }
@@ -3996,6 +4252,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetDatapathProvider() {
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) ResetDataplaneOptimizationMode() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDataplaneOptimizationMode",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) ResetDefaultMaxPodsPerNode() {
 	_jsii_.InvokeVoid(
 		g,
@@ -4012,6 +4276,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetDefaultSnatStatus() {
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		g,
@@ -4024,6 +4296,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetDescription() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerCluster) ResetDesiredEmulatedVersion() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDesiredEmulatedVersion",
 		nil, // no parameters
 	)
 }
@@ -4176,6 +4456,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetIdentityServiceConfig() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetIdentityServiceConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerCluster) ResetIgnoreNodeCountChanges() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIgnoreNodeCountChanges",
 		nil, // no parameters
 	)
 }
@@ -4340,6 +4628,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetNodeConfig() {
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) ResetNodeCreationConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetNodeCreationConfig",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) ResetNodeLocations() {
 	_jsii_.InvokeVoid(
 		g,
@@ -4484,6 +4780,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetResourceUsageExportConfig() {
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) ResetRollbackSafeUpgrade() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetRollbackSafeUpgrade",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) ResetSecretManagerConfig() {
 	_jsii_.InvokeVoid(
 		g,
@@ -4512,6 +4816,14 @@ func (g *jsiiProxy_GoogleContainerCluster) ResetServiceExternalIpsConfig() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetServiceExternalIpsConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerCluster) ResetSkipNodePoolRefresh() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetSkipNodePoolRefresh",
 		nil, // no parameters
 	)
 }

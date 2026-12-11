@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googledatacatalogtaxonomy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_catalog_taxonomy google_data_catalog_taxonomy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_catalog_taxonomy google_data_catalog_taxonomy}.
 type GoogleDataCatalogTaxonomy interface {
 	cdktf.TerraformResource
 	ActivatedPolicyTypes() *[]*string
@@ -27,6 +27,9 @@ type GoogleDataCatalogTaxonomy interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -124,6 +127,7 @@ type GoogleDataCatalogTaxonomy interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleDataCatalogTaxonomyTimeouts)
 	ResetActivatedPolicyTypes()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -205,6 +209,26 @@ func (j *jsiiProxy_GoogleDataCatalogTaxonomy) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataCatalogTaxonomy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataCatalogTaxonomy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -461,7 +485,7 @@ func (j *jsiiProxy_GoogleDataCatalogTaxonomy) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_catalog_taxonomy google_data_catalog_taxonomy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_catalog_taxonomy google_data_catalog_taxonomy} Resource.
 func NewGoogleDataCatalogTaxonomy(scope constructs.Construct, id *string, config *GoogleDataCatalogTaxonomyConfig) GoogleDataCatalogTaxonomy {
 	_init_.Initialize()
 
@@ -479,7 +503,7 @@ func NewGoogleDataCatalogTaxonomy(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_catalog_taxonomy google_data_catalog_taxonomy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_catalog_taxonomy google_data_catalog_taxonomy} Resource.
 func NewGoogleDataCatalogTaxonomy_Override(g GoogleDataCatalogTaxonomy, scope constructs.Construct, id *string, config *GoogleDataCatalogTaxonomyConfig) {
 	_init_.Initialize()
 
@@ -519,6 +543,17 @@ func (j *jsiiProxy_GoogleDataCatalogTaxonomy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataCatalogTaxonomy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -992,6 +1027,14 @@ func (g *jsiiProxy_GoogleDataCatalogTaxonomy) ResetActivatedPolicyTypes() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetActivatedPolicyTypes",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDataCatalogTaxonomy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

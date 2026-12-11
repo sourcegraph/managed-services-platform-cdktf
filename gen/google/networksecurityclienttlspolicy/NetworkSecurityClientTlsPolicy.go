@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networksecurityclienttlspolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_client_tls_policy google_network_security_client_tls_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_security_client_tls_policy google_network_security_client_tls_policy}.
 type NetworkSecurityClientTlsPolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type NetworkSecurityClientTlsPolicy interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -136,6 +139,7 @@ type NetworkSecurityClientTlsPolicy interface {
 	PutServerValidationCa(value interface{})
 	PutTimeouts(value *NetworkSecurityClientTlsPolicyTimeouts)
 	ResetClientCertificate()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -230,6 +234,26 @@ func (j *jsiiProxy_NetworkSecurityClientTlsPolicy) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityClientTlsPolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityClientTlsPolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -566,7 +590,7 @@ func (j *jsiiProxy_NetworkSecurityClientTlsPolicy) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_client_tls_policy google_network_security_client_tls_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_security_client_tls_policy google_network_security_client_tls_policy} Resource.
 func NewNetworkSecurityClientTlsPolicy(scope constructs.Construct, id *string, config *NetworkSecurityClientTlsPolicyConfig) NetworkSecurityClientTlsPolicy {
 	_init_.Initialize()
 
@@ -584,7 +608,7 @@ func NewNetworkSecurityClientTlsPolicy(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_client_tls_policy google_network_security_client_tls_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_security_client_tls_policy google_network_security_client_tls_policy} Resource.
 func NewNetworkSecurityClientTlsPolicy_Override(n NetworkSecurityClientTlsPolicy, scope constructs.Construct, id *string, config *NetworkSecurityClientTlsPolicyConfig) {
 	_init_.Initialize()
 
@@ -613,6 +637,17 @@ func (j *jsiiProxy_NetworkSecurityClientTlsPolicy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkSecurityClientTlsPolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1130,6 +1165,14 @@ func (n *jsiiProxy_NetworkSecurityClientTlsPolicy) ResetClientCertificate() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetClientCertificate",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkSecurityClientTlsPolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

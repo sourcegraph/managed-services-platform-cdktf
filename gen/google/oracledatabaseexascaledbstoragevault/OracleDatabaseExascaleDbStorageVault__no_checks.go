@@ -104,11 +104,19 @@ func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) validateSetCountParamet
 	return nil
 }
 
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
 
 func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) validateSetDisplayNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) validateSetExadataInfrastructureParameters(val *string) error {
 	return nil
 }
 

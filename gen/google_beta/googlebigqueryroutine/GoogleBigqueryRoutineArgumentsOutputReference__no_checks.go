@@ -44,6 +44,10 @@ func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) validateInterp
 	return nil
 }
 
+func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) validatePutTableTypeParameters(value *GoogleBigqueryRoutineArgumentsTableType) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

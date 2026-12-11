@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computerouter/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_router google_compute_router}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_router google_compute_router}.
 type ComputeRouter interface {
 	cdktf.TerraformResource
 	Bgp() ComputeRouterBgpOutputReference
@@ -27,6 +27,9 @@ type ComputeRouter interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreationTimestamp() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -57,6 +60,9 @@ type ComputeRouter interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	NccGateway() *string
+	SetNccGateway(val *string)
+	NccGatewayInput() *string
 	Network() *string
 	SetNetwork(val *string)
 	NetworkInput() *string
@@ -137,10 +143,12 @@ type ComputeRouter interface {
 	PutParams(value *ComputeRouterParams)
 	PutTimeouts(value *ComputeRouterTimeouts)
 	ResetBgp()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetEncryptedInterconnectRouter()
 	ResetId()
 	ResetMd5AuthenticationKeys()
+	ResetNccGateway()
 	ResetNetwork()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -232,6 +240,26 @@ func (j *jsiiProxy_ComputeRouter) CreationTimestamp() *string {
 	_jsii_.Get(
 		j,
 		"creationTimestamp",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRouter) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRouter) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -382,6 +410,26 @@ func (j *jsiiProxy_ComputeRouter) NameInput() *string {
 	_jsii_.Get(
 		j,
 		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRouter) NccGateway() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nccGateway",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRouter) NccGatewayInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nccGatewayInput",
 		&returns,
 	)
 	return returns
@@ -568,7 +616,7 @@ func (j *jsiiProxy_ComputeRouter) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_router google_compute_router} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_router google_compute_router} Resource.
 func NewComputeRouter(scope constructs.Construct, id *string, config *ComputeRouterConfig) ComputeRouter {
 	_init_.Initialize()
 
@@ -586,7 +634,7 @@ func NewComputeRouter(scope constructs.Construct, id *string, config *ComputeRou
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_router google_compute_router} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_router google_compute_router} Resource.
 func NewComputeRouter_Override(c ComputeRouter, scope constructs.Construct, id *string, config *ComputeRouterConfig) {
 	_init_.Initialize()
 
@@ -615,6 +663,17 @@ func (j *jsiiProxy_ComputeRouter)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRouter)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -686,6 +745,17 @@ func (j *jsiiProxy_ComputeRouter)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRouter)SetNccGateway(val *string) {
+	if err := j.validateSetNccGatewayParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"nccGateway",
 		val,
 	)
 }
@@ -1147,6 +1217,14 @@ func (c *jsiiProxy_ComputeRouter) ResetBgp() {
 	)
 }
 
+func (c *jsiiProxy_ComputeRouter) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeRouter) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1175,6 +1253,14 @@ func (c *jsiiProxy_ComputeRouter) ResetMd5AuthenticationKeys() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetMd5AuthenticationKeys",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeRouter) ResetNccGateway() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetNccGateway",
 		nil, // no parameters
 	)
 }

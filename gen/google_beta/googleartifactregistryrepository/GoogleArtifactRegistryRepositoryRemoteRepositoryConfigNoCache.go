@@ -1,0 +1,6 @@
+package googleartifactregistryrepository
+
+
+type GoogleArtifactRegistryRepositoryRemoteRepositoryConfigNoCache struct {
+}
+

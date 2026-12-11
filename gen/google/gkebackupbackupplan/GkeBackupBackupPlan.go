@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/gkebackupbackupplan/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/gke_backup_backup_plan google_gke_backup_backup_plan}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_backup_backup_plan google_gke_backup_backup_plan}.
 type GkeBackupBackupPlan interface {
 	cdktf.TerraformResource
 	BackupConfig() GkeBackupBackupPlanBackupConfigOutputReference
@@ -34,6 +34,9 @@ type GkeBackupBackupPlan interface {
 	Deactivated() interface{}
 	SetDeactivated(val interface{})
 	DeactivatedInput() interface{}
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -148,6 +151,7 @@ type GkeBackupBackupPlan interface {
 	ResetBackupConfig()
 	ResetBackupSchedule()
 	ResetDeactivated()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -290,6 +294,26 @@ func (j *jsiiProxy_GkeBackupBackupPlan) DeactivatedInput() interface{} {
 	_jsii_.Get(
 		j,
 		"deactivatedInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GkeBackupBackupPlan) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GkeBackupBackupPlan) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -656,7 +680,7 @@ func (j *jsiiProxy_GkeBackupBackupPlan) Uid() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/gke_backup_backup_plan google_gke_backup_backup_plan} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_backup_backup_plan google_gke_backup_backup_plan} Resource.
 func NewGkeBackupBackupPlan(scope constructs.Construct, id *string, config *GkeBackupBackupPlanConfig) GkeBackupBackupPlan {
 	_init_.Initialize()
 
@@ -674,7 +698,7 @@ func NewGkeBackupBackupPlan(scope constructs.Construct, id *string, config *GkeB
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/gke_backup_backup_plan google_gke_backup_backup_plan} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_backup_backup_plan google_gke_backup_backup_plan} Resource.
 func NewGkeBackupBackupPlan_Override(g GkeBackupBackupPlan, scope constructs.Construct, id *string, config *GkeBackupBackupPlanConfig) {
 	_init_.Initialize()
 
@@ -725,6 +749,17 @@ func (j *jsiiProxy_GkeBackupBackupPlan)SetDeactivated(val interface{}) {
 	_jsii_.Set(
 		j,
 		"deactivated",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GkeBackupBackupPlan)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1258,6 +1293,14 @@ func (g *jsiiProxy_GkeBackupBackupPlan) ResetDeactivated() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDeactivated",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GkeBackupBackupPlan) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

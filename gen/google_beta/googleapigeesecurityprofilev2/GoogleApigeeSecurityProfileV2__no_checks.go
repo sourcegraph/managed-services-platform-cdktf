@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleApigeeSecurityProfileV2) validateSetCountParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_GoogleApigeeSecurityProfileV2) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleApigeeSecurityProfileV2) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

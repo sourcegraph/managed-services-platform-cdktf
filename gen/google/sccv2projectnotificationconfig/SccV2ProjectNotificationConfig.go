@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/sccv2projectnotificationconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_v2_project_notification_config google_scc_v2_project_notification_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_v2_project_notification_config google_scc_v2_project_notification_config}.
 type SccV2ProjectNotificationConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type SccV2ProjectNotificationConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -127,6 +130,7 @@ type SccV2ProjectNotificationConfig interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutStreamingConfig(value *SccV2ProjectNotificationConfigStreamingConfig)
 	PutTimeouts(value *SccV2ProjectNotificationConfigTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLocation()
@@ -209,6 +213,26 @@ func (j *jsiiProxy_SccV2ProjectNotificationConfig) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SccV2ProjectNotificationConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SccV2ProjectNotificationConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -495,7 +519,7 @@ func (j *jsiiProxy_SccV2ProjectNotificationConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_v2_project_notification_config google_scc_v2_project_notification_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_v2_project_notification_config google_scc_v2_project_notification_config} Resource.
 func NewSccV2ProjectNotificationConfig(scope constructs.Construct, id *string, config *SccV2ProjectNotificationConfigConfig) SccV2ProjectNotificationConfig {
 	_init_.Initialize()
 
@@ -513,7 +537,7 @@ func NewSccV2ProjectNotificationConfig(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_v2_project_notification_config google_scc_v2_project_notification_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_v2_project_notification_config google_scc_v2_project_notification_config} Resource.
 func NewSccV2ProjectNotificationConfig_Override(s SccV2ProjectNotificationConfig, scope constructs.Construct, id *string, config *SccV2ProjectNotificationConfigConfig) {
 	_init_.Initialize()
 
@@ -553,6 +577,17 @@ func (j *jsiiProxy_SccV2ProjectNotificationConfig)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SccV2ProjectNotificationConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1030,6 +1065,14 @@ func (s *jsiiProxy_SccV2ProjectNotificationConfig) PutTimeouts(value *SccV2Proje
 		s,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (s *jsiiProxy_SccV2ProjectNotificationConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

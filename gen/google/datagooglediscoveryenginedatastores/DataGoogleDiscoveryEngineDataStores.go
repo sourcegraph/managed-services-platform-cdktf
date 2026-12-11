@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglediscoveryenginedatastores/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/discovery_engine_data_stores google_discovery_engine_data_stores}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/discovery_engine_data_stores google_discovery_engine_data_stores}.
 type DataGoogleDiscoveryEngineDataStores interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -321,7 +321,7 @@ func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStores) TerraformResourceType() 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/discovery_engine_data_stores google_discovery_engine_data_stores} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/discovery_engine_data_stores google_discovery_engine_data_stores} Data Source.
 func NewDataGoogleDiscoveryEngineDataStores(scope constructs.Construct, id *string, config *DataGoogleDiscoveryEngineDataStoresConfig) DataGoogleDiscoveryEngineDataStores {
 	_init_.Initialize()
 
@@ -339,7 +339,7 @@ func NewDataGoogleDiscoveryEngineDataStores(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/discovery_engine_data_stores google_discovery_engine_data_stores} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/discovery_engine_data_stores google_discovery_engine_data_stores} Data Source.
 func NewDataGoogleDiscoveryEngineDataStores_Override(d DataGoogleDiscoveryEngineDataStores, scope constructs.Construct, id *string, config *DataGoogleDiscoveryEngineDataStoresConfig) {
 	_init_.Initialize()
 

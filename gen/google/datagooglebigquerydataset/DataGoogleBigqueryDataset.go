@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglebigquerydataset/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/bigquery_dataset google_bigquery_dataset}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/bigquery_dataset google_bigquery_dataset}.
 type DataGoogleBigqueryDataset interface {
 	cdktf.TerraformDataSource
 	Access() DataGoogleBigqueryDatasetAccessList
@@ -30,6 +30,7 @@ type DataGoogleBigqueryDataset interface {
 	DefaultPartitionExpirationMs() *float64
 	DefaultTableExpirationMs() *float64
 	DeleteContentsOnDestroy() cdktf.IResolvable
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -245,6 +246,16 @@ func (j *jsiiProxy_DataGoogleBigqueryDataset) DeleteContentsOnDestroy() cdktf.IR
 	_jsii_.Get(
 		j,
 		"deleteContentsOnDestroy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleBigqueryDataset) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -551,7 +562,7 @@ func (j *jsiiProxy_DataGoogleBigqueryDataset) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/bigquery_dataset google_bigquery_dataset} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/bigquery_dataset google_bigquery_dataset} Data Source.
 func NewDataGoogleBigqueryDataset(scope constructs.Construct, id *string, config *DataGoogleBigqueryDatasetConfig) DataGoogleBigqueryDataset {
 	_init_.Initialize()
 
@@ -569,7 +580,7 @@ func NewDataGoogleBigqueryDataset(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/bigquery_dataset google_bigquery_dataset} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/bigquery_dataset google_bigquery_dataset} Data Source.
 func NewDataGoogleBigqueryDataset_Override(d DataGoogleBigqueryDataset, scope constructs.Construct, id *string, config *DataGoogleBigqueryDatasetConfig) {
 	_init_.Initialize()
 

@@ -57,6 +57,9 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	Fqn() *string
 	GcfsConfig() ContainerNodePoolNodeConfigGcfsConfigOutputReference
 	GcfsConfigInput() *ContainerNodePoolNodeConfigGcfsConfig
+	GpudirectStrategy() *string
+	SetGpudirectStrategy(val *string)
+	GpudirectStrategyInput() *string
 	GuestAccelerator() ContainerNodePoolNodeConfigGuestAcceleratorList
 	GuestAcceleratorInput() interface{}
 	Gvnic() ContainerNodePoolNodeConfigGvnicOutputReference
@@ -101,6 +104,8 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	NodeGroup() *string
 	SetNodeGroup(val *string)
 	NodeGroupInput() *string
+	NodeImageConfig() ContainerNodePoolNodeConfigNodeImageConfigList
+	NodeImageConfigInput() interface{}
 	OauthScopes() *[]*string
 	SetOauthScopes(val *[]*string)
 	OauthScopesInput() *[]*string
@@ -136,6 +141,8 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	SetTags(val *[]*string)
 	TagsInput() *[]*string
 	Taint() ContainerNodePoolNodeConfigTaintList
+	TaintConfig() ContainerNodePoolNodeConfigTaintConfigOutputReference
+	TaintConfigInput() *ContainerNodePoolNodeConfigTaintConfig
 	TaintInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -186,12 +193,14 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	PutKubeletConfig(value *ContainerNodePoolNodeConfigKubeletConfig)
 	PutLinuxNodeConfig(value *ContainerNodePoolNodeConfigLinuxNodeConfig)
 	PutLocalNvmeSsdBlockConfig(value *ContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig)
+	PutNodeImageConfig(value interface{})
 	PutReservationAffinity(value *ContainerNodePoolNodeConfigReservationAffinity)
 	PutSandboxConfig(value *ContainerNodePoolNodeConfigSandboxConfig)
 	PutSecondaryBootDisks(value interface{})
 	PutShieldedInstanceConfig(value *ContainerNodePoolNodeConfigShieldedInstanceConfig)
 	PutSoleTenantConfig(value *ContainerNodePoolNodeConfigSoleTenantConfig)
 	PutTaint(value interface{})
+	PutTaintConfig(value *ContainerNodePoolNodeConfigTaintConfig)
 	PutWindowsNodeConfig(value *ContainerNodePoolNodeConfigWindowsNodeConfig)
 	PutWorkloadMetadataConfig(value *ContainerNodePoolNodeConfigWorkloadMetadataConfig)
 	ResetAdvancedMachineFeatures()
@@ -206,6 +215,7 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	ResetFastSocket()
 	ResetFlexStart()
 	ResetGcfsConfig()
+	ResetGpudirectStrategy()
 	ResetGuestAccelerator()
 	ResetGvnic()
 	ResetHostMaintenancePolicy()
@@ -222,6 +232,7 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	ResetMetadata()
 	ResetMinCpuPlatform()
 	ResetNodeGroup()
+	ResetNodeImageConfig()
 	ResetOauthScopes()
 	ResetPreemptible()
 	ResetReservationAffinity()
@@ -236,6 +247,7 @@ type ContainerNodePoolNodeConfigOutputReference interface {
 	ResetStoragePools()
 	ResetTags()
 	ResetTaint()
+	ResetTaintConfig()
 	ResetWindowsNodeConfig()
 	ResetWorkloadMetadataConfig()
 	// Produce the Token's value at resolution time.
@@ -538,6 +550,26 @@ func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) GcfsConfigInput()
 	_jsii_.Get(
 		j,
 		"gcfsConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) GpudirectStrategy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gpudirectStrategy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) GpudirectStrategyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gpudirectStrategyInput",
 		&returns,
 	)
 	return returns
@@ -873,6 +905,26 @@ func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) NodeGroupInput() 
 	return returns
 }
 
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) NodeImageConfig() ContainerNodePoolNodeConfigNodeImageConfigList {
+	var returns ContainerNodePoolNodeConfigNodeImageConfigList
+	_jsii_.Get(
+		j,
+		"nodeImageConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) NodeImageConfigInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"nodeImageConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) OauthScopes() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -1143,6 +1195,26 @@ func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) Taint() Container
 	return returns
 }
 
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) TaintConfig() ContainerNodePoolNodeConfigTaintConfigOutputReference {
+	var returns ContainerNodePoolNodeConfigTaintConfigOutputReference
+	_jsii_.Get(
+		j,
+		"taintConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) TaintConfigInput() *ContainerNodePoolNodeConfigTaintConfig {
+	var returns *ContainerNodePoolNodeConfigTaintConfig
+	_jsii_.Get(
+		j,
+		"taintConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) TaintInput() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -1314,6 +1386,17 @@ func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference)SetFlexStart(val i
 	_jsii_.Set(
 		j,
 		"flexStart",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference)SetGpudirectStrategy(val *string) {
+	if err := j.validateSetGpudirectStrategyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"gpudirectStrategy",
 		val,
 	)
 }
@@ -1878,6 +1961,17 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) PutLocalNvmeSsdBl
 	)
 }
 
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) PutNodeImageConfig(value interface{}) {
+	if err := c.validatePutNodeImageConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putNodeImageConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) PutReservationAffinity(value *ContainerNodePoolNodeConfigReservationAffinity) {
 	if err := c.validatePutReservationAffinityParameters(value); err != nil {
 		panic(err)
@@ -1940,6 +2034,17 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) PutTaint(value in
 	_jsii_.InvokeVoid(
 		c,
 		"putTaint",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) PutTaintConfig(value *ContainerNodePoolNodeConfigTaintConfig) {
+	if err := c.validatePutTaintConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putTaintConfig",
 		[]interface{}{value},
 	)
 }
@@ -2058,6 +2163,14 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetGcfsConfig()
 	_jsii_.InvokeVoid(
 		c,
 		"resetGcfsConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetGpudirectStrategy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetGpudirectStrategy",
 		nil, // no parameters
 	)
 }
@@ -2190,6 +2303,14 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetNodeGroup() 
 	)
 }
 
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetNodeImageConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetNodeImageConfig",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetOauthScopes() {
 	_jsii_.InvokeVoid(
 		c,
@@ -2298,6 +2419,14 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetTaint() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTaint",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) ResetTaintConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetTaintConfig",
 		nil, // no parameters
 	)
 }

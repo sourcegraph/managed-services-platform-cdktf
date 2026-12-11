@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglevertexaireasoningenginequery/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_vertex_ai_reasoning_engine_query google_vertex_ai_reasoning_engine_query}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_vertex_ai_reasoning_engine_query google_vertex_ai_reasoning_engine_query}.
 type DataGoogleVertexAiReasoningEngineQuery interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -391,7 +391,7 @@ func (j *jsiiProxy_DataGoogleVertexAiReasoningEngineQuery) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_vertex_ai_reasoning_engine_query google_vertex_ai_reasoning_engine_query} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_vertex_ai_reasoning_engine_query google_vertex_ai_reasoning_engine_query} Data Source.
 func NewDataGoogleVertexAiReasoningEngineQuery(scope constructs.Construct, id *string, config *DataGoogleVertexAiReasoningEngineQueryConfig) DataGoogleVertexAiReasoningEngineQuery {
 	_init_.Initialize()
 
@@ -409,7 +409,7 @@ func NewDataGoogleVertexAiReasoningEngineQuery(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_vertex_ai_reasoning_engine_query google_vertex_ai_reasoning_engine_query} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_vertex_ai_reasoning_engine_query google_vertex_ai_reasoning_engine_query} Data Source.
 func NewDataGoogleVertexAiReasoningEngineQuery_Override(d DataGoogleVertexAiReasoningEngineQuery, scope constructs.Construct, id *string, config *DataGoogleVertexAiReasoningEngineQueryConfig) {
 	_init_.Initialize()
 

@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleActiveDirectoryPeering) validateSetCountParameters(val 
 	return nil
 }
 
+func (j *jsiiProxy_GoogleActiveDirectoryPeering) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleActiveDirectoryPeering) validateSetDomainResourceParameters(val *string) error {
 	return nil
 }

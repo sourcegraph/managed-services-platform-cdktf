@@ -1,0 +1,6 @@
+package datagooglestoragecontrolprojectintelligencefindingrevisions
+
+
+type DataGoogleStorageControlProjectIntelligenceFindingRevisionsRevisionsSnapshotCrossRegionEgressSpikeTopBuckets struct {
+}
+

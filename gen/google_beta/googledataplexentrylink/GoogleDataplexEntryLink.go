@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googledataplexentrylink/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dataplex_entry_link google_dataplex_entry_link}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dataplex_entry_link google_dataplex_entry_link}.
 type GoogleDataplexEntryLink interface {
 	cdktf.TerraformResource
 	Aspects() GoogleDataplexEntryLinkAspectsList
@@ -27,6 +27,9 @@ type GoogleDataplexEntryLink interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -132,6 +135,7 @@ type GoogleDataplexEntryLink interface {
 	PutEntryReferences(value interface{})
 	PutTimeouts(value *GoogleDataplexEntryLinkTimeouts)
 	ResetAspects()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -221,6 +225,26 @@ func (j *jsiiProxy_GoogleDataplexEntryLink) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexEntryLink) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexEntryLink) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -527,7 +551,7 @@ func (j *jsiiProxy_GoogleDataplexEntryLink) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dataplex_entry_link google_dataplex_entry_link} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dataplex_entry_link google_dataplex_entry_link} Resource.
 func NewGoogleDataplexEntryLink(scope constructs.Construct, id *string, config *GoogleDataplexEntryLinkConfig) GoogleDataplexEntryLink {
 	_init_.Initialize()
 
@@ -545,7 +569,7 @@ func NewGoogleDataplexEntryLink(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dataplex_entry_link google_dataplex_entry_link} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dataplex_entry_link google_dataplex_entry_link} Resource.
 func NewGoogleDataplexEntryLink_Override(g GoogleDataplexEntryLink, scope constructs.Construct, id *string, config *GoogleDataplexEntryLinkConfig) {
 	_init_.Initialize()
 
@@ -574,6 +598,17 @@ func (j *jsiiProxy_GoogleDataplexEntryLink)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataplexEntryLink)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1080,6 +1115,14 @@ func (g *jsiiProxy_GoogleDataplexEntryLink) ResetAspects() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetAspects",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDataplexEntryLink) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

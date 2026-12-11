@@ -356,6 +356,14 @@ func (j *jsiiProxy_GoogleComputeRegionPerInstanceConfig) validateSetCountParamet
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeRegionPerInstanceConfig) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeRegionPerInstanceConfig) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

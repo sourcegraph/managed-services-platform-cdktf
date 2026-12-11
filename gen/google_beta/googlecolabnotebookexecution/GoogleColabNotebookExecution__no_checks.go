@@ -92,6 +92,10 @@ func (g *jsiiProxy_GoogleColabNotebookExecution) validatePutTimeoutsParameters(v
 	return nil
 }
 
+func (g *jsiiProxy_GoogleColabNotebookExecution) validatePutWorkbenchRuntimeParameters(value *GoogleColabNotebookExecutionWorkbenchRuntime) error {
+	return nil
+}
+
 func validateGoogleColabNotebookExecution_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -113,6 +117,10 @@ func (j *jsiiProxy_GoogleColabNotebookExecution) validateSetConnectionParameters
 }
 
 func (j *jsiiProxy_GoogleColabNotebookExecution) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleColabNotebookExecution) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

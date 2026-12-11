@@ -108,6 +108,10 @@ func (j *jsiiProxy_SccV2OrganizationSccBigQueryExport) validateSetDatasetParamet
 	return nil
 }
 
+func (j *jsiiProxy_SccV2OrganizationSccBigQueryExport) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SccV2OrganizationSccBigQueryExport) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

@@ -1,0 +1,6 @@
+package oracledatabasegoldengatedeployment
+
+
+type OracleDatabaseGoldengateDeploymentPropertiesDeploymentDiagnosticData struct {
+}
+

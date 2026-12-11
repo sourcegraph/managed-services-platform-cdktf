@@ -215,6 +215,37 @@ func (g *jsiiProxy_GoogleContainerNodePool) validatePutAutoscalingParameters(val
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerNodePool) validatePutMaintenancePolicyParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*GoogleContainerNodePoolMaintenancePolicy:
+		value := value.(*[]*GoogleContainerNodePoolMaintenancePolicy)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*GoogleContainerNodePoolMaintenancePolicy:
+		value_ := value.([]*GoogleContainerNodePoolMaintenancePolicy)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*GoogleContainerNodePoolMaintenancePolicy; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerNodePool) validatePutManagementParameters(value *GoogleContainerNodePoolManagement) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -461,9 +492,37 @@ func (j *jsiiProxy_GoogleContainerNodePool) validateSetCountParameters(val inter
 	return nil
 }
 
+func (j *jsiiProxy_GoogleContainerNodePool) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleContainerNodePool) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktf.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
+		}
 	}
 
 	return nil

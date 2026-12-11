@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/apigeeapi/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_api google_apigee_api}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/apigee_api google_apigee_api}.
 type ApigeeApi interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type ApigeeApi interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -123,6 +126,7 @@ type ApigeeApi interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ApigeeApiTimeouts)
+	ResetDeletionPolicy()
 	ResetDetectMd5Hash()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -202,6 +206,26 @@ func (j *jsiiProxy_ApigeeApi) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeApi) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeApi) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -468,7 +492,7 @@ func (j *jsiiProxy_ApigeeApi) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_api google_apigee_api} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/apigee_api google_apigee_api} Resource.
 func NewApigeeApi(scope constructs.Construct, id *string, config *ApigeeApiConfig) ApigeeApi {
 	_init_.Initialize()
 
@@ -486,7 +510,7 @@ func NewApigeeApi(scope constructs.Construct, id *string, config *ApigeeApiConfi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_api google_apigee_api} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/apigee_api google_apigee_api} Resource.
 func NewApigeeApi_Override(a ApigeeApi, scope constructs.Construct, id *string, config *ApigeeApiConfig) {
 	_init_.Initialize()
 
@@ -526,6 +550,17 @@ func (j *jsiiProxy_ApigeeApi)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApigeeApi)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -981,6 +1016,14 @@ func (a *jsiiProxy_ApigeeApi) PutTimeouts(value *ApigeeApiTimeouts) {
 		a,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ApigeeApi) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

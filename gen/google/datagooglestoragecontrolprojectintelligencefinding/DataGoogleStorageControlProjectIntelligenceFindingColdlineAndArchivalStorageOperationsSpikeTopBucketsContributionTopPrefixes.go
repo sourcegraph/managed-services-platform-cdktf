@@ -1,0 +1,6 @@
+package datagooglestoragecontrolprojectintelligencefinding
+
+
+type DataGoogleStorageControlProjectIntelligenceFindingColdlineAndArchivalStorageOperationsSpikeTopBucketsContributionTopPrefixes struct {
+}
+

@@ -112,6 +112,10 @@ func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetCountParameters(
 	return nil
 }
 
+func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -160,7 +164,15 @@ func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetSecurityProfileG
 	return nil
 }
 
+func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetTargetForwardingRulesParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetTargetServiceAccountsParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeNetworkFirewallPolicyRule) validateSetTargetTypeParameters(val *string) error {
 	return nil
 }
 

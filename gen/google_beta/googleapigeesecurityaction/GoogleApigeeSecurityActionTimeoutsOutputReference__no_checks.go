@@ -76,6 +76,10 @@ func (j *jsiiProxy_GoogleApigeeSecurityActionTimeoutsOutputReference) validateSe
 	return nil
 }
 
+func (j *jsiiProxy_GoogleApigeeSecurityActionTimeoutsOutputReference) validateSetUpdateParameters(val *string) error {
+	return nil
+}
+
 func validateNewGoogleApigeeSecurityActionTimeoutsOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

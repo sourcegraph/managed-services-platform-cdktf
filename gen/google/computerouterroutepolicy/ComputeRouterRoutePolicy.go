@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computerouterroutepolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_router_route_policy google_compute_router_route_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_router_route_policy google_compute_router_route_policy}.
 type ComputeRouterRoutePolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type ComputeRouterRoutePolicy interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -126,6 +129,7 @@ type ComputeRouterRoutePolicy interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTerms(value interface{})
 	PutTimeouts(value *ComputeRouterRoutePolicyTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -187,6 +191,26 @@ func (j *jsiiProxy_ComputeRouterRoutePolicy) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRouterRoutePolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRouterRoutePolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -483,7 +507,7 @@ func (j *jsiiProxy_ComputeRouterRoutePolicy) TypeInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_router_route_policy google_compute_router_route_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_router_route_policy google_compute_router_route_policy} Resource.
 func NewComputeRouterRoutePolicy(scope constructs.Construct, id *string, config *ComputeRouterRoutePolicyConfig) ComputeRouterRoutePolicy {
 	_init_.Initialize()
 
@@ -501,7 +525,7 @@ func NewComputeRouterRoutePolicy(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_router_route_policy google_compute_router_route_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_router_route_policy google_compute_router_route_policy} Resource.
 func NewComputeRouterRoutePolicy_Override(c ComputeRouterRoutePolicy, scope constructs.Construct, id *string, config *ComputeRouterRoutePolicyConfig) {
 	_init_.Initialize()
 
@@ -530,6 +554,17 @@ func (j *jsiiProxy_ComputeRouterRoutePolicy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRouterRoutePolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1018,6 +1053,14 @@ func (c *jsiiProxy_ComputeRouterRoutePolicy) PutTimeouts(value *ComputeRouterRou
 		c,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ComputeRouterRoutePolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebiglakeicebergcatalogiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog_iam_member google_biglake_iceberg_catalog_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog_iam_member google_biglake_iceberg_catalog_iam_member}.
 type GoogleBiglakeIcebergCatalogIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -435,7 +435,7 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalogIamMember) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog_iam_member google_biglake_iceberg_catalog_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog_iam_member google_biglake_iceberg_catalog_iam_member} Resource.
 func NewGoogleBiglakeIcebergCatalogIamMember(scope constructs.Construct, id *string, config *GoogleBiglakeIcebergCatalogIamMemberConfig) GoogleBiglakeIcebergCatalogIamMember {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewGoogleBiglakeIcebergCatalogIamMember(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog_iam_member google_biglake_iceberg_catalog_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog_iam_member google_biglake_iceberg_catalog_iam_member} Resource.
 func NewGoogleBiglakeIcebergCatalogIamMember_Override(g GoogleBiglakeIcebergCatalogIamMember, scope constructs.Construct, id *string, config *GoogleBiglakeIcebergCatalogIamMemberConfig) {
 	_init_.Initialize()
 

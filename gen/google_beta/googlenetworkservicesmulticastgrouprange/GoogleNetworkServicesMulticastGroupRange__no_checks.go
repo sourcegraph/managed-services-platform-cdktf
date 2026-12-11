@@ -108,6 +108,10 @@ func (j *jsiiProxy_GoogleNetworkServicesMulticastGroupRange) validateSetCountPar
 	return nil
 }
 
+func (j *jsiiProxy_GoogleNetworkServicesMulticastGroupRange) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleNetworkServicesMulticastGroupRange) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

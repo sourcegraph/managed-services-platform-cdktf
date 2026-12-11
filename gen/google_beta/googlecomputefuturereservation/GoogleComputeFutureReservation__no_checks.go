@@ -84,6 +84,10 @@ func (g *jsiiProxy_GoogleComputeFutureReservation) validatePutCommitmentInfoPara
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeFutureReservation) validatePutParamsParameters(value *GoogleComputeFutureReservationParams) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComputeFutureReservation) validatePutShareSettingsParameters(value *GoogleComputeFutureReservationShareSettings) error {
 	return nil
 }
@@ -129,6 +133,10 @@ func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetConnectionParamete
 }
 
 func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 
@@ -181,6 +189,10 @@ func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetSchedulingTypePara
 }
 
 func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetSpecificReservationRequiredParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetZoneParameters(val *string) error {
 	return nil
 }
 

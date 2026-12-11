@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/logginglinkeddataset/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/logging_linked_dataset google_logging_linked_dataset}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/logging_linked_dataset google_logging_linked_dataset}.
 type LoggingLinkedDataset interface {
 	cdktf.TerraformResource
 	BigqueryDataset() LoggingLinkedDatasetBigqueryDatasetList
@@ -30,6 +30,9 @@ type LoggingLinkedDataset interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -129,6 +132,7 @@ type LoggingLinkedDataset interface {
 	PutBigqueryDataset(value interface{})
 	PutTimeouts(value *LoggingLinkedDatasetTimeouts)
 	ResetBigqueryDataset()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLocation()
@@ -240,6 +244,26 @@ func (j *jsiiProxy_LoggingLinkedDataset) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoggingLinkedDataset) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoggingLinkedDataset) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -506,7 +530,7 @@ func (j *jsiiProxy_LoggingLinkedDataset) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/logging_linked_dataset google_logging_linked_dataset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/logging_linked_dataset google_logging_linked_dataset} Resource.
 func NewLoggingLinkedDataset(scope constructs.Construct, id *string, config *LoggingLinkedDatasetConfig) LoggingLinkedDataset {
 	_init_.Initialize()
 
@@ -524,7 +548,7 @@ func NewLoggingLinkedDataset(scope constructs.Construct, id *string, config *Log
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/logging_linked_dataset google_logging_linked_dataset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/logging_linked_dataset google_logging_linked_dataset} Resource.
 func NewLoggingLinkedDataset_Override(l LoggingLinkedDataset, scope constructs.Construct, id *string, config *LoggingLinkedDatasetConfig) {
 	_init_.Initialize()
 
@@ -564,6 +588,17 @@ func (j *jsiiProxy_LoggingLinkedDataset)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LoggingLinkedDataset)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1048,6 +1083,14 @@ func (l *jsiiProxy_LoggingLinkedDataset) ResetBigqueryDataset() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetBigqueryDataset",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LoggingLinkedDataset) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

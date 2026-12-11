@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iamworkloadidentitypoolmanagedidentity/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_managed_identity google_iam_workload_identity_pool_managed_identity}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_managed_identity google_iam_workload_identity_pool_managed_identity}.
 type IamWorkloadIdentityPoolManagedIdentity interface {
 	cdktf.TerraformResource
 	AttestationRules() IamWorkloadIdentityPoolManagedIdentityAttestationRulesList
@@ -26,6 +26,9 @@ type IamWorkloadIdentityPoolManagedIdentity interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -131,6 +134,7 @@ type IamWorkloadIdentityPoolManagedIdentity interface {
 	PutAttestationRules(value interface{})
 	PutTimeouts(value *IamWorkloadIdentityPoolManagedIdentityTimeouts)
 	ResetAttestationRules()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisabled()
 	ResetId()
@@ -212,6 +216,26 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -518,7 +542,7 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity) WorkloadIdentityPoolN
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_managed_identity google_iam_workload_identity_pool_managed_identity} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_managed_identity google_iam_workload_identity_pool_managed_identity} Resource.
 func NewIamWorkloadIdentityPoolManagedIdentity(scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolManagedIdentityConfig) IamWorkloadIdentityPoolManagedIdentity {
 	_init_.Initialize()
 
@@ -536,7 +560,7 @@ func NewIamWorkloadIdentityPoolManagedIdentity(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_managed_identity google_iam_workload_identity_pool_managed_identity} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_managed_identity google_iam_workload_identity_pool_managed_identity} Resource.
 func NewIamWorkloadIdentityPoolManagedIdentity_Override(i IamWorkloadIdentityPoolManagedIdentity, scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolManagedIdentityConfig) {
 	_init_.Initialize()
 
@@ -565,6 +589,17 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity)SetCount(val interface
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1071,6 +1106,14 @@ func (i *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity) ResetAttestationRules
 	_jsii_.InvokeVoid(
 		i,
 		"resetAttestationRules",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamWorkloadIdentityPoolManagedIdentity) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

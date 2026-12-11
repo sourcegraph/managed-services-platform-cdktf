@@ -4,22 +4,22 @@ package googlecestool
 type GoogleCesToolGoogleSearchTool struct {
 	// The name of the tool.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#name GoogleCesTool#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#name GoogleCesTool#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Content will be fetched directly from these URLs for context and grounding.
 	//
 	// More details: https://cloud.google.com/vertex-ai/generative-ai/docs/url-context.
 	// Example: "https://example.com/path.html". A maximum of 20 URLs are allowed.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#context_urls GoogleCesTool#context_urls}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#context_urls GoogleCesTool#context_urls}
 	ContextUrls *[]*string `field:"optional" json:"contextUrls" yaml:"contextUrls"`
 	// Description of the tool's purpose.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#description GoogleCesTool#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#description GoogleCesTool#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 	// List of domains to be excluded from the search results. Example: "example.com". A maximum of 2000 domains can be excluded.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#exclude_domains GoogleCesTool#exclude_domains}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#exclude_domains GoogleCesTool#exclude_domains}
 	ExcludeDomains *[]*string `field:"optional" json:"excludeDomains" yaml:"excludeDomains"`
 	// Specifies domain names to guide the search.
 	//
@@ -30,7 +30,11 @@ type GoogleCesToolGoogleSearchTool struct {
 	// Example: "example.com", "another.site".
 	// A maximum of 20 domains can be specified.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#preferred_domains GoogleCesTool#preferred_domains}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#preferred_domains GoogleCesTool#preferred_domains}
 	PreferredDomains *[]*string `field:"optional" json:"preferredDomains" yaml:"preferredDomains"`
+	// prompt_config block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#prompt_config GoogleCesTool#prompt_config}
+	PromptConfig *GoogleCesToolGoogleSearchToolPromptConfig `field:"optional" json:"promptConfig" yaml:"promptConfig"`
 }
 

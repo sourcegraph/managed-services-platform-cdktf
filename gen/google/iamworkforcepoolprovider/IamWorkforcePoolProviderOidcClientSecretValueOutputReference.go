@@ -32,6 +32,12 @@ type IamWorkforcePoolProviderOidcClientSecretValueOutputReference interface {
 	PlainText() *string
 	SetPlainText(val *string)
 	PlainTextInput() *string
+	PlainTextWo() *string
+	SetPlainTextWo(val *string)
+	PlainTextWoInput() *string
+	PlainTextWoVersion() *string
+	SetPlainTextWoVersion(val *string)
+	PlainTextWoVersionInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -65,6 +71,9 @@ type IamWorkforcePoolProviderOidcClientSecretValueOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetPlainText()
+	ResetPlainTextWo()
+	ResetPlainTextWoVersion()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -145,6 +154,46 @@ func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference)
 	_jsii_.Get(
 		j,
 		"plainTextInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) PlainTextWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"plainTextWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) PlainTextWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"plainTextWoInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) PlainTextWoVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"plainTextWoVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) PlainTextWoVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"plainTextWoVersionInput",
 		&returns,
 	)
 	return returns
@@ -248,6 +297,28 @@ func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference)
 	_jsii_.Set(
 		j,
 		"plainText",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference)SetPlainTextWo(val *string) {
+	if err := j.validateSetPlainTextWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"plainTextWo",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference)SetPlainTextWoVersion(val *string) {
+	if err := j.validateSetPlainTextWoVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"plainTextWoVersion",
 		val,
 	)
 }
@@ -458,6 +529,30 @@ func (i *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference)
 	)
 
 	return returns
+}
+
+func (i *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) ResetPlainText() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetPlainText",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) ResetPlainTextWo() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetPlainTextWo",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) ResetPlainTextWoVersion() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetPlainTextWoVersion",
+		nil, // no parameters
+	)
 }
 
 func (i *jsiiProxy_IamWorkforcePoolProviderOidcClientSecretValueOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

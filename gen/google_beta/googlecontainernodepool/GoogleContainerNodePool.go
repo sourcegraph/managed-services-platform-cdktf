@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecontainernodepool/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_container_node_pool google_container_node_pool}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_container_node_pool google_container_node_pool}.
 type GoogleContainerNodePool interface {
 	cdktf.TerraformResource
 	Autoscaling() GoogleContainerNodePoolAutoscalingOutputReference
@@ -29,6 +29,9 @@ type GoogleContainerNodePool interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -44,6 +47,9 @@ type GoogleContainerNodePool interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IgnoreNodeCountChanges() interface{}
+	SetIgnoreNodeCountChanges(val interface{})
+	IgnoreNodeCountChangesInput() interface{}
 	InitialNodeCount() *float64
 	SetInitialNodeCount(val *float64)
 	InitialNodeCountInput() *float64
@@ -55,6 +61,8 @@ type GoogleContainerNodePool interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	MaintenancePolicy() GoogleContainerNodePoolMaintenancePolicyList
+	MaintenancePolicyInput() interface{}
 	ManagedInstanceGroupUrls() *[]*string
 	Management() GoogleContainerNodePoolManagementOutputReference
 	ManagementInput() *GoogleContainerNodePoolManagement
@@ -156,6 +164,7 @@ type GoogleContainerNodePool interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutAutoscaling(value *GoogleContainerNodePoolAutoscaling)
+	PutMaintenancePolicy(value interface{})
 	PutManagement(value *GoogleContainerNodePoolManagement)
 	PutNetworkConfig(value *GoogleContainerNodePoolNetworkConfig)
 	PutNodeConfig(value *GoogleContainerNodePoolNodeConfig)
@@ -165,9 +174,12 @@ type GoogleContainerNodePool interface {
 	PutTimeouts(value *GoogleContainerNodePoolTimeouts)
 	PutUpgradeSettings(value *GoogleContainerNodePoolUpgradeSettings)
 	ResetAutoscaling()
+	ResetDeletionPolicy()
 	ResetId()
+	ResetIgnoreNodeCountChanges()
 	ResetInitialNodeCount()
 	ResetLocation()
+	ResetMaintenancePolicy()
 	ResetManagement()
 	ResetMaxPodsPerNode()
 	ResetName()
@@ -284,6 +296,26 @@ func (j *jsiiProxy_GoogleContainerNodePool) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerNodePool) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerNodePool) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -344,6 +376,26 @@ func (j *jsiiProxy_GoogleContainerNodePool) IdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerNodePool) IgnoreNodeCountChanges() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool) IgnoreNodeCountChangesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChangesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerNodePool) InitialNodeCount() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -399,6 +451,26 @@ func (j *jsiiProxy_GoogleContainerNodePool) LocationInput() *string {
 	_jsii_.Get(
 		j,
 		"locationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool) MaintenancePolicy() GoogleContainerNodePoolMaintenancePolicyList {
+	var returns GoogleContainerNodePoolMaintenancePolicyList
+	_jsii_.Get(
+		j,
+		"maintenancePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool) MaintenancePolicyInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"maintenancePolicyInput",
 		&returns,
 	)
 	return returns
@@ -795,7 +867,7 @@ func (j *jsiiProxy_GoogleContainerNodePool) VersionInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_container_node_pool google_container_node_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_container_node_pool google_container_node_pool} Resource.
 func NewGoogleContainerNodePool(scope constructs.Construct, id *string, config *GoogleContainerNodePoolConfig) GoogleContainerNodePool {
 	_init_.Initialize()
 
@@ -813,7 +885,7 @@ func NewGoogleContainerNodePool(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_container_node_pool google_container_node_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_container_node_pool google_container_node_pool} Resource.
 func NewGoogleContainerNodePool_Override(g GoogleContainerNodePool, scope constructs.Construct, id *string, config *GoogleContainerNodePoolConfig) {
 	_init_.Initialize()
 
@@ -857,6 +929,17 @@ func (j *jsiiProxy_GoogleContainerNodePool)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_GoogleContainerNodePool)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleContainerNodePool)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -880,6 +963,17 @@ func (j *jsiiProxy_GoogleContainerNodePool)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool)SetIgnoreNodeCountChanges(val interface{}) {
+	if err := j.validateSetIgnoreNodeCountChangesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNodeCountChanges",
 		val,
 	)
 }
@@ -1377,6 +1471,17 @@ func (g *jsiiProxy_GoogleContainerNodePool) PutAutoscaling(value *GoogleContaine
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerNodePool) PutMaintenancePolicy(value interface{}) {
+	if err := g.validatePutMaintenancePolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putMaintenancePolicy",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerNodePool) PutManagement(value *GoogleContainerNodePoolManagement) {
 	if err := g.validatePutManagementParameters(value); err != nil {
 		panic(err)
@@ -1473,10 +1578,26 @@ func (g *jsiiProxy_GoogleContainerNodePool) ResetAutoscaling() {
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerNodePool) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerNodePool) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerNodePool) ResetIgnoreNodeCountChanges() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIgnoreNodeCountChanges",
 		nil, // no parameters
 	)
 }
@@ -1493,6 +1614,14 @@ func (g *jsiiProxy_GoogleContainerNodePool) ResetLocation() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetLocation",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerNodePool) ResetMaintenancePolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetMaintenancePolicy",
 		nil, // no parameters
 	)
 }

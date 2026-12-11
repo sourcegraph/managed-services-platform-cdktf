@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleedgecontainercluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_edgecontainer_cluster google_edgecontainer_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_edgecontainer_cluster google_edgecontainer_cluster}.
 type GoogleEdgecontainerCluster interface {
 	cdktf.TerraformResource
 	Authorization() GoogleEdgecontainerClusterAuthorizationOutputReference
@@ -36,6 +36,9 @@ type GoogleEdgecontainerCluster interface {
 	DefaultMaxPodsPerNode() *float64
 	SetDefaultMaxPodsPerNode(val *float64)
 	DefaultMaxPodsPerNodeInput() *float64
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -166,6 +169,7 @@ type GoogleEdgecontainerCluster interface {
 	ResetControlPlane()
 	ResetControlPlaneEncryption()
 	ResetDefaultMaxPodsPerNode()
+	ResetDeletionPolicy()
 	ResetExternalLoadBalancerIpv4AddressPools()
 	ResetId()
 	ResetLabels()
@@ -341,6 +345,26 @@ func (j *jsiiProxy_GoogleEdgecontainerCluster) DefaultMaxPodsPerNodeInput() *flo
 	_jsii_.Get(
 		j,
 		"defaultMaxPodsPerNodeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleEdgecontainerCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleEdgecontainerCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -807,7 +831,7 @@ func (j *jsiiProxy_GoogleEdgecontainerCluster) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_edgecontainer_cluster google_edgecontainer_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_edgecontainer_cluster google_edgecontainer_cluster} Resource.
 func NewGoogleEdgecontainerCluster(scope constructs.Construct, id *string, config *GoogleEdgecontainerClusterConfig) GoogleEdgecontainerCluster {
 	_init_.Initialize()
 
@@ -825,7 +849,7 @@ func NewGoogleEdgecontainerCluster(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_edgecontainer_cluster google_edgecontainer_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_edgecontainer_cluster google_edgecontainer_cluster} Resource.
 func NewGoogleEdgecontainerCluster_Override(g GoogleEdgecontainerCluster, scope constructs.Construct, id *string, config *GoogleEdgecontainerClusterConfig) {
 	_init_.Initialize()
 
@@ -865,6 +889,17 @@ func (j *jsiiProxy_GoogleEdgecontainerCluster)SetDefaultMaxPodsPerNode(val *floa
 	_jsii_.Set(
 		j,
 		"defaultMaxPodsPerNode",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleEdgecontainerCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1464,6 +1499,14 @@ func (g *jsiiProxy_GoogleEdgecontainerCluster) ResetDefaultMaxPodsPerNode() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDefaultMaxPodsPerNode",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleEdgecontainerCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

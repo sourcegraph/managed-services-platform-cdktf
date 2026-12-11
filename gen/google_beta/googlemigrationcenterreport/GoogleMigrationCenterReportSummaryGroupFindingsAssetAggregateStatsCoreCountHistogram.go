@@ -1,0 +1,6 @@
+package googlemigrationcenterreport
+
+
+type GoogleMigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogram struct {
+}
+

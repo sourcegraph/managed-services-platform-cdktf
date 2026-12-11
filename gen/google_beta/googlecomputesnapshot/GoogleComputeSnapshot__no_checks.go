@@ -72,6 +72,10 @@ func (g *jsiiProxy_GoogleComputeSnapshot) validateOverrideLogicalIdParameters(ne
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeSnapshot) validatePutParamsParameters(value *GoogleComputeSnapshotParams) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComputeSnapshot) validatePutSnapshotEncryptionKeyParameters(value *GoogleComputeSnapshotSnapshotEncryptionKey) error {
 	return nil
 }
@@ -109,6 +113,10 @@ func (j *jsiiProxy_GoogleComputeSnapshot) validateSetConnectionParameters(val in
 }
 
 func (j *jsiiProxy_GoogleComputeSnapshot) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeSnapshot) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

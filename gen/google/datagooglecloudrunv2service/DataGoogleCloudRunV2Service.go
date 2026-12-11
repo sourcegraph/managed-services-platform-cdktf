@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecloudrunv2service/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service}.
 type DataGoogleCloudRunV2Service interface {
 	cdktf.TerraformDataSource
 	Annotations() cdktf.StringMap
@@ -31,6 +31,7 @@ type DataGoogleCloudRunV2Service interface {
 	CustomAudiences() *[]*string
 	DefaultUriDisabled() cdktf.IResolvable
 	DeleteTime() *string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -86,6 +87,7 @@ type DataGoogleCloudRunV2Service interface {
 	RawOverrides() interface{}
 	Reconciling() cdktf.IResolvable
 	Scaling() DataGoogleCloudRunV2ServiceScalingList
+	Tags() cdktf.StringMap
 	Template() DataGoogleCloudRunV2ServiceTemplateList
 	TerminalCondition() DataGoogleCloudRunV2ServiceTerminalConditionList
 	// Experimental.
@@ -286,6 +288,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2Service) DeleteTime() *string {
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2Service) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -641,6 +653,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2Service) Scaling() DataGoogleCloudRunV2Se
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleCloudRunV2Service) Tags() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"tags",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleCloudRunV2Service) Template() DataGoogleCloudRunV2ServiceTemplateList {
 	var returns DataGoogleCloudRunV2ServiceTemplateList
 	_jsii_.Get(
@@ -762,7 +784,7 @@ func (j *jsiiProxy_DataGoogleCloudRunV2Service) Urls() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service} Data Source.
 func NewDataGoogleCloudRunV2Service(scope constructs.Construct, id *string, config *DataGoogleCloudRunV2ServiceConfig) DataGoogleCloudRunV2Service {
 	_init_.Initialize()
 
@@ -780,7 +802,7 @@ func NewDataGoogleCloudRunV2Service(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service} Data Source.
 func NewDataGoogleCloudRunV2Service_Override(d DataGoogleCloudRunV2Service, scope constructs.Construct, id *string, config *DataGoogleCloudRunV2ServiceConfig) {
 	_init_.Initialize()
 

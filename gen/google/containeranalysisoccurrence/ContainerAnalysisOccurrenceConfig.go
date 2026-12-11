@@ -21,33 +21,45 @@ type ContainerAnalysisOccurrenceConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// attestation block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#attestation ContainerAnalysisOccurrence#attestation}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#attestation ContainerAnalysisOccurrence#attestation}
 	Attestation *ContainerAnalysisOccurrenceAttestation `field:"required" json:"attestation" yaml:"attestation"`
 	// The analysis note associated with this occurrence, in the form of projects/[PROJECT]/notes/[NOTE_ID].
 	//
 	// This field can be used as a
 	// filter in list requests.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#note_name ContainerAnalysisOccurrence#note_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#note_name ContainerAnalysisOccurrence#note_name}
 	NoteName *string `field:"required" json:"noteName" yaml:"noteName"`
 	// Required. Immutable. A URI that represents the resource for which the occurrence applies. For example, https://gcr.io/project/image@sha256:123abc for a Docker image.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#resource_uri ContainerAnalysisOccurrence#resource_uri}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#resource_uri ContainerAnalysisOccurrence#resource_uri}
 	ResourceUri *string `field:"required" json:"resourceUri" yaml:"resourceUri"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#id ContainerAnalysisOccurrence#id}.
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#deletion_policy ContainerAnalysisOccurrence#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#id ContainerAnalysisOccurrence#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#project ContainerAnalysisOccurrence#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#project ContainerAnalysisOccurrence#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// A description of actions that can be taken to remedy the note.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#remediation ContainerAnalysisOccurrence#remediation}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#remediation ContainerAnalysisOccurrence#remediation}
 	Remediation *string `field:"optional" json:"remediation" yaml:"remediation"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence#timeouts ContainerAnalysisOccurrence#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence#timeouts ContainerAnalysisOccurrence#timeouts}
 	Timeouts *ContainerAnalysisOccurrenceTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

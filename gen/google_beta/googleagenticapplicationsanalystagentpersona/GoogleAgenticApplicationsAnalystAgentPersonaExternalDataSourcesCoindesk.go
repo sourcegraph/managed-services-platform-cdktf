@@ -1,0 +1,6 @@
+package googleagenticapplicationsanalystagentpersona
+
+
+type GoogleAgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk struct {
+}
+

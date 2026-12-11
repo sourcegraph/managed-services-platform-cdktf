@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlemanagedkafkatopic/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_managed_kafka_topic google_managed_kafka_topic}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_managed_kafka_topic google_managed_kafka_topic}.
 type GoogleManagedKafkaTopic interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type GoogleManagedKafkaTopic interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -130,6 +133,7 @@ type GoogleManagedKafkaTopic interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleManagedKafkaTopicTimeouts)
 	ResetConfigs()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -230,6 +234,26 @@ func (j *jsiiProxy_GoogleManagedKafkaTopic) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleManagedKafkaTopic) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleManagedKafkaTopic) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -506,7 +530,7 @@ func (j *jsiiProxy_GoogleManagedKafkaTopic) TopicIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_managed_kafka_topic google_managed_kafka_topic} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_managed_kafka_topic google_managed_kafka_topic} Resource.
 func NewGoogleManagedKafkaTopic(scope constructs.Construct, id *string, config *GoogleManagedKafkaTopicConfig) GoogleManagedKafkaTopic {
 	_init_.Initialize()
 
@@ -524,7 +548,7 @@ func NewGoogleManagedKafkaTopic(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_managed_kafka_topic google_managed_kafka_topic} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_managed_kafka_topic google_managed_kafka_topic} Resource.
 func NewGoogleManagedKafkaTopic_Override(g GoogleManagedKafkaTopic, scope constructs.Construct, id *string, config *GoogleManagedKafkaTopicConfig) {
 	_init_.Initialize()
 
@@ -575,6 +599,17 @@ func (j *jsiiProxy_GoogleManagedKafkaTopic)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleManagedKafkaTopic)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1059,6 +1094,14 @@ func (g *jsiiProxy_GoogleManagedKafkaTopic) ResetConfigs() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetConfigs",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleManagedKafkaTopic) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

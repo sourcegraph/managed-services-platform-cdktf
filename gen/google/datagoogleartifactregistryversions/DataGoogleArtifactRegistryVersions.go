@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleartifactregistryversions/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_versions google_artifact_registry_versions}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_versions google_artifact_registry_versions}.
 type DataGoogleArtifactRegistryVersions interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -414,7 +414,7 @@ func (j *jsiiProxy_DataGoogleArtifactRegistryVersions) ViewInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_versions google_artifact_registry_versions} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_versions google_artifact_registry_versions} Data Source.
 func NewDataGoogleArtifactRegistryVersions(scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryVersionsConfig) DataGoogleArtifactRegistryVersions {
 	_init_.Initialize()
 
@@ -432,7 +432,7 @@ func NewDataGoogleArtifactRegistryVersions(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_versions google_artifact_registry_versions} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_versions google_artifact_registry_versions} Data Source.
 func NewDataGoogleArtifactRegistryVersions_Override(d DataGoogleArtifactRegistryVersions, scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryVersionsConfig) {
 	_init_.Initialize()
 

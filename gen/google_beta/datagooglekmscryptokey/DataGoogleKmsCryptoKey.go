@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglekmscryptokey/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_kms_crypto_key google_kms_crypto_key}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_kms_crypto_key google_kms_crypto_key}.
 type DataGoogleKmsCryptoKey interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -21,6 +21,7 @@ type DataGoogleKmsCryptoKey interface {
 	// Experimental.
 	SetCount(val interface{})
 	CryptoKeyBackend() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -154,6 +155,16 @@ func (j *jsiiProxy_DataGoogleKmsCryptoKey) CryptoKeyBackend() *string {
 	_jsii_.Get(
 		j,
 		"cryptoKeyBackend",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleKmsCryptoKey) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -440,7 +451,7 @@ func (j *jsiiProxy_DataGoogleKmsCryptoKey) VersionTemplate() DataGoogleKmsCrypto
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_kms_crypto_key google_kms_crypto_key} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_kms_crypto_key google_kms_crypto_key} Data Source.
 func NewDataGoogleKmsCryptoKey(scope constructs.Construct, id *string, config *DataGoogleKmsCryptoKeyConfig) DataGoogleKmsCryptoKey {
 	_init_.Initialize()
 
@@ -458,7 +469,7 @@ func NewDataGoogleKmsCryptoKey(scope constructs.Construct, id *string, config *D
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_kms_crypto_key google_kms_crypto_key} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_kms_crypto_key google_kms_crypto_key} Data Source.
 func NewDataGoogleKmsCryptoKey_Override(d DataGoogleKmsCryptoKey, scope constructs.Construct, id *string, config *DataGoogleKmsCryptoKeyConfig) {
 	_init_.Initialize()
 

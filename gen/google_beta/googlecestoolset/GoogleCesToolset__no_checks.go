@@ -72,6 +72,10 @@ func (g *jsiiProxy_GoogleCesToolset) validateOverrideLogicalIdParameters(newLogi
 	return nil
 }
 
+func (g *jsiiProxy_GoogleCesToolset) validatePutConnectorToolsetParameters(value *GoogleCesToolsetConnectorToolset) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleCesToolset) validatePutMcpToolsetParameters(value *GoogleCesToolsetMcpToolset) error {
 	return nil
 }
@@ -81,6 +85,10 @@ func (g *jsiiProxy_GoogleCesToolset) validatePutOpenApiToolsetParameters(value *
 }
 
 func (g *jsiiProxy_GoogleCesToolset) validatePutTimeoutsParameters(value *GoogleCesToolsetTimeouts) error {
+	return nil
+}
+
+func (g *jsiiProxy_GoogleCesToolset) validatePutToolFakeConfigParameters(value *GoogleCesToolsetToolFakeConfig) error {
 	return nil
 }
 
@@ -109,6 +117,10 @@ func (j *jsiiProxy_GoogleCesToolset) validateSetConnectionParameters(val interfa
 }
 
 func (j *jsiiProxy_GoogleCesToolset) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCesToolset) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 
@@ -141,6 +153,10 @@ func (j *jsiiProxy_GoogleCesToolset) validateSetProjectParameters(val *string) e
 }
 
 func (j *jsiiProxy_GoogleCesToolset) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCesToolset) validateSetTimeoutParameters(val *string) error {
 	return nil
 }
 

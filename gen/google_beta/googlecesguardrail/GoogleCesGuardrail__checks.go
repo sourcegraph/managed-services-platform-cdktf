@@ -419,6 +419,14 @@ func (j *jsiiProxy_GoogleCesGuardrail) validateSetCountParameters(val interface{
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCesGuardrail) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCesGuardrail) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

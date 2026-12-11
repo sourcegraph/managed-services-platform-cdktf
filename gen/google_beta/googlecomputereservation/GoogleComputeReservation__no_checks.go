@@ -76,6 +76,10 @@ func (g *jsiiProxy_GoogleComputeReservation) validatePutDeleteAfterDurationParam
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeReservation) validatePutParamsParameters(value *GoogleComputeReservationParams) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComputeReservation) validatePutReservationSharingPolicyParameters(value *GoogleComputeReservationReservationSharingPolicy) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_GoogleComputeReservation) validateSetCountParameters(val inte
 }
 
 func (j *jsiiProxy_GoogleComputeReservation) validateSetDeleteAtTimeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeReservation) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

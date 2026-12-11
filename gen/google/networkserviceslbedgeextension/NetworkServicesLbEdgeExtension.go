@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networkserviceslbedgeextension/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_services_lb_edge_extension google_network_services_lb_edge_extension}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_services_lb_edge_extension google_network_services_lb_edge_extension}.
 type NetworkServicesLbEdgeExtension interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type NetworkServicesLbEdgeExtension interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -133,6 +136,7 @@ type NetworkServicesLbEdgeExtension interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutExtensionChains(value interface{})
 	PutTimeouts(value *NetworkServicesLbEdgeExtensionTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -194,6 +198,26 @@ func (j *jsiiProxy_NetworkServicesLbEdgeExtension) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkServicesLbEdgeExtension) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkServicesLbEdgeExtension) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -540,7 +564,7 @@ func (j *jsiiProxy_NetworkServicesLbEdgeExtension) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_services_lb_edge_extension google_network_services_lb_edge_extension} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_services_lb_edge_extension google_network_services_lb_edge_extension} Resource.
 func NewNetworkServicesLbEdgeExtension(scope constructs.Construct, id *string, config *NetworkServicesLbEdgeExtensionConfig) NetworkServicesLbEdgeExtension {
 	_init_.Initialize()
 
@@ -558,7 +582,7 @@ func NewNetworkServicesLbEdgeExtension(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_services_lb_edge_extension google_network_services_lb_edge_extension} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_services_lb_edge_extension google_network_services_lb_edge_extension} Resource.
 func NewNetworkServicesLbEdgeExtension_Override(n NetworkServicesLbEdgeExtension, scope constructs.Construct, id *string, config *NetworkServicesLbEdgeExtensionConfig) {
 	_init_.Initialize()
 
@@ -587,6 +611,17 @@ func (j *jsiiProxy_NetworkServicesLbEdgeExtension)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkServicesLbEdgeExtension)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1097,6 +1132,14 @@ func (n *jsiiProxy_NetworkServicesLbEdgeExtension) PutTimeouts(value *NetworkSer
 		n,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (n *jsiiProxy_NetworkServicesLbEdgeExtension) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cloudrunv2service/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_service google_cloud_run_v2_service}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/cloud_run_v2_service google_cloud_run_v2_service}.
 type CloudRunV2Service interface {
 	cdktf.TerraformResource
 	Annotations() *map[string]*string
@@ -47,6 +47,9 @@ type CloudRunV2Service interface {
 	SetDefaultUriDisabled(val interface{})
 	DefaultUriDisabledInput() interface{}
 	DeleteTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -122,6 +125,9 @@ type CloudRunV2Service interface {
 	Reconciling() cdktf.IResolvable
 	Scaling() CloudRunV2ServiceScalingOutputReference
 	ScalingInput() *CloudRunV2ServiceScaling
+	Tags() *map[string]*string
+	SetTags(val *map[string]*string)
+	TagsInput() *map[string]*string
 	Template() CloudRunV2ServiceTemplateOutputReference
 	TemplateInput() *CloudRunV2ServiceTemplate
 	TerminalCondition() CloudRunV2ServiceTerminalConditionList
@@ -198,6 +204,7 @@ type CloudRunV2Service interface {
 	ResetClientVersion()
 	ResetCustomAudiences()
 	ResetDefaultUriDisabled()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
 	ResetIapEnabled()
@@ -212,6 +219,7 @@ type CloudRunV2Service interface {
 	ResetOverrideLogicalId()
 	ResetProject()
 	ResetScaling()
+	ResetTags()
 	ResetTimeouts()
 	ResetTraffic()
 	SynthesizeAttributes() *map[string]interface{}
@@ -447,6 +455,26 @@ func (j *jsiiProxy_CloudRunV2Service) DeleteTime() *string {
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Service) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Service) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -902,6 +930,26 @@ func (j *jsiiProxy_CloudRunV2Service) ScalingInput() *CloudRunV2ServiceScaling {
 	return returns
 }
 
+func (j *jsiiProxy_CloudRunV2Service) Tags() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"tags",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Service) TagsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"tagsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudRunV2Service) Template() CloudRunV2ServiceTemplateOutputReference {
 	var returns CloudRunV2ServiceTemplateOutputReference
 	_jsii_.Get(
@@ -1063,7 +1111,7 @@ func (j *jsiiProxy_CloudRunV2Service) Urls() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_service google_cloud_run_v2_service} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/cloud_run_v2_service google_cloud_run_v2_service} Resource.
 func NewCloudRunV2Service(scope constructs.Construct, id *string, config *CloudRunV2ServiceConfig) CloudRunV2Service {
 	_init_.Initialize()
 
@@ -1081,7 +1129,7 @@ func NewCloudRunV2Service(scope constructs.Construct, id *string, config *CloudR
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_service google_cloud_run_v2_service} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/cloud_run_v2_service google_cloud_run_v2_service} Resource.
 func NewCloudRunV2Service_Override(c CloudRunV2Service, scope constructs.Construct, id *string, config *CloudRunV2ServiceConfig) {
 	_init_.Initialize()
 
@@ -1165,6 +1213,17 @@ func (j *jsiiProxy_CloudRunV2Service)SetDefaultUriDisabled(val interface{}) {
 	_jsii_.Set(
 		j,
 		"defaultUriDisabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2Service)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1332,6 +1391,17 @@ func (j *jsiiProxy_CloudRunV2Service)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2Service)SetTags(val *map[string]*string) {
+	if err := j.validateSetTagsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"tags",
 		val,
 	)
 }
@@ -1822,6 +1892,14 @@ func (c *jsiiProxy_CloudRunV2Service) ResetDefaultUriDisabled() {
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2Service) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2Service) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1914,6 +1992,14 @@ func (c *jsiiProxy_CloudRunV2Service) ResetScaling() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetScaling",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2Service) ResetTags() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetTags",
 		nil, // no parameters
 	)
 }

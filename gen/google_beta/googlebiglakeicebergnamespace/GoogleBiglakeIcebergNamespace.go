@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebiglakeicebergnamespace/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_namespace google_biglake_iceberg_namespace}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_namespace google_biglake_iceberg_namespace}.
 type GoogleBiglakeIcebergNamespace interface {
 	cdktf.TerraformResource
 	Catalog() *string
@@ -27,6 +27,9 @@ type GoogleBiglakeIcebergNamespace interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -119,6 +122,7 @@ type GoogleBiglakeIcebergNamespace interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleBiglakeIcebergNamespaceTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -199,6 +203,26 @@ func (j *jsiiProxy_GoogleBiglakeIcebergNamespace) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergNamespace) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergNamespace) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -425,7 +449,7 @@ func (j *jsiiProxy_GoogleBiglakeIcebergNamespace) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_namespace google_biglake_iceberg_namespace} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_namespace google_biglake_iceberg_namespace} Resource.
 func NewGoogleBiglakeIcebergNamespace(scope constructs.Construct, id *string, config *GoogleBiglakeIcebergNamespaceConfig) GoogleBiglakeIcebergNamespace {
 	_init_.Initialize()
 
@@ -443,7 +467,7 @@ func NewGoogleBiglakeIcebergNamespace(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_namespace google_biglake_iceberg_namespace} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_namespace google_biglake_iceberg_namespace} Resource.
 func NewGoogleBiglakeIcebergNamespace_Override(g GoogleBiglakeIcebergNamespace, scope constructs.Construct, id *string, config *GoogleBiglakeIcebergNamespaceConfig) {
 	_init_.Initialize()
 
@@ -483,6 +507,17 @@ func (j *jsiiProxy_GoogleBiglakeIcebergNamespace)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergNamespace)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -938,6 +973,14 @@ func (g *jsiiProxy_GoogleBiglakeIcebergNamespace) PutTimeouts(value *GoogleBigla
 		g,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergNamespace) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

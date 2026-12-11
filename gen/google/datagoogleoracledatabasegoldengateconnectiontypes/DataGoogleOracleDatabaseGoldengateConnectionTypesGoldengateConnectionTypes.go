@@ -1,0 +1,6 @@
+package datagoogleoracledatabasegoldengateconnectiontypes
+
+
+type DataGoogleOracleDatabaseGoldengateConnectionTypesGoldengateConnectionTypes struct {
+}
+

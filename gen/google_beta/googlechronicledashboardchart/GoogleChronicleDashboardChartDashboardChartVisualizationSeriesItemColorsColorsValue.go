@@ -2,9 +2,9 @@ package googlechronicledashboardchart
 
 
 type GoogleChronicleDashboardChartDashboardChartVisualizationSeriesItemColorsColorsValue struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_dashboard_chart#color GoogleChronicleDashboardChart#color}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_dashboard_chart#color GoogleChronicleDashboardChart#color}.
 	Color *string `field:"optional" json:"color" yaml:"color"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_dashboard_chart#label GoogleChronicleDashboardChart#label}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_dashboard_chart#label GoogleChronicleDashboardChart#label}.
 	Label *string `field:"optional" json:"label" yaml:"label"`
 }
 

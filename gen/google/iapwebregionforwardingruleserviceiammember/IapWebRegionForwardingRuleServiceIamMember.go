@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iapwebregionforwardingruleserviceiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member}.
 type IapWebRegionForwardingRuleServiceIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -459,7 +459,7 @@ func (j *jsiiProxy_IapWebRegionForwardingRuleServiceIamMember) TerraformResource
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
 func NewIapWebRegionForwardingRuleServiceIamMember(scope constructs.Construct, id *string, config *IapWebRegionForwardingRuleServiceIamMemberConfig) IapWebRegionForwardingRuleServiceIamMember {
 	_init_.Initialize()
 
@@ -477,7 +477,7 @@ func NewIapWebRegionForwardingRuleServiceIamMember(scope constructs.Construct, i
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
 func NewIapWebRegionForwardingRuleServiceIamMember_Override(i IapWebRegionForwardingRuleServiceIamMember, scope constructs.Construct, id *string, config *IapWebRegionForwardingRuleServiceIamMemberConfig) {
 	_init_.Initialize()
 

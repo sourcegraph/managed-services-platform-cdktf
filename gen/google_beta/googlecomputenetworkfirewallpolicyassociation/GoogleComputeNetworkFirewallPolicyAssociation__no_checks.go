@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleComputeNetworkFirewallPolicyAssociation) validateSetCou
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeNetworkFirewallPolicyAssociation) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeNetworkFirewallPolicyAssociation) validateSetFirewallPolicyParameters(val *string) error {
 	return nil
 }

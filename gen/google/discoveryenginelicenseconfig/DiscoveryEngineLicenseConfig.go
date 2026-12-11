@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/discoveryenginelicenseconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_license_config google_discovery_engine_license_config}.
 type DiscoveryEngineLicenseConfig interface {
 	cdktf.TerraformResource
 	AutoRenew() interface{}
@@ -576,7 +576,7 @@ func (j *jsiiProxy_DiscoveryEngineLicenseConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
 func NewDiscoveryEngineLicenseConfig(scope constructs.Construct, id *string, config *DiscoveryEngineLicenseConfigConfig) DiscoveryEngineLicenseConfig {
 	_init_.Initialize()
 
@@ -594,7 +594,7 @@ func NewDiscoveryEngineLicenseConfig(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
 func NewDiscoveryEngineLicenseConfig_Override(d DiscoveryEngineLicenseConfig, scope constructs.Construct, id *string, config *DiscoveryEngineLicenseConfigConfig) {
 	_init_.Initialize()
 

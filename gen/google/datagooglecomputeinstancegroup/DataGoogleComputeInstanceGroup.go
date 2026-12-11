@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecomputeinstancegroup/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_instance_group google_compute_instance_group}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/compute_instance_group google_compute_instance_group}.
 type DataGoogleComputeInstanceGroup interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -20,6 +20,7 @@ type DataGoogleComputeInstanceGroup interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -147,6 +148,16 @@ func (j *jsiiProxy_DataGoogleComputeInstanceGroup) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeInstanceGroup) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -413,7 +424,7 @@ func (j *jsiiProxy_DataGoogleComputeInstanceGroup) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_instance_group google_compute_instance_group} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/compute_instance_group google_compute_instance_group} Data Source.
 func NewDataGoogleComputeInstanceGroup(scope constructs.Construct, id *string, config *DataGoogleComputeInstanceGroupConfig) DataGoogleComputeInstanceGroup {
 	_init_.Initialize()
 
@@ -431,7 +442,7 @@ func NewDataGoogleComputeInstanceGroup(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_instance_group google_compute_instance_group} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/compute_instance_group google_compute_instance_group} Data Source.
 func NewDataGoogleComputeInstanceGroup_Override(d DataGoogleComputeInstanceGroup, scope constructs.Construct, id *string, config *DataGoogleComputeInstanceGroupConfig) {
 	_init_.Initialize()
 

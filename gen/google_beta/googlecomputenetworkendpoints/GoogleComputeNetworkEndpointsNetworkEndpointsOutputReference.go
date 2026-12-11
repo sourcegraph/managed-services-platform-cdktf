@@ -71,6 +71,7 @@ type GoogleComputeNetworkEndpointsNetworkEndpointsOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetInstance()
+	ResetIpAddress()
 	ResetPort()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -523,6 +524,14 @@ func (g *jsiiProxy_GoogleComputeNetworkEndpointsNetworkEndpointsOutputReference)
 	_jsii_.InvokeVoid(
 		g,
 		"resetInstance",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleComputeNetworkEndpointsNetworkEndpointsOutputReference) ResetIpAddress() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIpAddress",
 		nil, // no parameters
 	)
 }

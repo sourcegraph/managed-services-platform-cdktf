@@ -60,8 +60,10 @@ type DataGoogleSqlDatabaseInstanceSettingsOutputReference interface {
 	LocationPreference() DataGoogleSqlDatabaseInstanceSettingsLocationPreferenceList
 	MaintenanceWindow() DataGoogleSqlDatabaseInstanceSettingsMaintenanceWindowList
 	PasswordValidationPolicy() DataGoogleSqlDatabaseInstanceSettingsPasswordValidationPolicyList
+	PerformanceCaptureConfig() DataGoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfigList
 	PricingPlan() *string
 	ReadPoolAutoScaleConfig() DataGoogleSqlDatabaseInstanceSettingsReadPoolAutoScaleConfigList
+	ReplicationLagMaxSeconds() *float64
 	RetainBackupsOnDelete() cdktf.IResolvable
 	SqlServerAuditConfig() DataGoogleSqlDatabaseInstanceSettingsSqlServerAuditConfigList
 	// Experimental.
@@ -475,6 +477,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstanceSettingsOutputReference) Passwor
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstanceSettingsOutputReference) PerformanceCaptureConfig() DataGoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfigList {
+	var returns DataGoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfigList
+	_jsii_.Get(
+		j,
+		"performanceCaptureConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstanceSettingsOutputReference) PricingPlan() *string {
 	var returns *string
 	_jsii_.Get(
@@ -490,6 +502,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstanceSettingsOutputReference) ReadPoo
 	_jsii_.Get(
 		j,
 		"readPoolAutoScaleConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstanceSettingsOutputReference) ReplicationLagMaxSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"replicationLagMaxSeconds",
 		&returns,
 	)
 	return returns

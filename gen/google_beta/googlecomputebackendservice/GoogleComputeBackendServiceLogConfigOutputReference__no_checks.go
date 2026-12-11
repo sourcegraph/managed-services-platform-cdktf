@@ -44,6 +44,14 @@ func (g *jsiiProxy_GoogleComputeBackendServiceLogConfigOutputReference) validate
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeBackendServiceLogConfigOutputReference) validatePutRequestHeadersParameters(value interface{}) error {
+	return nil
+}
+
+func (g *jsiiProxy_GoogleComputeBackendServiceLogConfigOutputReference) validatePutResponseHeadersParameters(value interface{}) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComputeBackendServiceLogConfigOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

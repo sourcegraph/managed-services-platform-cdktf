@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleiapwebregionforwardingruleserviceiampolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iap_web_region_forwarding_rule_service_iam_policy google_iap_web_region_forwarding_rule_service_iam_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/iap_web_region_forwarding_rule_service_iam_policy google_iap_web_region_forwarding_rule_service_iam_policy}.
 type DataGoogleIapWebRegionForwardingRuleServiceIamPolicy interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -355,7 +355,7 @@ func (j *jsiiProxy_DataGoogleIapWebRegionForwardingRuleServiceIamPolicy) Terrafo
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iap_web_region_forwarding_rule_service_iam_policy google_iap_web_region_forwarding_rule_service_iam_policy} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/iap_web_region_forwarding_rule_service_iam_policy google_iap_web_region_forwarding_rule_service_iam_policy} Data Source.
 func NewDataGoogleIapWebRegionForwardingRuleServiceIamPolicy(scope constructs.Construct, id *string, config *DataGoogleIapWebRegionForwardingRuleServiceIamPolicyConfig) DataGoogleIapWebRegionForwardingRuleServiceIamPolicy {
 	_init_.Initialize()
 
@@ -373,7 +373,7 @@ func NewDataGoogleIapWebRegionForwardingRuleServiceIamPolicy(scope constructs.Co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iap_web_region_forwarding_rule_service_iam_policy google_iap_web_region_forwarding_rule_service_iam_policy} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/iap_web_region_forwarding_rule_service_iam_policy google_iap_web_region_forwarding_rule_service_iam_policy} Data Source.
 func NewDataGoogleIapWebRegionForwardingRuleServiceIamPolicy_Override(d DataGoogleIapWebRegionForwardingRuleServiceIamPolicy, scope constructs.Construct, id *string, config *DataGoogleIapWebRegionForwardingRuleServiceIamPolicyConfig) {
 	_init_.Initialize()
 

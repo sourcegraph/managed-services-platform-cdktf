@@ -1,0 +1,6 @@
+package googleoracledatabasegoldengatedeployment
+
+
+type GoogleOracleDatabaseGoldengateDeploymentPropertiesIngressIps struct {
+}
+

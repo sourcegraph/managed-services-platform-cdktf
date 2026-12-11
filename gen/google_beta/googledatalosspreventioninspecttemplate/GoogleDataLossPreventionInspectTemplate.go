@@ -9,9 +9,12 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googledatalosspreventioninspecttemplate/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_loss_prevention_inspect_template google_data_loss_prevention_inspect_template}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_loss_prevention_inspect_template google_data_loss_prevention_inspect_template}.
 type GoogleDataLossPreventionInspectTemplate interface {
 	cdktf.TerraformResource
+	AllowLimitedAvailabilityInfoTypes() interface{}
+	SetAllowLimitedAvailabilityInfoTypes(val interface{})
+	AllowLimitedAvailabilityInfoTypesInput() interface{}
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	// Experimental.
@@ -24,6 +27,9 @@ type GoogleDataLossPreventionInspectTemplate interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -123,6 +129,8 @@ type GoogleDataLossPreventionInspectTemplate interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutInspectConfig(value *GoogleDataLossPreventionInspectTemplateInspectConfig)
 	PutTimeouts(value *GoogleDataLossPreventionInspectTemplateTimeouts)
+	ResetAllowLimitedAvailabilityInfoTypes()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisplayName()
 	ResetId()
@@ -148,6 +156,26 @@ type GoogleDataLossPreventionInspectTemplate interface {
 // The jsii proxy struct for GoogleDataLossPreventionInspectTemplate
 type jsiiProxy_GoogleDataLossPreventionInspectTemplate struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) AllowLimitedAvailabilityInfoTypes() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"allowLimitedAvailabilityInfoTypes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) AllowLimitedAvailabilityInfoTypesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"allowLimitedAvailabilityInfoTypesInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) CdktfStack() cdktf.TerraformStack {
@@ -185,6 +213,26 @@ func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) Count() interface{} 
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -461,7 +509,7 @@ func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate) TimeoutsInput() inte
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_loss_prevention_inspect_template google_data_loss_prevention_inspect_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_loss_prevention_inspect_template google_data_loss_prevention_inspect_template} Resource.
 func NewGoogleDataLossPreventionInspectTemplate(scope constructs.Construct, id *string, config *GoogleDataLossPreventionInspectTemplateConfig) GoogleDataLossPreventionInspectTemplate {
 	_init_.Initialize()
 
@@ -479,7 +527,7 @@ func NewGoogleDataLossPreventionInspectTemplate(scope constructs.Construct, id *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_data_loss_prevention_inspect_template google_data_loss_prevention_inspect_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_data_loss_prevention_inspect_template google_data_loss_prevention_inspect_template} Resource.
 func NewGoogleDataLossPreventionInspectTemplate_Override(g GoogleDataLossPreventionInspectTemplate, scope constructs.Construct, id *string, config *GoogleDataLossPreventionInspectTemplateConfig) {
 	_init_.Initialize()
 
@@ -487,6 +535,17 @@ func NewGoogleDataLossPreventionInspectTemplate_Override(g GoogleDataLossPrevent
 		"@cdktf/provider-google_beta.googleDataLossPreventionInspectTemplate.GoogleDataLossPreventionInspectTemplate",
 		[]interface{}{scope, id, config},
 		g,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate)SetAllowLimitedAvailabilityInfoTypes(val interface{}) {
+	if err := j.validateSetAllowLimitedAvailabilityInfoTypesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"allowLimitedAvailabilityInfoTypes",
+		val,
 	)
 }
 
@@ -508,6 +567,17 @@ func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate)SetCount(val interfac
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataLossPreventionInspectTemplate)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -985,6 +1055,22 @@ func (g *jsiiProxy_GoogleDataLossPreventionInspectTemplate) PutTimeouts(value *G
 		g,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleDataLossPreventionInspectTemplate) ResetAllowLimitedAvailabilityInfoTypes() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAllowLimitedAvailabilityInfoTypes",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDataLossPreventionInspectTemplate) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

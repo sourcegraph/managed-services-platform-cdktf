@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglesecretmanagerregionalsecret/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_secret_manager_regional_secret google_secret_manager_regional_secret}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_secret_manager_regional_secret google_secret_manager_regional_secret}.
 type DataGoogleSecretManagerRegionalSecret interface {
 	cdktf.TerraformDataSource
 	Annotations() cdktf.StringMap
@@ -23,6 +23,7 @@ type DataGoogleSecretManagerRegionalSecret interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	CustomerManagedEncryption() DataGoogleSecretManagerRegionalSecretCustomerManagedEncryptionList
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -182,6 +183,16 @@ func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecret) CustomerManagedEncrypt
 	_jsii_.Get(
 		j,
 		"customerManagedEncryption",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecret) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -508,7 +519,7 @@ func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecret) VersionDestroyTtl() *s
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_secret_manager_regional_secret google_secret_manager_regional_secret} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_secret_manager_regional_secret google_secret_manager_regional_secret} Data Source.
 func NewDataGoogleSecretManagerRegionalSecret(scope constructs.Construct, id *string, config *DataGoogleSecretManagerRegionalSecretConfig) DataGoogleSecretManagerRegionalSecret {
 	_init_.Initialize()
 
@@ -526,7 +537,7 @@ func NewDataGoogleSecretManagerRegionalSecret(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_secret_manager_regional_secret google_secret_manager_regional_secret} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_secret_manager_regional_secret google_secret_manager_regional_secret} Data Source.
 func NewDataGoogleSecretManagerRegionalSecret_Override(d DataGoogleSecretManagerRegionalSecret, scope constructs.Construct, id *string, config *DataGoogleSecretManagerRegionalSecretConfig) {
 	_init_.Initialize()
 

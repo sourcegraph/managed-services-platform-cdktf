@@ -80,6 +80,10 @@ func (g *jsiiProxy_GoogleBiglakeIcebergTable) validatePutSchemaParameters(value 
 	return nil
 }
 
+func (g *jsiiProxy_GoogleBiglakeIcebergTable) validatePutSortOrderParameters(value *GoogleBiglakeIcebergTableSortOrder) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleBiglakeIcebergTable) validatePutTimeoutsParameters(value *GoogleBiglakeIcebergTableTimeouts) error {
 	return nil
 }
@@ -109,6 +113,10 @@ func (j *jsiiProxy_GoogleBiglakeIcebergTable) validateSetConnectionParameters(va
 }
 
 func (j *jsiiProxy_GoogleBiglakeIcebergTable) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergTable) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

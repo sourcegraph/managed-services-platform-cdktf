@@ -9,9 +9,12 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlediscoveryenginedatastore/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_discovery_engine_data_store google_discovery_engine_data_store}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_discovery_engine_data_store google_discovery_engine_data_store}.
 type GoogleDiscoveryEngineDataStore interface {
 	cdktf.TerraformResource
+	AclEnabled() interface{}
+	SetAclEnabled(val interface{})
+	AclEnabledInput() interface{}
 	AdvancedSiteSearchConfig() GoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfigOutputReference
 	AdvancedSiteSearchConfigInput() *GoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfig
 	// Experimental.
@@ -37,6 +40,9 @@ type GoogleDiscoveryEngineDataStore interface {
 	SetDataStoreId(val *string)
 	DataStoreIdInput() *string
 	DefaultSchemaId() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -146,9 +152,11 @@ type GoogleDiscoveryEngineDataStore interface {
 	PutAdvancedSiteSearchConfig(value *GoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfig)
 	PutDocumentProcessingConfig(value *GoogleDiscoveryEngineDataStoreDocumentProcessingConfig)
 	PutTimeouts(value *GoogleDiscoveryEngineDataStoreTimeouts)
+	ResetAclEnabled()
 	ResetAdvancedSiteSearchConfig()
 	ResetContentConfig()
 	ResetCreateAdvancedSiteSearch()
+	ResetDeletionPolicy()
 	ResetDocumentProcessingConfig()
 	ResetId()
 	ResetKmsKeyName()
@@ -175,6 +183,26 @@ type GoogleDiscoveryEngineDataStore interface {
 // The jsii proxy struct for GoogleDiscoveryEngineDataStore
 type jsiiProxy_GoogleDiscoveryEngineDataStore struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) AclEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"aclEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) AclEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"aclEnabledInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) AdvancedSiteSearchConfig() GoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfigOutputReference {
@@ -312,6 +340,26 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) DefaultSchemaId() *string {
 	_jsii_.Get(
 		j,
 		"defaultSchemaId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -648,7 +696,7 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_discovery_engine_data_store google_discovery_engine_data_store} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_discovery_engine_data_store google_discovery_engine_data_store} Resource.
 func NewGoogleDiscoveryEngineDataStore(scope constructs.Construct, id *string, config *GoogleDiscoveryEngineDataStoreConfig) GoogleDiscoveryEngineDataStore {
 	_init_.Initialize()
 
@@ -666,7 +714,7 @@ func NewGoogleDiscoveryEngineDataStore(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_discovery_engine_data_store google_discovery_engine_data_store} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_discovery_engine_data_store google_discovery_engine_data_store} Resource.
 func NewGoogleDiscoveryEngineDataStore_Override(g GoogleDiscoveryEngineDataStore, scope constructs.Construct, id *string, config *GoogleDiscoveryEngineDataStoreConfig) {
 	_init_.Initialize()
 
@@ -674,6 +722,17 @@ func NewGoogleDiscoveryEngineDataStore_Override(g GoogleDiscoveryEngineDataStore
 		"@cdktf/provider-google_beta.googleDiscoveryEngineDataStore.GoogleDiscoveryEngineDataStore",
 		[]interface{}{scope, id, config},
 		g,
+	)
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore)SetAclEnabled(val interface{}) {
+	if err := j.validateSetAclEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"aclEnabled",
+		val,
 	)
 }
 
@@ -728,6 +787,17 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStore)SetDataStoreId(val *string) {
 	_jsii_.Set(
 		j,
 		"dataStoreId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1252,6 +1322,14 @@ func (g *jsiiProxy_GoogleDiscoveryEngineDataStore) PutTimeouts(value *GoogleDisc
 	)
 }
 
+func (g *jsiiProxy_GoogleDiscoveryEngineDataStore) ResetAclEnabled() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAclEnabled",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleDiscoveryEngineDataStore) ResetAdvancedSiteSearchConfig() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1272,6 +1350,14 @@ func (g *jsiiProxy_GoogleDiscoveryEngineDataStore) ResetCreateAdvancedSiteSearch
 	_jsii_.InvokeVoid(
 		g,
 		"resetCreateAdvancedSiteSearch",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDiscoveryEngineDataStore) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

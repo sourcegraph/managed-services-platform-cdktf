@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleaccesscontextmanagergcpuseraccessbinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_access_context_manager_gcp_user_access_binding google_access_context_manager_gcp_user_access_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_access_context_manager_gcp_user_access_binding google_access_context_manager_gcp_user_access_binding}.
 type GoogleAccessContextManagerGcpUserAccessBinding interface {
 	cdktf.TerraformResource
 	AccessLevels() *[]*string
@@ -27,10 +27,16 @@ type GoogleAccessContextManagerGcpUserAccessBinding interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	DryRunAccessLevels() *[]*string
+	SetDryRunAccessLevels(val *[]*string)
+	DryRunAccessLevelsInput() *[]*string
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -55,6 +61,8 @@ type GoogleAccessContextManagerGcpUserAccessBinding interface {
 	OrganizationId() *string
 	SetOrganizationId(val *string)
 	OrganizationIdInput() *string
+	Principal() GoogleAccessContextManagerGcpUserAccessBindingPrincipalOutputReference
+	PrincipalInput() *GoogleAccessContextManagerGcpUserAccessBindingPrincipal
 	// Experimental.
 	Provider() cdktf.TerraformProvider
 	// Experimental.
@@ -120,14 +128,19 @@ type GoogleAccessContextManagerGcpUserAccessBinding interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutPrincipal(value *GoogleAccessContextManagerGcpUserAccessBindingPrincipal)
 	PutScopedAccessSettings(value interface{})
 	PutSessionSettings(value *GoogleAccessContextManagerGcpUserAccessBindingSessionSettings)
 	PutTimeouts(value *GoogleAccessContextManagerGcpUserAccessBindingTimeouts)
 	ResetAccessLevels()
+	ResetDeletionPolicy()
+	ResetDryRunAccessLevels()
+	ResetGroupKey()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetPrincipal()
 	ResetScopedAccessSettings()
 	ResetSessionSettings()
 	ResetTimeouts()
@@ -209,11 +222,51 @@ func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) Count() inter
 	return returns
 }
 
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) DryRunAccessLevels() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"dryRunAccessLevels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) DryRunAccessLevelsInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"dryRunAccessLevelsInput",
 		&returns,
 	)
 	return returns
@@ -334,6 +387,26 @@ func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) OrganizationI
 	_jsii_.Get(
 		j,
 		"organizationIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) Principal() GoogleAccessContextManagerGcpUserAccessBindingPrincipalOutputReference {
+	var returns GoogleAccessContextManagerGcpUserAccessBindingPrincipalOutputReference
+	_jsii_.Get(
+		j,
+		"principal",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) PrincipalInput() *GoogleAccessContextManagerGcpUserAccessBindingPrincipal {
+	var returns *GoogleAccessContextManagerGcpUserAccessBindingPrincipal
+	_jsii_.Get(
+		j,
+		"principalInput",
 		&returns,
 	)
 	return returns
@@ -460,7 +533,7 @@ func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) TimeoutsInput
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_access_context_manager_gcp_user_access_binding google_access_context_manager_gcp_user_access_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_access_context_manager_gcp_user_access_binding google_access_context_manager_gcp_user_access_binding} Resource.
 func NewGoogleAccessContextManagerGcpUserAccessBinding(scope constructs.Construct, id *string, config *GoogleAccessContextManagerGcpUserAccessBindingConfig) GoogleAccessContextManagerGcpUserAccessBinding {
 	_init_.Initialize()
 
@@ -478,7 +551,7 @@ func NewGoogleAccessContextManagerGcpUserAccessBinding(scope constructs.Construc
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_access_context_manager_gcp_user_access_binding google_access_context_manager_gcp_user_access_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_access_context_manager_gcp_user_access_binding google_access_context_manager_gcp_user_access_binding} Resource.
 func NewGoogleAccessContextManagerGcpUserAccessBinding_Override(g GoogleAccessContextManagerGcpUserAccessBinding, scope constructs.Construct, id *string, config *GoogleAccessContextManagerGcpUserAccessBindingConfig) {
 	_init_.Initialize()
 
@@ -522,10 +595,32 @@ func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding)SetCount(val i
 	)
 }
 
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dependsOn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding)SetDryRunAccessLevels(val *[]*string) {
+	if err := j.validateSetDryRunAccessLevelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dryRunAccessLevels",
 		val,
 	)
 }
@@ -954,6 +1049,17 @@ func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) OverrideLogic
 	)
 }
 
+func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) PutPrincipal(value *GoogleAccessContextManagerGcpUserAccessBindingPrincipal) {
+	if err := g.validatePutPrincipalParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putPrincipal",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) PutScopedAccessSettings(value interface{}) {
 	if err := g.validatePutScopedAccessSettingsParameters(value); err != nil {
 		panic(err)
@@ -995,6 +1101,30 @@ func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetAccessLe
 	)
 }
 
+func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetDryRunAccessLevels() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDryRunAccessLevels",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetGroupKey() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGroupKey",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1007,6 +1137,14 @@ func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetOverride
 	_jsii_.InvokeVoid(
 		g,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleAccessContextManagerGcpUserAccessBinding) ResetPrincipal() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetPrincipal",
 		nil, // no parameters
 	)
 }

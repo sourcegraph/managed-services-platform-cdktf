@@ -378,6 +378,14 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleFirebaseAiLogicConfig) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

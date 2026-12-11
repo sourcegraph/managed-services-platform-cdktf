@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy) validateSetCustomFeaturesParame
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeRegionSslPolicy) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy) validateSetMinTlsVersionParamet
 }
 
 func (j *jsiiProxy_GoogleComputeRegionSslPolicy) validateSetNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy) validateSetPostQuantumKeyExchangeParameters(val *string) error {
 	return nil
 }
 

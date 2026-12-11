@@ -72,6 +72,10 @@ func (g *jsiiProxy_GoogleGkeHubRolloutSequence) validateOverrideLogicalIdParamet
 	return nil
 }
 
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) validatePutAutoUpgradeConfigParameters(value *GoogleGkeHubRolloutSequenceAutoUpgradeConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleGkeHubRolloutSequence) validatePutIgnoredClustersSelectorParameters(value *GoogleGkeHubRolloutSequenceIgnoredClustersSelector) error {
 	return nil
 }
@@ -108,6 +112,10 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }
@@ -121,6 +129,14 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetLabelsParameters(val 
 }
 
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetMinControlPlaneVersionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetMinNodeVersionParameters(val *string) error {
 	return nil
 }
 

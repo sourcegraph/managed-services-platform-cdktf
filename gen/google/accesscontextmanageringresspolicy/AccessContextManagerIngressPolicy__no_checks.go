@@ -100,6 +100,10 @@ func (j *jsiiProxy_AccessContextManagerIngressPolicy) validateSetCountParameters
 	return nil
 }
 
+func (j *jsiiProxy_AccessContextManagerIngressPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_AccessContextManagerIngressPolicy) validateSetIdParameters(val *string) error {
 	return nil
 }

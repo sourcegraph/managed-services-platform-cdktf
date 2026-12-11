@@ -89,6 +89,7 @@ type OracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	SetSshPublicKeys(val *[]*string)
 	SshPublicKeysInput() *[]*string
 	State() *string
+	StorageManagementType() *string
 	StorageSizeGb() *float64
 	SystemVersion() *string
 	// Experimental.
@@ -652,6 +653,16 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) State(
 	_jsii_.Get(
 		j,
 		"state",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) StorageManagementType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"storageManagementType",
 		&returns,
 	)
 	return returns

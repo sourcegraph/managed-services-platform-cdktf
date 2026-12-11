@@ -9,7 +9,7 @@ type GoogleChronicleDataTableScopeInfo struct {
 	// full resource names and should be of the format:
 	// "projects/{project}/locations/{location}/instances/{instance}/dataAccessScopes/{scope_name}"
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_data_table#data_access_scopes GoogleChronicleDataTable#data_access_scopes}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_data_table#data_access_scopes GoogleChronicleDataTable#data_access_scopes}
 	DataAccessScopes *[]*string `field:"required" json:"dataAccessScopes" yaml:"dataAccessScopes"`
 }
 

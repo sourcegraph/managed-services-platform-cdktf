@@ -27,8 +27,14 @@ type GoogleContainerClusterNodePoolNodeDrainConfigOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	GraceTerminationDuration() *string
+	SetGraceTerminationDuration(val *string)
+	GraceTerminationDurationInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	PdbTimeoutDuration() *string
+	SetPdbTimeoutDuration(val *string)
+	PdbTimeoutDurationInput() *string
 	RespectPdbDuringNodePoolDeletion() interface{}
 	SetRespectPdbDuringNodePoolDeletion(val interface{})
 	RespectPdbDuringNodePoolDeletionInput() interface{}
@@ -64,6 +70,8 @@ type GoogleContainerClusterNodePoolNodeDrainConfigOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetGraceTerminationDuration()
+	ResetPdbTimeoutDuration()
 	ResetRespectPdbDuringNodePoolDeletion()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -120,11 +128,51 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) GraceTerminationDuration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"graceTerminationDuration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) GraceTerminationDurationInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"graceTerminationDurationInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) InternalValue() interface{} {
 	var returns interface{}
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) PdbTimeoutDuration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"pdbTimeoutDuration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) PdbTimeoutDurationInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"pdbTimeoutDurationInput",
 		&returns,
 	)
 	return returns
@@ -220,6 +268,17 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)
 	)
 }
 
+func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)SetGraceTerminationDuration(val *string) {
+	if err := j.validateSetGraceTerminationDurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"graceTerminationDuration",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)SetInternalValue(val interface{}) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -227,6 +286,17 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)SetPdbTimeoutDuration(val *string) {
+	if err := j.validateSetPdbTimeoutDurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"pdbTimeoutDuration",
 		val,
 	)
 }
@@ -448,6 +518,22 @@ func (g *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference)
 	)
 
 	return returns
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) ResetGraceTerminationDuration() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGraceTerminationDuration",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) ResetPdbTimeoutDuration() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetPdbTimeoutDuration",
+		nil, // no parameters
+	)
 }
 
 func (g *jsiiProxy_GoogleContainerClusterNodePoolNodeDrainConfigOutputReference) ResetRespectPdbDuringNodePoolDeletion() {

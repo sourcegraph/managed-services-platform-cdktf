@@ -204,6 +204,17 @@ func (g *jsiiProxy_GoogleCesToolset) validateOverrideLogicalIdParameters(newLogi
 	return nil
 }
 
+func (g *jsiiProxy_GoogleCesToolset) validatePutConnectorToolsetParameters(value *GoogleCesToolsetConnectorToolset) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleCesToolset) validatePutMcpToolsetParameters(value *GoogleCesToolsetMcpToolset) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -227,6 +238,17 @@ func (g *jsiiProxy_GoogleCesToolset) validatePutOpenApiToolsetParameters(value *
 }
 
 func (g *jsiiProxy_GoogleCesToolset) validatePutTimeoutsParameters(value *GoogleCesToolsetTimeouts) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (g *jsiiProxy_GoogleCesToolset) validatePutToolFakeConfigParameters(value *GoogleCesToolsetToolFakeConfig) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -375,6 +397,14 @@ func (j *jsiiProxy_GoogleCesToolset) validateSetCountParameters(val interface{})
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCesToolset) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCesToolset) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -472,6 +502,14 @@ func (j *jsiiProxy_GoogleCesToolset) validateSetProvisionersParameters(val *[]in
 				return fmt.Errorf("parameter val[%#v] must be one of the allowed types: *cdktf.FileProvisioner, *cdktf.LocalExecProvisioner, *cdktf.RemoteExecProvisioner; received %#v (a %T)", idx_97dfc6, v, v)
 			}
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCesToolset) validateSetTimeoutParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

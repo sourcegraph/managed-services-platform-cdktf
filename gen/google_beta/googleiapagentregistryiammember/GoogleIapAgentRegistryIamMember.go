@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleiapagentregistryiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member}.
 type GoogleIapAgentRegistryIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -435,7 +435,7 @@ func (j *jsiiProxy_GoogleIapAgentRegistryIamMember) TerraformResourceType() *str
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member} Resource.
 func NewGoogleIapAgentRegistryIamMember(scope constructs.Construct, id *string, config *GoogleIapAgentRegistryIamMemberConfig) GoogleIapAgentRegistryIamMember {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewGoogleIapAgentRegistryIamMember(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member} Resource.
 func NewGoogleIapAgentRegistryIamMember_Override(g GoogleIapAgentRegistryIamMember, scope constructs.Construct, id *string, config *GoogleIapAgentRegistryIamMemberConfig) {
 	_init_.Initialize()
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/oracledatabaseexascaledbstoragevault/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/oracle_database_exascale_db_storage_vault google_oracle_database_exascale_db_storage_vault}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/oracle_database_exascale_db_storage_vault google_oracle_database_exascale_db_storage_vault}.
 type OracleDatabaseExascaleDbStorageVault interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type OracleDatabaseExascaleDbStorageVault interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -37,6 +40,9 @@ type OracleDatabaseExascaleDbStorageVault interface {
 	DisplayNameInput() *string
 	EffectiveLabels() cdktf.StringMap
 	EntitlementId() *string
+	ExadataInfrastructure() *string
+	SetExadataInfrastructure(val *string)
+	ExadataInfrastructureInput() *string
 	ExascaleDbStorageVaultId() *string
 	SetExascaleDbStorageVaultId(val *string)
 	ExascaleDbStorageVaultIdInput() *string
@@ -136,7 +142,9 @@ type OracleDatabaseExascaleDbStorageVault interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutProperties(value *OracleDatabaseExascaleDbStorageVaultProperties)
 	PutTimeouts(value *OracleDatabaseExascaleDbStorageVaultTimeouts)
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
+	ResetExadataInfrastructure()
 	ResetGcpOracleZone()
 	ResetId()
 	ResetLabels()
@@ -213,6 +221,26 @@ func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) DeletionProtection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -278,6 +306,26 @@ func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) EntitlementId() *string
 	_jsii_.Get(
 		j,
 		"entitlementId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) ExadataInfrastructure() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exadataInfrastructure",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) ExadataInfrastructureInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exadataInfrastructureInput",
 		&returns,
 	)
 	return returns
@@ -574,7 +622,7 @@ func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault) TimeoutsInput() interfa
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/oracle_database_exascale_db_storage_vault google_oracle_database_exascale_db_storage_vault} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/oracle_database_exascale_db_storage_vault google_oracle_database_exascale_db_storage_vault} Resource.
 func NewOracleDatabaseExascaleDbStorageVault(scope constructs.Construct, id *string, config *OracleDatabaseExascaleDbStorageVaultConfig) OracleDatabaseExascaleDbStorageVault {
 	_init_.Initialize()
 
@@ -592,7 +640,7 @@ func NewOracleDatabaseExascaleDbStorageVault(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/oracle_database_exascale_db_storage_vault google_oracle_database_exascale_db_storage_vault} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/oracle_database_exascale_db_storage_vault google_oracle_database_exascale_db_storage_vault} Resource.
 func NewOracleDatabaseExascaleDbStorageVault_Override(o OracleDatabaseExascaleDbStorageVault, scope constructs.Construct, id *string, config *OracleDatabaseExascaleDbStorageVaultConfig) {
 	_init_.Initialize()
 
@@ -625,6 +673,17 @@ func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault)SetCount(val interface{}
 	)
 }
 
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault)SetDeletionProtection(val interface{}) {
 	if err := j.validateSetDeletionProtectionParameters(val); err != nil {
 		panic(err)
@@ -651,6 +710,17 @@ func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault)SetDisplayName(val *stri
 	_jsii_.Set(
 		j,
 		"displayName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OracleDatabaseExascaleDbStorageVault)SetExadataInfrastructure(val *string) {
+	if err := j.validateSetExadataInfrastructureParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"exadataInfrastructure",
 		val,
 	)
 }
@@ -1134,10 +1204,26 @@ func (o *jsiiProxy_OracleDatabaseExascaleDbStorageVault) PutTimeouts(value *Orac
 	)
 }
 
+func (o *jsiiProxy_OracleDatabaseExascaleDbStorageVault) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_OracleDatabaseExascaleDbStorageVault) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetDeletionProtection",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OracleDatabaseExascaleDbStorageVault) ResetExadataInfrastructure() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetExadataInfrastructure",
 		nil, // no parameters
 	)
 }

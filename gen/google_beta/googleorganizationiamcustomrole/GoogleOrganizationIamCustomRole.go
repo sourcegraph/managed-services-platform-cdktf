@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleorganizationiamcustomrole/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_organization_iam_custom_role google_organization_iam_custom_role}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_organization_iam_custom_role google_organization_iam_custom_role}.
 type GoogleOrganizationIamCustomRole interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type GoogleOrganizationIamCustomRole interface {
 	// Experimental.
 	SetCount(val interface{})
 	Deleted() cdktf.IResolvable
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -124,6 +127,7 @@ type GoogleOrganizationIamCustomRole interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -193,6 +197,26 @@ func (j *jsiiProxy_GoogleOrganizationIamCustomRole) Deleted() cdktf.IResolvable 
 	_jsii_.Get(
 		j,
 		"deleted",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleOrganizationIamCustomRole) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleOrganizationIamCustomRole) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -469,7 +493,7 @@ func (j *jsiiProxy_GoogleOrganizationIamCustomRole) TitleInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_organization_iam_custom_role google_organization_iam_custom_role} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_organization_iam_custom_role google_organization_iam_custom_role} Resource.
 func NewGoogleOrganizationIamCustomRole(scope constructs.Construct, id *string, config *GoogleOrganizationIamCustomRoleConfig) GoogleOrganizationIamCustomRole {
 	_init_.Initialize()
 
@@ -487,7 +511,7 @@ func NewGoogleOrganizationIamCustomRole(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_organization_iam_custom_role google_organization_iam_custom_role} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_organization_iam_custom_role google_organization_iam_custom_role} Resource.
 func NewGoogleOrganizationIamCustomRole_Override(g GoogleOrganizationIamCustomRole, scope constructs.Construct, id *string, config *GoogleOrganizationIamCustomRoleConfig) {
 	_init_.Initialize()
 
@@ -516,6 +540,17 @@ func (j *jsiiProxy_GoogleOrganizationIamCustomRole)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleOrganizationIamCustomRole)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -993,6 +1028,14 @@ func (g *jsiiProxy_GoogleOrganizationIamCustomRole) OverrideLogicalId(newLogical
 		g,
 		"overrideLogicalId",
 		[]interface{}{newLogicalId},
+	)
+}
+
+func (g *jsiiProxy_GoogleOrganizationIamCustomRole) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

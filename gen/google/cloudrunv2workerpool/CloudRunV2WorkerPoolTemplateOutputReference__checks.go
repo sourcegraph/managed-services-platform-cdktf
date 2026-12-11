@@ -190,6 +190,22 @@ func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetAnnot
 	return nil
 }
 
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetClientParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetClientVersionParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
 	switch val.(type) {
 	case *string:

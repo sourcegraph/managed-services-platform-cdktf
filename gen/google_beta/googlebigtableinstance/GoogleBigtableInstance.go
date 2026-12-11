@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebigtableinstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigtable_instance google_bigtable_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigtable_instance google_bigtable_instance}.
 type GoogleBigtableInstance interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -26,6 +26,9 @@ type GoogleBigtableInstance interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -36,6 +39,9 @@ type GoogleBigtableInstance interface {
 	DisplayName() *string
 	SetDisplayName(val *string)
 	DisplayNameInput() *string
+	Edition() *string
+	SetEdition(val *string)
+	EditionInput() *string
 	EffectiveLabels() cdktf.StringMap
 	ForceDestroy() interface{}
 	SetForceDestroy(val interface{})
@@ -137,8 +143,10 @@ type GoogleBigtableInstance interface {
 	PutCluster(value interface{})
 	PutTimeouts(value *GoogleBigtableInstanceTimeouts)
 	ResetCluster()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDisplayName()
+	ResetEdition()
 	ResetForceDestroy()
 	ResetId()
 	ResetInstanceType()
@@ -227,6 +235,26 @@ func (j *jsiiProxy_GoogleBigtableInstance) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBigtableInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigtableInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBigtableInstance) DeletionProtection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -272,6 +300,26 @@ func (j *jsiiProxy_GoogleBigtableInstance) DisplayNameInput() *string {
 	_jsii_.Get(
 		j,
 		"displayNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigtableInstance) Edition() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"edition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigtableInstance) EditionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"editionInput",
 		&returns,
 	)
 	return returns
@@ -568,7 +616,7 @@ func (j *jsiiProxy_GoogleBigtableInstance) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigtable_instance google_bigtable_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigtable_instance google_bigtable_instance} Resource.
 func NewGoogleBigtableInstance(scope constructs.Construct, id *string, config *GoogleBigtableInstanceConfig) GoogleBigtableInstance {
 	_init_.Initialize()
 
@@ -586,7 +634,7 @@ func NewGoogleBigtableInstance(scope constructs.Construct, id *string, config *G
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigtable_instance google_bigtable_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigtable_instance google_bigtable_instance} Resource.
 func NewGoogleBigtableInstance_Override(g GoogleBigtableInstance, scope constructs.Construct, id *string, config *GoogleBigtableInstanceConfig) {
 	_init_.Initialize()
 
@@ -619,6 +667,17 @@ func (j *jsiiProxy_GoogleBigtableInstance)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_GoogleBigtableInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleBigtableInstance)SetDeletionProtection(val interface{}) {
 	if err := j.validateSetDeletionProtectionParameters(val); err != nil {
 		panic(err)
@@ -645,6 +704,17 @@ func (j *jsiiProxy_GoogleBigtableInstance)SetDisplayName(val *string) {
 	_jsii_.Set(
 		j,
 		"displayName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBigtableInstance)SetEdition(val *string) {
+	if err := j.validateSetEditionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"edition",
 		val,
 	)
 }
@@ -1147,6 +1217,14 @@ func (g *jsiiProxy_GoogleBigtableInstance) ResetCluster() {
 	)
 }
 
+func (g *jsiiProxy_GoogleBigtableInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleBigtableInstance) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1159,6 +1237,14 @@ func (g *jsiiProxy_GoogleBigtableInstance) ResetDisplayName() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDisplayName",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBigtableInstance) ResetEdition() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetEdition",
 		nil, // no parameters
 	)
 }

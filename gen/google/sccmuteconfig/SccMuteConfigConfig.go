@@ -26,19 +26,31 @@ type SccMuteConfigConfig struct {
 	// If a filter contains project = X but is created under the
 	// project = Y scope, it might not match any findings.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#filter SccMuteConfig#filter}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#filter SccMuteConfig#filter}
 	Filter *string `field:"required" json:"filter" yaml:"filter"`
 	// Unique identifier provided by the client within the parent scope.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#mute_config_id SccMuteConfig#mute_config_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#mute_config_id SccMuteConfig#mute_config_id}
 	MuteConfigId *string `field:"required" json:"muteConfigId" yaml:"muteConfigId"`
 	// Resource name of the new mute configs's parent. Its format is "organizations/[organization_id]", "folders/[folder_id]", or "projects/[project_id]".
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#parent SccMuteConfig#parent}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#parent SccMuteConfig#parent}
 	Parent *string `field:"required" json:"parent" yaml:"parent"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#deletion_policy SccMuteConfig#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// A description of the mute config.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#description SccMuteConfig#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#description SccMuteConfig#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 	// Optional.
 	//
@@ -48,22 +60,22 @@ type SccMuteConfigConfig struct {
 	// A timestamp in RFC3339 UTC "Zulu" format, with nanosecond resolution and up to
 	// nine fractional digits. Examples: "2014-10-02T15:01:23Z" and "2014-10-02T15:01:23.045123456Z".
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#expiry_time SccMuteConfig#expiry_time}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#expiry_time SccMuteConfig#expiry_time}
 	ExpiryTime *string `field:"optional" json:"expiryTime" yaml:"expiryTime"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#id SccMuteConfig#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#id SccMuteConfig#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#timeouts SccMuteConfig#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#timeouts SccMuteConfig#timeouts}
 	Timeouts *SccMuteConfigTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 	// The type of the mute config, which determines what type of mute state the config affects.
 	//
 	// Default value: "DYNAMIC" Possible values: ["MUTE_CONFIG_TYPE_UNSPECIFIED", "STATIC", "DYNAMIC"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_mute_config#type SccMuteConfig#type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/scc_mute_config#type SccMuteConfig#type}
 	Type *string `field:"optional" json:"type" yaml:"type"`
 }
 

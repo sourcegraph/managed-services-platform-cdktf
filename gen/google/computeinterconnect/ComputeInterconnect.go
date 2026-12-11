@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeinterconnect/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect google_compute_interconnect}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_interconnect google_compute_interconnect}.
 type ComputeInterconnect interface {
 	cdktf.TerraformResource
 	AdminEnabled() interface{}
@@ -33,6 +33,9 @@ type ComputeInterconnect interface {
 	CustomerName() *string
 	SetCustomerName(val *string)
 	CustomerNameInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -41,6 +44,7 @@ type ComputeInterconnect interface {
 	SetDescription(val *string)
 	DescriptionInput() *string
 	EffectiveLabels() cdktf.StringMap
+	EffectiveLocation() *string
 	ExpectedOutages() ComputeInterconnectExpectedOutagesList
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
@@ -174,6 +178,7 @@ type ComputeInterconnect interface {
 	PutTimeouts(value *ComputeInterconnectTimeouts)
 	ResetAdminEnabled()
 	ResetCustomerName()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -316,6 +321,26 @@ func (j *jsiiProxy_ComputeInterconnect) CustomerNameInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ComputeInterconnect) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeInterconnect) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -351,6 +376,16 @@ func (j *jsiiProxy_ComputeInterconnect) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) EffectiveLocation() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveLocation",
 		&returns,
 	)
 	return returns
@@ -897,7 +932,7 @@ func (j *jsiiProxy_ComputeInterconnect) WireGroups() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect google_compute_interconnect} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_interconnect google_compute_interconnect} Resource.
 func NewComputeInterconnect(scope constructs.Construct, id *string, config *ComputeInterconnectConfig) ComputeInterconnect {
 	_init_.Initialize()
 
@@ -915,7 +950,7 @@ func NewComputeInterconnect(scope constructs.Construct, id *string, config *Comp
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect google_compute_interconnect} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_interconnect google_compute_interconnect} Resource.
 func NewComputeInterconnect_Override(c ComputeInterconnect, scope constructs.Construct, id *string, config *ComputeInterconnectConfig) {
 	_init_.Initialize()
 
@@ -966,6 +1001,17 @@ func (j *jsiiProxy_ComputeInterconnect)SetCustomerName(val *string) {
 	_jsii_.Set(
 		j,
 		"customerName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeInterconnect)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1557,6 +1603,14 @@ func (c *jsiiProxy_ComputeInterconnect) ResetCustomerName() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetCustomerName",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInterconnect) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

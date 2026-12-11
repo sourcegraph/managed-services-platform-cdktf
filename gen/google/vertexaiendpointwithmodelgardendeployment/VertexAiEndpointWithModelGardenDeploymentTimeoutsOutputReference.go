@@ -43,6 +43,9 @@ type VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference interface 
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	Update() *string
+	SetUpdate(val *string)
+	UpdateInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -69,6 +72,7 @@ type VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference interface 
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetCreate()
 	ResetDelete()
+	ResetUpdate()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -194,6 +198,26 @@ func (j *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputRefere
 	return returns
 }
 
+func (j *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference) Update() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"update",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference) UpdateInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updateInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewVertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference {
 	_init_.Initialize()
@@ -295,6 +319,17 @@ func (j *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputRefere
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference)SetUpdate(val *string) {
+	if err := j.validateSetUpdateParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"update",
 		val,
 	)
 }
@@ -497,6 +532,14 @@ func (v *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputRefere
 	_jsii_.InvokeVoid(
 		v,
 		"resetDelete",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiEndpointWithModelGardenDeploymentTimeoutsOutputReference) ResetUpdate() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetUpdate",
 		nil, // no parameters
 	)
 }

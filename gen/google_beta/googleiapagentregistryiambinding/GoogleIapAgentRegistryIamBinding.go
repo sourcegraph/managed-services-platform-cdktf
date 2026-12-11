@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleiapagentregistryiambinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_agent_registry_iam_binding google_iap_agent_registry_iam_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_agent_registry_iam_binding google_iap_agent_registry_iam_binding}.
 type GoogleIapAgentRegistryIamBinding interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -435,7 +435,7 @@ func (j *jsiiProxy_GoogleIapAgentRegistryIamBinding) TerraformResourceType() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_agent_registry_iam_binding google_iap_agent_registry_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_agent_registry_iam_binding google_iap_agent_registry_iam_binding} Resource.
 func NewGoogleIapAgentRegistryIamBinding(scope constructs.Construct, id *string, config *GoogleIapAgentRegistryIamBindingConfig) GoogleIapAgentRegistryIamBinding {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewGoogleIapAgentRegistryIamBinding(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_agent_registry_iam_binding google_iap_agent_registry_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_agent_registry_iam_binding google_iap_agent_registry_iam_binding} Resource.
 func NewGoogleIapAgentRegistryIamBinding_Override(g GoogleIapAgentRegistryIamBinding, scope constructs.Construct, id *string, config *GoogleIapAgentRegistryIamBindingConfig) {
 	_init_.Initialize()
 

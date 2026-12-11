@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleComputeFirewallPolicyAssociation) validateSetCountParam
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeFirewallPolicyAssociation) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeFirewallPolicyAssociation) validateSetFirewallPolicyParameters(val *string) error {
 	return nil
 }

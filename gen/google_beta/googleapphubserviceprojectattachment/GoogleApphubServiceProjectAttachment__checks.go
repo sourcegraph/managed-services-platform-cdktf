@@ -345,6 +345,14 @@ func (j *jsiiProxy_GoogleApphubServiceProjectAttachment) validateSetCountParamet
 	return nil
 }
 
+func (j *jsiiProxy_GoogleApphubServiceProjectAttachment) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleApphubServiceProjectAttachment) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

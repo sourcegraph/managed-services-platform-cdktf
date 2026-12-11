@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecesevaluation/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_evaluation google_ces_evaluation}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_evaluation google_ces_evaluation}.
 type GoogleCesEvaluation interface {
 	cdktf.TerraformResource
 	App() *string
@@ -29,6 +29,9 @@ type GoogleCesEvaluation interface {
 	SetCount(val interface{})
 	CreatedBy() *string
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -83,6 +86,8 @@ type GoogleCesEvaluation interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	Scenario() GoogleCesEvaluationScenarioOutputReference
+	ScenarioInput() *GoogleCesEvaluationScenario
 	Tags() *[]*string
 	SetTags(val *[]*string)
 	TagsInput() *[]*string
@@ -139,7 +144,9 @@ type GoogleCesEvaluation interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutGolden(value *GoogleCesEvaluationGolden)
+	PutScenario(value *GoogleCesEvaluationScenario)
 	PutTimeouts(value *GoogleCesEvaluationTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetGolden()
 	ResetId()
@@ -147,6 +154,7 @@ type GoogleCesEvaluation interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetScenario()
 	ResetTags()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
@@ -242,6 +250,26 @@ func (j *jsiiProxy_GoogleCesEvaluation) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesEvaluation) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesEvaluation) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -537,6 +565,26 @@ func (j *jsiiProxy_GoogleCesEvaluation) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleCesEvaluation) Scenario() GoogleCesEvaluationScenarioOutputReference {
+	var returns GoogleCesEvaluationScenarioOutputReference
+	_jsii_.Get(
+		j,
+		"scenario",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesEvaluation) ScenarioInput() *GoogleCesEvaluationScenario {
+	var returns *GoogleCesEvaluationScenario
+	_jsii_.Get(
+		j,
+		"scenarioInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleCesEvaluation) Tags() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -618,7 +666,7 @@ func (j *jsiiProxy_GoogleCesEvaluation) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_evaluation google_ces_evaluation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_evaluation google_ces_evaluation} Resource.
 func NewGoogleCesEvaluation(scope constructs.Construct, id *string, config *GoogleCesEvaluationConfig) GoogleCesEvaluation {
 	_init_.Initialize()
 
@@ -636,7 +684,7 @@ func NewGoogleCesEvaluation(scope constructs.Construct, id *string, config *Goog
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_evaluation google_ces_evaluation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_evaluation google_ces_evaluation} Resource.
 func NewGoogleCesEvaluation_Override(g GoogleCesEvaluation, scope constructs.Construct, id *string, config *GoogleCesEvaluationConfig) {
 	_init_.Initialize()
 
@@ -676,6 +724,17 @@ func (j *jsiiProxy_GoogleCesEvaluation)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleCesEvaluation)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1167,6 +1226,17 @@ func (g *jsiiProxy_GoogleCesEvaluation) PutGolden(value *GoogleCesEvaluationGold
 	)
 }
 
+func (g *jsiiProxy_GoogleCesEvaluation) PutScenario(value *GoogleCesEvaluationScenario) {
+	if err := g.validatePutScenarioParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putScenario",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleCesEvaluation) PutTimeouts(value *GoogleCesEvaluationTimeouts) {
 	if err := g.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1175,6 +1245,14 @@ func (g *jsiiProxy_GoogleCesEvaluation) PutTimeouts(value *GoogleCesEvaluationTi
 		g,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleCesEvaluation) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 
@@ -1214,6 +1292,14 @@ func (g *jsiiProxy_GoogleCesEvaluation) ResetProject() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleCesEvaluation) ResetScenario() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetScenario",
 		nil, // no parameters
 	)
 }

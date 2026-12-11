@@ -40,6 +40,8 @@ type ModelArmorTemplateTemplateMetadataOutputReference interface {
 	EnforcementType() *string
 	SetEnforcementType(val *string)
 	EnforcementTypeInput() *string
+	FilterVersionSelector() ModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference
+	FilterVersionSelectorInput() *ModelArmorTemplateTemplateMetadataFilterVersionSelector
 	// Experimental.
 	Fqn() *string
 	IgnorePartialInvocationFailures() interface{}
@@ -87,12 +89,14 @@ type ModelArmorTemplateTemplateMetadataOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutFilterVersionSelector(value *ModelArmorTemplateTemplateMetadataFilterVersionSelector)
 	PutMultiLanguageDetection(value *ModelArmorTemplateTemplateMetadataMultiLanguageDetection)
 	ResetCustomLlmResponseSafetyErrorCode()
 	ResetCustomLlmResponseSafetyErrorMessage()
 	ResetCustomPromptSafetyErrorCode()
 	ResetCustomPromptSafetyErrorMessage()
 	ResetEnforcementType()
+	ResetFilterVersionSelector()
 	ResetIgnorePartialInvocationFailures()
 	ResetLogSanitizeOperations()
 	ResetLogTemplateOperations()
@@ -237,6 +241,26 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) Enforcemen
 	_jsii_.Get(
 		j,
 		"enforcementTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) FilterVersionSelector() ModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference {
+	var returns ModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference
+	_jsii_.Get(
+		j,
+		"filterVersionSelector",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) FilterVersionSelectorInput() *ModelArmorTemplateTemplateMetadataFilterVersionSelector {
+	var returns *ModelArmorTemplateTemplateMetadataFilterVersionSelector
+	_jsii_.Get(
+		j,
+		"filterVersionSelectorInput",
 		&returns,
 	)
 	return returns
@@ -719,6 +743,17 @@ func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) Interpolat
 	return returns
 }
 
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) PutFilterVersionSelector(value *ModelArmorTemplateTemplateMetadataFilterVersionSelector) {
+	if err := m.validatePutFilterVersionSelectorParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putFilterVersionSelector",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) PutMultiLanguageDetection(value *ModelArmorTemplateTemplateMetadataMultiLanguageDetection) {
 	if err := m.validatePutMultiLanguageDetectionParameters(value); err != nil {
 		panic(err)
@@ -766,6 +801,14 @@ func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetEnfor
 	_jsii_.InvokeVoid(
 		m,
 		"resetEnforcementType",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetFilterVersionSelector() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetFilterVersionSelector",
 		nil, // no parameters
 	)
 }

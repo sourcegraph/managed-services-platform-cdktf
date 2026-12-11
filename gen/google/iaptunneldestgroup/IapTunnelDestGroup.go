@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iaptunneldestgroup/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iap_tunnel_dest_group google_iap_tunnel_dest_group}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_tunnel_dest_group google_iap_tunnel_dest_group}.
 type IapTunnelDestGroup interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type IapTunnelDestGroup interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -124,6 +127,7 @@ type IapTunnelDestGroup interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *IapTunnelDestGroupTimeouts)
 	ResetCidrs()
+	ResetDeletionPolicy()
 	ResetFqdns()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -205,6 +209,26 @@ func (j *jsiiProxy_IapTunnelDestGroup) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IapTunnelDestGroup) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IapTunnelDestGroup) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -461,7 +485,7 @@ func (j *jsiiProxy_IapTunnelDestGroup) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iap_tunnel_dest_group google_iap_tunnel_dest_group} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_tunnel_dest_group google_iap_tunnel_dest_group} Resource.
 func NewIapTunnelDestGroup(scope constructs.Construct, id *string, config *IapTunnelDestGroupConfig) IapTunnelDestGroup {
 	_init_.Initialize()
 
@@ -479,7 +503,7 @@ func NewIapTunnelDestGroup(scope constructs.Construct, id *string, config *IapTu
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iap_tunnel_dest_group google_iap_tunnel_dest_group} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_tunnel_dest_group google_iap_tunnel_dest_group} Resource.
 func NewIapTunnelDestGroup_Override(i IapTunnelDestGroup, scope constructs.Construct, id *string, config *IapTunnelDestGroupConfig) {
 	_init_.Initialize()
 
@@ -519,6 +543,17 @@ func (j *jsiiProxy_IapTunnelDestGroup)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IapTunnelDestGroup)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -992,6 +1027,14 @@ func (i *jsiiProxy_IapTunnelDestGroup) ResetCidrs() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetCidrs",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IapTunnelDestGroup) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

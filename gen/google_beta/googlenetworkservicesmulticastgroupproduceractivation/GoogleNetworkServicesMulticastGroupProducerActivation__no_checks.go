@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleNetworkServicesMulticastGroupProducerActivation) valida
 	return nil
 }
 
+func (j *jsiiProxy_GoogleNetworkServicesMulticastGroupProducerActivation) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleNetworkServicesMulticastGroupProducerActivation) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

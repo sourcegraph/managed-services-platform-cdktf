@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleApigeeApiDeployment) validateSetCountParameters(val int
 	return nil
 }
 
+func (j *jsiiProxy_GoogleApigeeApiDeployment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleApigeeApiDeployment) validateSetEnvironmentParameters(val *string) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (j *jsiiProxy_GoogleApigeeApiDeployment) validateSetProxyIdParameters(val *
 }
 
 func (j *jsiiProxy_GoogleApigeeApiDeployment) validateSetRevisionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleApigeeApiDeployment) validateSetServiceAccountParameters(val *string) error {
 	return nil
 }
 

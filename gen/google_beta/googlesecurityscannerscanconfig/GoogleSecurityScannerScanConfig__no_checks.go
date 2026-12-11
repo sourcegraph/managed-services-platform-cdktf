@@ -112,6 +112,10 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetCountParameters(v
 	return nil
 }
 
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetExportToSecurityC
 }
 
 func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetIgnoreHttpStatusErrorsParameters(val interface{}) error {
 	return nil
 }
 
@@ -141,6 +149,10 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetProvisionersParam
 }
 
 func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetStartingUrlsParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) validateSetStaticIpScanParameters(val interface{}) error {
 	return nil
 }
 

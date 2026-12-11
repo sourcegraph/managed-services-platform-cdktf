@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iamworkforcepoolproviderscimtoken/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workforce_pool_provider_scim_token google_iam_workforce_pool_provider_scim_token}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workforce_pool_provider_scim_token google_iam_workforce_pool_provider_scim_token}.
 type IamWorkforcePoolProviderScimToken interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type IamWorkforcePoolProviderScimToken interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -128,6 +131,7 @@ type IamWorkforcePoolProviderScimToken interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *IamWorkforcePoolProviderScimTokenTimeouts)
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -187,6 +191,26 @@ func (j *jsiiProxy_IamWorkforcePoolProviderScimToken) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderScimToken) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderScimToken) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -503,7 +527,7 @@ func (j *jsiiProxy_IamWorkforcePoolProviderScimToken) WorkforcePoolIdInput() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workforce_pool_provider_scim_token google_iam_workforce_pool_provider_scim_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workforce_pool_provider_scim_token google_iam_workforce_pool_provider_scim_token} Resource.
 func NewIamWorkforcePoolProviderScimToken(scope constructs.Construct, id *string, config *IamWorkforcePoolProviderScimTokenConfig) IamWorkforcePoolProviderScimToken {
 	_init_.Initialize()
 
@@ -521,7 +545,7 @@ func NewIamWorkforcePoolProviderScimToken(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workforce_pool_provider_scim_token google_iam_workforce_pool_provider_scim_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workforce_pool_provider_scim_token google_iam_workforce_pool_provider_scim_token} Resource.
 func NewIamWorkforcePoolProviderScimToken_Override(i IamWorkforcePoolProviderScimToken, scope constructs.Construct, id *string, config *IamWorkforcePoolProviderScimTokenConfig) {
 	_init_.Initialize()
 
@@ -550,6 +574,17 @@ func (j *jsiiProxy_IamWorkforcePoolProviderScimToken)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamWorkforcePoolProviderScimToken)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1038,6 +1073,14 @@ func (i *jsiiProxy_IamWorkforcePoolProviderScimToken) PutTimeouts(value *IamWork
 		i,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (i *jsiiProxy_IamWorkforcePoolProviderScimToken) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -44,6 +44,10 @@ func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validateIn
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutAgentSandboxConfigParameters(value *GoogleContainerClusterAddonsConfigAgentSandboxConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutCloudrunConfigParameters(value *GoogleContainerClusterAddonsConfigCloudrunConfig) error {
 	return nil
 }
@@ -72,6 +76,10 @@ func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePu
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutHighScaleCheckpointingConfigParameters(value *GoogleContainerClusterAddonsConfigHighScaleCheckpointingConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutHorizontalPodAutoscalingParameters(value *GoogleContainerClusterAddonsConfigHorizontalPodAutoscaling) error {
 	return nil
 }
@@ -96,6 +104,10 @@ func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePu
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutNodeReadinessConfigParameters(value *GoogleContainerClusterAddonsConfigNodeReadinessConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutParallelstoreCsiDriverConfigParameters(value *GoogleContainerClusterAddonsConfigParallelstoreCsiDriverConfig) error {
 	return nil
 }
@@ -109,6 +121,10 @@ func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePu
 }
 
 func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutSliceControllerConfigParameters(value *GoogleContainerClusterAddonsConfigSliceControllerConfig) error {
+	return nil
+}
+
+func (g *jsiiProxy_GoogleContainerClusterAddonsConfigOutputReference) validatePutSlurmOperatorConfigParameters(value *GoogleContainerClusterAddonsConfigSlurmOperatorConfig) error {
 	return nil
 }
 

@@ -1,0 +1,10 @@
+package cestool
+
+
+type CesToolPythonFunctionServiceDirectoryConfig struct {
+	// The name of Service Directory service. Format: projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/ces_tool#service CesTool#service}
+	Service *string `field:"required" json:"service" yaml:"service"`
+}
+

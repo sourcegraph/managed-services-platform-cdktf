@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecontainercluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/container_cluster google_container_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/container_cluster google_container_cluster}.
 type DataGoogleContainerCluster interface {
 	cdktf.TerraformDataSource
 	AddonsConfig() DataGoogleContainerClusterAddonsConfigList
@@ -34,17 +34,21 @@ type DataGoogleContainerCluster interface {
 	SetCount(val interface{})
 	DatabaseEncryption() DataGoogleContainerClusterDatabaseEncryptionList
 	DatapathProvider() *string
+	DataplaneOptimizationMode() *string
 	DefaultMaxPodsPerNode() *float64
 	DefaultSnatStatus() DataGoogleContainerClusterDefaultSnatStatusList
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
 	Description() *string
+	DesiredEmulatedVersion() *string
 	DisableL4LbFirewallReconciliation() cdktf.IResolvable
 	DnsConfig() DataGoogleContainerClusterDnsConfigList
 	EffectiveLabels() cdktf.StringMap
+	EmulatedVersion() *string
 	EnableAutopilot() cdktf.IResolvable
 	EnableCiliumClusterwideNetworkPolicy() cdktf.IResolvable
 	EnableFqdnNetworkPolicy() cdktf.IResolvable
@@ -73,6 +77,7 @@ type DataGoogleContainerCluster interface {
 	SetId(val *string)
 	IdentityServiceConfig() DataGoogleContainerClusterIdentityServiceConfigList
 	IdInput() *string
+	IgnoreNodeCountChanges() cdktf.IResolvable
 	InitialNodeCount() *float64
 	InTransitEncryptionConfig() *string
 	IpAllocationPolicy() DataGoogleContainerClusterIpAllocationPolicyList
@@ -104,6 +109,7 @@ type DataGoogleContainerCluster interface {
 	// The tree node.
 	Node() constructs.Node
 	NodeConfig() DataGoogleContainerClusterNodeConfigList
+	NodeCreationConfig() DataGoogleContainerClusterNodeCreationConfigList
 	NodeLocations() *[]*string
 	NodePool() DataGoogleContainerClusterNodePoolList
 	NodePoolAutoConfig() DataGoogleContainerClusterNodePoolAutoConfigList
@@ -128,11 +134,14 @@ type DataGoogleContainerCluster interface {
 	RemoveDefaultNodePool() cdktf.IResolvable
 	ResourceLabels() cdktf.StringMap
 	ResourceUsageExportConfig() DataGoogleContainerClusterResourceUsageExportConfigList
+	RollbackSafeUpgrade() DataGoogleContainerClusterRollbackSafeUpgradeList
 	SecretManagerConfig() DataGoogleContainerClusterSecretManagerConfigList
+	SecretSyncConfig() DataGoogleContainerClusterSecretSyncConfigList
 	SecurityPostureConfig() DataGoogleContainerClusterSecurityPostureConfigList
 	SelfLink() *string
 	ServiceExternalIpsConfig() DataGoogleContainerClusterServiceExternalIpsConfigList
 	ServicesIpv4Cidr() *string
+	SkipNodePoolRefresh() cdktf.IResolvable
 	Subnetwork() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -365,6 +374,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) DatapathProvider() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerCluster) DataplaneOptimizationMode() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataplaneOptimizationMode",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerCluster) DefaultMaxPodsPerNode() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -380,6 +399,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) DefaultSnatStatus() DataGoogleCon
 	_jsii_.Get(
 		j,
 		"defaultSnatStatus",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -415,6 +444,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) Description() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerCluster) DesiredEmulatedVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"desiredEmulatedVersion",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerCluster) DisableL4LbFirewallReconciliation() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 	_jsii_.Get(
@@ -440,6 +479,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) EffectiveLabels() cdktf.StringMap
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerCluster) EmulatedVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"emulatedVersion",
 		&returns,
 	)
 	return returns
@@ -660,6 +709,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerCluster) IgnoreNodeCountChanges() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
 		&returns,
 	)
 	return returns
@@ -915,6 +974,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) NodeConfig() DataGoogleContainerC
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerCluster) NodeCreationConfig() DataGoogleContainerClusterNodeCreationConfigList {
+	var returns DataGoogleContainerClusterNodeCreationConfigList
+	_jsii_.Get(
+		j,
+		"nodeCreationConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerCluster) NodeLocations() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -1105,11 +1174,31 @@ func (j *jsiiProxy_DataGoogleContainerCluster) ResourceUsageExportConfig() DataG
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerCluster) RollbackSafeUpgrade() DataGoogleContainerClusterRollbackSafeUpgradeList {
+	var returns DataGoogleContainerClusterRollbackSafeUpgradeList
+	_jsii_.Get(
+		j,
+		"rollbackSafeUpgrade",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerCluster) SecretManagerConfig() DataGoogleContainerClusterSecretManagerConfigList {
 	var returns DataGoogleContainerClusterSecretManagerConfigList
 	_jsii_.Get(
 		j,
 		"secretManagerConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerCluster) SecretSyncConfig() DataGoogleContainerClusterSecretSyncConfigList {
+	var returns DataGoogleContainerClusterSecretSyncConfigList
+	_jsii_.Get(
+		j,
+		"secretSyncConfig",
 		&returns,
 	)
 	return returns
@@ -1150,6 +1239,16 @@ func (j *jsiiProxy_DataGoogleContainerCluster) ServicesIpv4Cidr() *string {
 	_jsii_.Get(
 		j,
 		"servicesIpv4Cidr",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerCluster) SkipNodePoolRefresh() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"skipNodePoolRefresh",
 		&returns,
 	)
 	return returns
@@ -1246,7 +1345,7 @@ func (j *jsiiProxy_DataGoogleContainerCluster) WorkloadIdentityConfig() DataGoog
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/container_cluster google_container_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/container_cluster google_container_cluster} Data Source.
 func NewDataGoogleContainerCluster(scope constructs.Construct, id *string, config *DataGoogleContainerClusterConfig) DataGoogleContainerCluster {
 	_init_.Initialize()
 
@@ -1264,7 +1363,7 @@ func NewDataGoogleContainerCluster(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/container_cluster google_container_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/container_cluster google_container_cluster} Data Source.
 func NewDataGoogleContainerCluster_Override(d DataGoogleContainerCluster, scope constructs.Construct, id *string, config *DataGoogleContainerClusterConfig) {
 	_init_.Initialize()
 

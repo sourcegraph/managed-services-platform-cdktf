@@ -104,6 +104,10 @@ func (j *jsiiProxy_NetworkServicesHttpRoute) validateSetCountParameters(val inte
 	return nil
 }
 
+func (j *jsiiProxy_NetworkServicesHttpRoute) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NetworkServicesHttpRoute) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecomputeinstancefrommachineimage/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_instance_from_machine_image google_compute_instance_from_machine_image}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_instance_from_machine_image google_compute_instance_from_machine_image}.
 type GoogleComputeInstanceFromMachineImage interface {
 	cdktf.TerraformResource
 	AdvancedMachineFeatures() GoogleComputeInstanceFromMachineImageAdvancedMachineFeaturesOutputReference
@@ -39,6 +39,9 @@ type GoogleComputeInstanceFromMachineImage interface {
 	CpuPlatform() *string
 	CreationTimestamp() *string
 	CurrentStatus() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -160,6 +163,8 @@ type GoogleComputeInstanceFromMachineImage interface {
 	TerraformResourceType() *string
 	Timeouts() GoogleComputeInstanceFromMachineImageTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	WorkloadIdentityConfig() GoogleComputeInstanceFromMachineImageWorkloadIdentityConfigOutputReference
+	WorkloadIdentityConfigInput() *GoogleComputeInstanceFromMachineImageWorkloadIdentityConfig
 	Zone() *string
 	SetZone(val *string)
 	ZoneInput() *string
@@ -219,10 +224,12 @@ type GoogleComputeInstanceFromMachineImage interface {
 	PutShieldedInstanceConfig(value *GoogleComputeInstanceFromMachineImageShieldedInstanceConfig)
 	PutSourceMachineImageEncryptionKey(value *GoogleComputeInstanceFromMachineImageSourceMachineImageEncryptionKey)
 	PutTimeouts(value *GoogleComputeInstanceFromMachineImageTimeouts)
+	PutWorkloadIdentityConfig(value *GoogleComputeInstanceFromMachineImageWorkloadIdentityConfig)
 	ResetAdvancedMachineFeatures()
 	ResetAllowStoppingForUpdate()
 	ResetCanIpForward()
 	ResetConfidentialInstanceConfig()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
 	ResetDesiredStatus()
@@ -254,6 +261,7 @@ type GoogleComputeInstanceFromMachineImage interface {
 	ResetSourceMachineImageEncryptionKey()
 	ResetTags()
 	ResetTimeouts()
+	ResetWorkloadIdentityConfig()
 	ResetZone()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -438,6 +446,26 @@ func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) CurrentStatus() *strin
 	_jsii_.Get(
 		j,
 		"currentStatus",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -1243,6 +1271,26 @@ func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) TimeoutsInput() interf
 	return returns
 }
 
+func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) WorkloadIdentityConfig() GoogleComputeInstanceFromMachineImageWorkloadIdentityConfigOutputReference {
+	var returns GoogleComputeInstanceFromMachineImageWorkloadIdentityConfigOutputReference
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) WorkloadIdentityConfigInput() *GoogleComputeInstanceFromMachineImageWorkloadIdentityConfig {
+	var returns *GoogleComputeInstanceFromMachineImageWorkloadIdentityConfig
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) Zone() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1264,7 +1312,7 @@ func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_instance_from_machine_image google_compute_instance_from_machine_image} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_instance_from_machine_image google_compute_instance_from_machine_image} Resource.
 func NewGoogleComputeInstanceFromMachineImage(scope constructs.Construct, id *string, config *GoogleComputeInstanceFromMachineImageConfig) GoogleComputeInstanceFromMachineImage {
 	_init_.Initialize()
 
@@ -1282,7 +1330,7 @@ func NewGoogleComputeInstanceFromMachineImage(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_instance_from_machine_image google_compute_instance_from_machine_image} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_instance_from_machine_image google_compute_instance_from_machine_image} Resource.
 func NewGoogleComputeInstanceFromMachineImage_Override(g GoogleComputeInstanceFromMachineImage, scope constructs.Construct, id *string, config *GoogleComputeInstanceFromMachineImageConfig) {
 	_init_.Initialize()
 
@@ -1333,6 +1381,17 @@ func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage)SetCount(val interface{
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleComputeInstanceFromMachineImage)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -2099,6 +2158,17 @@ func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) PutTimeouts(value *Goo
 	)
 }
 
+func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) PutWorkloadIdentityConfig(value *GoogleComputeInstanceFromMachineImageWorkloadIdentityConfig) {
+	if err := g.validatePutWorkloadIdentityConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putWorkloadIdentityConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) ResetAdvancedMachineFeatures() {
 	_jsii_.InvokeVoid(
 		g,
@@ -2127,6 +2197,14 @@ func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) ResetConfidentialInsta
 	_jsii_.InvokeVoid(
 		g,
 		"resetConfidentialInstanceConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -2359,6 +2437,14 @@ func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleComputeInstanceFromMachineImage) ResetWorkloadIdentityConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetWorkloadIdentityConfig",
 		nil, // no parameters
 	)
 }

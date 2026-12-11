@@ -104,6 +104,10 @@ func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetCustomFeaturesParameters(v
 	return nil
 }
 
+func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetMinTlsVersionParameters(va
 }
 
 func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetPostQuantumKeyExchangeParameters(val *string) error {
 	return nil
 }
 

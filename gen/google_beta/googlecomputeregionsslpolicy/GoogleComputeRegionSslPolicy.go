@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecomputeregionsslpolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_region_ssl_policy google_compute_region_ssl_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_region_ssl_policy google_compute_region_ssl_policy}.
 type GoogleComputeRegionSslPolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type GoogleComputeRegionSslPolicy interface {
 	CustomFeatures() *[]*string
 	SetCustomFeatures(val *[]*string)
 	CustomFeaturesInput() *[]*string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -60,6 +63,9 @@ type GoogleComputeRegionSslPolicy interface {
 	NameInput() *string
 	// The tree node.
 	Node() constructs.Node
+	PostQuantumKeyExchange() *string
+	SetPostQuantumKeyExchange(val *string)
+	PostQuantumKeyExchangeInput() *string
 	Profile() *string
 	SetProfile(val *string)
 	ProfileInput() *string
@@ -133,12 +139,14 @@ type GoogleComputeRegionSslPolicy interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleComputeRegionSslPolicyTimeouts)
 	ResetCustomFeatures()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetMinTlsVersion()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetPostQuantumKeyExchange()
 	ResetProfile()
 	ResetProject()
 	ResetRegion()
@@ -226,6 +234,26 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy) CustomFeaturesInput() *[]*strin
 	_jsii_.Get(
 		j,
 		"customFeaturesInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -391,6 +419,26 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy) Node() constructs.Node {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy) PostQuantumKeyExchange() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"postQuantumKeyExchange",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy) PostQuantumKeyExchangeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"postQuantumKeyExchangeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleComputeRegionSslPolicy) Profile() *string {
 	var returns *string
 	_jsii_.Get(
@@ -542,7 +590,7 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_region_ssl_policy google_compute_region_ssl_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_region_ssl_policy google_compute_region_ssl_policy} Resource.
 func NewGoogleComputeRegionSslPolicy(scope constructs.Construct, id *string, config *GoogleComputeRegionSslPolicyConfig) GoogleComputeRegionSslPolicy {
 	_init_.Initialize()
 
@@ -560,7 +608,7 @@ func NewGoogleComputeRegionSslPolicy(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_region_ssl_policy google_compute_region_ssl_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_region_ssl_policy google_compute_region_ssl_policy} Resource.
 func NewGoogleComputeRegionSslPolicy_Override(g GoogleComputeRegionSslPolicy, scope constructs.Construct, id *string, config *GoogleComputeRegionSslPolicyConfig) {
 	_init_.Initialize()
 
@@ -600,6 +648,17 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy)SetCustomFeatures(val *[]*string
 	_jsii_.Set(
 		j,
 		"customFeatures",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -671,6 +730,17 @@ func (j *jsiiProxy_GoogleComputeRegionSslPolicy)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleComputeRegionSslPolicy)SetPostQuantumKeyExchange(val *string) {
+	if err := j.validateSetPostQuantumKeyExchangeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"postQuantumKeyExchange",
 		val,
 	)
 }
@@ -1099,6 +1169,14 @@ func (g *jsiiProxy_GoogleComputeRegionSslPolicy) ResetCustomFeatures() {
 	)
 }
 
+func (g *jsiiProxy_GoogleComputeRegionSslPolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleComputeRegionSslPolicy) ResetDescription() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1127,6 +1205,14 @@ func (g *jsiiProxy_GoogleComputeRegionSslPolicy) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleComputeRegionSslPolicy) ResetPostQuantumKeyExchange() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetPostQuantumKeyExchange",
 		nil, // no parameters
 	)
 }

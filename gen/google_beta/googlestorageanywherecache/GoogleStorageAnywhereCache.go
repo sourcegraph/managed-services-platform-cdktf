@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlestorageanywherecache/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_storage_anywhere_cache google_storage_anywhere_cache}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_storage_anywhere_cache google_storage_anywhere_cache}.
 type GoogleStorageAnywhereCache interface {
 	cdktf.TerraformResource
 	AdmissionPolicy() *string
@@ -32,6 +32,9 @@ type GoogleStorageAnywhereCache interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -47,6 +50,9 @@ type GoogleStorageAnywhereCache interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IngestOnWrite() interface{}
+	SetIngestOnWrite(val interface{})
+	IngestOnWriteInput() interface{}
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -125,7 +131,9 @@ type GoogleStorageAnywhereCache interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleStorageAnywhereCacheTimeouts)
 	ResetAdmissionPolicy()
+	ResetDeletionPolicy()
 	ResetId()
+	ResetIngestOnWrite()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -249,6 +257,26 @@ func (j *jsiiProxy_GoogleStorageAnywhereCache) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleStorageAnywhereCache) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleStorageAnywhereCache) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleStorageAnywhereCache) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -304,6 +332,26 @@ func (j *jsiiProxy_GoogleStorageAnywhereCache) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleStorageAnywhereCache) IngestOnWrite() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ingestOnWrite",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleStorageAnywhereCache) IngestOnWriteInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ingestOnWriteInput",
 		&returns,
 	)
 	return returns
@@ -480,7 +528,7 @@ func (j *jsiiProxy_GoogleStorageAnywhereCache) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_storage_anywhere_cache google_storage_anywhere_cache} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_storage_anywhere_cache google_storage_anywhere_cache} Resource.
 func NewGoogleStorageAnywhereCache(scope constructs.Construct, id *string, config *GoogleStorageAnywhereCacheConfig) GoogleStorageAnywhereCache {
 	_init_.Initialize()
 
@@ -498,7 +546,7 @@ func NewGoogleStorageAnywhereCache(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_storage_anywhere_cache google_storage_anywhere_cache} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_storage_anywhere_cache google_storage_anywhere_cache} Resource.
 func NewGoogleStorageAnywhereCache_Override(g GoogleStorageAnywhereCache, scope constructs.Construct, id *string, config *GoogleStorageAnywhereCacheConfig) {
 	_init_.Initialize()
 
@@ -553,6 +601,17 @@ func (j *jsiiProxy_GoogleStorageAnywhereCache)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_GoogleStorageAnywhereCache)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleStorageAnywhereCache)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -576,6 +635,17 @@ func (j *jsiiProxy_GoogleStorageAnywhereCache)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleStorageAnywhereCache)SetIngestOnWrite(val interface{}) {
+	if err := j.validateSetIngestOnWriteParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ingestOnWrite",
 		val,
 	)
 }
@@ -1004,10 +1074,26 @@ func (g *jsiiProxy_GoogleStorageAnywhereCache) ResetAdmissionPolicy() {
 	)
 }
 
+func (g *jsiiProxy_GoogleStorageAnywhereCache) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleStorageAnywhereCache) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleStorageAnywhereCache) ResetIngestOnWrite() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIngestOnWrite",
 		nil, // no parameters
 	)
 }

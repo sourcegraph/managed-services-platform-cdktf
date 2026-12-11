@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebigquerydatapolicyv2datapolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_datapolicyv2_data_policy google_bigquery_datapolicyv2_data_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_datapolicyv2_data_policy google_bigquery_datapolicyv2_data_policy}.
 type GoogleBigqueryDatapolicyv2DataPolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,8 @@ type GoogleBigqueryDatapolicyv2DataPolicy interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DataGovernanceTag() GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTagOutputReference
+	DataGovernanceTagInput() *GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTag
 	DataMaskingPolicy() GoogleBigqueryDatapolicyv2DataPolicyDataMaskingPolicyOutputReference
 	DataMaskingPolicyInput() *GoogleBigqueryDatapolicyv2DataPolicyDataMaskingPolicy
 	DataPolicyId() *string
@@ -32,6 +34,9 @@ type GoogleBigqueryDatapolicyv2DataPolicy interface {
 	DataPolicyType() *string
 	SetDataPolicyType(val *string)
 	DataPolicyTypeInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -129,9 +134,12 @@ type GoogleBigqueryDatapolicyv2DataPolicy interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutDataGovernanceTag(value *GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTag)
 	PutDataMaskingPolicy(value *GoogleBigqueryDatapolicyv2DataPolicyDataMaskingPolicy)
 	PutTimeouts(value *GoogleBigqueryDatapolicyv2DataPolicyTimeouts)
+	ResetDataGovernanceTag()
 	ResetDataMaskingPolicy()
+	ResetDeletionPolicy()
 	ResetEtag()
 	ResetGrantees()
 	ResetId()
@@ -198,6 +206,26 @@ func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) DataGovernanceTag() GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTagOutputReference {
+	var returns GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTagOutputReference
+	_jsii_.Get(
+		j,
+		"dataGovernanceTag",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) DataGovernanceTagInput() *GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTag {
+	var returns *GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTag
+	_jsii_.Get(
+		j,
+		"dataGovernanceTagInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) DataMaskingPolicy() GoogleBigqueryDatapolicyv2DataPolicyDataMaskingPolicyOutputReference {
 	var returns GoogleBigqueryDatapolicyv2DataPolicyDataMaskingPolicyOutputReference
 	_jsii_.Get(
@@ -253,6 +281,26 @@ func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) DataPolicyTypeInput() *
 	_jsii_.Get(
 		j,
 		"dataPolicyTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -529,7 +577,7 @@ func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) Version() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_datapolicyv2_data_policy google_bigquery_datapolicyv2_data_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_datapolicyv2_data_policy google_bigquery_datapolicyv2_data_policy} Resource.
 func NewGoogleBigqueryDatapolicyv2DataPolicy(scope constructs.Construct, id *string, config *GoogleBigqueryDatapolicyv2DataPolicyConfig) GoogleBigqueryDatapolicyv2DataPolicy {
 	_init_.Initialize()
 
@@ -547,7 +595,7 @@ func NewGoogleBigqueryDatapolicyv2DataPolicy(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_datapolicyv2_data_policy google_bigquery_datapolicyv2_data_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_datapolicyv2_data_policy google_bigquery_datapolicyv2_data_policy} Resource.
 func NewGoogleBigqueryDatapolicyv2DataPolicy_Override(g GoogleBigqueryDatapolicyv2DataPolicy, scope constructs.Construct, id *string, config *GoogleBigqueryDatapolicyv2DataPolicyConfig) {
 	_init_.Initialize()
 
@@ -598,6 +646,17 @@ func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy)SetDataPolicyType(val *s
 	_jsii_.Set(
 		j,
 		"dataPolicyType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1056,6 +1115,17 @@ func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) OverrideLogicalId(newLo
 	)
 }
 
+func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) PutDataGovernanceTag(value *GoogleBigqueryDatapolicyv2DataPolicyDataGovernanceTag) {
+	if err := g.validatePutDataGovernanceTagParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putDataGovernanceTag",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) PutDataMaskingPolicy(value *GoogleBigqueryDatapolicyv2DataPolicyDataMaskingPolicy) {
 	if err := g.validatePutDataMaskingPolicyParameters(value); err != nil {
 		panic(err)
@@ -1078,10 +1148,26 @@ func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) PutTimeouts(value *Goog
 	)
 }
 
+func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) ResetDataGovernanceTag() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDataGovernanceTag",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) ResetDataMaskingPolicy() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDataMaskingPolicy",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

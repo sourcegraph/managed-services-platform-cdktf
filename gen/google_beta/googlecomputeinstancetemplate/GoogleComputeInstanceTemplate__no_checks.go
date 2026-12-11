@@ -116,6 +116,10 @@ func (g *jsiiProxy_GoogleComputeInstanceTemplate) validatePutTimeoutsParameters(
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeInstanceTemplate) validatePutWorkloadIdentityConfigParameters(value *GoogleComputeInstanceTemplateWorkloadIdentityConfig) error {
+	return nil
+}
+
 func validateGoogleComputeInstanceTemplate_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }

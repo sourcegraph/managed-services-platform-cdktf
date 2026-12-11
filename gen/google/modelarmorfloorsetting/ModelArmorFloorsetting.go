@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/modelarmorfloorsetting/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/model_armor_floorsetting google_model_armor_floorsetting}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/model_armor_floorsetting google_model_armor_floorsetting}.
 type ModelArmorFloorsetting interface {
 	cdktf.TerraformResource
 	AiPlatformFloorSetting() ModelArmorFloorsettingAiPlatformFloorSettingOutputReference
@@ -553,7 +553,7 @@ func (j *jsiiProxy_ModelArmorFloorsetting) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/model_armor_floorsetting google_model_armor_floorsetting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/model_armor_floorsetting google_model_armor_floorsetting} Resource.
 func NewModelArmorFloorsetting(scope constructs.Construct, id *string, config *ModelArmorFloorsettingConfig) ModelArmorFloorsetting {
 	_init_.Initialize()
 
@@ -571,7 +571,7 @@ func NewModelArmorFloorsetting(scope constructs.Construct, id *string, config *M
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/model_armor_floorsetting google_model_armor_floorsetting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/model_armor_floorsetting google_model_armor_floorsetting} Resource.
 func NewModelArmorFloorsetting_Override(m ModelArmorFloorsetting, scope constructs.Construct, id *string, config *ModelArmorFloorsettingConfig) {
 	_init_.Initialize()
 

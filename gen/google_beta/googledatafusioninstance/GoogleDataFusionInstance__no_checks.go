@@ -84,6 +84,10 @@ func (g *jsiiProxy_GoogleDataFusionInstance) validatePutEventPublishConfigParame
 	return nil
 }
 
+func (g *jsiiProxy_GoogleDataFusionInstance) validatePutMaintenancePolicyParameters(value *GoogleDataFusionInstanceMaintenancePolicy) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleDataFusionInstance) validatePutNetworkConfigParameters(value *GoogleDataFusionInstanceNetworkConfig) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_GoogleDataFusionInstance) validateSetCountParameters(val inte
 }
 
 func (j *jsiiProxy_GoogleDataFusionInstance) validateSetDataprocServiceAccountParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleDataFusionInstance) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

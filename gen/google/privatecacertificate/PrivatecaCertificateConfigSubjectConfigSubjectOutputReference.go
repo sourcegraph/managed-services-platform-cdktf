@@ -87,6 +87,7 @@ type PrivatecaCertificateConfigSubjectConfigSubjectOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetCountryCode()
 	ResetLocality()
+	ResetOrganization()
 	ResetOrganizationalUnit()
 	ResetPostalCode()
 	ResetProvince()
@@ -705,6 +706,14 @@ func (p *jsiiProxy_PrivatecaCertificateConfigSubjectConfigSubjectOutputReference
 	_jsii_.InvokeVoid(
 		p,
 		"resetLocality",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PrivatecaCertificateConfigSubjectConfigSubjectOutputReference) ResetOrganization() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetOrganization",
 		nil, // no parameters
 	)
 }

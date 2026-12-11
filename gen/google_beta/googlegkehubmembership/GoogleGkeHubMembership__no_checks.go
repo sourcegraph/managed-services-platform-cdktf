@@ -108,6 +108,10 @@ func (j *jsiiProxy_GoogleGkeHubMembership) validateSetCountParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_GoogleGkeHubMembership) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleGkeHubMembership) validateSetIdParameters(val *string) error {
 	return nil
 }

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/workstationsworkstationconfigiambinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workstations_workstation_config_iam_binding google_workstations_workstation_config_iam_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/workstations_workstation_config_iam_binding google_workstations_workstation_config_iam_binding}.
 type WorkstationsWorkstationConfigIamBinding interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -482,7 +482,7 @@ func (j *jsiiProxy_WorkstationsWorkstationConfigIamBinding) WorkstationConfigIdI
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workstations_workstation_config_iam_binding google_workstations_workstation_config_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/workstations_workstation_config_iam_binding google_workstations_workstation_config_iam_binding} Resource.
 func NewWorkstationsWorkstationConfigIamBinding(scope constructs.Construct, id *string, config *WorkstationsWorkstationConfigIamBindingConfig) WorkstationsWorkstationConfigIamBinding {
 	_init_.Initialize()
 
@@ -500,7 +500,7 @@ func NewWorkstationsWorkstationConfigIamBinding(scope constructs.Construct, id *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workstations_workstation_config_iam_binding google_workstations_workstation_config_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/workstations_workstation_config_iam_binding google_workstations_workstation_config_iam_binding} Resource.
 func NewWorkstationsWorkstationConfigIamBinding_Override(w WorkstationsWorkstationConfigIamBinding, scope constructs.Construct, id *string, config *WorkstationsWorkstationConfigIamBindingConfig) {
 	_init_.Initialize()
 

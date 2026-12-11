@@ -403,6 +403,14 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetAppEngineApisParamete
 	return nil
 }
 
+func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetAppEngineBundledServicesParameters(val *[]*string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetConnectionParameters(val interface{}) error {
 	switch val.(type) {
 	case *cdktf.SSHProvisionerConnection:
@@ -508,6 +516,14 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetDeleteServiceOnDestro
 		if !_jsii_.IsAnonymousProxy(val) {
 			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

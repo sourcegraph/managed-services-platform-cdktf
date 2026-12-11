@@ -120,6 +120,10 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) validateSetCountParameter
 	return nil
 }
 
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -129,6 +133,10 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) validateSetDisplayNamePar
 }
 
 func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) validateSetExadataInfrastructureParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) validateSetExascaleDbStorageVaultParameters(val *string) error {
 	return nil
 }
 

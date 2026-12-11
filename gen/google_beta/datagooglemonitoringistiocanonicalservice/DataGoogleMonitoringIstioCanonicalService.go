@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglemonitoringistiocanonicalservice/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_monitoring_istio_canonical_service google_monitoring_istio_canonical_service}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_monitoring_istio_canonical_service google_monitoring_istio_canonical_service}.
 type DataGoogleMonitoringIstioCanonicalService interface {
 	cdktf.TerraformDataSource
 	CanonicalService() *string
@@ -26,6 +26,7 @@ type DataGoogleMonitoringIstioCanonicalService interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -184,6 +185,16 @@ func (j *jsiiProxy_DataGoogleMonitoringIstioCanonicalService) Count() interface{
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleMonitoringIstioCanonicalService) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -410,7 +421,7 @@ func (j *jsiiProxy_DataGoogleMonitoringIstioCanonicalService) UserLabels() cdktf
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_monitoring_istio_canonical_service google_monitoring_istio_canonical_service} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_monitoring_istio_canonical_service google_monitoring_istio_canonical_service} Data Source.
 func NewDataGoogleMonitoringIstioCanonicalService(scope constructs.Construct, id *string, config *DataGoogleMonitoringIstioCanonicalServiceConfig) DataGoogleMonitoringIstioCanonicalService {
 	_init_.Initialize()
 
@@ -428,7 +439,7 @@ func NewDataGoogleMonitoringIstioCanonicalService(scope constructs.Construct, id
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_monitoring_istio_canonical_service google_monitoring_istio_canonical_service} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_monitoring_istio_canonical_service google_monitoring_istio_canonical_service} Data Source.
 func NewDataGoogleMonitoringIstioCanonicalService_Override(d DataGoogleMonitoringIstioCanonicalService, scope constructs.Construct, id *string, config *DataGoogleMonitoringIstioCanonicalServiceConfig) {
 	_init_.Initialize()
 

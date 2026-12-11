@@ -100,6 +100,10 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validatePutL
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validatePutNodeImageConfigParameters(value interface{}) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validatePutReservationAffinityParameters(value *GoogleContainerClusterNodeConfigReservationAffinity) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validatePutS
 }
 
 func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validatePutTaintParameters(value interface{}) error {
+	return nil
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validatePutTaintConfigParameters(value *GoogleContainerClusterNodeConfigTaintConfig) error {
 	return nil
 }
 
@@ -161,6 +169,10 @@ func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validateSetE
 }
 
 func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validateSetFlexStartParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) validateSetGpudirectStrategyParameters(val *string) error {
 	return nil
 }
 

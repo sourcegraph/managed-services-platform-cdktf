@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/apihubplugininstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apihub_plugin_instance google_apihub_plugin_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/apihub_plugin_instance google_apihub_plugin_instance}.
 type ApihubPluginInstance interface {
 	cdktf.TerraformResource
 	Actions() ApihubPluginInstanceActionsList
@@ -29,6 +29,9 @@ type ApihubPluginInstance interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -80,6 +83,9 @@ type ApihubPluginInstance interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	SourceProjectId() *string
+	SetSourceProjectId(val *string)
+	SourceProjectIdInput() *string
 	State() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -138,12 +144,14 @@ type ApihubPluginInstance interface {
 	PutTimeouts(value *ApihubPluginInstanceTimeouts)
 	ResetActions()
 	ResetAuthConfig()
+	ResetDeletionPolicy()
 	ResetDisable()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetSourceProjectId()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -248,6 +256,26 @@ func (j *jsiiProxy_ApihubPluginInstance) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApihubPluginInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApihubPluginInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -503,6 +531,26 @@ func (j *jsiiProxy_ApihubPluginInstance) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_ApihubPluginInstance) SourceProjectId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sourceProjectId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApihubPluginInstance) SourceProjectIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sourceProjectIdInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ApihubPluginInstance) State() *string {
 	var returns *string
 	_jsii_.Get(
@@ -574,7 +622,7 @@ func (j *jsiiProxy_ApihubPluginInstance) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apihub_plugin_instance google_apihub_plugin_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/apihub_plugin_instance google_apihub_plugin_instance} Resource.
 func NewApihubPluginInstance(scope constructs.Construct, id *string, config *ApihubPluginInstanceConfig) ApihubPluginInstance {
 	_init_.Initialize()
 
@@ -592,7 +640,7 @@ func NewApihubPluginInstance(scope constructs.Construct, id *string, config *Api
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apihub_plugin_instance google_apihub_plugin_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/apihub_plugin_instance google_apihub_plugin_instance} Resource.
 func NewApihubPluginInstance_Override(a ApihubPluginInstance, scope constructs.Construct, id *string, config *ApihubPluginInstanceConfig) {
 	_init_.Initialize()
 
@@ -621,6 +669,17 @@ func (j *jsiiProxy_ApihubPluginInstance)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApihubPluginInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -744,6 +803,17 @@ func (j *jsiiProxy_ApihubPluginInstance)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApihubPluginInstance)SetSourceProjectId(val *string) {
+	if err := j.validateSetSourceProjectIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"sourceProjectId",
 		val,
 	)
 }
@@ -1150,6 +1220,14 @@ func (a *jsiiProxy_ApihubPluginInstance) ResetAuthConfig() {
 	)
 }
 
+func (a *jsiiProxy_ApihubPluginInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ApihubPluginInstance) ResetDisable() {
 	_jsii_.InvokeVoid(
 		a,
@@ -1178,6 +1256,14 @@ func (a *jsiiProxy_ApihubPluginInstance) ResetProject() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ApihubPluginInstance) ResetSourceProjectId() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetSourceProjectId",
 		nil, // no parameters
 	)
 }

@@ -9,10 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebiglakeicebergcatalog/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog google_biglake_iceberg_catalog}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog google_biglake_iceberg_catalog}.
 type GoogleBiglakeIcebergCatalog interface {
 	cdktf.TerraformResource
 	BiglakeServiceAccount() *string
+	BiglakeServiceAccountId() *string
 	CatalogType() *string
 	SetCatalogType(val *string)
 	CatalogTypeInput() *string
@@ -33,10 +34,20 @@ type GoogleBiglakeIcebergCatalog interface {
 	SetCredentialMode(val *string)
 	CredentialModeInput() *string
 	DefaultLocation() *string
+	SetDefaultLocation(val *string)
+	DefaultLocationInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
+	FederatedCatalogOptions() GoogleBiglakeIcebergCatalogFederatedCatalogOptionsOutputReference
+	FederatedCatalogOptionsInput() *GoogleBiglakeIcebergCatalogFederatedCatalogOptions
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -74,6 +85,8 @@ type GoogleBiglakeIcebergCatalog interface {
 	// Experimental.
 	RawOverrides() interface{}
 	Replicas() GoogleBiglakeIcebergCatalogReplicasList
+	RestrictedLocationsConfig() GoogleBiglakeIcebergCatalogRestrictedLocationsConfigOutputReference
+	RestrictedLocationsConfigInput() *GoogleBiglakeIcebergCatalogRestrictedLocationsConfig
 	StorageRegions() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -127,14 +140,21 @@ type GoogleBiglakeIcebergCatalog interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutFederatedCatalogOptions(value *GoogleBiglakeIcebergCatalogFederatedCatalogOptions)
+	PutRestrictedLocationsConfig(value *GoogleBiglakeIcebergCatalogRestrictedLocationsConfig)
 	PutTimeouts(value *GoogleBiglakeIcebergCatalogTimeouts)
 	ResetCredentialMode()
+	ResetDefaultLocation()
+	ResetDeletionPolicy()
+	ResetDescription()
+	ResetFederatedCatalogOptions()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetPrimaryLocation()
 	ResetProject()
+	ResetRestrictedLocationsConfig()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -159,6 +179,16 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) BiglakeServiceAccount() *string 
 	_jsii_.Get(
 		j,
 		"biglakeServiceAccount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) BiglakeServiceAccountId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"biglakeServiceAccountId",
 		&returns,
 	)
 	return returns
@@ -264,11 +294,81 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) DefaultLocation() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) DefaultLocationInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultLocationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) FederatedCatalogOptions() GoogleBiglakeIcebergCatalogFederatedCatalogOptionsOutputReference {
+	var returns GoogleBiglakeIcebergCatalogFederatedCatalogOptionsOutputReference
+	_jsii_.Get(
+		j,
+		"federatedCatalogOptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) FederatedCatalogOptionsInput() *GoogleBiglakeIcebergCatalogFederatedCatalogOptions {
+	var returns *GoogleBiglakeIcebergCatalogFederatedCatalogOptions
+	_jsii_.Get(
+		j,
+		"federatedCatalogOptionsInput",
 		&returns,
 	)
 	return returns
@@ -444,6 +544,26 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) Replicas() GoogleBiglakeIcebergC
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) RestrictedLocationsConfig() GoogleBiglakeIcebergCatalogRestrictedLocationsConfigOutputReference {
+	var returns GoogleBiglakeIcebergCatalogRestrictedLocationsConfigOutputReference
+	_jsii_.Get(
+		j,
+		"restrictedLocationsConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) RestrictedLocationsConfigInput() *GoogleBiglakeIcebergCatalogRestrictedLocationsConfig {
+	var returns *GoogleBiglakeIcebergCatalogRestrictedLocationsConfig
+	_jsii_.Get(
+		j,
+		"restrictedLocationsConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) StorageRegions() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -515,7 +635,7 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalog) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
 func NewGoogleBiglakeIcebergCatalog(scope constructs.Construct, id *string, config *GoogleBiglakeIcebergCatalogConfig) GoogleBiglakeIcebergCatalog {
 	_init_.Initialize()
 
@@ -533,7 +653,7 @@ func NewGoogleBiglakeIcebergCatalog(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
 func NewGoogleBiglakeIcebergCatalog_Override(g GoogleBiglakeIcebergCatalog, scope constructs.Construct, id *string, config *GoogleBiglakeIcebergCatalogConfig) {
 	_init_.Initialize()
 
@@ -588,10 +708,43 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalog)SetCredentialMode(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog)SetDefaultLocation(val *string) {
+	if err := j.validateSetDefaultLocationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"defaultLocation",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleBiglakeIcebergCatalog)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dependsOn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBiglakeIcebergCatalog)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -1031,6 +1184,28 @@ func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) OverrideLogicalId(newLogicalId *
 	)
 }
 
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) PutFederatedCatalogOptions(value *GoogleBiglakeIcebergCatalogFederatedCatalogOptions) {
+	if err := g.validatePutFederatedCatalogOptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putFederatedCatalogOptions",
+		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) PutRestrictedLocationsConfig(value *GoogleBiglakeIcebergCatalogRestrictedLocationsConfig) {
+	if err := g.validatePutRestrictedLocationsConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putRestrictedLocationsConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) PutTimeouts(value *GoogleBiglakeIcebergCatalogTimeouts) {
 	if err := g.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1046,6 +1221,38 @@ func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetCredentialMode() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetCredentialMode",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetDefaultLocation() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDefaultLocation",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetDescription() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetFederatedCatalogOptions() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetFederatedCatalogOptions",
 		nil, // no parameters
 	)
 }
@@ -1078,6 +1285,14 @@ func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetProject() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBiglakeIcebergCatalog) ResetRestrictedLocationsConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetRestrictedLocationsConfig",
 		nil, // no parameters
 	)
 }

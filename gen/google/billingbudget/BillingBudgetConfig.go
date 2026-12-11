@@ -21,25 +21,37 @@ type BillingBudgetConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// amount block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#amount BillingBudget#amount}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#amount BillingBudget#amount}
 	Amount *BillingBudgetAmount `field:"required" json:"amount" yaml:"amount"`
 	// ID of the billing account to set a budget on.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#billing_account BillingBudget#billing_account}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#billing_account BillingBudget#billing_account}
 	BillingAccount *string `field:"required" json:"billingAccount" yaml:"billingAccount"`
 	// all_updates_rule block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#all_updates_rule BillingBudget#all_updates_rule}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#all_updates_rule BillingBudget#all_updates_rule}
 	AllUpdatesRule *BillingBudgetAllUpdatesRule `field:"optional" json:"allUpdatesRule" yaml:"allUpdatesRule"`
 	// budget_filter block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#budget_filter BillingBudget#budget_filter}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#budget_filter BillingBudget#budget_filter}
 	BudgetFilter *BillingBudgetBudgetFilter `field:"optional" json:"budgetFilter" yaml:"budgetFilter"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#deletion_policy BillingBudget#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// User data for display name in UI. Must be <= 60 chars.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#display_name BillingBudget#display_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#display_name BillingBudget#display_name}
 	DisplayName *string `field:"optional" json:"displayName" yaml:"displayName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#id BillingBudget#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#id BillingBudget#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -49,15 +61,15 @@ type BillingBudgetConfig struct {
 	// The ownership scope and users'
 	// IAM permissions determine who has full access to the budget's data. Possible values: ["OWNERSHIP_SCOPE_UNSPECIFIED", "ALL_USERS", "BILLING_ACCOUNT"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#ownership_scope BillingBudget#ownership_scope}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#ownership_scope BillingBudget#ownership_scope}
 	OwnershipScope *string `field:"optional" json:"ownershipScope" yaml:"ownershipScope"`
 	// threshold_rules block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#threshold_rules BillingBudget#threshold_rules}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#threshold_rules BillingBudget#threshold_rules}
 	ThresholdRules interface{} `field:"optional" json:"thresholdRules" yaml:"thresholdRules"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/billing_budget#timeouts BillingBudget#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/billing_budget#timeouts BillingBudget#timeouts}
 	Timeouts *BillingBudgetTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

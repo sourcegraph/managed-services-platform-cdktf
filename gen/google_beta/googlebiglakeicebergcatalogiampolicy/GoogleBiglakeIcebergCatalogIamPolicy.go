@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebiglakeicebergcatalogiampolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog_iam_policy google_biglake_iceberg_catalog_iam_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog_iam_policy google_biglake_iceberg_catalog_iam_policy}.
 type GoogleBiglakeIcebergCatalogIamPolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -388,7 +388,7 @@ func (j *jsiiProxy_GoogleBiglakeIcebergCatalogIamPolicy) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog_iam_policy google_biglake_iceberg_catalog_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog_iam_policy google_biglake_iceberg_catalog_iam_policy} Resource.
 func NewGoogleBiglakeIcebergCatalogIamPolicy(scope constructs.Construct, id *string, config *GoogleBiglakeIcebergCatalogIamPolicyConfig) GoogleBiglakeIcebergCatalogIamPolicy {
 	_init_.Initialize()
 
@@ -406,7 +406,7 @@ func NewGoogleBiglakeIcebergCatalogIamPolicy(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_catalog_iam_policy google_biglake_iceberg_catalog_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_catalog_iam_policy google_biglake_iceberg_catalog_iam_policy} Resource.
 func NewGoogleBiglakeIcebergCatalogIamPolicy_Override(g GoogleBiglakeIcebergCatalogIamPolicy, scope constructs.Construct, id *string, config *GoogleBiglakeIcebergCatalogIamPolicyConfig) {
 	_init_.Initialize()
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlenetworkservicesedgecachekeyset/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_network_services_edge_cache_keyset google_network_services_edge_cache_keyset}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_network_services_edge_cache_keyset google_network_services_edge_cache_keyset}.
 type GoogleNetworkServicesEdgeCacheKeyset interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type GoogleNetworkServicesEdgeCacheKeyset interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -127,6 +130,7 @@ type GoogleNetworkServicesEdgeCacheKeyset interface {
 	PutPublicKey(value interface{})
 	PutTimeouts(value *GoogleNetworkServicesEdgeCacheKeysetTimeouts)
 	PutValidationSharedKeys(value interface{})
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -190,6 +194,26 @@ func (j *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -496,7 +520,7 @@ func (j *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset) ValidationSharedKeysInp
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_network_services_edge_cache_keyset google_network_services_edge_cache_keyset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_network_services_edge_cache_keyset google_network_services_edge_cache_keyset} Resource.
 func NewGoogleNetworkServicesEdgeCacheKeyset(scope constructs.Construct, id *string, config *GoogleNetworkServicesEdgeCacheKeysetConfig) GoogleNetworkServicesEdgeCacheKeyset {
 	_init_.Initialize()
 
@@ -514,7 +538,7 @@ func NewGoogleNetworkServicesEdgeCacheKeyset(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_network_services_edge_cache_keyset google_network_services_edge_cache_keyset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_network_services_edge_cache_keyset google_network_services_edge_cache_keyset} Resource.
 func NewGoogleNetworkServicesEdgeCacheKeyset_Override(g GoogleNetworkServicesEdgeCacheKeyset, scope constructs.Construct, id *string, config *GoogleNetworkServicesEdgeCacheKeysetConfig) {
 	_init_.Initialize()
 
@@ -543,6 +567,17 @@ func (j *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset)SetCount(val interface{}
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1031,6 +1066,14 @@ func (g *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset) PutValidationSharedKeys
 		g,
 		"putValidationSharedKeys",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleNetworkServicesEdgeCacheKeyset) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

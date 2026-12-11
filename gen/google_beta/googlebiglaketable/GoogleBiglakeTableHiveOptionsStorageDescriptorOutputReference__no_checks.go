@@ -44,6 +44,10 @@ func (g *jsiiProxy_GoogleBiglakeTableHiveOptionsStorageDescriptorOutputReference
 	return nil
 }
 
+func (g *jsiiProxy_GoogleBiglakeTableHiveOptionsStorageDescriptorOutputReference) validatePutSerdeInfoParameters(value *GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfo) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleBiglakeTableHiveOptionsStorageDescriptorOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

@@ -108,6 +108,10 @@ func (j *jsiiProxy_GoogleSccNotificationConfig) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_GoogleSccNotificationConfig) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleSccNotificationConfig) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

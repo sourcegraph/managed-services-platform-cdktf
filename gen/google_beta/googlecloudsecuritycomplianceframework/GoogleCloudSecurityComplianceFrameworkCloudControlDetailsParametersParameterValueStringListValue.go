@@ -4,7 +4,7 @@ package googlecloudsecuritycomplianceframework
 type GoogleCloudSecurityComplianceFrameworkCloudControlDetailsParametersParameterValueStringListValue struct {
 	// The strings in the list.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_cloud_security_compliance_framework#values GoogleCloudSecurityComplianceFramework#values}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_cloud_security_compliance_framework#values GoogleCloudSecurityComplianceFramework#values}
 	Values *[]*string `field:"required" json:"values" yaml:"values"`
 }
 

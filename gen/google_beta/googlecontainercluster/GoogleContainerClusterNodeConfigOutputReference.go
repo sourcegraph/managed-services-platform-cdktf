@@ -59,6 +59,9 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	Fqn() *string
 	GcfsConfig() GoogleContainerClusterNodeConfigGcfsConfigOutputReference
 	GcfsConfigInput() *GoogleContainerClusterNodeConfigGcfsConfig
+	GpudirectStrategy() *string
+	SetGpudirectStrategy(val *string)
+	GpudirectStrategyInput() *string
 	GuestAccelerator() GoogleContainerClusterNodeConfigGuestAcceleratorList
 	GuestAcceleratorInput() interface{}
 	Gvnic() GoogleContainerClusterNodeConfigGvnicOutputReference
@@ -103,6 +106,8 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	NodeGroup() *string
 	SetNodeGroup(val *string)
 	NodeGroupInput() *string
+	NodeImageConfig() GoogleContainerClusterNodeConfigNodeImageConfigList
+	NodeImageConfigInput() interface{}
 	OauthScopes() *[]*string
 	SetOauthScopes(val *[]*string)
 	OauthScopesInput() *[]*string
@@ -138,6 +143,8 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	SetTags(val *[]*string)
 	TagsInput() *[]*string
 	Taint() GoogleContainerClusterNodeConfigTaintList
+	TaintConfig() GoogleContainerClusterNodeConfigTaintConfigOutputReference
+	TaintConfigInput() *GoogleContainerClusterNodeConfigTaintConfig
 	TaintInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -189,12 +196,14 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	PutKubeletConfig(value *GoogleContainerClusterNodeConfigKubeletConfig)
 	PutLinuxNodeConfig(value *GoogleContainerClusterNodeConfigLinuxNodeConfig)
 	PutLocalNvmeSsdBlockConfig(value *GoogleContainerClusterNodeConfigLocalNvmeSsdBlockConfig)
+	PutNodeImageConfig(value interface{})
 	PutReservationAffinity(value *GoogleContainerClusterNodeConfigReservationAffinity)
 	PutSandboxConfig(value *GoogleContainerClusterNodeConfigSandboxConfig)
 	PutSecondaryBootDisks(value interface{})
 	PutShieldedInstanceConfig(value *GoogleContainerClusterNodeConfigShieldedInstanceConfig)
 	PutSoleTenantConfig(value *GoogleContainerClusterNodeConfigSoleTenantConfig)
 	PutTaint(value interface{})
+	PutTaintConfig(value *GoogleContainerClusterNodeConfigTaintConfig)
 	PutWindowsNodeConfig(value *GoogleContainerClusterNodeConfigWindowsNodeConfig)
 	PutWorkloadMetadataConfig(value *GoogleContainerClusterNodeConfigWorkloadMetadataConfig)
 	ResetAdvancedMachineFeatures()
@@ -210,6 +219,7 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	ResetFastSocket()
 	ResetFlexStart()
 	ResetGcfsConfig()
+	ResetGpudirectStrategy()
 	ResetGuestAccelerator()
 	ResetGvnic()
 	ResetHostMaintenancePolicy()
@@ -226,6 +236,7 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	ResetMetadata()
 	ResetMinCpuPlatform()
 	ResetNodeGroup()
+	ResetNodeImageConfig()
 	ResetOauthScopes()
 	ResetPreemptible()
 	ResetReservationAffinity()
@@ -240,6 +251,7 @@ type GoogleContainerClusterNodeConfigOutputReference interface {
 	ResetStoragePools()
 	ResetTags()
 	ResetTaint()
+	ResetTaintConfig()
 	ResetWindowsNodeConfig()
 	ResetWorkloadMetadataConfig()
 	// Produce the Token's value at resolution time.
@@ -562,6 +574,26 @@ func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) GcfsConfigIn
 	_jsii_.Get(
 		j,
 		"gcfsConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) GpudirectStrategy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gpudirectStrategy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) GpudirectStrategyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gpudirectStrategyInput",
 		&returns,
 	)
 	return returns
@@ -897,6 +929,26 @@ func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) NodeGroupInp
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) NodeImageConfig() GoogleContainerClusterNodeConfigNodeImageConfigList {
+	var returns GoogleContainerClusterNodeConfigNodeImageConfigList
+	_jsii_.Get(
+		j,
+		"nodeImageConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) NodeImageConfigInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"nodeImageConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) OauthScopes() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -1167,6 +1219,26 @@ func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) Taint() Goog
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) TaintConfig() GoogleContainerClusterNodeConfigTaintConfigOutputReference {
+	var returns GoogleContainerClusterNodeConfigTaintConfigOutputReference
+	_jsii_.Get(
+		j,
+		"taintConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) TaintConfigInput() *GoogleContainerClusterNodeConfigTaintConfig {
+	var returns *GoogleContainerClusterNodeConfigTaintConfig
+	_jsii_.Get(
+		j,
+		"taintConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) TaintInput() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -1338,6 +1410,17 @@ func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference)SetFlexStart(
 	_jsii_.Set(
 		j,
 		"flexStart",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference)SetGpudirectStrategy(val *string) {
+	if err := j.validateSetGpudirectStrategyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"gpudirectStrategy",
 		val,
 	)
 }
@@ -1913,6 +1996,17 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) PutLocalNvme
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) PutNodeImageConfig(value interface{}) {
+	if err := g.validatePutNodeImageConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putNodeImageConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) PutReservationAffinity(value *GoogleContainerClusterNodeConfigReservationAffinity) {
 	if err := g.validatePutReservationAffinityParameters(value); err != nil {
 		panic(err)
@@ -1975,6 +2069,17 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) PutTaint(val
 	_jsii_.InvokeVoid(
 		g,
 		"putTaint",
+		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) PutTaintConfig(value *GoogleContainerClusterNodeConfigTaintConfig) {
+	if err := g.validatePutTaintConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putTaintConfig",
 		[]interface{}{value},
 	)
 }
@@ -2101,6 +2206,14 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetGcfsCon
 	_jsii_.InvokeVoid(
 		g,
 		"resetGcfsConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetGpudirectStrategy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGpudirectStrategy",
 		nil, // no parameters
 	)
 }
@@ -2233,6 +2346,14 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetNodeGro
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetNodeImageConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetNodeImageConfig",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetOauthScopes() {
 	_jsii_.InvokeVoid(
 		g,
@@ -2341,6 +2462,14 @@ func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetTaint()
 	_jsii_.InvokeVoid(
 		g,
 		"resetTaint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodeConfigOutputReference) ResetTaintConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetTaintConfig",
 		nil, // no parameters
 	)
 }

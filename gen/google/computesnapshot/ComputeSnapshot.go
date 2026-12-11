@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computesnapshot/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot google_compute_snapshot}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot google_compute_snapshot}.
 type ComputeSnapshot interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type ComputeSnapshot interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreationTimestamp() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -62,6 +65,8 @@ type ComputeSnapshot interface {
 	NameInput() *string
 	// The tree node.
 	Node() constructs.Node
+	Params() ComputeSnapshotParamsOutputReference
+	ParamsInput() *ComputeSnapshotParams
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -149,16 +154,19 @@ type ComputeSnapshot interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutParams(value *ComputeSnapshotParams)
 	PutSnapshotEncryptionKey(value *ComputeSnapshotSnapshotEncryptionKey)
 	PutSourceDiskEncryptionKey(value *ComputeSnapshotSourceDiskEncryptionKey)
 	PutTimeouts(value *ComputeSnapshotTimeouts)
 	ResetChainName()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetParams()
 	ResetProject()
 	ResetSnapshotEncryptionKey()
 	ResetSnapshotType()
@@ -251,6 +259,26 @@ func (j *jsiiProxy_ComputeSnapshot) CreationTimestamp() *string {
 	_jsii_.Get(
 		j,
 		"creationTimestamp",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeSnapshot) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeSnapshot) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -431,6 +459,26 @@ func (j *jsiiProxy_ComputeSnapshot) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeSnapshot) Params() ComputeSnapshotParamsOutputReference {
+	var returns ComputeSnapshotParamsOutputReference
+	_jsii_.Get(
+		j,
+		"params",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeSnapshot) ParamsInput() *ComputeSnapshotParams {
+	var returns *ComputeSnapshotParams
+	_jsii_.Get(
+		j,
+		"paramsInput",
 		&returns,
 	)
 	return returns
@@ -717,7 +765,7 @@ func (j *jsiiProxy_ComputeSnapshot) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot google_compute_snapshot} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot google_compute_snapshot} Resource.
 func NewComputeSnapshot(scope constructs.Construct, id *string, config *ComputeSnapshotConfig) ComputeSnapshot {
 	_init_.Initialize()
 
@@ -735,7 +783,7 @@ func NewComputeSnapshot(scope constructs.Construct, id *string, config *ComputeS
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot google_compute_snapshot} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot google_compute_snapshot} Resource.
 func NewComputeSnapshot_Override(c ComputeSnapshot, scope constructs.Construct, id *string, config *ComputeSnapshotConfig) {
 	_init_.Initialize()
 
@@ -775,6 +823,17 @@ func (j *jsiiProxy_ComputeSnapshot)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeSnapshot)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1288,6 +1347,17 @@ func (c *jsiiProxy_ComputeSnapshot) OverrideLogicalId(newLogicalId *string) {
 	)
 }
 
+func (c *jsiiProxy_ComputeSnapshot) PutParams(value *ComputeSnapshotParams) {
+	if err := c.validatePutParamsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putParams",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeSnapshot) PutSnapshotEncryptionKey(value *ComputeSnapshotSnapshotEncryptionKey) {
 	if err := c.validatePutSnapshotEncryptionKeyParameters(value); err != nil {
 		panic(err)
@@ -1329,6 +1399,14 @@ func (c *jsiiProxy_ComputeSnapshot) ResetChainName() {
 	)
 }
 
+func (c *jsiiProxy_ComputeSnapshot) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeSnapshot) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1357,6 +1435,14 @@ func (c *jsiiProxy_ComputeSnapshot) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeSnapshot) ResetParams() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetParams",
 		nil, // no parameters
 	)
 }

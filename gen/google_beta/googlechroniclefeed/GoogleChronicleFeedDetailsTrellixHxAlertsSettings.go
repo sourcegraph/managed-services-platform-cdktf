@@ -4,7 +4,7 @@ package googlechroniclefeed
 type GoogleChronicleFeedDetailsTrellixHxAlertsSettings struct {
 	// authentication block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
 	Authentication *GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication `field:"optional" json:"authentication" yaml:"authentication"`
 	// Trellix HX Device URL.
 	//
@@ -14,7 +14,7 @@ type GoogleChronicleFeedDetailsTrellixHxAlertsSettings struct {
 	// - or -
 	// https://htapdeviceproxy.md.mandiant.net/dphb/hx//
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
 	Endpoint *string `field:"optional" json:"endpoint" yaml:"endpoint"`
 }
 

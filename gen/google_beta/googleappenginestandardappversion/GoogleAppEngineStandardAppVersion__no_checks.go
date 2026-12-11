@@ -128,6 +128,10 @@ func (j *jsiiProxy_GoogleAppEngineStandardAppVersion) validateSetAppEngineApisPa
 	return nil
 }
 
+func (j *jsiiProxy_GoogleAppEngineStandardAppVersion) validateSetAppEngineBundledServicesParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleAppEngineStandardAppVersion) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -137,6 +141,10 @@ func (j *jsiiProxy_GoogleAppEngineStandardAppVersion) validateSetCountParameters
 }
 
 func (j *jsiiProxy_GoogleAppEngineStandardAppVersion) validateSetDeleteServiceOnDestroyParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleAppEngineStandardAppVersion) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

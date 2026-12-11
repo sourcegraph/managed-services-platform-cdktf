@@ -26,6 +26,7 @@ type DataGoogleContainerClusterNodeConfigKubeletConfigOutputReference interface 
 	CpuCfsQuota() cdktf.IResolvable
 	CpuCfsQuotaPeriod() *string
 	CpuManagerPolicy() *string
+	CrashLoopBackOff() DataGoogleContainerClusterNodeConfigKubeletConfigCrashLoopBackOffList
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -47,6 +48,8 @@ type DataGoogleContainerClusterNodeConfigKubeletConfigOutputReference interface 
 	MaxParallelImagePulls() *float64
 	MemoryManager() DataGoogleContainerClusterNodeConfigKubeletConfigMemoryManagerList
 	PodPidsLimit() *float64
+	ShutdownGracePeriodCriticalPodsSeconds() *float64
+	ShutdownGracePeriodSeconds() *float64
 	SingleProcessOomKill() cdktf.IResolvable
 	// Experimental.
 	TerraformAttribute() *string
@@ -171,6 +174,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodeConfigKubeletConfigOutputRefere
 	_jsii_.Get(
 		j,
 		"cpuManagerPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterNodeConfigKubeletConfigOutputReference) CrashLoopBackOff() DataGoogleContainerClusterNodeConfigKubeletConfigCrashLoopBackOffList {
+	var returns DataGoogleContainerClusterNodeConfigKubeletConfigCrashLoopBackOffList
+	_jsii_.Get(
+		j,
+		"crashLoopBackOff",
 		&returns,
 	)
 	return returns
@@ -321,6 +334,26 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodeConfigKubeletConfigOutputRefere
 	_jsii_.Get(
 		j,
 		"podPidsLimit",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterNodeConfigKubeletConfigOutputReference) ShutdownGracePeriodCriticalPodsSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"shutdownGracePeriodCriticalPodsSeconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterNodeConfigKubeletConfigOutputReference) ShutdownGracePeriodSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"shutdownGracePeriodSeconds",
 		&returns,
 	)
 	return returns

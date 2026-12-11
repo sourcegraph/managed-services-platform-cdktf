@@ -116,6 +116,10 @@ func (j *jsiiProxy_ApihubPlugin) validateSetCountParameters(val interface{}) err
 	return nil
 }
 
+func (j *jsiiProxy_ApihubPlugin) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ApihubPlugin) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

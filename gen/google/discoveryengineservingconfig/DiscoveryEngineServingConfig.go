@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/discoveryengineservingconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_serving_config google_discovery_engine_serving_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_serving_config google_discovery_engine_serving_config}.
 type DiscoveryEngineServingConfig interface {
 	cdktf.TerraformResource
 	BoostControlIds() *[]*string
@@ -580,7 +580,7 @@ func (j *jsiiProxy_DiscoveryEngineServingConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_serving_config google_discovery_engine_serving_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_serving_config google_discovery_engine_serving_config} Resource.
 func NewDiscoveryEngineServingConfig(scope constructs.Construct, id *string, config *DiscoveryEngineServingConfigConfig) DiscoveryEngineServingConfig {
 	_init_.Initialize()
 
@@ -598,7 +598,7 @@ func NewDiscoveryEngineServingConfig(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_serving_config google_discovery_engine_serving_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_serving_config google_discovery_engine_serving_config} Resource.
 func NewDiscoveryEngineServingConfig_Override(d DiscoveryEngineServingConfig, scope constructs.Construct, id *string, config *DiscoveryEngineServingConfigConfig) {
 	_init_.Initialize()
 

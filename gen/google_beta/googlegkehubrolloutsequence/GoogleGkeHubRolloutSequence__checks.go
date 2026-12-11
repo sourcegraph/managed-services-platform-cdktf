@@ -204,6 +204,17 @@ func (g *jsiiProxy_GoogleGkeHubRolloutSequence) validateOverrideLogicalIdParamet
 	return nil
 }
 
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) validatePutAutoUpgradeConfigParameters(value *GoogleGkeHubRolloutSequenceAutoUpgradeConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleGkeHubRolloutSequence) validatePutIgnoredClustersSelectorParameters(value *GoogleGkeHubRolloutSequenceIgnoredClustersSelector) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -387,6 +398,14 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetDisplayNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -414,6 +433,22 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetLabelsParameters(val 
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetMinControlPlaneVersionParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) validateSetMinNodeVersionParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

@@ -1,0 +1,6 @@
+package googlevertexaireasoningengine
+
+
+type GoogleVertexAiReasoningEngineTrafficConfigTrafficSplitAlwaysLatest struct {
+}
+

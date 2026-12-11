@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebigquerydatapolicyv2datapolicyiambinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_binding google_bigquery_datapolicyv2_data_policy_iam_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_binding google_bigquery_datapolicyv2_data_policy_iam_binding}.
 type GoogleBigqueryDatapolicyv2DataPolicyIamBinding interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -459,7 +459,7 @@ func (j *jsiiProxy_GoogleBigqueryDatapolicyv2DataPolicyIamBinding) TerraformReso
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_binding google_bigquery_datapolicyv2_data_policy_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_binding google_bigquery_datapolicyv2_data_policy_iam_binding} Resource.
 func NewGoogleBigqueryDatapolicyv2DataPolicyIamBinding(scope constructs.Construct, id *string, config *GoogleBigqueryDatapolicyv2DataPolicyIamBindingConfig) GoogleBigqueryDatapolicyv2DataPolicyIamBinding {
 	_init_.Initialize()
 
@@ -477,7 +477,7 @@ func NewGoogleBigqueryDatapolicyv2DataPolicyIamBinding(scope constructs.Construc
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_binding google_bigquery_datapolicyv2_data_policy_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_binding google_bigquery_datapolicyv2_data_policy_iam_binding} Resource.
 func NewGoogleBigqueryDatapolicyv2DataPolicyIamBinding_Override(g GoogleBigqueryDatapolicyv2DataPolicyIamBinding, scope constructs.Construct, id *string, config *GoogleBigqueryDatapolicyv2DataPolicyIamBindingConfig) {
 	_init_.Initialize()
 

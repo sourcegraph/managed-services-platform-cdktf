@@ -44,6 +44,10 @@ func (c *jsiiProxy_CesDeploymentChannelProfileWebWidgetConfigOutputReference) va
 	return nil
 }
 
+func (c *jsiiProxy_CesDeploymentChannelProfileWebWidgetConfigOutputReference) validatePutSecuritySettingsParameters(value *CesDeploymentChannelProfileWebWidgetConfigSecuritySettings) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesDeploymentChannelProfileWebWidgetConfigOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

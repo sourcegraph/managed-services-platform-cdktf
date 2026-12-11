@@ -100,6 +100,10 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) validatePut
 	return nil
 }
 
+func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) validatePutPerformanceCaptureConfigParameters(value *GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) validatePutReadPoolAutoScaleConfigParameters(value *GoogleSqlDatabaseInstanceSettingsReadPoolAutoScaleConfig) error {
 	return nil
 }
@@ -189,6 +193,10 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) validateSet
 }
 
 func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) validateSetPricingPlanParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) validateSetReplicationLagMaxSecondsParameters(val *float64) error {
 	return nil
 }
 

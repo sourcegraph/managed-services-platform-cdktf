@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleComputeAutoscaler) validateSetCountParameters(val inter
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeAutoscaler) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeAutoscaler) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

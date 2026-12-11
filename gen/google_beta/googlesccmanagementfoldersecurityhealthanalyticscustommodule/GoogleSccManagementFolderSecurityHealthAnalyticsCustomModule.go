@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlesccmanagementfoldersecurityhealthanalyticscustommodule/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_scc_management_folder_security_health_analytics_custom_module google_scc_management_folder_security_health_analytics_custom_module}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_scc_management_folder_security_health_analytics_custom_module google_scc_management_folder_security_health_analytics_custom_module}.
 type GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule interface {
 	cdktf.TerraformResource
 	AncestorModule() *string
@@ -27,6 +27,9 @@ type GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule interface {
 	SetCount(val interface{})
 	CustomConfig() GoogleSccManagementFolderSecurityHealthAnalyticsCustomModuleCustomConfigOutputReference
 	CustomConfigInput() *GoogleSccManagementFolderSecurityHealthAnalyticsCustomModuleCustomConfig
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -127,6 +130,7 @@ type GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule interface {
 	PutCustomConfig(value *GoogleSccManagementFolderSecurityHealthAnalyticsCustomModuleCustomConfig)
 	PutTimeouts(value *GoogleSccManagementFolderSecurityHealthAnalyticsCustomModuleTimeouts)
 	ResetCustomConfig()
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetEnablementState()
 	ResetId()
@@ -218,6 +222,26 @@ func (j *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule)
 	_jsii_.Get(
 		j,
 		"customConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -494,7 +518,7 @@ func (j *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule)
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_scc_management_folder_security_health_analytics_custom_module google_scc_management_folder_security_health_analytics_custom_module} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_scc_management_folder_security_health_analytics_custom_module google_scc_management_folder_security_health_analytics_custom_module} Resource.
 func NewGoogleSccManagementFolderSecurityHealthAnalyticsCustomModule(scope constructs.Construct, id *string, config *GoogleSccManagementFolderSecurityHealthAnalyticsCustomModuleConfig) GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule {
 	_init_.Initialize()
 
@@ -512,7 +536,7 @@ func NewGoogleSccManagementFolderSecurityHealthAnalyticsCustomModule(scope const
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_scc_management_folder_security_health_analytics_custom_module google_scc_management_folder_security_health_analytics_custom_module} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_scc_management_folder_security_health_analytics_custom_module google_scc_management_folder_security_health_analytics_custom_module} Resource.
 func NewGoogleSccManagementFolderSecurityHealthAnalyticsCustomModule_Override(g GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule, scope constructs.Construct, id *string, config *GoogleSccManagementFolderSecurityHealthAnalyticsCustomModuleConfig) {
 	_init_.Initialize()
 
@@ -541,6 +565,17 @@ func (j *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule)
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1025,6 +1060,14 @@ func (g *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule)
 	_jsii_.InvokeVoid(
 		g,
 		"resetCustomConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleSccManagementFolderSecurityHealthAnalyticsCustomModule) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

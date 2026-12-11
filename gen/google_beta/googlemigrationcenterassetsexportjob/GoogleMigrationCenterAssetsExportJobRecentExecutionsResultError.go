@@ -1,0 +1,6 @@
+package googlemigrationcenterassetsexportjob
+
+
+type GoogleMigrationCenterAssetsExportJobRecentExecutionsResultError struct {
+}
+

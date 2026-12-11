@@ -41,6 +41,7 @@ type DataGoogleCloudRunV2ServiceTemplateContainersOutputReference interface {
 	Ports() DataGoogleCloudRunV2ServiceTemplateContainersPortsList
 	ReadinessProbe() DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeList
 	Resources() DataGoogleCloudRunV2ServiceTemplateContainersResourcesList
+	SandboxLauncher() cdktf.IResolvable
 	SourceCode() DataGoogleCloudRunV2ServiceTemplateContainersSourceCodeList
 	StartupProbe() DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeList
 	// Experimental.
@@ -257,6 +258,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateContainersOutputReference)
 	_jsii_.Get(
 		j,
 		"resources",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateContainersOutputReference) SandboxLauncher() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"sandboxLauncher",
 		&returns,
 	)
 	return returns

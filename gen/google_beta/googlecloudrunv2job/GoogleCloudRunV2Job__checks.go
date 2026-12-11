@@ -391,6 +391,14 @@ func (j *jsiiProxy_GoogleCloudRunV2Job) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCloudRunV2Job) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCloudRunV2Job) validateSetDeletionProtectionParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -522,6 +530,14 @@ func (j *jsiiProxy_GoogleCloudRunV2Job) validateSetRunExecutionTokenParameters(v
 }
 
 func (j *jsiiProxy_GoogleCloudRunV2Job) validateSetStartExecutionTokenParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCloudRunV2Job) validateSetTagsParameters(val *map[string]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

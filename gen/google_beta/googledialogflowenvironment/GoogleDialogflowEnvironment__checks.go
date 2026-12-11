@@ -375,6 +375,14 @@ func (j *jsiiProxy_GoogleDialogflowEnvironment) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_GoogleDialogflowEnvironment) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleDialogflowEnvironment) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

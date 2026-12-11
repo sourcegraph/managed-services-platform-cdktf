@@ -96,6 +96,10 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutLocalN
 	return nil
 }
 
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutNodeImageConfigParameters(value interface{}) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutReservationAffinityParameters(value *ContainerNodePoolNodeConfigReservationAffinity) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutSoleTe
 }
 
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutTaintParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutTaintConfigParameters(value *ContainerNodePoolNodeConfigTaintConfig) error {
 	return nil
 }
 
@@ -157,6 +165,10 @@ func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validateSetEnable
 }
 
 func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validateSetFlexStartParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validateSetGpudirectStrategyParameters(val *string) error {
 	return nil
 }
 

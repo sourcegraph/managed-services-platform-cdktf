@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglebeyondcorpappgateway/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_beyondcorp_app_gateway google_beyondcorp_app_gateway}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_beyondcorp_app_gateway google_beyondcorp_app_gateway}.
 type DataGoogleBeyondcorpAppGateway interface {
 	cdktf.TerraformDataSource
 	AllocatedConnections() DataGoogleBeyondcorpAppGatewayAllocatedConnectionsList
@@ -21,6 +21,7 @@ type DataGoogleBeyondcorpAppGateway interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -156,6 +157,16 @@ func (j *jsiiProxy_DataGoogleBeyondcorpAppGateway) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleBeyondcorpAppGateway) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -432,7 +443,7 @@ func (j *jsiiProxy_DataGoogleBeyondcorpAppGateway) Uri() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_beyondcorp_app_gateway google_beyondcorp_app_gateway} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_beyondcorp_app_gateway google_beyondcorp_app_gateway} Data Source.
 func NewDataGoogleBeyondcorpAppGateway(scope constructs.Construct, id *string, config *DataGoogleBeyondcorpAppGatewayConfig) DataGoogleBeyondcorpAppGateway {
 	_init_.Initialize()
 
@@ -450,7 +461,7 @@ func NewDataGoogleBeyondcorpAppGateway(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_beyondcorp_app_gateway google_beyondcorp_app_gateway} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_beyondcorp_app_gateway google_beyondcorp_app_gateway} Data Source.
 func NewDataGoogleBeyondcorpAppGateway_Override(d DataGoogleBeyondcorpAppGateway, scope constructs.Construct, id *string, config *DataGoogleBeyondcorpAppGatewayConfig) {
 	_init_.Initialize()
 

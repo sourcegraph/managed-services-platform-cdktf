@@ -1,0 +1,10 @@
+package computerolloutplan
+
+
+type ComputeRolloutPlanTimeouts struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_rollout_plan#create ComputeRolloutPlan#create}.
+	Create *string `field:"optional" json:"create" yaml:"create"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_rollout_plan#delete ComputeRolloutPlan#delete}.
+	Delete *string `field:"optional" json:"delete" yaml:"delete"`
+}
+

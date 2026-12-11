@@ -356,6 +356,14 @@ func (j *jsiiProxy_FirebaserulesRuleset) validateSetCountParameters(val interfac
 	return nil
 }
 
+func (j *jsiiProxy_FirebaserulesRuleset) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_FirebaserulesRuleset) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

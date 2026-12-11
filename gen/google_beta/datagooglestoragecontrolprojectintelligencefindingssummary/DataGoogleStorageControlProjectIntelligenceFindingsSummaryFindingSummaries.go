@@ -1,0 +1,6 @@
+package datagooglestoragecontrolprojectintelligencefindingssummary
+
+
+type DataGoogleStorageControlProjectIntelligenceFindingsSummaryFindingSummaries struct {
+}
+

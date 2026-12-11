@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecomputerolloutplan/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_rollout_plan google_compute_rollout_plan}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_rollout_plan google_compute_rollout_plan}.
 type GoogleComputeRolloutPlan interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type GoogleComputeRolloutPlan interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -123,6 +126,7 @@ type GoogleComputeRolloutPlan interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleComputeRolloutPlanTimeouts)
 	PutWaves(value interface{})
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLocationScope()
@@ -184,6 +188,26 @@ func (j *jsiiProxy_GoogleComputeRolloutPlan) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeRolloutPlan) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeRolloutPlan) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -460,7 +484,7 @@ func (j *jsiiProxy_GoogleComputeRolloutPlan) WavesInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_rollout_plan google_compute_rollout_plan} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_rollout_plan google_compute_rollout_plan} Resource.
 func NewGoogleComputeRolloutPlan(scope constructs.Construct, id *string, config *GoogleComputeRolloutPlanConfig) GoogleComputeRolloutPlan {
 	_init_.Initialize()
 
@@ -478,7 +502,7 @@ func NewGoogleComputeRolloutPlan(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_rollout_plan google_compute_rollout_plan} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_rollout_plan google_compute_rollout_plan} Resource.
 func NewGoogleComputeRolloutPlan_Override(g GoogleComputeRolloutPlan, scope constructs.Construct, id *string, config *GoogleComputeRolloutPlanConfig) {
 	_init_.Initialize()
 
@@ -507,6 +531,17 @@ func (j *jsiiProxy_GoogleComputeRolloutPlan)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleComputeRolloutPlan)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -984,6 +1019,14 @@ func (g *jsiiProxy_GoogleComputeRolloutPlan) PutWaves(value interface{}) {
 		g,
 		"putWaves",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleComputeRolloutPlan) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

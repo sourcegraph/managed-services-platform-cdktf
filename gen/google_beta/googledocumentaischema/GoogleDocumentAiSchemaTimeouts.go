@@ -2,11 +2,11 @@ package googledocumentaischema
 
 
 type GoogleDocumentAiSchemaTimeouts struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_document_ai_schema#create GoogleDocumentAiSchema#create}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_document_ai_schema#create GoogleDocumentAiSchema#create}.
 	Create *string `field:"optional" json:"create" yaml:"create"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_document_ai_schema#delete GoogleDocumentAiSchema#delete}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_document_ai_schema#delete GoogleDocumentAiSchema#delete}.
 	Delete *string `field:"optional" json:"delete" yaml:"delete"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_document_ai_schema#update GoogleDocumentAiSchema#update}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_document_ai_schema#update GoogleDocumentAiSchema#update}.
 	Update *string `field:"optional" json:"update" yaml:"update"`
 }
 

@@ -44,6 +44,10 @@ func (c *jsiiProxy_CesToolPythonFunctionOutputReference) validateInterpolationFo
 	return nil
 }
 
+func (c *jsiiProxy_CesToolPythonFunctionOutputReference) validatePutServiceDirectoryConfigParameters(value *CesToolPythonFunctionServiceDirectoryConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesToolPythonFunctionOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

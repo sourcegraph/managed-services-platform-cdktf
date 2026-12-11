@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlegkehubfleet/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_gke_hub_fleet google_gke_hub_fleet}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_gke_hub_fleet google_gke_hub_fleet}.
 type GoogleGkeHubFleet interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type GoogleGkeHubFleet interface {
 	DefaultClusterConfig() GoogleGkeHubFleetDefaultClusterConfigOutputReference
 	DefaultClusterConfigInput() *GoogleGkeHubFleetDefaultClusterConfig
 	DeleteTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -122,6 +125,7 @@ type GoogleGkeHubFleet interface {
 	PutDefaultClusterConfig(value *GoogleGkeHubFleetDefaultClusterConfig)
 	PutTimeouts(value *GoogleGkeHubFleetTimeouts)
 	ResetDefaultClusterConfig()
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -222,6 +226,26 @@ func (j *jsiiProxy_GoogleGkeHubFleet) DeleteTime() *string {
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubFleet) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubFleet) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -458,7 +482,7 @@ func (j *jsiiProxy_GoogleGkeHubFleet) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_gke_hub_fleet google_gke_hub_fleet} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_gke_hub_fleet google_gke_hub_fleet} Resource.
 func NewGoogleGkeHubFleet(scope constructs.Construct, id *string, config *GoogleGkeHubFleetConfig) GoogleGkeHubFleet {
 	_init_.Initialize()
 
@@ -476,7 +500,7 @@ func NewGoogleGkeHubFleet(scope constructs.Construct, id *string, config *Google
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_gke_hub_fleet google_gke_hub_fleet} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_gke_hub_fleet google_gke_hub_fleet} Resource.
 func NewGoogleGkeHubFleet_Override(g GoogleGkeHubFleet, scope constructs.Construct, id *string, config *GoogleGkeHubFleetConfig) {
 	_init_.Initialize()
 
@@ -505,6 +529,17 @@ func (j *jsiiProxy_GoogleGkeHubFleet)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleGkeHubFleet)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -967,6 +1002,14 @@ func (g *jsiiProxy_GoogleGkeHubFleet) ResetDefaultClusterConfig() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDefaultClusterConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleGkeHubFleet) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

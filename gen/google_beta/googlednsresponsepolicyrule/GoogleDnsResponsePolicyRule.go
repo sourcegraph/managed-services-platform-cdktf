@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlednsresponsepolicyrule/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dns_response_policy_rule google_dns_response_policy_rule}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dns_response_policy_rule google_dns_response_policy_rule}.
 type GoogleDnsResponsePolicyRule interface {
 	cdktf.TerraformResource
 	Behavior() *string
@@ -27,6 +27,9 @@ type GoogleDnsResponsePolicyRule interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -126,6 +129,7 @@ type GoogleDnsResponsePolicyRule interface {
 	PutLocalData(value *GoogleDnsResponsePolicyRuleLocalData)
 	PutTimeouts(value *GoogleDnsResponsePolicyRuleTimeouts)
 	ResetBehavior()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetLocalData()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -206,6 +210,26 @@ func (j *jsiiProxy_GoogleDnsResponsePolicyRule) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDnsResponsePolicyRule) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDnsResponsePolicyRule) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -472,7 +496,7 @@ func (j *jsiiProxy_GoogleDnsResponsePolicyRule) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dns_response_policy_rule google_dns_response_policy_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dns_response_policy_rule google_dns_response_policy_rule} Resource.
 func NewGoogleDnsResponsePolicyRule(scope constructs.Construct, id *string, config *GoogleDnsResponsePolicyRuleConfig) GoogleDnsResponsePolicyRule {
 	_init_.Initialize()
 
@@ -490,7 +514,7 @@ func NewGoogleDnsResponsePolicyRule(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dns_response_policy_rule google_dns_response_policy_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dns_response_policy_rule google_dns_response_policy_rule} Resource.
 func NewGoogleDnsResponsePolicyRule_Override(g GoogleDnsResponsePolicyRule, scope constructs.Construct, id *string, config *GoogleDnsResponsePolicyRuleConfig) {
 	_init_.Initialize()
 
@@ -530,6 +554,17 @@ func (j *jsiiProxy_GoogleDnsResponsePolicyRule)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDnsResponsePolicyRule)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1014,6 +1049,14 @@ func (g *jsiiProxy_GoogleDnsResponsePolicyRule) ResetBehavior() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetBehavior",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDnsResponsePolicyRule) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

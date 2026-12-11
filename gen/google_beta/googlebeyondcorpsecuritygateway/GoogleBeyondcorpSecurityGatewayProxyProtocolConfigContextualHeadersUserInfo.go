@@ -4,7 +4,7 @@ package googlebeyondcorpsecuritygateway
 type GoogleBeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfo struct {
 	// The output type of the delegated user info. Possible values: ["PROTOBUF", "JSON", "NONE"].
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_beyondcorp_security_gateway#output_type GoogleBeyondcorpSecurityGateway#output_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_beyondcorp_security_gateway#output_type GoogleBeyondcorpSecurityGateway#output_type}
 	OutputType *string `field:"optional" json:"outputType" yaml:"outputType"`
 }
 

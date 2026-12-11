@@ -72,6 +72,10 @@ func (n *jsiiProxy_NetappBackup) validateOverrideLogicalIdParameters(newLogicalI
 	return nil
 }
 
+func (n *jsiiProxy_NetappBackup) validatePutOntapSourceParameters(value *NetappBackupOntapSource) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappBackup) validatePutTimeoutsParameters(value *NetappBackupTimeouts) error {
 	return nil
 }
@@ -97,6 +101,10 @@ func (j *jsiiProxy_NetappBackup) validateSetConnectionParameters(val interface{}
 }
 
 func (j *jsiiProxy_NetappBackup) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetappBackup) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

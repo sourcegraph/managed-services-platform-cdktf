@@ -1,0 +1,6 @@
+package googlemigrationcenterassetsexportjob
+
+
+type GoogleMigrationCenterAssetsExportJobRecentExecutionsResultSignedUris struct {
+}
+

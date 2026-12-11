@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeinstancefromtemplate/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_instance_from_template google_compute_instance_from_template}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_instance_from_template google_compute_instance_from_template}.
 type ComputeInstanceFromTemplate interface {
 	cdktf.TerraformResource
 	AdvancedMachineFeatures() ComputeInstanceFromTemplateAdvancedMachineFeaturesOutputReference
@@ -41,6 +41,9 @@ type ComputeInstanceFromTemplate interface {
 	CpuPlatform() *string
 	CreationTimestamp() *string
 	CurrentStatus() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -155,6 +158,8 @@ type ComputeInstanceFromTemplate interface {
 	TerraformResourceType() *string
 	Timeouts() ComputeInstanceFromTemplateTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	WorkloadIdentityConfig() ComputeInstanceFromTemplateWorkloadIdentityConfigOutputReference
+	WorkloadIdentityConfigInput() *ComputeInstanceFromTemplateWorkloadIdentityConfig
 	Zone() *string
 	SetZone(val *string)
 	ZoneInput() *string
@@ -216,12 +221,14 @@ type ComputeInstanceFromTemplate interface {
 	PutServiceAccount(value *ComputeInstanceFromTemplateServiceAccount)
 	PutShieldedInstanceConfig(value *ComputeInstanceFromTemplateShieldedInstanceConfig)
 	PutTimeouts(value *ComputeInstanceFromTemplateTimeouts)
+	PutWorkloadIdentityConfig(value *ComputeInstanceFromTemplateWorkloadIdentityConfig)
 	ResetAdvancedMachineFeatures()
 	ResetAllowStoppingForUpdate()
 	ResetAttachedDisk()
 	ResetBootDisk()
 	ResetCanIpForward()
 	ResetConfidentialInstanceConfig()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
 	ResetDesiredStatus()
@@ -251,6 +258,7 @@ type ComputeInstanceFromTemplate interface {
 	ResetShieldedInstanceConfig()
 	ResetTags()
 	ResetTimeouts()
+	ResetWorkloadIdentityConfig()
 	ResetZone()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -455,6 +463,26 @@ func (j *jsiiProxy_ComputeInstanceFromTemplate) CurrentStatus() *string {
 	_jsii_.Get(
 		j,
 		"currentStatus",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplate) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplate) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -1210,6 +1238,26 @@ func (j *jsiiProxy_ComputeInstanceFromTemplate) TimeoutsInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_ComputeInstanceFromTemplate) WorkloadIdentityConfig() ComputeInstanceFromTemplateWorkloadIdentityConfigOutputReference {
+	var returns ComputeInstanceFromTemplateWorkloadIdentityConfigOutputReference
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplate) WorkloadIdentityConfigInput() *ComputeInstanceFromTemplateWorkloadIdentityConfig {
+	var returns *ComputeInstanceFromTemplateWorkloadIdentityConfig
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeInstanceFromTemplate) Zone() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1231,7 +1279,7 @@ func (j *jsiiProxy_ComputeInstanceFromTemplate) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_instance_from_template google_compute_instance_from_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_instance_from_template google_compute_instance_from_template} Resource.
 func NewComputeInstanceFromTemplate(scope constructs.Construct, id *string, config *ComputeInstanceFromTemplateConfig) ComputeInstanceFromTemplate {
 	_init_.Initialize()
 
@@ -1249,7 +1297,7 @@ func NewComputeInstanceFromTemplate(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_instance_from_template google_compute_instance_from_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_instance_from_template google_compute_instance_from_template} Resource.
 func NewComputeInstanceFromTemplate_Override(c ComputeInstanceFromTemplate, scope constructs.Construct, id *string, config *ComputeInstanceFromTemplateConfig) {
 	_init_.Initialize()
 
@@ -1300,6 +1348,17 @@ func (j *jsiiProxy_ComputeInstanceFromTemplate)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplate)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -2066,6 +2125,17 @@ func (c *jsiiProxy_ComputeInstanceFromTemplate) PutTimeouts(value *ComputeInstan
 	)
 }
 
+func (c *jsiiProxy_ComputeInstanceFromTemplate) PutWorkloadIdentityConfig(value *ComputeInstanceFromTemplateWorkloadIdentityConfig) {
+	if err := c.validatePutWorkloadIdentityConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putWorkloadIdentityConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeInstanceFromTemplate) ResetAdvancedMachineFeatures() {
 	_jsii_.InvokeVoid(
 		c,
@@ -2110,6 +2180,14 @@ func (c *jsiiProxy_ComputeInstanceFromTemplate) ResetConfidentialInstanceConfig(
 	_jsii_.InvokeVoid(
 		c,
 		"resetConfidentialInstanceConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInstanceFromTemplate) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -2326,6 +2404,14 @@ func (c *jsiiProxy_ComputeInstanceFromTemplate) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInstanceFromTemplate) ResetWorkloadIdentityConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetWorkloadIdentityConfig",
 		nil, // no parameters
 	)
 }

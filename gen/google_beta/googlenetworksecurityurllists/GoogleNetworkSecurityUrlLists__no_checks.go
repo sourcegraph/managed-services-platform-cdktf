@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleNetworkSecurityUrlLists) validateSetCountParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_GoogleNetworkSecurityUrlLists) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleNetworkSecurityUrlLists) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

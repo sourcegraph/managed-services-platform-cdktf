@@ -101,6 +101,37 @@ func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validatePutAut
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validatePutMaintenancePolicyParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*GoogleContainerClusterNodePoolMaintenancePolicy:
+		value := value.(*[]*GoogleContainerClusterNodePoolMaintenancePolicy)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*GoogleContainerClusterNodePoolMaintenancePolicy:
+		value_ := value.([]*GoogleContainerClusterNodePoolMaintenancePolicy)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*GoogleContainerClusterNodePoolMaintenancePolicy; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validatePutManagementParameters(value *GoogleContainerClusterNodePoolManagement) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -266,6 +297,26 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validateSetCom
 func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktf.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
+		}
 	}
 
 	return nil

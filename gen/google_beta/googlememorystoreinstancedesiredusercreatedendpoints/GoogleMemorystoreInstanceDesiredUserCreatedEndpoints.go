@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlememorystoreinstancedesiredusercreatedendpoints/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_memorystore_instance_desired_user_created_endpoints google_memorystore_instance_desired_user_created_endpoints}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_memorystore_instance_desired_user_created_endpoints google_memorystore_instance_desired_user_created_endpoints}.
 type GoogleMemorystoreInstanceDesiredUserCreatedEndpoints interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type GoogleMemorystoreInstanceDesiredUserCreatedEndpoints interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -119,6 +122,7 @@ type GoogleMemorystoreInstanceDesiredUserCreatedEndpoints interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutDesiredUserCreatedEndpoints(value interface{})
 	PutTimeouts(value *GoogleMemorystoreInstanceDesiredUserCreatedEndpointsTimeouts)
+	ResetDeletionPolicy()
 	ResetDesiredUserCreatedEndpoints()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -179,6 +183,26 @@ func (j *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints) Count()
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -425,7 +449,7 @@ func (j *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints) Timeout
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_memorystore_instance_desired_user_created_endpoints google_memorystore_instance_desired_user_created_endpoints} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_memorystore_instance_desired_user_created_endpoints google_memorystore_instance_desired_user_created_endpoints} Resource.
 func NewGoogleMemorystoreInstanceDesiredUserCreatedEndpoints(scope constructs.Construct, id *string, config *GoogleMemorystoreInstanceDesiredUserCreatedEndpointsConfig) GoogleMemorystoreInstanceDesiredUserCreatedEndpoints {
 	_init_.Initialize()
 
@@ -443,7 +467,7 @@ func NewGoogleMemorystoreInstanceDesiredUserCreatedEndpoints(scope constructs.Co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_memorystore_instance_desired_user_created_endpoints google_memorystore_instance_desired_user_created_endpoints} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_memorystore_instance_desired_user_created_endpoints google_memorystore_instance_desired_user_created_endpoints} Resource.
 func NewGoogleMemorystoreInstanceDesiredUserCreatedEndpoints_Override(g GoogleMemorystoreInstanceDesiredUserCreatedEndpoints, scope constructs.Construct, id *string, config *GoogleMemorystoreInstanceDesiredUserCreatedEndpointsConfig) {
 	_init_.Initialize()
 
@@ -472,6 +496,17 @@ func (j *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints)SetCount
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -938,6 +973,14 @@ func (g *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints) PutTime
 		g,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleMemorystoreInstanceDesiredUserCreatedEndpoints) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

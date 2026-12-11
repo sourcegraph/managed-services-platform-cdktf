@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleprivilegedaccessmanagersettings/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_privileged_access_manager_settings google_privileged_access_manager_settings}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_privileged_access_manager_settings google_privileged_access_manager_settings}.
 type GooglePrivilegedAccessManagerSettings interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -469,7 +469,7 @@ func (j *jsiiProxy_GooglePrivilegedAccessManagerSettings) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_privileged_access_manager_settings google_privileged_access_manager_settings} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_privileged_access_manager_settings google_privileged_access_manager_settings} Resource.
 func NewGooglePrivilegedAccessManagerSettings(scope constructs.Construct, id *string, config *GooglePrivilegedAccessManagerSettingsConfig) GooglePrivilegedAccessManagerSettings {
 	_init_.Initialize()
 
@@ -487,7 +487,7 @@ func NewGooglePrivilegedAccessManagerSettings(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_privileged_access_manager_settings google_privileged_access_manager_settings} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_privileged_access_manager_settings google_privileged_access_manager_settings} Resource.
 func NewGooglePrivilegedAccessManagerSettings_Override(g GooglePrivilegedAccessManagerSettings, scope constructs.Construct, id *string, config *GooglePrivilegedAccessManagerSettingsConfig) {
 	_init_.Initialize()
 

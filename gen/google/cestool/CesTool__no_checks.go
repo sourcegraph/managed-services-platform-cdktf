@@ -72,11 +72,19 @@ func (c *jsiiProxy_CesTool) validateOverrideLogicalIdParameters(newLogicalId *st
 	return nil
 }
 
+func (c *jsiiProxy_CesTool) validatePutAgentToolParameters(value *CesToolAgentTool) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesTool) validatePutClientFunctionParameters(value *CesToolClientFunction) error {
 	return nil
 }
 
 func (c *jsiiProxy_CesTool) validatePutDataStoreToolParameters(value *CesToolDataStoreTool) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesTool) validatePutFileSearchToolParameters(value *CesToolFileSearchTool) error {
 	return nil
 }
 
@@ -89,6 +97,14 @@ func (c *jsiiProxy_CesTool) validatePutPythonFunctionParameters(value *CesToolPy
 }
 
 func (c *jsiiProxy_CesTool) validatePutTimeoutsParameters(value *CesToolTimeouts) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesTool) validatePutToolFakeConfigParameters(value *CesToolToolFakeConfig) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesTool) validatePutWidgetToolParameters(value *CesToolWidgetTool) error {
 	return nil
 }
 
@@ -120,6 +136,10 @@ func (j *jsiiProxy_CesTool) validateSetCountParameters(val interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_CesTool) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_CesTool) validateSetExecutionTypeParameters(val *string) error {
 	return nil
 }
@@ -141,6 +161,10 @@ func (j *jsiiProxy_CesTool) validateSetProjectParameters(val *string) error {
 }
 
 func (j *jsiiProxy_CesTool) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CesTool) validateSetTimeoutParameters(val *string) error {
 	return nil
 }
 

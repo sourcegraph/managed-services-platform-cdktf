@@ -1,0 +1,6 @@
+package googlecolabschedule
+
+
+type GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobWorkbenchRuntime struct {
+}
+

@@ -100,6 +100,10 @@ func (g *jsiiProxy_GoogleDialogflowConversationProfile) validatePutNotificationC
 	return nil
 }
 
+func (g *jsiiProxy_GoogleDialogflowConversationProfile) validatePutSipConfigParameters(value *GoogleDialogflowConversationProfileSipConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleDialogflowConversationProfile) validatePutSttConfigParameters(value *GoogleDialogflowConversationProfileSttConfig) error {
 	return nil
 }
@@ -133,6 +137,10 @@ func (j *jsiiProxy_GoogleDialogflowConversationProfile) validateSetConnectionPar
 }
 
 func (j *jsiiProxy_GoogleDialogflowConversationProfile) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleDialogflowConversationProfile) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

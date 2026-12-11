@@ -237,6 +237,17 @@ func (g *jsiiProxy_GoogleComputeFutureReservation) validatePutCommitmentInfoPara
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeFutureReservation) validatePutParamsParameters(value *GoogleComputeFutureReservationParams) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComputeFutureReservation) validatePutShareSettingsParameters(value *GoogleComputeFutureReservationShareSettings) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -439,6 +450,14 @@ func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetCountParameters(va
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetDeploymentTypeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -588,6 +607,14 @@ func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetSpecificReservatio
 		if !_jsii_.IsAnonymousProxy(val) {
 			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeFutureReservation) validateSetZoneParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

@@ -104,6 +104,10 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFramework) validateSetCountParam
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFramework) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCloudSecurityComplianceFramework) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -129,6 +133,10 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFramework) validateSetLocationPa
 }
 
 func (j *jsiiProxy_GoogleCloudSecurityComplianceFramework) validateSetOrganizationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFramework) validateSetParentParameters(val *string) error {
 	return nil
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglenetworksecurityaddressgroups/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_network_security_address_groups google_network_security_address_groups}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_network_security_address_groups google_network_security_address_groups}.
 type DataGoogleNetworkSecurityAddressGroups interface {
 	cdktf.TerraformDataSource
 	AddressGroups() DataGoogleNetworkSecurityAddressGroupsAddressGroupsList
@@ -344,7 +344,7 @@ func (j *jsiiProxy_DataGoogleNetworkSecurityAddressGroups) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_network_security_address_groups google_network_security_address_groups} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_network_security_address_groups google_network_security_address_groups} Data Source.
 func NewDataGoogleNetworkSecurityAddressGroups(scope constructs.Construct, id *string, config *DataGoogleNetworkSecurityAddressGroupsConfig) DataGoogleNetworkSecurityAddressGroups {
 	_init_.Initialize()
 
@@ -362,7 +362,7 @@ func NewDataGoogleNetworkSecurityAddressGroups(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_network_security_address_groups google_network_security_address_groups} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_network_security_address_groups google_network_security_address_groups} Data Source.
 func NewDataGoogleNetworkSecurityAddressGroups_Override(d DataGoogleNetworkSecurityAddressGroups, scope constructs.Construct, id *string, config *DataGoogleNetworkSecurityAddressGroupsConfig) {
 	_init_.Initialize()
 

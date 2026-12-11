@@ -1,0 +1,12 @@
+package iapagentregistryiambinding
+
+
+type IapAgentRegistryIamBindingCondition struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_agent_registry_iam_binding#expression IapAgentRegistryIamBinding#expression}.
+	Expression *string `field:"required" json:"expression" yaml:"expression"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_agent_registry_iam_binding#title IapAgentRegistryIamBinding#title}.
+	Title *string `field:"required" json:"title" yaml:"title"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iap_agent_registry_iam_binding#description IapAgentRegistryIamBinding#description}.
+	Description *string `field:"optional" json:"description" yaml:"description"`
+}
+

@@ -106,11 +106,16 @@ type GoogleSqlDatabaseInstanceSettingsOutputReference interface {
 	MaintenanceWindowInput() *GoogleSqlDatabaseInstanceSettingsMaintenanceWindow
 	PasswordValidationPolicy() GoogleSqlDatabaseInstanceSettingsPasswordValidationPolicyOutputReference
 	PasswordValidationPolicyInput() *GoogleSqlDatabaseInstanceSettingsPasswordValidationPolicy
+	PerformanceCaptureConfig() GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfigOutputReference
+	PerformanceCaptureConfigInput() *GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfig
 	PricingPlan() *string
 	SetPricingPlan(val *string)
 	PricingPlanInput() *string
 	ReadPoolAutoScaleConfig() GoogleSqlDatabaseInstanceSettingsReadPoolAutoScaleConfigOutputReference
 	ReadPoolAutoScaleConfigInput() *GoogleSqlDatabaseInstanceSettingsReadPoolAutoScaleConfig
+	ReplicationLagMaxSeconds() *float64
+	SetReplicationLagMaxSeconds(val *float64)
+	ReplicationLagMaxSecondsInput() *float64
 	RetainBackupsOnDelete() interface{}
 	SetRetainBackupsOnDelete(val interface{})
 	RetainBackupsOnDeleteInput() interface{}
@@ -172,6 +177,7 @@ type GoogleSqlDatabaseInstanceSettingsOutputReference interface {
 	PutLocationPreference(value *GoogleSqlDatabaseInstanceSettingsLocationPreference)
 	PutMaintenanceWindow(value *GoogleSqlDatabaseInstanceSettingsMaintenanceWindow)
 	PutPasswordValidationPolicy(value *GoogleSqlDatabaseInstanceSettingsPasswordValidationPolicy)
+	PutPerformanceCaptureConfig(value *GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfig)
 	PutReadPoolAutoScaleConfig(value *GoogleSqlDatabaseInstanceSettingsReadPoolAutoScaleConfig)
 	PutSqlServerAuditConfig(value *GoogleSqlDatabaseInstanceSettingsSqlServerAuditConfig)
 	ResetActivationPolicy()
@@ -204,8 +210,10 @@ type GoogleSqlDatabaseInstanceSettingsOutputReference interface {
 	ResetLocationPreference()
 	ResetMaintenanceWindow()
 	ResetPasswordValidationPolicy()
+	ResetPerformanceCaptureConfig()
 	ResetPricingPlan()
 	ResetReadPoolAutoScaleConfig()
+	ResetReplicationLagMaxSeconds()
 	ResetRetainBackupsOnDelete()
 	ResetSqlServerAuditConfig()
 	ResetTimeZone()
@@ -885,6 +893,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PasswordVal
 	return returns
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PerformanceCaptureConfig() GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfigOutputReference {
+	var returns GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfigOutputReference
+	_jsii_.Get(
+		j,
+		"performanceCaptureConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PerformanceCaptureConfigInput() *GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfig {
+	var returns *GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfig
+	_jsii_.Get(
+		j,
+		"performanceCaptureConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PricingPlan() *string {
 	var returns *string
 	_jsii_.Get(
@@ -920,6 +948,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ReadPoolAut
 	_jsii_.Get(
 		j,
 		"readPoolAutoScaleConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ReplicationLagMaxSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"replicationLagMaxSeconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ReplicationLagMaxSecondsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"replicationLagMaxSecondsInput",
 		&returns,
 	)
 	return returns
@@ -1299,6 +1347,17 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference)SetPricingPl
 	_jsii_.Set(
 		j,
 		"pricingPlan",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference)SetReplicationLagMaxSeconds(val *float64) {
+	if err := j.validateSetReplicationLagMaxSecondsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"replicationLagMaxSeconds",
 		val,
 	)
 }
@@ -1709,6 +1768,17 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PutPassword
 	)
 }
 
+func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PutPerformanceCaptureConfig(value *GoogleSqlDatabaseInstanceSettingsPerformanceCaptureConfig) {
+	if err := g.validatePutPerformanceCaptureConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putPerformanceCaptureConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) PutReadPoolAutoScaleConfig(value *GoogleSqlDatabaseInstanceSettingsReadPoolAutoScaleConfig) {
 	if err := g.validatePutReadPoolAutoScaleConfigParameters(value); err != nil {
 		panic(err)
@@ -1971,6 +2041,14 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ResetPasswo
 	)
 }
 
+func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ResetPerformanceCaptureConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetPerformanceCaptureConfig",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ResetPricingPlan() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1983,6 +2061,14 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ResetReadPo
 	_jsii_.InvokeVoid(
 		g,
 		"resetReadPoolAutoScaleConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleSqlDatabaseInstanceSettingsOutputReference) ResetReplicationLagMaxSeconds() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetReplicationLagMaxSeconds",
 		nil, // no parameters
 	)
 }

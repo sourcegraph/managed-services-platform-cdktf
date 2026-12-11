@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleartifactregistrypythonpackages/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_python_packages google_artifact_registry_python_packages}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_python_packages google_artifact_registry_python_packages}.
 type DataGoogleArtifactRegistryPythonPackages interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -343,7 +343,7 @@ func (j *jsiiProxy_DataGoogleArtifactRegistryPythonPackages) TerraformResourceTy
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_python_packages google_artifact_registry_python_packages} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_python_packages google_artifact_registry_python_packages} Data Source.
 func NewDataGoogleArtifactRegistryPythonPackages(scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryPythonPackagesConfig) DataGoogleArtifactRegistryPythonPackages {
 	_init_.Initialize()
 
@@ -361,7 +361,7 @@ func NewDataGoogleArtifactRegistryPythonPackages(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_python_packages google_artifact_registry_python_packages} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_python_packages google_artifact_registry_python_packages} Data Source.
 func NewDataGoogleArtifactRegistryPythonPackages_Override(d DataGoogleArtifactRegistryPythonPackages, scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryPythonPackagesConfig) {
 	_init_.Initialize()
 

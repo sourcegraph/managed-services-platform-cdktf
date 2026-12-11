@@ -90,12 +90,32 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetOutp
 	return nil
 }
 
-func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetOutputReference) validatePutHttpHeadersParameters(value *CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders) error {
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetOutputReference) validatePutHttpHeadersParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
-	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
-		return err
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders:
+		value := value.(*[]*CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders:
+		value_ := value.([]*CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*CloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders; received %#v (a %T)", value, value)
+		}
 	}
 
 	return nil

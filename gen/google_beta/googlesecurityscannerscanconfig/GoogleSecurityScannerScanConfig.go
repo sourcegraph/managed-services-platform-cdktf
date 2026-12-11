@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlesecurityscannerscanconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_security_scanner_scan_config google_security_scanner_scan_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_security_scanner_scan_config google_security_scanner_scan_config}.
 type GoogleSecurityScannerScanConfig interface {
 	cdktf.TerraformResource
 	Authentication() GoogleSecurityScannerScanConfigAuthenticationOutputReference
@@ -29,6 +29,9 @@ type GoogleSecurityScannerScanConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -50,6 +53,9 @@ type GoogleSecurityScannerScanConfig interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IgnoreHttpStatusErrors() interface{}
+	SetIgnoreHttpStatusErrors(val interface{})
+	IgnoreHttpStatusErrorsInput() interface{}
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -78,6 +84,9 @@ type GoogleSecurityScannerScanConfig interface {
 	StartingUrls() *[]*string
 	SetStartingUrls(val *[]*string)
 	StartingUrlsInput() *[]*string
+	StaticIpScan() interface{}
+	SetStaticIpScan(val interface{})
+	StaticIpScanInput() interface{}
 	TargetPlatforms() *[]*string
 	SetTargetPlatforms(val *[]*string)
 	TargetPlatformsInput() *[]*string
@@ -140,14 +149,17 @@ type GoogleSecurityScannerScanConfig interface {
 	PutTimeouts(value *GoogleSecurityScannerScanConfigTimeouts)
 	ResetAuthentication()
 	ResetBlacklistPatterns()
+	ResetDeletionPolicy()
 	ResetExportToSecurityCommandCenter()
 	ResetId()
+	ResetIgnoreHttpStatusErrors()
 	ResetMaxQps()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
 	ResetSchedule()
+	ResetStaticIpScan()
 	ResetTargetPlatforms()
 	ResetTimeouts()
 	ResetUserAgent()
@@ -249,6 +261,26 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleSecurityScannerScanConfig) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -344,6 +376,26 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) IgnoreHttpStatusErrors() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreHttpStatusErrors",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) IgnoreHttpStatusErrorsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreHttpStatusErrorsInput",
 		&returns,
 	)
 	return returns
@@ -489,6 +541,26 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) StartingUrlsInput() *[]*stri
 	return returns
 }
 
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) StaticIpScan() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"staticIpScan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig) StaticIpScanInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"staticIpScanInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleSecurityScannerScanConfig) TargetPlatforms() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -580,7 +652,7 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig) UserAgentInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_security_scanner_scan_config google_security_scanner_scan_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_security_scanner_scan_config google_security_scanner_scan_config} Resource.
 func NewGoogleSecurityScannerScanConfig(scope constructs.Construct, id *string, config *GoogleSecurityScannerScanConfigConfig) GoogleSecurityScannerScanConfig {
 	_init_.Initialize()
 
@@ -598,7 +670,7 @@ func NewGoogleSecurityScannerScanConfig(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_security_scanner_scan_config google_security_scanner_scan_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_security_scanner_scan_config google_security_scanner_scan_config} Resource.
 func NewGoogleSecurityScannerScanConfig_Override(g GoogleSecurityScannerScanConfig, scope constructs.Construct, id *string, config *GoogleSecurityScannerScanConfigConfig) {
 	_init_.Initialize()
 
@@ -638,6 +710,17 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -687,6 +770,17 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig)SetIgnoreHttpStatusErrors(val interface{}) {
+	if err := j.validateSetIgnoreHttpStatusErrorsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreHttpStatusErrors",
 		val,
 	)
 }
@@ -750,6 +844,17 @@ func (j *jsiiProxy_GoogleSecurityScannerScanConfig)SetStartingUrls(val *[]*strin
 	_jsii_.Set(
 		j,
 		"startingUrls",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSecurityScannerScanConfig)SetStaticIpScan(val interface{}) {
+	if err := j.validateSetStaticIpScanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"staticIpScan",
 		val,
 	)
 }
@@ -1178,6 +1283,14 @@ func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetBlacklistPatterns() {
 	)
 }
 
+func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetExportToSecurityCommandCenter() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1190,6 +1303,14 @@ func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetIgnoreHttpStatusErrors() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIgnoreHttpStatusErrors",
 		nil, // no parameters
 	)
 }
@@ -1222,6 +1343,14 @@ func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetSchedule() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetSchedule",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleSecurityScannerScanConfig) ResetStaticIpScan() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetStaticIpScan",
 		nil, // no parameters
 	)
 }

@@ -108,6 +108,10 @@ func (j *jsiiProxy_GoogleNotebooksEnvironment) validateSetCountParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_GoogleNotebooksEnvironment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleNotebooksEnvironment) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

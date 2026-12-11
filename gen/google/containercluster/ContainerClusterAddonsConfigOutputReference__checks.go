@@ -90,6 +90,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validateInterpol
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutAgentSandboxConfigParameters(value *ContainerClusterAddonsConfigAgentSandboxConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutCloudrunConfigParameters(value *ContainerClusterAddonsConfigCloudrunConfig) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -167,6 +178,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutGkeBa
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutHighScaleCheckpointingConfigParameters(value *ContainerClusterAddonsConfigHighScaleCheckpointingConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutHorizontalPodAutoscalingParameters(value *ContainerClusterAddonsConfigHorizontalPodAutoscaling) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -211,7 +233,29 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutNetwo
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutNodeReadinessConfigParameters(value *ContainerClusterAddonsConfigNodeReadinessConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutParallelstoreCsiDriverConfigParameters(value *ContainerClusterAddonsConfigParallelstoreCsiDriverConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutPodSnapshotConfigParameters(value *ContainerClusterAddonsConfigPodSnapshotConfig) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -254,6 +298,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutRayOp
 }
 
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutSliceControllerConfigParameters(value *ContainerClusterAddonsConfigSliceControllerConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutSlurmOperatorConfigParameters(value *ContainerClusterAddonsConfigSlurmOperatorConfig) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}

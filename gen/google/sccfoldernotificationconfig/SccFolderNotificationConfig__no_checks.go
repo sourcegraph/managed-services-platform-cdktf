@@ -108,6 +108,10 @@ func (j *jsiiProxy_SccFolderNotificationConfig) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_SccFolderNotificationConfig) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SccFolderNotificationConfig) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

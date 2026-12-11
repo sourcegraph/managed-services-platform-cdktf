@@ -56,6 +56,10 @@ func (g *jsiiProxy_GoogleColabNotebookExecutionCustomEnvironmentSpecOutputRefere
 	return nil
 }
 
+func (g *jsiiProxy_GoogleColabNotebookExecutionCustomEnvironmentSpecOutputReference) validatePutShieldedInstanceConfigParameters(value *GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleColabNotebookExecutionCustomEnvironmentSpecOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

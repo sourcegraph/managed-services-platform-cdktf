@@ -353,6 +353,14 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetCountParamete
 	return nil
 }
 
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -378,6 +386,14 @@ func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetLifecyclePara
 }
 
 func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetLocationParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleBigqueryReservationAssignment) validateSetPrincipalParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

@@ -76,6 +76,10 @@ func (j *jsiiProxy_AccessContextManagerServicePerimeterDryRunEgressPolicyTimeout
 	return nil
 }
 
+func (j *jsiiProxy_AccessContextManagerServicePerimeterDryRunEgressPolicyTimeoutsOutputReference) validateSetUpdateParameters(val *string) error {
+	return nil
+}
+
 func validateNewAccessContextManagerServicePerimeterDryRunEgressPolicyTimeoutsOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

@@ -10,6 +10,8 @@ import (
 
 type ContainerClusterAddonsConfigOutputReference interface {
 	cdktf.ComplexObject
+	AgentSandboxConfig() ContainerClusterAddonsConfigAgentSandboxConfigOutputReference
+	AgentSandboxConfigInput() *ContainerClusterAddonsConfigAgentSandboxConfig
 	CloudrunConfig() ContainerClusterAddonsConfigCloudrunConfigOutputReference
 	CloudrunConfigInput() *ContainerClusterAddonsConfigCloudrunConfig
 	// the index of the complex object in a list.
@@ -41,6 +43,8 @@ type ContainerClusterAddonsConfigOutputReference interface {
 	GcsFuseCsiDriverConfigInput() *ContainerClusterAddonsConfigGcsFuseCsiDriverConfig
 	GkeBackupAgentConfig() ContainerClusterAddonsConfigGkeBackupAgentConfigOutputReference
 	GkeBackupAgentConfigInput() *ContainerClusterAddonsConfigGkeBackupAgentConfig
+	HighScaleCheckpointingConfig() ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference
+	HighScaleCheckpointingConfigInput() *ContainerClusterAddonsConfigHighScaleCheckpointingConfig
 	HorizontalPodAutoscaling() ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference
 	HorizontalPodAutoscalingInput() *ContainerClusterAddonsConfigHorizontalPodAutoscaling
 	HttpLoadBalancing() ContainerClusterAddonsConfigHttpLoadBalancingOutputReference
@@ -51,12 +55,18 @@ type ContainerClusterAddonsConfigOutputReference interface {
 	LustreCsiDriverConfigInput() *ContainerClusterAddonsConfigLustreCsiDriverConfig
 	NetworkPolicyConfig() ContainerClusterAddonsConfigNetworkPolicyConfigOutputReference
 	NetworkPolicyConfigInput() *ContainerClusterAddonsConfigNetworkPolicyConfig
+	NodeReadinessConfig() ContainerClusterAddonsConfigNodeReadinessConfigOutputReference
+	NodeReadinessConfigInput() *ContainerClusterAddonsConfigNodeReadinessConfig
 	ParallelstoreCsiDriverConfig() ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference
 	ParallelstoreCsiDriverConfigInput() *ContainerClusterAddonsConfigParallelstoreCsiDriverConfig
+	PodSnapshotConfig() ContainerClusterAddonsConfigPodSnapshotConfigOutputReference
+	PodSnapshotConfigInput() *ContainerClusterAddonsConfigPodSnapshotConfig
 	RayOperatorConfig() ContainerClusterAddonsConfigRayOperatorConfigList
 	RayOperatorConfigInput() interface{}
 	SliceControllerConfig() ContainerClusterAddonsConfigSliceControllerConfigOutputReference
 	SliceControllerConfigInput() *ContainerClusterAddonsConfigSliceControllerConfig
+	SlurmOperatorConfig() ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference
+	SlurmOperatorConfigInput() *ContainerClusterAddonsConfigSlurmOperatorConfig
 	StatefulHaConfig() ContainerClusterAddonsConfigStatefulHaConfigOutputReference
 	StatefulHaConfigInput() *ContainerClusterAddonsConfigStatefulHaConfig
 	// Experimental.
@@ -91,6 +101,7 @@ type ContainerClusterAddonsConfigOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutAgentSandboxConfig(value *ContainerClusterAddonsConfigAgentSandboxConfig)
 	PutCloudrunConfig(value *ContainerClusterAddonsConfigCloudrunConfig)
 	PutConfigConnectorConfig(value *ContainerClusterAddonsConfigConfigConnectorConfig)
 	PutDnsCacheConfig(value *ContainerClusterAddonsConfigDnsCacheConfig)
@@ -98,14 +109,19 @@ type ContainerClusterAddonsConfigOutputReference interface {
 	PutGcpFilestoreCsiDriverConfig(value *ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig)
 	PutGcsFuseCsiDriverConfig(value *ContainerClusterAddonsConfigGcsFuseCsiDriverConfig)
 	PutGkeBackupAgentConfig(value *ContainerClusterAddonsConfigGkeBackupAgentConfig)
+	PutHighScaleCheckpointingConfig(value *ContainerClusterAddonsConfigHighScaleCheckpointingConfig)
 	PutHorizontalPodAutoscaling(value *ContainerClusterAddonsConfigHorizontalPodAutoscaling)
 	PutHttpLoadBalancing(value *ContainerClusterAddonsConfigHttpLoadBalancing)
 	PutLustreCsiDriverConfig(value *ContainerClusterAddonsConfigLustreCsiDriverConfig)
 	PutNetworkPolicyConfig(value *ContainerClusterAddonsConfigNetworkPolicyConfig)
+	PutNodeReadinessConfig(value *ContainerClusterAddonsConfigNodeReadinessConfig)
 	PutParallelstoreCsiDriverConfig(value *ContainerClusterAddonsConfigParallelstoreCsiDriverConfig)
+	PutPodSnapshotConfig(value *ContainerClusterAddonsConfigPodSnapshotConfig)
 	PutRayOperatorConfig(value interface{})
 	PutSliceControllerConfig(value *ContainerClusterAddonsConfigSliceControllerConfig)
+	PutSlurmOperatorConfig(value *ContainerClusterAddonsConfigSlurmOperatorConfig)
 	PutStatefulHaConfig(value *ContainerClusterAddonsConfigStatefulHaConfig)
+	ResetAgentSandboxConfig()
 	ResetCloudrunConfig()
 	ResetConfigConnectorConfig()
 	ResetDnsCacheConfig()
@@ -113,13 +129,17 @@ type ContainerClusterAddonsConfigOutputReference interface {
 	ResetGcpFilestoreCsiDriverConfig()
 	ResetGcsFuseCsiDriverConfig()
 	ResetGkeBackupAgentConfig()
+	ResetHighScaleCheckpointingConfig()
 	ResetHorizontalPodAutoscaling()
 	ResetHttpLoadBalancing()
 	ResetLustreCsiDriverConfig()
 	ResetNetworkPolicyConfig()
+	ResetNodeReadinessConfig()
 	ResetParallelstoreCsiDriverConfig()
+	ResetPodSnapshotConfig()
 	ResetRayOperatorConfig()
 	ResetSliceControllerConfig()
+	ResetSlurmOperatorConfig()
 	ResetStatefulHaConfig()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -134,6 +154,26 @@ type ContainerClusterAddonsConfigOutputReference interface {
 // The jsii proxy struct for ContainerClusterAddonsConfigOutputReference
 type jsiiProxy_ContainerClusterAddonsConfigOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) AgentSandboxConfig() ContainerClusterAddonsConfigAgentSandboxConfigOutputReference {
+	var returns ContainerClusterAddonsConfigAgentSandboxConfigOutputReference
+	_jsii_.Get(
+		j,
+		"agentSandboxConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) AgentSandboxConfigInput() *ContainerClusterAddonsConfigAgentSandboxConfig {
+	var returns *ContainerClusterAddonsConfigAgentSandboxConfig
+	_jsii_.Get(
+		j,
+		"agentSandboxConfigInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) CloudrunConfig() ContainerClusterAddonsConfigCloudrunConfigOutputReference {
@@ -316,6 +356,26 @@ func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) GkeBackupAgentCo
 	return returns
 }
 
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) HighScaleCheckpointingConfig() ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference {
+	var returns ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference
+	_jsii_.Get(
+		j,
+		"highScaleCheckpointingConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) HighScaleCheckpointingConfigInput() *ContainerClusterAddonsConfigHighScaleCheckpointingConfig {
+	var returns *ContainerClusterAddonsConfigHighScaleCheckpointingConfig
+	_jsii_.Get(
+		j,
+		"highScaleCheckpointingConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) HorizontalPodAutoscaling() ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference {
 	var returns ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference
 	_jsii_.Get(
@@ -406,6 +466,26 @@ func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) NetworkPolicyCon
 	return returns
 }
 
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) NodeReadinessConfig() ContainerClusterAddonsConfigNodeReadinessConfigOutputReference {
+	var returns ContainerClusterAddonsConfigNodeReadinessConfigOutputReference
+	_jsii_.Get(
+		j,
+		"nodeReadinessConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) NodeReadinessConfigInput() *ContainerClusterAddonsConfigNodeReadinessConfig {
+	var returns *ContainerClusterAddonsConfigNodeReadinessConfig
+	_jsii_.Get(
+		j,
+		"nodeReadinessConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ParallelstoreCsiDriverConfig() ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference {
 	var returns ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference
 	_jsii_.Get(
@@ -421,6 +501,26 @@ func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ParallelstoreCsi
 	_jsii_.Get(
 		j,
 		"parallelstoreCsiDriverConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PodSnapshotConfig() ContainerClusterAddonsConfigPodSnapshotConfigOutputReference {
+	var returns ContainerClusterAddonsConfigPodSnapshotConfigOutputReference
+	_jsii_.Get(
+		j,
+		"podSnapshotConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PodSnapshotConfigInput() *ContainerClusterAddonsConfigPodSnapshotConfig {
+	var returns *ContainerClusterAddonsConfigPodSnapshotConfig
+	_jsii_.Get(
+		j,
+		"podSnapshotConfigInput",
 		&returns,
 	)
 	return returns
@@ -461,6 +561,26 @@ func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) SliceControllerC
 	_jsii_.Get(
 		j,
 		"sliceControllerConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) SlurmOperatorConfig() ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference {
+	var returns ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference
+	_jsii_.Get(
+		j,
+		"slurmOperatorConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterAddonsConfigOutputReference) SlurmOperatorConfigInput() *ContainerClusterAddonsConfigSlurmOperatorConfig {
+	var returns *ContainerClusterAddonsConfigSlurmOperatorConfig
+	_jsii_.Get(
+		j,
+		"slurmOperatorConfigInput",
 		&returns,
 	)
 	return returns
@@ -775,6 +895,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) InterpolationFor
 	return returns
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutAgentSandboxConfig(value *ContainerClusterAddonsConfigAgentSandboxConfig) {
+	if err := c.validatePutAgentSandboxConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putAgentSandboxConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutCloudrunConfig(value *ContainerClusterAddonsConfigCloudrunConfig) {
 	if err := c.validatePutCloudrunConfigParameters(value); err != nil {
 		panic(err)
@@ -852,6 +983,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutGkeBackupAgen
 	)
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutHighScaleCheckpointingConfig(value *ContainerClusterAddonsConfigHighScaleCheckpointingConfig) {
+	if err := c.validatePutHighScaleCheckpointingConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putHighScaleCheckpointingConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutHorizontalPodAutoscaling(value *ContainerClusterAddonsConfigHorizontalPodAutoscaling) {
 	if err := c.validatePutHorizontalPodAutoscalingParameters(value); err != nil {
 		panic(err)
@@ -896,6 +1038,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutNetworkPolicy
 	)
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutNodeReadinessConfig(value *ContainerClusterAddonsConfigNodeReadinessConfig) {
+	if err := c.validatePutNodeReadinessConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putNodeReadinessConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutParallelstoreCsiDriverConfig(value *ContainerClusterAddonsConfigParallelstoreCsiDriverConfig) {
 	if err := c.validatePutParallelstoreCsiDriverConfigParameters(value); err != nil {
 		panic(err)
@@ -903,6 +1056,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutParallelstore
 	_jsii_.InvokeVoid(
 		c,
 		"putParallelstoreCsiDriverConfig",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutPodSnapshotConfig(value *ContainerClusterAddonsConfigPodSnapshotConfig) {
+	if err := c.validatePutPodSnapshotConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putPodSnapshotConfig",
 		[]interface{}{value},
 	)
 }
@@ -929,6 +1093,17 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutSliceControll
 	)
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutSlurmOperatorConfig(value *ContainerClusterAddonsConfigSlurmOperatorConfig) {
+	if err := c.validatePutSlurmOperatorConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSlurmOperatorConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutStatefulHaConfig(value *ContainerClusterAddonsConfigStatefulHaConfig) {
 	if err := c.validatePutStatefulHaConfigParameters(value); err != nil {
 		panic(err)
@@ -937,6 +1112,14 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) PutStatefulHaCon
 		c,
 		"putStatefulHaConfig",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetAgentSandboxConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetAgentSandboxConfig",
+		nil, // no parameters
 	)
 }
 
@@ -996,6 +1179,14 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetGkeBackupAg
 	)
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetHighScaleCheckpointingConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetHighScaleCheckpointingConfig",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetHorizontalPodAutoscaling() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1028,10 +1219,26 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetNetworkPoli
 	)
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetNodeReadinessConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetNodeReadinessConfig",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetParallelstoreCsiDriverConfig() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetParallelstoreCsiDriverConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetPodSnapshotConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetPodSnapshotConfig",
 		nil, // no parameters
 	)
 }
@@ -1048,6 +1255,14 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetSliceContro
 	_jsii_.InvokeVoid(
 		c,
 		"resetSliceControllerConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) ResetSlurmOperatorConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSlurmOperatorConfig",
 		nil, // no parameters
 	)
 }

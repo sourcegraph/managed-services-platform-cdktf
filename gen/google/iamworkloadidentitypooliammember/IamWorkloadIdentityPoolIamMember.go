@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iamworkloadidentitypooliammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_iam_member google_iam_workload_identity_pool_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_iam_member google_iam_workload_identity_pool_iam_member}.
 type IamWorkloadIdentityPoolIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -435,7 +435,7 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolIamMember) WorkloadIdentityPoolIdInput
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_iam_member google_iam_workload_identity_pool_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_iam_member google_iam_workload_identity_pool_iam_member} Resource.
 func NewIamWorkloadIdentityPoolIamMember(scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolIamMemberConfig) IamWorkloadIdentityPoolIamMember {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewIamWorkloadIdentityPoolIamMember(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_iam_member google_iam_workload_identity_pool_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_iam_member google_iam_workload_identity_pool_iam_member} Resource.
 func NewIamWorkloadIdentityPoolIamMember_Override(i IamWorkloadIdentityPoolIamMember, scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolIamMemberConfig) {
 	_init_.Initialize()
 

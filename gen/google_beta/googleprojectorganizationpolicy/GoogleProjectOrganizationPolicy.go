@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleprojectorganizationpolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_project_organization_policy google_project_organization_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_project_organization_policy google_project_organization_policy}.
 type GoogleProjectOrganizationPolicy interface {
 	cdktf.TerraformResource
 	BooleanPolicy() GoogleProjectOrganizationPolicyBooleanPolicyOutputReference
@@ -29,6 +29,9 @@ type GoogleProjectOrganizationPolicy interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -128,6 +131,7 @@ type GoogleProjectOrganizationPolicy interface {
 	PutRestorePolicy(value *GoogleProjectOrganizationPolicyRestorePolicy)
 	PutTimeouts(value *GoogleProjectOrganizationPolicyTimeouts)
 	ResetBooleanPolicy()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetListPolicy()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -229,6 +233,26 @@ func (j *jsiiProxy_GoogleProjectOrganizationPolicy) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProjectOrganizationPolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProjectOrganizationPolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -495,7 +519,7 @@ func (j *jsiiProxy_GoogleProjectOrganizationPolicy) VersionInput() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_project_organization_policy google_project_organization_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_project_organization_policy google_project_organization_policy} Resource.
 func NewGoogleProjectOrganizationPolicy(scope constructs.Construct, id *string, config *GoogleProjectOrganizationPolicyConfig) GoogleProjectOrganizationPolicy {
 	_init_.Initialize()
 
@@ -513,7 +537,7 @@ func NewGoogleProjectOrganizationPolicy(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_project_organization_policy google_project_organization_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_project_organization_policy google_project_organization_policy} Resource.
 func NewGoogleProjectOrganizationPolicy_Override(g GoogleProjectOrganizationPolicy, scope constructs.Construct, id *string, config *GoogleProjectOrganizationPolicyConfig) {
 	_init_.Initialize()
 
@@ -553,6 +577,17 @@ func (j *jsiiProxy_GoogleProjectOrganizationPolicy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProjectOrganizationPolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1037,6 +1072,14 @@ func (g *jsiiProxy_GoogleProjectOrganizationPolicy) ResetBooleanPolicy() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetBooleanPolicy",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProjectOrganizationPolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

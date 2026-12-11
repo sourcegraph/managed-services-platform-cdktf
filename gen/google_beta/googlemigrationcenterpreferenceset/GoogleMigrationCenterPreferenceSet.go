@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlemigrationcenterpreferenceset/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_migration_center_preference_set google_migration_center_preference_set}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_migration_center_preference_set google_migration_center_preference_set}.
 type GoogleMigrationCenterPreferenceSet interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type GoogleMigrationCenterPreferenceSet interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -128,6 +131,7 @@ type GoogleMigrationCenterPreferenceSet interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleMigrationCenterPreferenceSetTimeouts)
 	PutVirtualMachinePreferences(value *GoogleMigrationCenterPreferenceSetVirtualMachinePreferences)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisplayName()
 	ResetId()
@@ -200,6 +204,26 @@ func (j *jsiiProxy_GoogleMigrationCenterPreferenceSet) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleMigrationCenterPreferenceSet) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleMigrationCenterPreferenceSet) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -506,7 +530,7 @@ func (j *jsiiProxy_GoogleMigrationCenterPreferenceSet) VirtualMachinePreferences
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_migration_center_preference_set google_migration_center_preference_set} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_migration_center_preference_set google_migration_center_preference_set} Resource.
 func NewGoogleMigrationCenterPreferenceSet(scope constructs.Construct, id *string, config *GoogleMigrationCenterPreferenceSetConfig) GoogleMigrationCenterPreferenceSet {
 	_init_.Initialize()
 
@@ -524,7 +548,7 @@ func NewGoogleMigrationCenterPreferenceSet(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_migration_center_preference_set google_migration_center_preference_set} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_migration_center_preference_set google_migration_center_preference_set} Resource.
 func NewGoogleMigrationCenterPreferenceSet_Override(g GoogleMigrationCenterPreferenceSet, scope constructs.Construct, id *string, config *GoogleMigrationCenterPreferenceSetConfig) {
 	_init_.Initialize()
 
@@ -553,6 +577,17 @@ func (j *jsiiProxy_GoogleMigrationCenterPreferenceSet)SetCount(val interface{}) 
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleMigrationCenterPreferenceSet)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1041,6 +1076,14 @@ func (g *jsiiProxy_GoogleMigrationCenterPreferenceSet) PutVirtualMachinePreferen
 		g,
 		"putVirtualMachinePreferences",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleMigrationCenterPreferenceSet) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

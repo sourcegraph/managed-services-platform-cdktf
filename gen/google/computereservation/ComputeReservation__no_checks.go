@@ -76,6 +76,10 @@ func (c *jsiiProxy_ComputeReservation) validatePutDeleteAfterDurationParameters(
 	return nil
 }
 
+func (c *jsiiProxy_ComputeReservation) validatePutParamsParameters(value *ComputeReservationParams) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeReservation) validatePutReservationSharingPolicyParameters(value *ComputeReservationReservationSharingPolicy) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_ComputeReservation) validateSetCountParameters(val interface{
 }
 
 func (j *jsiiProxy_ComputeReservation) validateSetDeleteAtTimeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeReservation) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

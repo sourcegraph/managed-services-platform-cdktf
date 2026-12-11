@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/firebaseapphostingdomain/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/firebase_app_hosting_domain google_firebase_app_hosting_domain}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/firebase_app_hosting_domain google_firebase_app_hosting_domain}.
 type FirebaseAppHostingDomain interface {
 	cdktf.TerraformResource
 	Backend() *string
@@ -30,6 +30,9 @@ type FirebaseAppHostingDomain interface {
 	CreateTime() *string
 	CustomDomainStatus() FirebaseAppHostingDomainCustomDomainStatusList
 	DeleteTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -130,6 +133,7 @@ type FirebaseAppHostingDomain interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutServe(value *FirebaseAppHostingDomainServe)
 	PutTimeouts(value *FirebaseAppHostingDomainTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -240,6 +244,26 @@ func (j *jsiiProxy_FirebaseAppHostingDomain) DeleteTime() *string {
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaseAppHostingDomain) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaseAppHostingDomain) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -536,7 +560,7 @@ func (j *jsiiProxy_FirebaseAppHostingDomain) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/firebase_app_hosting_domain google_firebase_app_hosting_domain} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/firebase_app_hosting_domain google_firebase_app_hosting_domain} Resource.
 func NewFirebaseAppHostingDomain(scope constructs.Construct, id *string, config *FirebaseAppHostingDomainConfig) FirebaseAppHostingDomain {
 	_init_.Initialize()
 
@@ -554,7 +578,7 @@ func NewFirebaseAppHostingDomain(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/firebase_app_hosting_domain google_firebase_app_hosting_domain} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/firebase_app_hosting_domain google_firebase_app_hosting_domain} Resource.
 func NewFirebaseAppHostingDomain_Override(f FirebaseAppHostingDomain, scope constructs.Construct, id *string, config *FirebaseAppHostingDomainConfig) {
 	_init_.Initialize()
 
@@ -594,6 +618,17 @@ func (j *jsiiProxy_FirebaseAppHostingDomain)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_FirebaseAppHostingDomain)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1060,6 +1095,14 @@ func (f *jsiiProxy_FirebaseAppHostingDomain) PutTimeouts(value *FirebaseAppHosti
 		f,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (f *jsiiProxy_FirebaseAppHostingDomain) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

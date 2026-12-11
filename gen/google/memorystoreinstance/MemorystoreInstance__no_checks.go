@@ -128,6 +128,10 @@ func validateMemorystoreInstance_IsTerraformResourceParameters(x interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_MemorystoreInstance) validateSetAclPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_MemorystoreInstance) validateSetAuthorizationModeParameters(val *string) error {
 	return nil
 }
@@ -137,6 +141,10 @@ func (j *jsiiProxy_MemorystoreInstance) validateSetConnectionParameters(val inte
 }
 
 func (j *jsiiProxy_MemorystoreInstance) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_MemorystoreInstance) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

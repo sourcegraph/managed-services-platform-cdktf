@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/provider/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs google-beta}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs google-beta}.
 type GoogleBetaProvider interface {
 	cdktf.TerraformProvider
 	AccessApprovalCustomEndpoint() *string
@@ -27,6 +27,15 @@ type GoogleBetaProvider interface {
 	AddTerraformAttributionLabel() interface{}
 	SetAddTerraformAttributionLabel(val interface{})
 	AddTerraformAttributionLabelInput() interface{}
+	AgenticApplicationsCustomEndpoint() *string
+	SetAgenticApplicationsCustomEndpoint(val *string)
+	AgenticApplicationsCustomEndpointInput() *string
+	AgentIdentityCustomEndpoint() *string
+	SetAgentIdentityCustomEndpoint(val *string)
+	AgentIdentityCustomEndpointInput() *string
+	AgentRegistryCustomEndpoint() *string
+	SetAgentRegistryCustomEndpoint(val *string)
+	AgentRegistryCustomEndpointInput() *string
 	Alias() *string
 	SetAlias(val *string)
 	AliasInput() *string
@@ -69,6 +78,9 @@ type GoogleBetaProvider interface {
 	BiglakeCustomEndpoint() *string
 	SetBiglakeCustomEndpoint(val *string)
 	BiglakeCustomEndpointInput() *string
+	BiglakeHiveCustomEndpoint() *string
+	SetBiglakeHiveCustomEndpoint(val *string)
+	BiglakeHiveCustomEndpointInput() *string
 	BiglakeIcebergCustomEndpoint() *string
 	SetBiglakeIcebergCustomEndpoint(val *string)
 	BiglakeIcebergCustomEndpointInput() *string
@@ -170,6 +182,9 @@ type GoogleBetaProvider interface {
 	CloudSecurityComplianceCustomEndpoint() *string
 	SetCloudSecurityComplianceCustomEndpoint(val *string)
 	CloudSecurityComplianceCustomEndpointInput() *string
+	CloudSupportCustomEndpoint() *string
+	SetCloudSupportCustomEndpoint(val *string)
+	CloudSupportCustomEndpointInput() *string
 	CloudTasksCustomEndpoint() *string
 	SetCloudTasksCustomEndpoint(val *string)
 	CloudTasksCustomEndpointInput() *string
@@ -182,6 +197,9 @@ type GoogleBetaProvider interface {
 	ComputeCustomEndpoint() *string
 	SetComputeCustomEndpoint(val *string)
 	ComputeCustomEndpointInput() *string
+	ConfigCustomEndpoint() *string
+	SetConfigCustomEndpoint(val *string)
+	ConfigCustomEndpointInput() *string
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
 	ContactCenterInsightsCustomEndpoint() *string
@@ -250,6 +268,9 @@ type GoogleBetaProvider interface {
 	DefaultLabels() *map[string]*string
 	SetDefaultLabels(val *map[string]*string)
 	DefaultLabelsInput() *map[string]*string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeploymentManagerCustomEndpoint() *string
 	SetDeploymentManagerCustomEndpoint(val *string)
 	DeploymentManagerCustomEndpointInput() *string
@@ -392,6 +413,9 @@ type GoogleBetaProvider interface {
 	KmsCustomEndpoint() *string
 	SetKmsCustomEndpoint(val *string)
 	KmsCustomEndpointInput() *string
+	LicenseManagerCustomEndpoint() *string
+	SetLicenseManagerCustomEndpoint(val *string)
+	LicenseManagerCustomEndpointInput() *string
 	LoggingCustomEndpoint() *string
 	SetLoggingCustomEndpoint(val *string)
 	LoggingCustomEndpointInput() *string
@@ -635,6 +659,9 @@ type GoogleBetaProvider interface {
 	VectorSearchCustomEndpoint() *string
 	SetVectorSearchCustomEndpoint(val *string)
 	VectorSearchCustomEndpointInput() *string
+	VertexAiAadCustomEndpoint() *string
+	SetVertexAiAadCustomEndpoint(val *string)
+	VertexAiAadCustomEndpointInput() *string
 	VertexAiCustomEndpoint() *string
 	SetVertexAiCustomEndpoint(val *string)
 	VertexAiCustomEndpointInput() *string
@@ -669,6 +696,9 @@ type GoogleBetaProvider interface {
 	ResetAccessToken()
 	ResetActiveDirectoryCustomEndpoint()
 	ResetAddTerraformAttributionLabel()
+	ResetAgenticApplicationsCustomEndpoint()
+	ResetAgentIdentityCustomEndpoint()
+	ResetAgentRegistryCustomEndpoint()
 	ResetAlias()
 	ResetAlloydbCustomEndpoint()
 	ResetApiGatewayCustomEndpoint()
@@ -683,6 +713,7 @@ type GoogleBetaProvider interface {
 	ResetBatching()
 	ResetBeyondcorpCustomEndpoint()
 	ResetBiglakeCustomEndpoint()
+	ResetBiglakeHiveCustomEndpoint()
 	ResetBiglakeIcebergCustomEndpoint()
 	ResetBigqueryAnalyticsHubCustomEndpoint()
 	ResetBigqueryConnectionCustomEndpoint()
@@ -716,10 +747,12 @@ type GoogleBetaProvider interface {
 	ResetCloudRunV2CustomEndpoint()
 	ResetCloudSchedulerCustomEndpoint()
 	ResetCloudSecurityComplianceCustomEndpoint()
+	ResetCloudSupportCustomEndpoint()
 	ResetCloudTasksCustomEndpoint()
 	ResetColabCustomEndpoint()
 	ResetComposerCustomEndpoint()
 	ResetComputeCustomEndpoint()
+	ResetConfigCustomEndpoint()
 	ResetContactCenterInsightsCustomEndpoint()
 	ResetContainerAnalysisCustomEndpoint()
 	ResetContainerAttachedCustomEndpoint()
@@ -742,6 +775,7 @@ type GoogleBetaProvider interface {
 	ResetDataprocMetastoreCustomEndpoint()
 	ResetDatastreamCustomEndpoint()
 	ResetDefaultLabels()
+	ResetDeletionPolicy()
 	ResetDeploymentManagerCustomEndpoint()
 	ResetDeveloperConnectCustomEndpoint()
 	ResetDialogflowCustomEndpoint()
@@ -788,6 +822,7 @@ type GoogleBetaProvider interface {
 	ResetIntegrationConnectorsCustomEndpoint()
 	ResetIntegrationsCustomEndpoint()
 	ResetKmsCustomEndpoint()
+	ResetLicenseManagerCustomEndpoint()
 	ResetLoggingCustomEndpoint()
 	ResetLookerCustomEndpoint()
 	ResetLustreCustomEndpoint()
@@ -868,6 +903,7 @@ type GoogleBetaProvider interface {
 	ResetUniverseDomain()
 	ResetUserProjectOverride()
 	ResetVectorSearchCustomEndpoint()
+	ResetVertexAiAadCustomEndpoint()
 	ResetVertexAiCustomEndpoint()
 	ResetVmwareengineCustomEndpoint()
 	ResetVpcAccessCustomEndpoint()
@@ -989,6 +1025,66 @@ func (j *jsiiProxy_GoogleBetaProvider) AddTerraformAttributionLabelInput() inter
 	_jsii_.Get(
 		j,
 		"addTerraformAttributionLabelInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) AgenticApplicationsCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agenticApplicationsCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) AgenticApplicationsCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agenticApplicationsCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) AgentIdentityCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentIdentityCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) AgentIdentityCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentIdentityCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) AgentRegistryCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentRegistryCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) AgentRegistryCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentRegistryCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -1269,6 +1365,26 @@ func (j *jsiiProxy_GoogleBetaProvider) BiglakeCustomEndpointInput() *string {
 	_jsii_.Get(
 		j,
 		"biglakeCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) BiglakeHiveCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"biglakeHiveCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) BiglakeHiveCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"biglakeHiveCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -1944,6 +2060,26 @@ func (j *jsiiProxy_GoogleBetaProvider) CloudSecurityComplianceCustomEndpointInpu
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBetaProvider) CloudSupportCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cloudSupportCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) CloudSupportCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cloudSupportCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBetaProvider) CloudTasksCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -2019,6 +2155,26 @@ func (j *jsiiProxy_GoogleBetaProvider) ComputeCustomEndpointInput() *string {
 	_jsii_.Get(
 		j,
 		"computeCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) ConfigCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"configCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) ConfigCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"configCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -2469,6 +2625,26 @@ func (j *jsiiProxy_GoogleBetaProvider) DefaultLabelsInput() *map[string]*string 
 	_jsii_.Get(
 		j,
 		"defaultLabelsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -3409,6 +3585,26 @@ func (j *jsiiProxy_GoogleBetaProvider) KmsCustomEndpointInput() *string {
 	_jsii_.Get(
 		j,
 		"kmsCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) LicenseManagerCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"licenseManagerCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) LicenseManagerCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"licenseManagerCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -5014,6 +5210,26 @@ func (j *jsiiProxy_GoogleBetaProvider) VectorSearchCustomEndpointInput() *string
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBetaProvider) VertexAiAadCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vertexAiAadCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBetaProvider) VertexAiAadCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vertexAiAadCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBetaProvider) VertexAiCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -5175,7 +5391,7 @@ func (j *jsiiProxy_GoogleBetaProvider) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs google-beta} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs google-beta} Resource.
 func NewGoogleBetaProvider(scope constructs.Construct, id *string, config *GoogleBetaProviderConfig) GoogleBetaProvider {
 	_init_.Initialize()
 
@@ -5193,7 +5409,7 @@ func NewGoogleBetaProvider(scope constructs.Construct, id *string, config *Googl
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs google-beta} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs google-beta} Resource.
 func NewGoogleBetaProvider_Override(g GoogleBetaProvider, scope constructs.Construct, id *string, config *GoogleBetaProviderConfig) {
 	_init_.Initialize()
 
@@ -5243,6 +5459,30 @@ func (j *jsiiProxy_GoogleBetaProvider)SetAddTerraformAttributionLabel(val interf
 	_jsii_.Set(
 		j,
 		"addTerraformAttributionLabel",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetAgenticApplicationsCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"agenticApplicationsCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetAgentIdentityCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"agentIdentityCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetAgentRegistryCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"agentRegistryCustomEndpoint",
 		val,
 	)
 }
@@ -5358,6 +5598,14 @@ func (j *jsiiProxy_GoogleBetaProvider)SetBiglakeCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"biglakeCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetBiglakeHiveCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"biglakeHiveCustomEndpoint",
 		val,
 	)
 }
@@ -5626,6 +5874,14 @@ func (j *jsiiProxy_GoogleBetaProvider)SetCloudSecurityComplianceCustomEndpoint(v
 	)
 }
 
+func (j *jsiiProxy_GoogleBetaProvider)SetCloudSupportCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"cloudSupportCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleBetaProvider)SetCloudTasksCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -5654,6 +5910,14 @@ func (j *jsiiProxy_GoogleBetaProvider)SetComputeCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"computeCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetConfigCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"configCustomEndpoint",
 		val,
 	)
 }
@@ -5830,6 +6094,14 @@ func (j *jsiiProxy_GoogleBetaProvider)SetDefaultLabels(val *map[string]*string) 
 	_jsii_.Set(
 		j,
 		"defaultLabels",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetDeletionPolicy(val *string) {
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -6201,6 +6473,14 @@ func (j *jsiiProxy_GoogleBetaProvider)SetKmsCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"kmsCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBetaProvider)SetLicenseManagerCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"licenseManagerCustomEndpoint",
 		val,
 	)
 }
@@ -6830,6 +7110,14 @@ func (j *jsiiProxy_GoogleBetaProvider)SetVectorSearchCustomEndpoint(val *string)
 	)
 }
 
+func (j *jsiiProxy_GoogleBetaProvider)SetVertexAiAadCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"vertexAiAadCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleBetaProvider)SetVertexAiCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -7059,6 +7347,30 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetAddTerraformAttributionLabel() {
 	)
 }
 
+func (g *jsiiProxy_GoogleBetaProvider) ResetAgenticApplicationsCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAgenticApplicationsCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetAgentIdentityCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAgentIdentityCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetAgentRegistryCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAgentRegistryCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleBetaProvider) ResetAlias() {
 	_jsii_.InvokeVoid(
 		g,
@@ -7167,6 +7479,14 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetBiglakeCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetBiglakeCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetBiglakeHiveCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetBiglakeHiveCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7435,6 +7755,14 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetCloudSecurityComplianceCustomEndpoin
 	)
 }
 
+func (g *jsiiProxy_GoogleBetaProvider) ResetCloudSupportCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetCloudSupportCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleBetaProvider) ResetCloudTasksCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
@@ -7463,6 +7791,14 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetComputeCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetComputeCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetConfigCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetConfigCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7639,6 +7975,14 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetDefaultLabels() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDefaultLabels",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -8007,6 +8351,14 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetKmsCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetKmsCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetLicenseManagerCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetLicenseManagerCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -8631,6 +8983,14 @@ func (g *jsiiProxy_GoogleBetaProvider) ResetVectorSearchCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetVectorSearchCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBetaProvider) ResetVertexAiAadCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetVertexAiAadCustomEndpoint",
 		nil, // no parameters
 	)
 }

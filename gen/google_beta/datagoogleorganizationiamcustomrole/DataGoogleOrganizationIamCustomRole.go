@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagoogleorganizationiamcustomrole/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_organization_iam_custom_role google_organization_iam_custom_role}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_organization_iam_custom_role google_organization_iam_custom_role}.
 type DataGoogleOrganizationIamCustomRole interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -21,6 +21,7 @@ type DataGoogleOrganizationIamCustomRole interface {
 	// Experimental.
 	SetCount(val interface{})
 	Deleted() cdktf.IResolvable
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -148,6 +149,16 @@ func (j *jsiiProxy_DataGoogleOrganizationIamCustomRole) Deleted() cdktf.IResolva
 	_jsii_.Get(
 		j,
 		"deleted",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOrganizationIamCustomRole) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -374,7 +385,7 @@ func (j *jsiiProxy_DataGoogleOrganizationIamCustomRole) Title() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_organization_iam_custom_role google_organization_iam_custom_role} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_organization_iam_custom_role google_organization_iam_custom_role} Data Source.
 func NewDataGoogleOrganizationIamCustomRole(scope constructs.Construct, id *string, config *DataGoogleOrganizationIamCustomRoleConfig) DataGoogleOrganizationIamCustomRole {
 	_init_.Initialize()
 
@@ -392,7 +403,7 @@ func NewDataGoogleOrganizationIamCustomRole(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_organization_iam_custom_role google_organization_iam_custom_role} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_organization_iam_custom_role google_organization_iam_custom_role} Data Source.
 func NewDataGoogleOrganizationIamCustomRole_Override(d DataGoogleOrganizationIamCustomRole, scope constructs.Construct, id *string, config *DataGoogleOrganizationIamCustomRoleConfig) {
 	_init_.Initialize()
 

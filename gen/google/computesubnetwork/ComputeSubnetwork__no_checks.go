@@ -116,6 +116,10 @@ func (j *jsiiProxy_ComputeSubnetwork) validateSetCountParameters(val interface{}
 	return nil
 }
 
+func (j *jsiiProxy_ComputeSubnetwork) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeSubnetwork) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

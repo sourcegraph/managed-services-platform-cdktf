@@ -9,9 +9,10 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglebackupdrdatasource/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_backup_dr_data_source google_backup_dr_data_source}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_backup_dr_data_source google_backup_dr_data_source}.
 type DataGoogleBackupDrDataSource interface {
 	cdktf.TerraformDataSource
+	BackupBlockedByVaultAccessRestriction() cdktf.IResolvable
 	BackupConfigInfo() DataGoogleBackupDrDataSourceBackupConfigInfoList
 	BackupCount() *string
 	BackupVaultId() *string
@@ -124,6 +125,16 @@ type DataGoogleBackupDrDataSource interface {
 // The jsii proxy struct for DataGoogleBackupDrDataSource
 type jsiiProxy_DataGoogleBackupDrDataSource struct {
 	internal.Type__cdktfTerraformDataSource
+}
+
+func (j *jsiiProxy_DataGoogleBackupDrDataSource) BackupBlockedByVaultAccessRestriction() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"backupBlockedByVaultAccessRestriction",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DataGoogleBackupDrDataSource) BackupConfigInfo() DataGoogleBackupDrDataSourceBackupConfigInfoList {
@@ -487,7 +498,7 @@ func (j *jsiiProxy_DataGoogleBackupDrDataSource) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_backup_dr_data_source google_backup_dr_data_source} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_backup_dr_data_source google_backup_dr_data_source} Data Source.
 func NewDataGoogleBackupDrDataSource(scope constructs.Construct, id *string, config *DataGoogleBackupDrDataSourceConfig) DataGoogleBackupDrDataSource {
 	_init_.Initialize()
 
@@ -505,7 +516,7 @@ func NewDataGoogleBackupDrDataSource(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_backup_dr_data_source google_backup_dr_data_source} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_backup_dr_data_source google_backup_dr_data_source} Data Source.
 func NewDataGoogleBackupDrDataSource_Override(d DataGoogleBackupDrDataSource, scope constructs.Construct, id *string, config *DataGoogleBackupDrDataSourceConfig) {
 	_init_.Initialize()
 

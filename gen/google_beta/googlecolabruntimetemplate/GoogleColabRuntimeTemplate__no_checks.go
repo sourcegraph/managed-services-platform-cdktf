@@ -132,6 +132,10 @@ func (j *jsiiProxy_GoogleColabRuntimeTemplate) validateSetCountParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_GoogleColabRuntimeTemplate) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleColabRuntimeTemplate) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

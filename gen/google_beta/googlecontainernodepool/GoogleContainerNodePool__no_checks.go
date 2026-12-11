@@ -76,6 +76,10 @@ func (g *jsiiProxy_GoogleContainerNodePool) validatePutAutoscalingParameters(val
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerNodePool) validatePutMaintenancePolicyParameters(value interface{}) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerNodePool) validatePutManagementParameters(value *GoogleContainerNodePoolManagement) error {
 	return nil
 }
@@ -136,7 +140,15 @@ func (j *jsiiProxy_GoogleContainerNodePool) validateSetCountParameters(val inter
 	return nil
 }
 
+func (j *jsiiProxy_GoogleContainerNodePool) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleContainerNodePool) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerNodePool) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
 	return nil
 }
 

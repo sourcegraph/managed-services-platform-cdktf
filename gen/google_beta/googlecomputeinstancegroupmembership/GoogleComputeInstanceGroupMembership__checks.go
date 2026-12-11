@@ -345,6 +345,14 @@ func (j *jsiiProxy_GoogleComputeInstanceGroupMembership) validateSetCountParamet
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeInstanceGroupMembership) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeInstanceGroupMembership) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

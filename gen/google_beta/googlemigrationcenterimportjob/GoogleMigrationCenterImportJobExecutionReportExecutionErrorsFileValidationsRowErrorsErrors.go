@@ -1,0 +1,6 @@
+package googlemigrationcenterimportjob
+
+
+type GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrors struct {
+}
+

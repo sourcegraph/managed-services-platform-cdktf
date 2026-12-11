@@ -4,7 +4,7 @@ package googlevertexaireasoningengine
 type GoogleVertexAiReasoningEngineSpecDeploymentSpecEnv struct {
 	// The name of the environment variable. Must be a valid C identifier.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_reasoning_engine#name GoogleVertexAiReasoningEngine#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_reasoning_engine#name GoogleVertexAiReasoningEngine#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Variables that reference a $(VAR_NAME) are expanded using the previous defined environment variables in the container and any service environment variables.
 	//
@@ -15,7 +15,7 @@ type GoogleVertexAiReasoningEngineSpecDeploymentSpecEnv struct {
 	// be expanded, regardless of whether the variable exists
 	// or not.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_reasoning_engine#value GoogleVertexAiReasoningEngine#value}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_reasoning_engine#value GoogleVertexAiReasoningEngine#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

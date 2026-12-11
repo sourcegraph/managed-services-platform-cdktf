@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlesqldatabaseinstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_sql_database_instance google_sql_database_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_sql_database_instance google_sql_database_instance}.
 type GoogleSqlDatabaseInstance interface {
 	cdktf.TerraformResource
 	AvailableMaintenanceVersions() *[]*string
@@ -34,6 +34,9 @@ type GoogleSqlDatabaseInstance interface {
 	DatabaseVersion() *string
 	SetDatabaseVersion(val *string)
 	DatabaseVersionInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -46,6 +49,9 @@ type GoogleSqlDatabaseInstance interface {
 	EncryptionKeyName() *string
 	SetEncryptionKeyName(val *string)
 	EncryptionKeyNameInput() *string
+	EnforceNewSqlNetworkArchitecture() interface{}
+	SetEnforceNewSqlNetworkArchitecture(val interface{})
+	EnforceNewSqlNetworkArchitectureInput() interface{}
 	FinalBackupDescription() *string
 	SetFinalBackupDescription(val *string)
 	FinalBackupDescriptionInput() *string
@@ -61,6 +67,9 @@ type GoogleSqlDatabaseInstance interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IncludeReplicasForMajorVersionUpgrade() interface{}
+	SetIncludeReplicasForMajorVersionUpgrade(val interface{})
+	IncludeReplicasForMajorVersionUpgradeInput() interface{}
 	InstanceType() *string
 	SetInstanceType(val *string)
 	InstanceTypeInput() *string
@@ -127,6 +136,9 @@ type GoogleSqlDatabaseInstance interface {
 	ServiceAccountEmailAddress() *string
 	Settings() GoogleSqlDatabaseInstanceSettingsOutputReference
 	SettingsInput() *GoogleSqlDatabaseInstanceSettings
+	SwitchTransactionLogsToCloudStorageEnabled() interface{}
+	SetSwitchTransactionLogsToCloudStorageEnabled(val interface{})
+	SwitchTransactionLogsToCloudStorageEnabledInput() interface{}
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -187,10 +199,13 @@ type GoogleSqlDatabaseInstance interface {
 	PutTimeouts(value *GoogleSqlDatabaseInstanceTimeouts)
 	ResetBackupdrBackup()
 	ResetClone()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetEncryptionKeyName()
+	ResetEnforceNewSqlNetworkArchitecture()
 	ResetFinalBackupDescription()
 	ResetId()
+	ResetIncludeReplicasForMajorVersionUpgrade()
 	ResetInstanceType()
 	ResetMaintenanceVersion()
 	ResetMasterInstanceName()
@@ -210,6 +225,7 @@ type GoogleSqlDatabaseInstance interface {
 	ResetRootPasswordWo()
 	ResetRootPasswordWoVersion()
 	ResetSettings()
+	ResetSwitchTransactionLogsToCloudStorageEnabled()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -349,6 +365,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) DatabaseVersionInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstance) DeletionProtection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -414,6 +450,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) EncryptionKeyNameInput() *string {
 	_jsii_.Get(
 		j,
 		"encryptionKeyNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) EnforceNewSqlNetworkArchitecture() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enforceNewSqlNetworkArchitecture",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) EnforceNewSqlNetworkArchitectureInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enforceNewSqlNetworkArchitectureInput",
 		&returns,
 	)
 	return returns
@@ -494,6 +550,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) IncludeReplicasForMajorVersionUpgrade() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeReplicasForMajorVersionUpgrade",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) IncludeReplicasForMajorVersionUpgradeInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeReplicasForMajorVersionUpgradeInput",
 		&returns,
 	)
 	return returns
@@ -939,6 +1015,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) SettingsInput() *GoogleSqlDatabase
 	return returns
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) SwitchTransactionLogsToCloudStorageEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"switchTransactionLogsToCloudStorageEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) SwitchTransactionLogsToCloudStorageEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"switchTransactionLogsToCloudStorageEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstance) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -990,7 +1086,7 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_sql_database_instance google_sql_database_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_sql_database_instance google_sql_database_instance} Resource.
 func NewGoogleSqlDatabaseInstance(scope constructs.Construct, id *string, config *GoogleSqlDatabaseInstanceConfig) GoogleSqlDatabaseInstance {
 	_init_.Initialize()
 
@@ -1008,7 +1104,7 @@ func NewGoogleSqlDatabaseInstance(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_sql_database_instance google_sql_database_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_sql_database_instance google_sql_database_instance} Resource.
 func NewGoogleSqlDatabaseInstance_Override(g GoogleSqlDatabaseInstance, scope constructs.Construct, id *string, config *GoogleSqlDatabaseInstanceConfig) {
 	_init_.Initialize()
 
@@ -1063,6 +1159,17 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetDatabaseVersion(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetDeletionProtection(val interface{}) {
 	if err := j.validateSetDeletionProtectionParameters(val); err != nil {
 		panic(err)
@@ -1093,6 +1200,17 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetEncryptionKeyName(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetEnforceNewSqlNetworkArchitecture(val interface{}) {
+	if err := j.validateSetEnforceNewSqlNetworkArchitectureParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enforceNewSqlNetworkArchitecture",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetFinalBackupDescription(val *string) {
 	if err := j.validateSetFinalBackupDescriptionParameters(val); err != nil {
 		panic(err)
@@ -1119,6 +1237,17 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetIncludeReplicasForMajorVersionUpgrade(val interface{}) {
+	if err := j.validateSetIncludeReplicasForMajorVersionUpgradeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"includeReplicasForMajorVersionUpgrade",
 		val,
 	)
 }
@@ -1270,6 +1399,17 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetRootPasswordWoVersion(val *strin
 	_jsii_.Set(
 		j,
 		"rootPasswordWoVersion",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance)SetSwitchTransactionLogsToCloudStorageEnabled(val interface{}) {
+	if err := j.validateSetSwitchTransactionLogsToCloudStorageEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"switchTransactionLogsToCloudStorageEnabled",
 		val,
 	)
 }
@@ -1720,6 +1860,14 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetClone() {
 	)
 }
 
+func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1736,6 +1884,14 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetEncryptionKeyName() {
 	)
 }
 
+func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetEnforceNewSqlNetworkArchitecture() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetEnforceNewSqlNetworkArchitecture",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetFinalBackupDescription() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1748,6 +1904,14 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetIncludeReplicasForMajorVersionUpgrade() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIncludeReplicasForMajorVersionUpgrade",
 		nil, // no parameters
 	)
 }
@@ -1884,6 +2048,14 @@ func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetSettings() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetSettings",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleSqlDatabaseInstance) ResetSwitchTransactionLogsToCloudStorageEnabled() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetSwitchTransactionLogsToCloudStorageEnabled",
 		nil, // no parameters
 	)
 }

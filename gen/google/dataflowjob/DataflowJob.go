@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/dataflowjob/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataflow_job google_dataflow_job}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataflow_job google_dataflow_job}.
 type DataflowJob interface {
 	cdktf.TerraformResource
 	AdditionalExperiments() *[]*string
@@ -27,6 +27,9 @@ type DataflowJob interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -173,6 +176,7 @@ type DataflowJob interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *DataflowJobTimeouts)
 	ResetAdditionalExperiments()
+	ResetDeletionPolicy()
 	ResetEnableStreamingEngine()
 	ResetId()
 	ResetIpConfiguration()
@@ -267,6 +271,26 @@ func (j *jsiiProxy_DataflowJob) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataflowJob) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataflowJob) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -863,7 +887,7 @@ func (j *jsiiProxy_DataflowJob) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataflow_job google_dataflow_job} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataflow_job google_dataflow_job} Resource.
 func NewDataflowJob(scope constructs.Construct, id *string, config *DataflowJobConfig) DataflowJob {
 	_init_.Initialize()
 
@@ -881,7 +905,7 @@ func NewDataflowJob(scope constructs.Construct, id *string, config *DataflowJobC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataflow_job google_dataflow_job} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataflow_job google_dataflow_job} Resource.
 func NewDataflowJob_Override(d DataflowJob, scope constructs.Construct, id *string, config *DataflowJobConfig) {
 	_init_.Initialize()
 
@@ -921,6 +945,17 @@ func (j *jsiiProxy_DataflowJob)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataflowJob)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1559,6 +1594,14 @@ func (d *jsiiProxy_DataflowJob) ResetAdditionalExperiments() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetAdditionalExperiments",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataflowJob) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

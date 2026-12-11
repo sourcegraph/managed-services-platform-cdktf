@@ -4,7 +4,7 @@ package googlevertexaireasoningengine
 type GoogleVertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig struct {
 	// dns_peering_configs block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_reasoning_engine#dns_peering_configs GoogleVertexAiReasoningEngine#dns_peering_configs}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_reasoning_engine#dns_peering_configs GoogleVertexAiReasoningEngine#dns_peering_configs}
 	DnsPeeringConfigs interface{} `field:"optional" json:"dnsPeeringConfigs" yaml:"dnsPeeringConfigs"`
 	// Optional.
 	//
@@ -13,7 +13,7 @@ type GoogleVertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig struct {
 	// To specify this field, you must have already created a network attachment.
 	// This field is only used for resources using PSC-Interface.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_reasoning_engine#network_attachment GoogleVertexAiReasoningEngine#network_attachment}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_reasoning_engine#network_attachment GoogleVertexAiReasoningEngine#network_attachment}
 	NetworkAttachment *string `field:"optional" json:"networkAttachment" yaml:"networkAttachment"`
 }
 

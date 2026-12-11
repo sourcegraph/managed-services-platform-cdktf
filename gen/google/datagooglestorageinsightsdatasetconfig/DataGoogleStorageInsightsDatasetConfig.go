@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglestorageinsightsdatasetconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/storage_insights_dataset_config google_storage_insights_dataset_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/storage_insights_dataset_config google_storage_insights_dataset_config}.
 type DataGoogleStorageInsightsDatasetConfig interface {
 	cdktf.TerraformDataSource
 	ActivityDataRetentionPeriodDays() *float64
@@ -26,6 +26,7 @@ type DataGoogleStorageInsightsDatasetConfig interface {
 	SetDatasetConfigId(val *string)
 	DatasetConfigIdInput() *string
 	DatasetConfigState() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -206,6 +207,16 @@ func (j *jsiiProxy_DataGoogleStorageInsightsDatasetConfig) DatasetConfigState() 
 	_jsii_.Get(
 		j,
 		"datasetConfigState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleStorageInsightsDatasetConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -552,7 +563,7 @@ func (j *jsiiProxy_DataGoogleStorageInsightsDatasetConfig) UpdateTime() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/storage_insights_dataset_config google_storage_insights_dataset_config} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/storage_insights_dataset_config google_storage_insights_dataset_config} Data Source.
 func NewDataGoogleStorageInsightsDatasetConfig(scope constructs.Construct, id *string, config *DataGoogleStorageInsightsDatasetConfigConfig) DataGoogleStorageInsightsDatasetConfig {
 	_init_.Initialize()
 
@@ -570,7 +581,7 @@ func NewDataGoogleStorageInsightsDatasetConfig(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/storage_insights_dataset_config google_storage_insights_dataset_config} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/storage_insights_dataset_config google_storage_insights_dataset_config} Data Source.
 func NewDataGoogleStorageInsightsDatasetConfig_Override(d DataGoogleStorageInsightsDatasetConfig, scope constructs.Construct, id *string, config *DataGoogleStorageInsightsDatasetConfigConfig) {
 	_init_.Initialize()
 

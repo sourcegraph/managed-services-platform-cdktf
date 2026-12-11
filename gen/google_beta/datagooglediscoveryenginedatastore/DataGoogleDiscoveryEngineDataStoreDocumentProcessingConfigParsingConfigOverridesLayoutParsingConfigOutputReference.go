@@ -25,7 +25,9 @@ type DataGoogleDiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOver
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EnableGetProcessedDocument() cdktf.IResolvable
 	EnableImageAnnotation() cdktf.IResolvable
+	EnableLlmLayoutParsing() cdktf.IResolvable
 	EnableTableAnnotation() cdktf.IResolvable
 	ExcludeHtmlClasses() *[]*string
 	ExcludeHtmlElements() *[]*string
@@ -112,11 +114,31 @@ func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStoreDocumentProcessingConfigPar
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference) EnableGetProcessedDocument() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"enableGetProcessedDocument",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference) EnableImageAnnotation() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 	_jsii_.Get(
 		j,
 		"enableImageAnnotation",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference) EnableLlmLayoutParsing() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"enableLlmLayoutParsing",
 		&returns,
 	)
 	return returns

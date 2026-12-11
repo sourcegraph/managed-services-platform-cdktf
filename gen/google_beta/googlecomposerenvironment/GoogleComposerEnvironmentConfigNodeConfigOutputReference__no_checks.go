@@ -48,6 +48,10 @@ func (g *jsiiProxy_GoogleComposerEnvironmentConfigNodeConfigOutputReference) val
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComposerEnvironmentConfigNodeConfigOutputReference) validatePutTrafficRoutingConfigParameters(value *GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComposerEnvironmentConfigNodeConfigOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

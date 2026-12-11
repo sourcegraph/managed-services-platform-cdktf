@@ -9,9 +9,12 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/rediscluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/redis_cluster google_redis_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/redis_cluster google_redis_cluster}.
 type RedisCluster interface {
 	cdktf.TerraformResource
+	AclPolicy() *string
+	SetAclPolicy(val *string)
+	AclPolicyInput() *string
 	AuthorizationMode() *string
 	SetAuthorizationMode(val *string)
 	AuthorizationModeInput() *string
@@ -34,6 +37,9 @@ type RedisCluster interface {
 	CreateTime() *string
 	CrossClusterReplicationConfig() RedisClusterCrossClusterReplicationConfigOutputReference
 	CrossClusterReplicationConfigInput() *RedisClusterCrossClusterReplicationConfig
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtectionEnabled() interface{}
 	SetDeletionProtectionEnabled(val interface{})
 	DeletionProtectionEnabledInput() interface{}
@@ -57,6 +63,7 @@ type RedisCluster interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IsAclPolicyInSync() cdktf.IResolvable
 	KmsKey() *string
 	SetKmsKey(val *string)
 	KmsKeyInput() *string
@@ -192,9 +199,11 @@ type RedisCluster interface {
 	PutPscConfigs(value interface{})
 	PutTimeouts(value *RedisClusterTimeouts)
 	PutZoneDistributionConfig(value *RedisClusterZoneDistributionConfig)
+	ResetAclPolicy()
 	ResetAuthorizationMode()
 	ResetAutomatedBackupConfig()
 	ResetCrossClusterReplicationConfig()
+	ResetDeletionPolicy()
 	ResetDeletionProtectionEnabled()
 	ResetGcsSource()
 	ResetId()
@@ -235,6 +244,26 @@ type RedisCluster interface {
 // The jsii proxy struct for RedisCluster
 type jsiiProxy_RedisCluster struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_RedisCluster) AclPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"aclPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RedisCluster) AclPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"aclPolicyInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_RedisCluster) AuthorizationMode() *string {
@@ -367,6 +396,26 @@ func (j *jsiiProxy_RedisCluster) CrossClusterReplicationConfigInput() *RedisClus
 	return returns
 }
 
+func (j *jsiiProxy_RedisCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RedisCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_RedisCluster) DeletionProtectionEnabled() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -492,6 +541,16 @@ func (j *jsiiProxy_RedisCluster) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RedisCluster) IsAclPolicyInSync() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"isAclPolicyInSync",
 		&returns,
 	)
 	return returns
@@ -1058,7 +1117,7 @@ func (j *jsiiProxy_RedisCluster) ZoneDistributionConfigInput() *RedisClusterZone
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/redis_cluster google_redis_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/redis_cluster google_redis_cluster} Resource.
 func NewRedisCluster(scope constructs.Construct, id *string, config *RedisClusterConfig) RedisCluster {
 	_init_.Initialize()
 
@@ -1076,7 +1135,7 @@ func NewRedisCluster(scope constructs.Construct, id *string, config *RedisCluste
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/redis_cluster google_redis_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/redis_cluster google_redis_cluster} Resource.
 func NewRedisCluster_Override(r RedisCluster, scope constructs.Construct, id *string, config *RedisClusterConfig) {
 	_init_.Initialize()
 
@@ -1084,6 +1143,17 @@ func NewRedisCluster_Override(r RedisCluster, scope constructs.Construct, id *st
 		"@cdktf/provider-google.redisCluster.RedisCluster",
 		[]interface{}{scope, id, config},
 		r,
+	)
+}
+
+func (j *jsiiProxy_RedisCluster)SetAclPolicy(val *string) {
+	if err := j.validateSetAclPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"aclPolicy",
+		val,
 	)
 }
 
@@ -1116,6 +1186,17 @@ func (j *jsiiProxy_RedisCluster)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_RedisCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1783,6 +1864,14 @@ func (r *jsiiProxy_RedisCluster) PutZoneDistributionConfig(value *RedisClusterZo
 	)
 }
 
+func (r *jsiiProxy_RedisCluster) ResetAclPolicy() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetAclPolicy",
+		nil, // no parameters
+	)
+}
+
 func (r *jsiiProxy_RedisCluster) ResetAuthorizationMode() {
 	_jsii_.InvokeVoid(
 		r,
@@ -1803,6 +1892,14 @@ func (r *jsiiProxy_RedisCluster) ResetCrossClusterReplicationConfig() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetCrossClusterReplicationConfig",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_RedisCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

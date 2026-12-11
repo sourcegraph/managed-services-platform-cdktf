@@ -375,6 +375,14 @@ func (j *jsiiProxy_GoogleIamFoldersPolicyBinding) validateSetCountParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_GoogleIamFoldersPolicyBinding) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleIamFoldersPolicyBinding) validateSetDisplayNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

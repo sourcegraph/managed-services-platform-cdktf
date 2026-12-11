@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecomputeinterconnect/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_interconnect google_compute_interconnect}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_interconnect google_compute_interconnect}.
 type GoogleComputeInterconnect interface {
 	cdktf.TerraformResource
 	AaiEnabled() interface{}
@@ -38,6 +38,9 @@ type GoogleComputeInterconnect interface {
 	CustomerName() *string
 	SetCustomerName(val *string)
 	CustomerNameInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -46,6 +49,7 @@ type GoogleComputeInterconnect interface {
 	SetDescription(val *string)
 	DescriptionInput() *string
 	EffectiveLabels() cdktf.StringMap
+	EffectiveLocation() *string
 	ExpectedOutages() GoogleComputeInterconnectExpectedOutagesList
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
@@ -182,6 +186,7 @@ type GoogleComputeInterconnect interface {
 	ResetAdminEnabled()
 	ResetApplicationAwareInterconnect()
 	ResetCustomerName()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -364,6 +369,26 @@ func (j *jsiiProxy_GoogleComputeInterconnect) CustomerNameInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleComputeInterconnect) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeInterconnect) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleComputeInterconnect) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -399,6 +424,16 @@ func (j *jsiiProxy_GoogleComputeInterconnect) EffectiveLabels() cdktf.StringMap 
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputeInterconnect) EffectiveLocation() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveLocation",
 		&returns,
 	)
 	return returns
@@ -945,7 +980,7 @@ func (j *jsiiProxy_GoogleComputeInterconnect) WireGroups() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_interconnect google_compute_interconnect} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_interconnect google_compute_interconnect} Resource.
 func NewGoogleComputeInterconnect(scope constructs.Construct, id *string, config *GoogleComputeInterconnectConfig) GoogleComputeInterconnect {
 	_init_.Initialize()
 
@@ -963,7 +998,7 @@ func NewGoogleComputeInterconnect(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_interconnect google_compute_interconnect} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_interconnect google_compute_interconnect} Resource.
 func NewGoogleComputeInterconnect_Override(g GoogleComputeInterconnect, scope constructs.Construct, id *string, config *GoogleComputeInterconnectConfig) {
 	_init_.Initialize()
 
@@ -1025,6 +1060,17 @@ func (j *jsiiProxy_GoogleComputeInterconnect)SetCustomerName(val *string) {
 	_jsii_.Set(
 		j,
 		"customerName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleComputeInterconnect)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1643,6 +1689,14 @@ func (g *jsiiProxy_GoogleComputeInterconnect) ResetCustomerName() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetCustomerName",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleComputeInterconnect) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

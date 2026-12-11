@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/projectservice/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/project_service google_project_service}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/project_service google_project_service}.
 type ProjectService interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type ProjectService interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -119,6 +122,7 @@ type ProjectService interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ProjectServiceTimeouts)
+	ResetDeletionPolicy()
 	ResetDisableDependentServices()
 	ResetDisableOnDestroy()
 	ResetId()
@@ -180,6 +184,26 @@ func (j *jsiiProxy_ProjectService) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ProjectService) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ProjectService) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -426,7 +450,7 @@ func (j *jsiiProxy_ProjectService) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/project_service google_project_service} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/project_service google_project_service} Resource.
 func NewProjectService(scope constructs.Construct, id *string, config *ProjectServiceConfig) ProjectService {
 	_init_.Initialize()
 
@@ -444,7 +468,7 @@ func NewProjectService(scope constructs.Construct, id *string, config *ProjectSe
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/project_service google_project_service} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/project_service google_project_service} Resource.
 func NewProjectService_Override(p ProjectService, scope constructs.Construct, id *string, config *ProjectServiceConfig) {
 	_init_.Initialize()
 
@@ -473,6 +497,17 @@ func (j *jsiiProxy_ProjectService)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ProjectService)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -939,6 +974,14 @@ func (p *jsiiProxy_ProjectService) PutTimeouts(value *ProjectServiceTimeouts) {
 		p,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_ProjectService) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

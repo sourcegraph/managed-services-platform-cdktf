@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglecomposeruserworkloadssecret/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_composer_user_workloads_secret google_composer_user_workloads_secret}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_composer_user_workloads_secret google_composer_user_workloads_secret}.
 type DataGoogleComposerUserWorkloadsSecret interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -21,6 +21,7 @@ type DataGoogleComposerUserWorkloadsSecret interface {
 	// Experimental.
 	SetCount(val interface{})
 	Data() cdktf.StringMap
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -151,6 +152,16 @@ func (j *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) Data() cdktf.StringMap
 	_jsii_.Get(
 		j,
 		"data",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -367,7 +378,7 @@ func (j *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) TerraformResourceType(
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_composer_user_workloads_secret google_composer_user_workloads_secret} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_composer_user_workloads_secret google_composer_user_workloads_secret} Data Source.
 func NewDataGoogleComposerUserWorkloadsSecret(scope constructs.Construct, id *string, config *DataGoogleComposerUserWorkloadsSecretConfig) DataGoogleComposerUserWorkloadsSecret {
 	_init_.Initialize()
 
@@ -385,7 +396,7 @@ func NewDataGoogleComposerUserWorkloadsSecret(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_composer_user_workloads_secret google_composer_user_workloads_secret} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_composer_user_workloads_secret google_composer_user_workloads_secret} Data Source.
 func NewDataGoogleComposerUserWorkloadsSecret_Override(d DataGoogleComposerUserWorkloadsSecret, scope constructs.Construct, id *string, config *DataGoogleComposerUserWorkloadsSecretConfig) {
 	_init_.Initialize()
 

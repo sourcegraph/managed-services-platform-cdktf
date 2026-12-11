@@ -10,6 +10,7 @@ import (
 
 type DataGoogleBackupDrDataSourcesDataSourcesOutputReference interface {
 	cdktf.ComplexObject
+	BackupBlockedByVaultAccessRestriction() cdktf.IResolvable
 	BackupConfigInfo() DataGoogleBackupDrDataSourcesDataSourcesBackupConfigInfoList
 	BackupCount() *string
 	// the index of the complex object in a list.
@@ -86,6 +87,16 @@ type DataGoogleBackupDrDataSourcesDataSourcesOutputReference interface {
 // The jsii proxy struct for DataGoogleBackupDrDataSourcesDataSourcesOutputReference
 type jsiiProxy_DataGoogleBackupDrDataSourcesDataSourcesOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_DataGoogleBackupDrDataSourcesDataSourcesOutputReference) BackupBlockedByVaultAccessRestriction() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"backupBlockedByVaultAccessRestriction",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DataGoogleBackupDrDataSourcesDataSourcesOutputReference) BackupConfigInfo() DataGoogleBackupDrDataSourcesDataSourcesBackupConfigInfoList {

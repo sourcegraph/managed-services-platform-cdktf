@@ -204,6 +204,17 @@ func (g *jsiiProxy_GoogleDataplexDataProduct) validateOverrideLogicalIdParameter
 	return nil
 }
 
+func (g *jsiiProxy_GoogleDataplexDataProduct) validatePutAccessApprovalConfigParameters(value *GoogleDataplexDataProductAccessApprovalConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleDataplexDataProduct) validatePutAccessGroupsParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -384,6 +395,14 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDataProductIdParameters
 	return nil
 }
 
+func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -393,6 +412,14 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDescriptionParameters(v
 }
 
 func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDisplayNameParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetIconParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

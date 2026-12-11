@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/discoveryengineaclconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_acl_config google_discovery_engine_acl_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_acl_config google_discovery_engine_acl_config}.
 type DiscoveryEngineAclConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -413,7 +413,7 @@ func (j *jsiiProxy_DiscoveryEngineAclConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_acl_config google_discovery_engine_acl_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_acl_config google_discovery_engine_acl_config} Resource.
 func NewDiscoveryEngineAclConfig(scope constructs.Construct, id *string, config *DiscoveryEngineAclConfigConfig) DiscoveryEngineAclConfig {
 	_init_.Initialize()
 
@@ -431,7 +431,7 @@ func NewDiscoveryEngineAclConfig(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_acl_config google_discovery_engine_acl_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/discovery_engine_acl_config google_discovery_engine_acl_config} Resource.
 func NewDiscoveryEngineAclConfig_Override(d DiscoveryEngineAclConfig, scope constructs.Construct, id *string, config *DiscoveryEngineAclConfigConfig) {
 	_init_.Initialize()
 

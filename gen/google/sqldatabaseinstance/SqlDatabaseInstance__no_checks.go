@@ -132,6 +132,10 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetDatabaseVersionParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -140,11 +144,19 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetEncryptionKeyNameParameters(v
 	return nil
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetEnforceNewSqlNetworkArchitectureParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetFinalBackupDescriptionParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetIncludeReplicasForMajorVersionUpgradeParameters(val interface{}) error {
 	return nil
 }
 
@@ -197,6 +209,10 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetRootPasswordWoParameters(val 
 }
 
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetRootPasswordWoVersionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetSwitchTransactionLogsToCloudStorageEnabledParameters(val interface{}) error {
 	return nil
 }
 

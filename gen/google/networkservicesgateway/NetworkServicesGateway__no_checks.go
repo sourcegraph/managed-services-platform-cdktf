@@ -96,6 +96,10 @@ func (j *jsiiProxy_NetworkServicesGateway) validateSetAddressesParameters(val *[
 	return nil
 }
 
+func (j *jsiiProxy_NetworkServicesGateway) validateSetAllowGlobalAccessParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_NetworkServicesGateway) validateSetAllPortsParameters(val interface{}) error {
 	return nil
 }
@@ -113,6 +117,10 @@ func (j *jsiiProxy_NetworkServicesGateway) validateSetCountParameters(val interf
 }
 
 func (j *jsiiProxy_NetworkServicesGateway) validateSetDeleteSwgAutogenRouterOnDestroyParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetworkServicesGateway) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

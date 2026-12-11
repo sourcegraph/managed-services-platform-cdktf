@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/workbenchinstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workbench_instance google_workbench_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/workbench_instance google_workbench_instance}.
 type WorkbenchInstance interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -26,6 +26,9 @@ type WorkbenchInstance interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	Creator() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -37,6 +40,9 @@ type WorkbenchInstance interface {
 	SetDisableProxyAccess(val interface{})
 	DisableProxyAccessInput() interface{}
 	EffectiveLabels() cdktf.StringMap
+	EnableDeletionProtection() interface{}
+	SetEnableDeletionProtection(val interface{})
+	EnableDeletionProtectionInput() interface{}
 	EnableManagedEuc() interface{}
 	SetEnableManagedEuc(val interface{})
 	EnableManagedEucInput() interface{}
@@ -150,8 +156,10 @@ type WorkbenchInstance interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutGceSetup(value *WorkbenchInstanceGceSetup)
 	PutTimeouts(value *WorkbenchInstanceTimeouts)
+	ResetDeletionPolicy()
 	ResetDesiredState()
 	ResetDisableProxyAccess()
+	ResetEnableDeletionProtection()
 	ResetEnableManagedEuc()
 	ResetEnableThirdPartyIdentity()
 	ResetGceSetup()
@@ -242,6 +250,26 @@ func (j *jsiiProxy_WorkbenchInstance) Creator() *string {
 	return returns
 }
 
+func (j *jsiiProxy_WorkbenchInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkbenchInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_WorkbenchInstance) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -297,6 +325,26 @@ func (j *jsiiProxy_WorkbenchInstance) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkbenchInstance) EnableDeletionProtection() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableDeletionProtection",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkbenchInstance) EnableDeletionProtectionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableDeletionProtectionInput",
 		&returns,
 	)
 	return returns
@@ -703,7 +751,7 @@ func (j *jsiiProxy_WorkbenchInstance) UpgradeHistory() WorkbenchInstanceUpgradeH
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workbench_instance google_workbench_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/workbench_instance google_workbench_instance} Resource.
 func NewWorkbenchInstance(scope constructs.Construct, id *string, config *WorkbenchInstanceConfig) WorkbenchInstance {
 	_init_.Initialize()
 
@@ -721,7 +769,7 @@ func NewWorkbenchInstance(scope constructs.Construct, id *string, config *Workbe
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workbench_instance google_workbench_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/workbench_instance google_workbench_instance} Resource.
 func NewWorkbenchInstance_Override(w WorkbenchInstance, scope constructs.Construct, id *string, config *WorkbenchInstanceConfig) {
 	_init_.Initialize()
 
@@ -754,6 +802,17 @@ func (j *jsiiProxy_WorkbenchInstance)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_WorkbenchInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_WorkbenchInstance)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -780,6 +839,17 @@ func (j *jsiiProxy_WorkbenchInstance)SetDisableProxyAccess(val interface{}) {
 	_jsii_.Set(
 		j,
 		"disableProxyAccess",
+		val,
+	)
+}
+
+func (j *jsiiProxy_WorkbenchInstance)SetEnableDeletionProtection(val interface{}) {
+	if err := j.validateSetEnableDeletionProtectionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enableDeletionProtection",
 		val,
 	)
 }
@@ -1296,6 +1366,14 @@ func (w *jsiiProxy_WorkbenchInstance) PutTimeouts(value *WorkbenchInstanceTimeou
 	)
 }
 
+func (w *jsiiProxy_WorkbenchInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		w,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (w *jsiiProxy_WorkbenchInstance) ResetDesiredState() {
 	_jsii_.InvokeVoid(
 		w,
@@ -1308,6 +1386,14 @@ func (w *jsiiProxy_WorkbenchInstance) ResetDisableProxyAccess() {
 	_jsii_.InvokeVoid(
 		w,
 		"resetDisableProxyAccess",
+		nil, // no parameters
+	)
+}
+
+func (w *jsiiProxy_WorkbenchInstance) ResetEnableDeletionProtection() {
+	_jsii_.InvokeVoid(
+		w,
+		"resetEnableDeletionProtection",
 		nil, // no parameters
 	)
 }

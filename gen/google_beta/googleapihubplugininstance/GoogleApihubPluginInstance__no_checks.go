@@ -108,6 +108,10 @@ func (j *jsiiProxy_GoogleApihubPluginInstance) validateSetCountParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_GoogleApihubPluginInstance) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleApihubPluginInstance) validateSetDisableParameters(val interface{}) error {
 	return nil
 }
@@ -141,6 +145,10 @@ func (j *jsiiProxy_GoogleApihubPluginInstance) validateSetProjectParameters(val 
 }
 
 func (j *jsiiProxy_GoogleApihubPluginInstance) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleApihubPluginInstance) validateSetSourceProjectIdParameters(val *string) error {
 	return nil
 }
 

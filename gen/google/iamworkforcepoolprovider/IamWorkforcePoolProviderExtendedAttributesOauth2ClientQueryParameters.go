@@ -8,7 +8,7 @@ type IamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters struc
 	// filter used to request specific groups for users from IdP. By default, all of the groups associated with the user are fetched. The
 	// groups should be security enabled. See https://learn.microsoft.com/en-us/graph/search-query-parameter for more details.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workforce_pool_provider#filter IamWorkforcePoolProvider#filter}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workforce_pool_provider#filter IamWorkforcePoolProvider#filter}
 	Filter *string `field:"optional" json:"filter" yaml:"filter"`
 }
 

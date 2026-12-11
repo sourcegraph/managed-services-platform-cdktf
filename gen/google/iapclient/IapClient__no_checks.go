@@ -104,6 +104,10 @@ func (j *jsiiProxy_IapClient) validateSetCountParameters(val interface{}) error 
 	return nil
 }
 
+func (j *jsiiProxy_IapClient) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_IapClient) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }

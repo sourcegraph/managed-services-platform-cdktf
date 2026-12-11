@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglebackupdrdatasourcereferences/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_backup_dr_data_source_references google_backup_dr_data_source_references}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_backup_dr_data_source_references google_backup_dr_data_source_references}.
 type DataGoogleBackupDrDataSourceReferences interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -344,7 +344,7 @@ func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
 func NewDataGoogleBackupDrDataSourceReferences(scope constructs.Construct, id *string, config *DataGoogleBackupDrDataSourceReferencesConfig) DataGoogleBackupDrDataSourceReferences {
 	_init_.Initialize()
 
@@ -362,7 +362,7 @@ func NewDataGoogleBackupDrDataSourceReferences(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
 func NewDataGoogleBackupDrDataSourceReferences_Override(d DataGoogleBackupDrDataSourceReferences, scope constructs.Construct, id *string, config *DataGoogleBackupDrDataSourceReferencesConfig) {
 	_init_.Initialize()
 

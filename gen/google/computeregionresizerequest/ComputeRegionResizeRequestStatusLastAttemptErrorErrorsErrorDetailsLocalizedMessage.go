@@ -1,0 +1,6 @@
+package computeregionresizerequest
+
+
+type ComputeRegionResizeRequestStatusLastAttemptErrorErrorsErrorDetailsLocalizedMessage struct {
+}
+

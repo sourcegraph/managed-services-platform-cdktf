@@ -132,6 +132,10 @@ func (j *jsiiProxy_GoogleWorkstationsWorkstationConfigA) validateSetCountParamet
 	return nil
 }
 
+func (j *jsiiProxy_GoogleWorkstationsWorkstationConfigA) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleWorkstationsWorkstationConfigA) validateSetDisableTcpConnectionsParameters(val interface{}) error {
 	return nil
 }
@@ -145,6 +149,10 @@ func (j *jsiiProxy_GoogleWorkstationsWorkstationConfigA) validateSetEnableAuditA
 }
 
 func (j *jsiiProxy_GoogleWorkstationsWorkstationConfigA) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleWorkstationsWorkstationConfigA) validateSetIdleActionParameters(val *string) error {
 	return nil
 }
 

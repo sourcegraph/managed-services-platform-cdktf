@@ -132,6 +132,10 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetDatabaseVersionParamete
 	return nil
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -140,11 +144,19 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetEncryptionKeyNameParame
 	return nil
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetEnforceNewSqlNetworkArchitectureParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetFinalBackupDescriptionParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetIncludeReplicasForMajorVersionUpgradeParameters(val interface{}) error {
 	return nil
 }
 
@@ -197,6 +209,10 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetRootPasswordWoParameter
 }
 
 func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetRootPasswordWoVersionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstance) validateSetSwitchTransactionLogsToCloudStorageEnabledParameters(val interface{}) error {
 	return nil
 }
 

@@ -1,0 +1,6 @@
+package migrationcenterreport
+
+
+type MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgress struct {
+}
+

@@ -24,96 +24,112 @@ type GoogleCesAppConfig struct {
 	// If not provided, a unique ID will be
 	// automatically assigned for the app.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#app_id GoogleCesApp#app_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#app_id GoogleCesApp#app_id}
 	AppId *string `field:"required" json:"appId" yaml:"appId"`
 	// Display name of the app.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#display_name GoogleCesApp#display_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#display_name GoogleCesApp#display_name}
 	DisplayName *string `field:"required" json:"displayName" yaml:"displayName"`
 	// Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#location GoogleCesApp#location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#location GoogleCesApp#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
 	// audio_processing_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#audio_processing_config GoogleCesApp#audio_processing_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#audio_processing_config GoogleCesApp#audio_processing_config}
 	AudioProcessingConfig *GoogleCesAppAudioProcessingConfig `field:"optional" json:"audioProcessingConfig" yaml:"audioProcessingConfig"`
 	// client_certificate_settings block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#client_certificate_settings GoogleCesApp#client_certificate_settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#client_certificate_settings GoogleCesApp#client_certificate_settings}
 	ClientCertificateSettings *GoogleCesAppClientCertificateSettings `field:"optional" json:"clientCertificateSettings" yaml:"clientCertificateSettings"`
 	// data_store_settings block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#data_store_settings GoogleCesApp#data_store_settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#data_store_settings GoogleCesApp#data_store_settings}
 	DataStoreSettings *GoogleCesAppDataStoreSettings `field:"optional" json:"dataStoreSettings" yaml:"dataStoreSettings"`
 	// default_channel_profile block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#default_channel_profile GoogleCesApp#default_channel_profile}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#default_channel_profile GoogleCesApp#default_channel_profile}
 	DefaultChannelProfile *GoogleCesAppDefaultChannelProfile `field:"optional" json:"defaultChannelProfile" yaml:"defaultChannelProfile"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#deletion_policy GoogleCesApp#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// Human-readable description of the app.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#description GoogleCesApp#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#description GoogleCesApp#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 	// evaluation_metrics_thresholds block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#evaluation_metrics_thresholds GoogleCesApp#evaluation_metrics_thresholds}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#evaluation_metrics_thresholds GoogleCesApp#evaluation_metrics_thresholds}
 	EvaluationMetricsThresholds *GoogleCesAppEvaluationMetricsThresholds `field:"optional" json:"evaluationMetricsThresholds" yaml:"evaluationMetricsThresholds"`
 	// Instructions for all the agents in the app.
 	//
 	// You can use this instruction to set up a stable identity or personality
 	// across all the agents.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#global_instruction GoogleCesApp#global_instruction}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#global_instruction GoogleCesApp#global_instruction}
 	GlobalInstruction *string `field:"optional" json:"globalInstruction" yaml:"globalInstruction"`
 	// List of guardrails for the app. Format: 'projects/{project}/locations/{location}/apps/{app}/guardrails/{guardrail}'.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#guardrails GoogleCesApp#guardrails}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#guardrails GoogleCesApp#guardrails}
 	Guardrails *[]*string `field:"optional" json:"guardrails" yaml:"guardrails"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#id GoogleCesApp#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#id GoogleCesApp#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
 	// language_settings block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#language_settings GoogleCesApp#language_settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#language_settings GoogleCesApp#language_settings}
 	LanguageSettings *GoogleCesAppLanguageSettings `field:"optional" json:"languageSettings" yaml:"languageSettings"`
 	// logging_settings block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#logging_settings GoogleCesApp#logging_settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#logging_settings GoogleCesApp#logging_settings}
 	LoggingSettings *GoogleCesAppLoggingSettings `field:"optional" json:"loggingSettings" yaml:"loggingSettings"`
 	// Metadata about the app.
 	//
 	// This field can be used to store additional
 	// information relevant to the app's details or intended usages.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#metadata GoogleCesApp#metadata}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#metadata GoogleCesApp#metadata}
 	Metadata *map[string]*string `field:"optional" json:"metadata" yaml:"metadata"`
 	// model_settings block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#model_settings GoogleCesApp#model_settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#model_settings GoogleCesApp#model_settings}
 	ModelSettings *GoogleCesAppModelSettings `field:"optional" json:"modelSettings" yaml:"modelSettings"`
 	// Whether the app is pinned in the app list.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#pinned GoogleCesApp#pinned}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#pinned GoogleCesApp#pinned}
 	Pinned interface{} `field:"optional" json:"pinned" yaml:"pinned"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#project GoogleCesApp#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#project GoogleCesApp#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// The root agent is the entry point of the app. Format: 'projects/{project}/locations/{location}/apps/{app}/agents/{agent}'.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#root_agent GoogleCesApp#root_agent}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#root_agent GoogleCesApp#root_agent}
 	RootAgent *string `field:"optional" json:"rootAgent" yaml:"rootAgent"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#timeouts GoogleCesApp#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#timeouts GoogleCesApp#timeouts}
 	Timeouts *GoogleCesAppTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 	// time_zone_settings block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#time_zone_settings GoogleCesApp#time_zone_settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#time_zone_settings GoogleCesApp#time_zone_settings}
 	TimeZoneSettings *GoogleCesAppTimeZoneSettings `field:"optional" json:"timeZoneSettings" yaml:"timeZoneSettings"`
+	// The tool execution mode for the app. See the [API reference](https://docs.cloud.google.com/customer-engagement-ai/conversational-agents/ps/reference/rpc/google.cloud.ces.v1#google.cloud.ces.v1.App.ToolExecutionMode) for more details.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#tool_execution_mode GoogleCesApp#tool_execution_mode}
+	ToolExecutionMode *string `field:"optional" json:"toolExecutionMode" yaml:"toolExecutionMode"`
 	// variable_declarations block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_app#variable_declarations GoogleCesApp#variable_declarations}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_app#variable_declarations GoogleCesApp#variable_declarations}
 	VariableDeclarations interface{} `field:"optional" json:"variableDeclarations" yaml:"variableDeclarations"`
 }
 

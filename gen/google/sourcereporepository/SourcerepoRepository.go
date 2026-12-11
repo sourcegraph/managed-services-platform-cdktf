@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/sourcereporepository/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/sourcerepo_repository google_sourcerepo_repository}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/sourcerepo_repository google_sourcerepo_repository}.
 type SourcerepoRepository interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type SourcerepoRepository interface {
 	CreateIgnoreAlreadyExists() interface{}
 	SetCreateIgnoreAlreadyExists(val interface{})
 	CreateIgnoreAlreadyExistsInput() interface{}
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -122,6 +125,7 @@ type SourcerepoRepository interface {
 	PutPubsubConfigs(value interface{})
 	PutTimeouts(value *SourcerepoRepositoryTimeouts)
 	ResetCreateIgnoreAlreadyExists()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -202,6 +206,26 @@ func (j *jsiiProxy_SourcerepoRepository) CreateIgnoreAlreadyExistsInput() interf
 	_jsii_.Get(
 		j,
 		"createIgnoreAlreadyExistsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SourcerepoRepository) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SourcerepoRepository) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -448,7 +472,7 @@ func (j *jsiiProxy_SourcerepoRepository) Url() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/sourcerepo_repository google_sourcerepo_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/sourcerepo_repository google_sourcerepo_repository} Resource.
 func NewSourcerepoRepository(scope constructs.Construct, id *string, config *SourcerepoRepositoryConfig) SourcerepoRepository {
 	_init_.Initialize()
 
@@ -466,7 +490,7 @@ func NewSourcerepoRepository(scope constructs.Construct, id *string, config *Sou
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/sourcerepo_repository google_sourcerepo_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/sourcerepo_repository google_sourcerepo_repository} Resource.
 func NewSourcerepoRepository_Override(s SourcerepoRepository, scope constructs.Construct, id *string, config *SourcerepoRepositoryConfig) {
 	_init_.Initialize()
 
@@ -506,6 +530,17 @@ func (j *jsiiProxy_SourcerepoRepository)SetCreateIgnoreAlreadyExists(val interfa
 	_jsii_.Set(
 		j,
 		"createIgnoreAlreadyExists",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SourcerepoRepository)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -968,6 +1003,14 @@ func (s *jsiiProxy_SourcerepoRepository) ResetCreateIgnoreAlreadyExists() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetCreateIgnoreAlreadyExists",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SourcerepoRepository) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

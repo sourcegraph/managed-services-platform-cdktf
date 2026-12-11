@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/biglakeicebergtable/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_table google_biglake_iceberg_table}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/biglake_iceberg_table google_biglake_iceberg_table}.
 type BiglakeIcebergTable interface {
 	cdktf.TerraformResource
 	Catalog() *string
@@ -27,6 +27,9 @@ type BiglakeIcebergTable interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -77,6 +80,8 @@ type BiglakeIcebergTable interface {
 	RawOverrides() interface{}
 	Schema() BiglakeIcebergTableSchemaOutputReference
 	SchemaInput() *BiglakeIcebergTableSchema
+	SortOrder() BiglakeIcebergTableSortOrderOutputReference
+	SortOrderInput() *BiglakeIcebergTableSortOrder
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -130,7 +135,9 @@ type BiglakeIcebergTable interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutPartitionSpec(value *BiglakeIcebergTablePartitionSpec)
 	PutSchema(value *BiglakeIcebergTableSchema)
+	PutSortOrder(value *BiglakeIcebergTableSortOrder)
 	PutTimeouts(value *BiglakeIcebergTableTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	ResetLocation()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -139,6 +146,7 @@ type BiglakeIcebergTable interface {
 	ResetPartitionSpec()
 	ResetProject()
 	ResetProperties()
+	ResetSortOrder()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -213,6 +221,26 @@ func (j *jsiiProxy_BiglakeIcebergTable) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergTable) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergTable) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -468,6 +496,26 @@ func (j *jsiiProxy_BiglakeIcebergTable) SchemaInput() *BiglakeIcebergTableSchema
 	return returns
 }
 
+func (j *jsiiProxy_BiglakeIcebergTable) SortOrder() BiglakeIcebergTableSortOrderOutputReference {
+	var returns BiglakeIcebergTableSortOrderOutputReference
+	_jsii_.Get(
+		j,
+		"sortOrder",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergTable) SortOrderInput() *BiglakeIcebergTableSortOrder {
+	var returns *BiglakeIcebergTableSortOrder
+	_jsii_.Get(
+		j,
+		"sortOrderInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BiglakeIcebergTable) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -519,7 +567,7 @@ func (j *jsiiProxy_BiglakeIcebergTable) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_table google_biglake_iceberg_table} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/biglake_iceberg_table google_biglake_iceberg_table} Resource.
 func NewBiglakeIcebergTable(scope constructs.Construct, id *string, config *BiglakeIcebergTableConfig) BiglakeIcebergTable {
 	_init_.Initialize()
 
@@ -537,7 +585,7 @@ func NewBiglakeIcebergTable(scope constructs.Construct, id *string, config *Bigl
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_table google_biglake_iceberg_table} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/biglake_iceberg_table google_biglake_iceberg_table} Resource.
 func NewBiglakeIcebergTable_Override(b BiglakeIcebergTable, scope constructs.Construct, id *string, config *BiglakeIcebergTableConfig) {
 	_init_.Initialize()
 
@@ -577,6 +625,17 @@ func (j *jsiiProxy_BiglakeIcebergTable)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BiglakeIcebergTable)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1068,6 +1127,17 @@ func (b *jsiiProxy_BiglakeIcebergTable) PutSchema(value *BiglakeIcebergTableSche
 	)
 }
 
+func (b *jsiiProxy_BiglakeIcebergTable) PutSortOrder(value *BiglakeIcebergTableSortOrder) {
+	if err := b.validatePutSortOrderParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putSortOrder",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BiglakeIcebergTable) PutTimeouts(value *BiglakeIcebergTableTimeouts) {
 	if err := b.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1076,6 +1146,14 @@ func (b *jsiiProxy_BiglakeIcebergTable) PutTimeouts(value *BiglakeIcebergTableTi
 		b,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergTable) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 
@@ -1123,6 +1201,14 @@ func (b *jsiiProxy_BiglakeIcebergTable) ResetProperties() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetProperties",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergTable) ResetSortOrder() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetSortOrder",
 		nil, // no parameters
 	)
 }

@@ -13,19 +13,19 @@ type GoogleCesToolDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpec
 	// NUMERICAL
 	// FRESHNESS
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#attribute_type GoogleCesTool#attribute_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#attribute_type GoogleCesTool#attribute_type}
 	AttributeType *string `field:"optional" json:"attributeType" yaml:"attributeType"`
 	// control_points block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#control_points GoogleCesTool#control_points}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#control_points GoogleCesTool#control_points}
 	ControlPoints interface{} `field:"optional" json:"controlPoints" yaml:"controlPoints"`
 	// The name of the field whose value will be used to determine the boost amount.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#field_name GoogleCesTool#field_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#field_name GoogleCesTool#field_name}
 	FieldName *string `field:"optional" json:"fieldName" yaml:"fieldName"`
 	// The interpolation type to be applied to connect the control points listed below. Possible values: LINEAR.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_tool#interpolation_type GoogleCesTool#interpolation_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_tool#interpolation_type GoogleCesTool#interpolation_type}
 	InterpolationType *string `field:"optional" json:"interpolationType" yaml:"interpolationType"`
 }
 

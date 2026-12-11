@@ -41,6 +41,8 @@ type GoogleBigqueryRoutineArgumentsOutputReference interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	TableType() GoogleBigqueryRoutineArgumentsTableTypeOutputReference
+	TableTypeInput() *GoogleBigqueryRoutineArgumentsTableType
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -73,10 +75,12 @@ type GoogleBigqueryRoutineArgumentsOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutTableType(value *GoogleBigqueryRoutineArgumentsTableType)
 	ResetArgumentKind()
 	ResetDataType()
 	ResetMode()
 	ResetName()
+	ResetTableType()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -217,6 +221,26 @@ func (j *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) NameInput() *s
 	_jsii_.Get(
 		j,
 		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) TableType() GoogleBigqueryRoutineArgumentsTableTypeOutputReference {
+	var returns GoogleBigqueryRoutineArgumentsTableTypeOutputReference
+	_jsii_.Get(
+		j,
+		"tableType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) TableTypeInput() *GoogleBigqueryRoutineArgumentsTableType {
+	var returns *GoogleBigqueryRoutineArgumentsTableType
+	_jsii_.Get(
+		j,
+		"tableTypeInput",
 		&returns,
 	)
 	return returns
@@ -555,6 +579,17 @@ func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) InterpolationF
 	return returns
 }
 
+func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) PutTableType(value *GoogleBigqueryRoutineArgumentsTableType) {
+	if err := g.validatePutTableTypeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putTableType",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) ResetArgumentKind() {
 	_jsii_.InvokeVoid(
 		g,
@@ -583,6 +618,14 @@ func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) ResetName() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetName",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBigqueryRoutineArgumentsOutputReference) ResetTableType() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetTableType",
 		nil, // no parameters
 	)
 }

@@ -25,9 +25,15 @@ type GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigL
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EnableGetProcessedDocument() interface{}
+	SetEnableGetProcessedDocument(val interface{})
+	EnableGetProcessedDocumentInput() interface{}
 	EnableImageAnnotation() interface{}
 	SetEnableImageAnnotation(val interface{})
 	EnableImageAnnotationInput() interface{}
+	EnableLlmLayoutParsing() interface{}
+	SetEnableLlmLayoutParsing(val interface{})
+	EnableLlmLayoutParsingInput() interface{}
 	EnableTableAnnotation() interface{}
 	SetEnableTableAnnotation(val interface{})
 	EnableTableAnnotationInput() interface{}
@@ -79,7 +85,9 @@ type GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigL
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetEnableGetProcessedDocument()
 	ResetEnableImageAnnotation()
+	ResetEnableLlmLayoutParsing()
 	ResetEnableTableAnnotation()
 	ResetExcludeHtmlClasses()
 	ResetExcludeHtmlElements()
@@ -130,6 +138,26 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefault
 	return returns
 }
 
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) EnableGetProcessedDocument() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableGetProcessedDocument",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) EnableGetProcessedDocumentInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableGetProcessedDocumentInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) EnableImageAnnotation() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -145,6 +173,26 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefault
 	_jsii_.Get(
 		j,
 		"enableImageAnnotationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) EnableLlmLayoutParsing() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableLlmLayoutParsing",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) EnableLlmLayoutParsingInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableLlmLayoutParsingInput",
 		&returns,
 	)
 	return returns
@@ -340,6 +388,17 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefault
 	)
 }
 
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference)SetEnableGetProcessedDocument(val interface{}) {
+	if err := j.validateSetEnableGetProcessedDocumentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enableGetProcessedDocument",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference)SetEnableImageAnnotation(val interface{}) {
 	if err := j.validateSetEnableImageAnnotationParameters(val); err != nil {
 		panic(err)
@@ -347,6 +406,17 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefault
 	_jsii_.Set(
 		j,
 		"enableImageAnnotation",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference)SetEnableLlmLayoutParsing(val interface{}) {
+	if err := j.validateSetEnableLlmLayoutParsingParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enableLlmLayoutParsing",
 		val,
 	)
 }
@@ -625,10 +695,26 @@ func (g *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefault
 	return returns
 }
 
+func (g *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) ResetEnableGetProcessedDocument() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetEnableGetProcessedDocument",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) ResetEnableImageAnnotation() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetEnableImageAnnotation",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference) ResetEnableLlmLayoutParsing() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetEnableLlmLayoutParsing",
 		nil, // no parameters
 	)
 }

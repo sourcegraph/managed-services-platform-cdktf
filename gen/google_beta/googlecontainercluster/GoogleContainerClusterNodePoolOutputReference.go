@@ -29,12 +29,17 @@ type GoogleContainerClusterNodePoolOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IgnoreNodeCountChanges() interface{}
+	SetIgnoreNodeCountChanges(val interface{})
+	IgnoreNodeCountChangesInput() interface{}
 	InitialNodeCount() *float64
 	SetInitialNodeCount(val *float64)
 	InitialNodeCountInput() *float64
 	InstanceGroupUrls() *[]*string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	MaintenancePolicy() GoogleContainerClusterNodePoolMaintenancePolicyList
+	MaintenancePolicyInput() interface{}
 	ManagedInstanceGroupUrls() *[]*string
 	Management() GoogleContainerClusterNodePoolManagementOutputReference
 	ManagementInput() *GoogleContainerClusterNodePoolManagement
@@ -101,6 +106,7 @@ type GoogleContainerClusterNodePoolOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutAutoscaling(value *GoogleContainerClusterNodePoolAutoscaling)
+	PutMaintenancePolicy(value interface{})
 	PutManagement(value *GoogleContainerClusterNodePoolManagement)
 	PutNetworkConfig(value *GoogleContainerClusterNodePoolNetworkConfig)
 	PutNodeConfig(value *GoogleContainerClusterNodePoolNodeConfig)
@@ -109,7 +115,9 @@ type GoogleContainerClusterNodePoolOutputReference interface {
 	PutQueuedProvisioning(value *GoogleContainerClusterNodePoolQueuedProvisioning)
 	PutUpgradeSettings(value *GoogleContainerClusterNodePoolUpgradeSettings)
 	ResetAutoscaling()
+	ResetIgnoreNodeCountChanges()
 	ResetInitialNodeCount()
+	ResetMaintenancePolicy()
 	ResetManagement()
 	ResetMaxPodsPerNode()
 	ResetName()
@@ -198,6 +206,26 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) Fqn() *string 
 	return returns
 }
 
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) IgnoreNodeCountChanges() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) IgnoreNodeCountChangesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChangesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) InitialNodeCount() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -233,6 +261,26 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) InternalValue(
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) MaintenancePolicy() GoogleContainerClusterNodePoolMaintenancePolicyList {
+	var returns GoogleContainerClusterNodePoolMaintenancePolicyList
+	_jsii_.Get(
+		j,
+		"maintenancePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) MaintenancePolicyInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"maintenancePolicyInput",
 		&returns,
 	)
 	return returns
@@ -578,6 +626,17 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference)SetComplexObjec
 	)
 }
 
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference)SetIgnoreNodeCountChanges(val interface{}) {
+	if err := j.validateSetIgnoreNodeCountChangesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNodeCountChanges",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference)SetInitialNodeCount(val *float64) {
 	if err := j.validateSetInitialNodeCountParameters(val); err != nil {
 		panic(err)
@@ -885,6 +944,17 @@ func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) PutAutoscaling
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) PutMaintenancePolicy(value interface{}) {
+	if err := g.validatePutMaintenancePolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putMaintenancePolicy",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) PutManagement(value *GoogleContainerClusterNodePoolManagement) {
 	if err := g.validatePutManagementParameters(value); err != nil {
 		panic(err)
@@ -970,10 +1040,26 @@ func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) ResetAutoscali
 	)
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) ResetIgnoreNodeCountChanges() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIgnoreNodeCountChanges",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) ResetInitialNodeCount() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetInitialNodeCount",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) ResetMaintenancePolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetMaintenancePolicy",
 		nil, // no parameters
 	)
 }

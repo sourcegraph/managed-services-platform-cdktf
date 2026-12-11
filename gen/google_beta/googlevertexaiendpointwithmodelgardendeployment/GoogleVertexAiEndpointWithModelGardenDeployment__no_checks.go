@@ -112,6 +112,10 @@ func (j *jsiiProxy_GoogleVertexAiEndpointWithModelGardenDeployment) validateSetC
 	return nil
 }
 
+func (j *jsiiProxy_GoogleVertexAiEndpointWithModelGardenDeployment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleVertexAiEndpointWithModelGardenDeployment) validateSetHuggingFaceModelIdParameters(val *string) error {
 	return nil
 }

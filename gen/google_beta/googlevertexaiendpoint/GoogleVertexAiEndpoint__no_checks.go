@@ -116,6 +116,10 @@ func (j *jsiiProxy_GoogleVertexAiEndpoint) validateSetDedicatedEndpointEnabledPa
 	return nil
 }
 
+func (j *jsiiProxy_GoogleVertexAiEndpoint) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleVertexAiEndpoint) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

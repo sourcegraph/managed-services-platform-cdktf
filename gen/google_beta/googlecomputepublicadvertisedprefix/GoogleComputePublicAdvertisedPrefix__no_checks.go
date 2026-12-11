@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleComputePublicAdvertisedPrefix) validateSetCountParamete
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputePublicAdvertisedPrefix) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputePublicAdvertisedPrefix) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

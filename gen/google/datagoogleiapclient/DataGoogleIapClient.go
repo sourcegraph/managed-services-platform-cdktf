@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleiapclient/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iap_client google_iap_client}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/iap_client google_iap_client}.
 type DataGoogleIapClient interface {
 	cdktf.TerraformDataSource
 	Brand() *string
@@ -26,6 +26,7 @@ type DataGoogleIapClient interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -174,6 +175,16 @@ func (j *jsiiProxy_DataGoogleIapClient) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleIapClient) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -330,7 +341,7 @@ func (j *jsiiProxy_DataGoogleIapClient) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iap_client google_iap_client} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/iap_client google_iap_client} Data Source.
 func NewDataGoogleIapClient(scope constructs.Construct, id *string, config *DataGoogleIapClientConfig) DataGoogleIapClient {
 	_init_.Initialize()
 
@@ -348,7 +359,7 @@ func NewDataGoogleIapClient(scope constructs.Construct, id *string, config *Data
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iap_client google_iap_client} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/iap_client google_iap_client} Data Source.
 func NewDataGoogleIapClient_Override(d DataGoogleIapClient, scope constructs.Construct, id *string, config *DataGoogleIapClientConfig) {
 	_init_.Initialize()
 

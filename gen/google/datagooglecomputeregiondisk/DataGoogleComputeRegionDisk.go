@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecomputeregiondisk/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_region_disk google_compute_region_disk}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/compute_region_disk google_compute_region_disk}.
 type DataGoogleComputeRegionDisk interface {
 	cdktf.TerraformDataSource
 	AccessMode() *string
@@ -25,6 +25,7 @@ type DataGoogleComputeRegionDisk interface {
 	CreateSnapshotBeforeDestroy() cdktf.IResolvable
 	CreateSnapshotBeforeDestroyPrefix() *string
 	CreationTimestamp() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -45,6 +46,7 @@ type DataGoogleComputeRegionDisk interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	Image() *string
 	LabelFingerprint() *string
 	Labels() cdktf.StringMap
 	LastAttachTimestamp() *string
@@ -80,6 +82,8 @@ type DataGoogleComputeRegionDisk interface {
 	Snapshot() *string
 	SourceDisk() *string
 	SourceDiskId() *string
+	SourceImageEncryptionKey() DataGoogleComputeRegionDiskSourceImageEncryptionKeyList
+	SourceImageId() *string
 	SourceSnapshotEncryptionKey() DataGoogleComputeRegionDiskSourceSnapshotEncryptionKeyList
 	SourceSnapshotId() *string
 	// Experimental.
@@ -221,6 +225,16 @@ func (j *jsiiProxy_DataGoogleComputeRegionDisk) CreationTimestamp() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleComputeRegionDisk) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleComputeRegionDisk) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -326,6 +340,16 @@ func (j *jsiiProxy_DataGoogleComputeRegionDisk) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeRegionDisk) Image() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"image",
 		&returns,
 	)
 	return returns
@@ -571,6 +595,26 @@ func (j *jsiiProxy_DataGoogleComputeRegionDisk) SourceDiskId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleComputeRegionDisk) SourceImageEncryptionKey() DataGoogleComputeRegionDiskSourceImageEncryptionKeyList {
+	var returns DataGoogleComputeRegionDiskSourceImageEncryptionKeyList
+	_jsii_.Get(
+		j,
+		"sourceImageEncryptionKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeRegionDisk) SourceImageId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sourceImageId",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleComputeRegionDisk) SourceSnapshotEncryptionKey() DataGoogleComputeRegionDiskSourceSnapshotEncryptionKeyList {
 	var returns DataGoogleComputeRegionDiskSourceSnapshotEncryptionKeyList
 	_jsii_.Get(
@@ -652,7 +696,7 @@ func (j *jsiiProxy_DataGoogleComputeRegionDisk) Users() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_region_disk google_compute_region_disk} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/compute_region_disk google_compute_region_disk} Data Source.
 func NewDataGoogleComputeRegionDisk(scope constructs.Construct, id *string, config *DataGoogleComputeRegionDiskConfig) DataGoogleComputeRegionDisk {
 	_init_.Initialize()
 
@@ -670,7 +714,7 @@ func NewDataGoogleComputeRegionDisk(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_region_disk google_compute_region_disk} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/compute_region_disk google_compute_region_disk} Data Source.
 func NewDataGoogleComputeRegionDisk_Override(d DataGoogleComputeRegionDisk, scope constructs.Construct, id *string, config *DataGoogleComputeRegionDiskConfig) {
 	_init_.Initialize()
 

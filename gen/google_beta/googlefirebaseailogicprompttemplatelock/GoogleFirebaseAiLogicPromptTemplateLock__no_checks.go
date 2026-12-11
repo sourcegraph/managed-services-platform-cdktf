@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) validateSetCountPara
 	return nil
 }
 
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) validateSetIdParameters(val *string) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) validateSetProjectPa
 }
 
 func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) validateSetRegionalPropagationDisabledParameters(val interface{}) error {
 	return nil
 }
 

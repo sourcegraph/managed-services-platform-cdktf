@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlefirebaseailogicprompttemplatelock/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firebase_ai_logic_prompt_template_lock google_firebase_ai_logic_prompt_template_lock}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firebase_ai_logic_prompt_template_lock google_firebase_ai_logic_prompt_template_lock}.
 type GoogleFirebaseAiLogicPromptTemplateLock interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type GoogleFirebaseAiLogicPromptTemplateLock interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -63,6 +66,9 @@ type GoogleFirebaseAiLogicPromptTemplateLock interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	RegionalPropagationDisabled() interface{}
+	SetRegionalPropagationDisabled(val interface{})
+	RegionalPropagationDisabledInput() interface{}
 	TemplateId() *string
 	SetTemplateId(val *string)
 	TemplateIdInput() *string
@@ -118,11 +124,13 @@ type GoogleFirebaseAiLogicPromptTemplateLock interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GoogleFirebaseAiLogicPromptTemplateLockTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetRegionalPropagationDisabled()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -177,6 +185,26 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) Count() interface{} 
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -352,6 +380,26 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) RawOverrides() inter
 	return returns
 }
 
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) RegionalPropagationDisabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"regionalPropagationDisabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) RegionalPropagationDisabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"regionalPropagationDisabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) TemplateId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -423,7 +471,7 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) TimeoutsInput() inte
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firebase_ai_logic_prompt_template_lock google_firebase_ai_logic_prompt_template_lock} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firebase_ai_logic_prompt_template_lock google_firebase_ai_logic_prompt_template_lock} Resource.
 func NewGoogleFirebaseAiLogicPromptTemplateLock(scope constructs.Construct, id *string, config *GoogleFirebaseAiLogicPromptTemplateLockConfig) GoogleFirebaseAiLogicPromptTemplateLock {
 	_init_.Initialize()
 
@@ -441,7 +489,7 @@ func NewGoogleFirebaseAiLogicPromptTemplateLock(scope constructs.Construct, id *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firebase_ai_logic_prompt_template_lock google_firebase_ai_logic_prompt_template_lock} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firebase_ai_logic_prompt_template_lock google_firebase_ai_logic_prompt_template_lock} Resource.
 func NewGoogleFirebaseAiLogicPromptTemplateLock_Override(g GoogleFirebaseAiLogicPromptTemplateLock, scope constructs.Construct, id *string, config *GoogleFirebaseAiLogicPromptTemplateLockConfig) {
 	_init_.Initialize()
 
@@ -470,6 +518,17 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock)SetCount(val interfac
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -549,6 +608,17 @@ func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock)SetProvisioners(val *
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock)SetRegionalPropagationDisabled(val interface{}) {
+	if err := j.validateSetRegionalPropagationDisabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"regionalPropagationDisabled",
 		val,
 	)
 }
@@ -928,6 +998,14 @@ func (g *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) PutTimeouts(value *G
 	)
 }
 
+func (g *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
@@ -948,6 +1026,14 @@ func (g *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) ResetProject() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleFirebaseAiLogicPromptTemplateLock) ResetRegionalPropagationDisabled() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetRegionalPropagationDisabled",
 		nil, // no parameters
 	)
 }

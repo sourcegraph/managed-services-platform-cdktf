@@ -29,7 +29,7 @@ type ComputeSnapshotConfig struct {
 	// characters must be a dash, lowercase letter, or digit, except the last
 	// character, which cannot be a dash.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#name ComputeSnapshot#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#name ComputeSnapshot#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Creates the new snapshot in the snapshot chain labeled with the specified name.
 	//
@@ -39,13 +39,25 @@ type ComputeSnapshotConfig struct {
 	// example, for chargeback tracking.  When you describe your snapshot
 	// resource, this field is visible only if it has a non-empty value.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#chain_name ComputeSnapshot#chain_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#chain_name ComputeSnapshot#chain_name}
 	ChainName *string `field:"optional" json:"chainName" yaml:"chainName"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#deletion_policy ComputeSnapshot#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// An optional description of this resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#description ComputeSnapshot#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#description ComputeSnapshot#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#id ComputeSnapshot#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#id ComputeSnapshot#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -55,41 +67,45 @@ type ComputeSnapshotConfig struct {
 	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#labels ComputeSnapshot#labels}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#labels ComputeSnapshot#labels}
 	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#project ComputeSnapshot#project}.
+	// params block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#params ComputeSnapshot#params}
+	Params *ComputeSnapshotParams `field:"optional" json:"params" yaml:"params"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#project ComputeSnapshot#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// snapshot_encryption_key block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#snapshot_encryption_key ComputeSnapshot#snapshot_encryption_key}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#snapshot_encryption_key ComputeSnapshot#snapshot_encryption_key}
 	SnapshotEncryptionKey *ComputeSnapshotSnapshotEncryptionKey `field:"optional" json:"snapshotEncryptionKey" yaml:"snapshotEncryptionKey"`
 	// Indicates the type of the snapshot. Possible values: ["ARCHIVE", "STANDARD"].
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#snapshot_type ComputeSnapshot#snapshot_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#snapshot_type ComputeSnapshot#snapshot_type}
 	SnapshotType *string `field:"optional" json:"snapshotType" yaml:"snapshotType"`
 	// A reference to the disk used to create this snapshot.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#source_disk ComputeSnapshot#source_disk}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#source_disk ComputeSnapshot#source_disk}
 	SourceDisk *string `field:"optional" json:"sourceDisk" yaml:"sourceDisk"`
 	// source_disk_encryption_key block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#source_disk_encryption_key ComputeSnapshot#source_disk_encryption_key}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#source_disk_encryption_key ComputeSnapshot#source_disk_encryption_key}
 	SourceDiskEncryptionKey *ComputeSnapshotSourceDiskEncryptionKey `field:"optional" json:"sourceDiskEncryptionKey" yaml:"sourceDiskEncryptionKey"`
 	// A reference to the instant snapshot used to create this snapshot.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#source_instant_snapshot ComputeSnapshot#source_instant_snapshot}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#source_instant_snapshot ComputeSnapshot#source_instant_snapshot}
 	SourceInstantSnapshot *string `field:"optional" json:"sourceInstantSnapshot" yaml:"sourceInstantSnapshot"`
 	// Cloud Storage bucket storage location of the snapshot (regional or multi-regional).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#storage_locations ComputeSnapshot#storage_locations}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#storage_locations ComputeSnapshot#storage_locations}
 	StorageLocations *[]*string `field:"optional" json:"storageLocations" yaml:"storageLocations"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#timeouts ComputeSnapshot#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#timeouts ComputeSnapshot#timeouts}
 	Timeouts *ComputeSnapshotTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 	// A reference to the zone where the disk is hosted.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_snapshot#zone ComputeSnapshot#zone}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_snapshot#zone ComputeSnapshot#zone}
 	Zone *string `field:"optional" json:"zone" yaml:"zone"`
 }
 

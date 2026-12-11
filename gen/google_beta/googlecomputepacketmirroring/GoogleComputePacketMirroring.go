@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecomputepacketmirroring/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_packet_mirroring google_compute_packet_mirroring}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_packet_mirroring google_compute_packet_mirroring}.
 type GoogleComputePacketMirroring interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -26,6 +26,9 @@ type GoogleComputePacketMirroring interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -137,6 +140,7 @@ type GoogleComputePacketMirroring interface {
 	PutMirroredResources(value *GoogleComputePacketMirroringMirroredResources)
 	PutNetwork(value *GoogleComputePacketMirroringNetwork)
 	PutTimeouts(value *GoogleComputePacketMirroringTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetEnable()
 	ResetFilter()
@@ -221,6 +225,26 @@ func (j *jsiiProxy_GoogleComputePacketMirroring) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputePacketMirroring) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleComputePacketMirroring) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -567,7 +591,7 @@ func (j *jsiiProxy_GoogleComputePacketMirroring) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_packet_mirroring google_compute_packet_mirroring} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_packet_mirroring google_compute_packet_mirroring} Resource.
 func NewGoogleComputePacketMirroring(scope constructs.Construct, id *string, config *GoogleComputePacketMirroringConfig) GoogleComputePacketMirroring {
 	_init_.Initialize()
 
@@ -585,7 +609,7 @@ func NewGoogleComputePacketMirroring(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_compute_packet_mirroring google_compute_packet_mirroring} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_compute_packet_mirroring google_compute_packet_mirroring} Resource.
 func NewGoogleComputePacketMirroring_Override(g GoogleComputePacketMirroring, scope constructs.Construct, id *string, config *GoogleComputePacketMirroringConfig) {
 	_init_.Initialize()
 
@@ -614,6 +638,17 @@ func (j *jsiiProxy_GoogleComputePacketMirroring)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleComputePacketMirroring)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1146,6 +1181,14 @@ func (g *jsiiProxy_GoogleComputePacketMirroring) PutTimeouts(value *GoogleComput
 		g,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleComputePacketMirroring) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -116,6 +116,10 @@ func (j *jsiiProxy_GoogleFirestoreField) validateSetDatabaseParameters(val *stri
 	return nil
 }
 
+func (j *jsiiProxy_GoogleFirestoreField) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleFirestoreField) validateSetFieldParameters(val *string) error {
 	return nil
 }
@@ -133,6 +137,10 @@ func (j *jsiiProxy_GoogleFirestoreField) validateSetProjectParameters(val *strin
 }
 
 func (j *jsiiProxy_GoogleFirestoreField) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleFirestoreField) validateSetSkipWaitParameters(val interface{}) error {
 	return nil
 }
 

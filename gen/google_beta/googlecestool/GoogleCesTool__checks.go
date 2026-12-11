@@ -204,6 +204,17 @@ func (g *jsiiProxy_GoogleCesTool) validateOverrideLogicalIdParameters(newLogical
 	return nil
 }
 
+func (g *jsiiProxy_GoogleCesTool) validatePutAgentToolParameters(value *GoogleCesToolAgentTool) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (g *jsiiProxy_GoogleCesTool) validatePutClientFunctionParameters(value *GoogleCesToolClientFunction) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -216,6 +227,17 @@ func (g *jsiiProxy_GoogleCesTool) validatePutClientFunctionParameters(value *Goo
 }
 
 func (g *jsiiProxy_GoogleCesTool) validatePutDataStoreToolParameters(value *GoogleCesToolDataStoreTool) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (g *jsiiProxy_GoogleCesTool) validatePutFileSearchToolParameters(value *GoogleCesToolFileSearchTool) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -249,6 +271,28 @@ func (g *jsiiProxy_GoogleCesTool) validatePutPythonFunctionParameters(value *Goo
 }
 
 func (g *jsiiProxy_GoogleCesTool) validatePutTimeoutsParameters(value *GoogleCesToolTimeouts) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (g *jsiiProxy_GoogleCesTool) validatePutToolFakeConfigParameters(value *GoogleCesToolToolFakeConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (g *jsiiProxy_GoogleCesTool) validatePutWidgetToolParameters(value *GoogleCesToolWidgetTool) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -397,6 +441,14 @@ func (j *jsiiProxy_GoogleCesTool) validateSetCountParameters(val interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_GoogleCesTool) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleCesTool) validateSetExecutionTypeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -478,6 +530,14 @@ func (j *jsiiProxy_GoogleCesTool) validateSetProvisionersParameters(val *[]inter
 				return fmt.Errorf("parameter val[%#v] must be one of the allowed types: *cdktf.FileProvisioner, *cdktf.LocalExecProvisioner, *cdktf.RemoteExecProvisioner; received %#v (a %T)", idx_97dfc6, v, v)
 			}
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GoogleCesTool) validateSetTimeoutParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

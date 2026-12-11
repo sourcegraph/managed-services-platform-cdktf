@@ -9,9 +9,10 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglediscoveryenginedatastore/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/discovery_engine_data_store google_discovery_engine_data_store}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/discovery_engine_data_store google_discovery_engine_data_store}.
 type DataGoogleDiscoveryEngineDataStore interface {
 	cdktf.TerraformDataSource
+	AclEnabled() cdktf.IResolvable
 	AdvancedSiteSearchConfig() DataGoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfigList
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
@@ -28,6 +29,7 @@ type DataGoogleDiscoveryEngineDataStore interface {
 	SetDataStoreId(val *string)
 	DataStoreIdInput() *string
 	DefaultSchemaId() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -128,6 +130,16 @@ type jsiiProxy_DataGoogleDiscoveryEngineDataStore struct {
 	internal.Type__cdktfTerraformDataSource
 }
 
+func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStore) AclEnabled() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"aclEnabled",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStore) AdvancedSiteSearchConfig() DataGoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfigList {
 	var returns DataGoogleDiscoveryEngineDataStoreAdvancedSiteSearchConfigList
 	_jsii_.Get(
@@ -223,6 +235,16 @@ func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStore) DefaultSchemaId() *string
 	_jsii_.Get(
 		j,
 		"defaultSchemaId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStore) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -479,7 +501,7 @@ func (j *jsiiProxy_DataGoogleDiscoveryEngineDataStore) TerraformResourceType() *
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/discovery_engine_data_store google_discovery_engine_data_store} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/discovery_engine_data_store google_discovery_engine_data_store} Data Source.
 func NewDataGoogleDiscoveryEngineDataStore(scope constructs.Construct, id *string, config *DataGoogleDiscoveryEngineDataStoreConfig) DataGoogleDiscoveryEngineDataStore {
 	_init_.Initialize()
 
@@ -497,7 +519,7 @@ func NewDataGoogleDiscoveryEngineDataStore(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/discovery_engine_data_store google_discovery_engine_data_store} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/discovery_engine_data_store google_discovery_engine_data_store} Data Source.
 func NewDataGoogleDiscoveryEngineDataStore_Override(d DataGoogleDiscoveryEngineDataStore, scope constructs.Construct, id *string, config *DataGoogleDiscoveryEngineDataStoreConfig) {
 	_init_.Initialize()
 

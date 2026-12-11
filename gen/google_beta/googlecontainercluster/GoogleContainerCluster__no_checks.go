@@ -196,6 +196,10 @@ func (g *jsiiProxy_GoogleContainerCluster) validatePutNodeConfigParameters(value
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerCluster) validatePutNodeCreationConfigParameters(value *GoogleContainerClusterNodeCreationConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerCluster) validatePutNodePoolParameters(value interface{}) error {
 	return nil
 }
@@ -237,6 +241,10 @@ func (g *jsiiProxy_GoogleContainerCluster) validatePutReleaseChannelParameters(v
 }
 
 func (g *jsiiProxy_GoogleContainerCluster) validatePutResourceUsageExportConfigParameters(value *GoogleContainerClusterResourceUsageExportConfig) error {
+	return nil
+}
+
+func (g *jsiiProxy_GoogleContainerCluster) validatePutRollbackSafeUpgradeParameters(value *GoogleContainerClusterRollbackSafeUpgrade) error {
 	return nil
 }
 
@@ -320,7 +328,15 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetDatapathProviderParameters
 	return nil
 }
 
+func (j *jsiiProxy_GoogleContainerCluster) validateSetDataplaneOptimizationModeParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleContainerCluster) validateSetDefaultMaxPodsPerNodeParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 
@@ -329,6 +345,10 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetDeletionProtectionParamete
 }
 
 func (j *jsiiProxy_GoogleContainerCluster) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetDesiredEmulatedVersionParameters(val *string) error {
 	return nil
 }
 
@@ -377,6 +397,10 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetEnableTpuParameters(val in
 }
 
 func (j *jsiiProxy_GoogleContainerCluster) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
 	return nil
 }
 
@@ -445,6 +469,10 @@ func (j *jsiiProxy_GoogleContainerCluster) validateSetRemoveDefaultNodePoolParam
 }
 
 func (j *jsiiProxy_GoogleContainerCluster) validateSetResourceLabelsParameters(val *map[string]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerCluster) validateSetSkipNodePoolRefreshParameters(val interface{}) error {
 	return nil
 }
 

@@ -1,0 +1,6 @@
+package googlebiglakeicebergcatalog
+
+
+type GoogleBiglakeIcebergCatalogFederatedCatalogOptionsRefreshStatus struct {
+}
+

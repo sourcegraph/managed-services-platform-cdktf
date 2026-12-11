@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/storagebucketiambinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/storage_bucket_iam_binding google_storage_bucket_iam_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/storage_bucket_iam_binding google_storage_bucket_iam_binding}.
 type StorageBucketIamBinding interface {
 	cdktf.TerraformResource
 	Bucket() *string
@@ -435,7 +435,7 @@ func (j *jsiiProxy_StorageBucketIamBinding) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/storage_bucket_iam_binding google_storage_bucket_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/storage_bucket_iam_binding google_storage_bucket_iam_binding} Resource.
 func NewStorageBucketIamBinding(scope constructs.Construct, id *string, config *StorageBucketIamBindingConfig) StorageBucketIamBinding {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewStorageBucketIamBinding(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/storage_bucket_iam_binding google_storage_bucket_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/storage_bucket_iam_binding google_storage_bucket_iam_binding} Resource.
 func NewStorageBucketIamBinding_Override(s StorageBucketIamBinding, scope constructs.Construct, id *string, config *StorageBucketIamBindingConfig) {
 	_init_.Initialize()
 

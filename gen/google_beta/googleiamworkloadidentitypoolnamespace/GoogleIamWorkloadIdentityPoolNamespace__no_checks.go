@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleIamWorkloadIdentityPoolNamespace) validateSetCountParam
 	return nil
 }
 
+func (j *jsiiProxy_GoogleIamWorkloadIdentityPoolNamespace) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleIamWorkloadIdentityPoolNamespace) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

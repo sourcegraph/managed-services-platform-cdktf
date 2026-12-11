@@ -9,9 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlegkehubrolloutsequence/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_gke_hub_rollout_sequence google_gke_hub_rollout_sequence}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_gke_hub_rollout_sequence google_gke_hub_rollout_sequence}.
 type GoogleGkeHubRolloutSequence interface {
 	cdktf.TerraformResource
+	AutoUpgradeConfig() GoogleGkeHubRolloutSequenceAutoUpgradeConfigOutputReference
+	AutoUpgradeConfigInput() *GoogleGkeHubRolloutSequenceAutoUpgradeConfig
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	// Experimental.
@@ -26,6 +28,9 @@ type GoogleGkeHubRolloutSequence interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	DeleteTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -55,9 +60,16 @@ type GoogleGkeHubRolloutSequence interface {
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
 	SetLifecycle(val *cdktf.TerraformResourceLifecycle)
+	MinControlPlaneVersion() *string
+	SetMinControlPlaneVersion(val *string)
+	MinControlPlaneVersionInput() *string
+	MinNodeVersion() *string
+	SetMinNodeVersion(val *string)
+	MinNodeVersionInput() *string
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
+	OperationalState() GoogleGkeHubRolloutSequenceOperationalStateList
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -76,6 +88,8 @@ type GoogleGkeHubRolloutSequence interface {
 	RolloutSequenceIdInput() *string
 	Stages() GoogleGkeHubRolloutSequenceStagesList
 	StagesInput() interface{}
+	TargetControlPlaneVersion() *string
+	TargetNodeVersion() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	TerraformLabels() cdktf.StringMap
@@ -130,13 +144,18 @@ type GoogleGkeHubRolloutSequence interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutAutoUpgradeConfig(value *GoogleGkeHubRolloutSequenceAutoUpgradeConfig)
 	PutIgnoredClustersSelector(value *GoogleGkeHubRolloutSequenceIgnoredClustersSelector)
 	PutStages(value interface{})
 	PutTimeouts(value *GoogleGkeHubRolloutSequenceTimeouts)
+	ResetAutoUpgradeConfig()
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetId()
 	ResetIgnoredClustersSelector()
 	ResetLabels()
+	ResetMinControlPlaneVersion()
+	ResetMinNodeVersion()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -158,6 +177,26 @@ type GoogleGkeHubRolloutSequence interface {
 // The jsii proxy struct for GoogleGkeHubRolloutSequence
 type jsiiProxy_GoogleGkeHubRolloutSequence struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) AutoUpgradeConfig() GoogleGkeHubRolloutSequenceAutoUpgradeConfigOutputReference {
+	var returns GoogleGkeHubRolloutSequenceAutoUpgradeConfigOutputReference
+	_jsii_.Get(
+		j,
+		"autoUpgradeConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) AutoUpgradeConfigInput() *GoogleGkeHubRolloutSequenceAutoUpgradeConfig {
+	var returns *GoogleGkeHubRolloutSequenceAutoUpgradeConfig
+	_jsii_.Get(
+		j,
+		"autoUpgradeConfigInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) CdktfStack() cdktf.TerraformStack {
@@ -215,6 +254,26 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) DeleteTime() *string {
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -370,6 +429,46 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) Lifecycle() *cdktf.TerraformReso
 	return returns
 }
 
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) MinControlPlaneVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"minControlPlaneVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) MinControlPlaneVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"minControlPlaneVersionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) MinNodeVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"minNodeVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) MinNodeVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"minNodeVersionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) Name() *string {
 	var returns *string
 	_jsii_.Get(
@@ -385,6 +484,16 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) OperationalState() GoogleGkeHubRolloutSequenceOperationalStateList {
+	var returns GoogleGkeHubRolloutSequenceOperationalStateList
+	_jsii_.Get(
+		j,
+		"operationalState",
 		&returns,
 	)
 	return returns
@@ -480,6 +589,26 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) StagesInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) TargetControlPlaneVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"targetControlPlaneVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence) TargetNodeVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"targetNodeVersion",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleGkeHubRolloutSequence) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -561,7 +690,7 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_gke_hub_rollout_sequence google_gke_hub_rollout_sequence} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_gke_hub_rollout_sequence google_gke_hub_rollout_sequence} Resource.
 func NewGoogleGkeHubRolloutSequence(scope constructs.Construct, id *string, config *GoogleGkeHubRolloutSequenceConfig) GoogleGkeHubRolloutSequence {
 	_init_.Initialize()
 
@@ -579,7 +708,7 @@ func NewGoogleGkeHubRolloutSequence(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_gke_hub_rollout_sequence google_gke_hub_rollout_sequence} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_gke_hub_rollout_sequence google_gke_hub_rollout_sequence} Resource.
 func NewGoogleGkeHubRolloutSequence_Override(g GoogleGkeHubRolloutSequence, scope constructs.Construct, id *string, config *GoogleGkeHubRolloutSequenceConfig) {
 	_init_.Initialize()
 
@@ -608,6 +737,17 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -668,6 +808,28 @@ func (j *jsiiProxy_GoogleGkeHubRolloutSequence)SetLifecycle(val *cdktf.Terraform
 	_jsii_.Set(
 		j,
 		"lifecycle",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence)SetMinControlPlaneVersion(val *string) {
+	if err := j.validateSetMinControlPlaneVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"minControlPlaneVersion",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleGkeHubRolloutSequence)SetMinNodeVersion(val *string) {
+	if err := j.validateSetMinNodeVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"minNodeVersion",
 		val,
 	)
 }
@@ -1066,6 +1228,17 @@ func (g *jsiiProxy_GoogleGkeHubRolloutSequence) OverrideLogicalId(newLogicalId *
 	)
 }
 
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) PutAutoUpgradeConfig(value *GoogleGkeHubRolloutSequenceAutoUpgradeConfig) {
+	if err := g.validatePutAutoUpgradeConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putAutoUpgradeConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleGkeHubRolloutSequence) PutIgnoredClustersSelector(value *GoogleGkeHubRolloutSequenceIgnoredClustersSelector) {
 	if err := g.validatePutIgnoredClustersSelectorParameters(value); err != nil {
 		panic(err)
@@ -1099,6 +1272,22 @@ func (g *jsiiProxy_GoogleGkeHubRolloutSequence) PutTimeouts(value *GoogleGkeHubR
 	)
 }
 
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) ResetAutoUpgradeConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAutoUpgradeConfig",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleGkeHubRolloutSequence) ResetDisplayName() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1127,6 +1316,22 @@ func (g *jsiiProxy_GoogleGkeHubRolloutSequence) ResetLabels() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetLabels",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) ResetMinControlPlaneVersion() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetMinControlPlaneVersion",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleGkeHubRolloutSequence) ResetMinNodeVersion() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetMinNodeVersion",
 		nil, // no parameters
 	)
 }

@@ -1,0 +1,6 @@
+package googleagenticapplicationsanalystagentpersona
+
+
+type GoogleAgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality struct {
+}
+

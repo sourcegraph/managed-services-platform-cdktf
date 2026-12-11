@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleoracledatabaseodbsubnet/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/oracle_database_odb_subnet google_oracle_database_odb_subnet}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/oracle_database_odb_subnet google_oracle_database_odb_subnet}.
 type DataGoogleOracleDatabaseOdbSubnet interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -22,6 +22,7 @@ type DataGoogleOracleDatabaseOdbSubnet interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -168,6 +169,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseOdbSubnet) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseOdbSubnet) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -454,7 +465,7 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseOdbSubnet) TerraformResourceType() *s
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/oracle_database_odb_subnet google_oracle_database_odb_subnet} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/oracle_database_odb_subnet google_oracle_database_odb_subnet} Data Source.
 func NewDataGoogleOracleDatabaseOdbSubnet(scope constructs.Construct, id *string, config *DataGoogleOracleDatabaseOdbSubnetConfig) DataGoogleOracleDatabaseOdbSubnet {
 	_init_.Initialize()
 
@@ -472,7 +483,7 @@ func NewDataGoogleOracleDatabaseOdbSubnet(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/oracle_database_odb_subnet google_oracle_database_odb_subnet} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/oracle_database_odb_subnet google_oracle_database_odb_subnet} Data Source.
 func NewDataGoogleOracleDatabaseOdbSubnet_Override(d DataGoogleOracleDatabaseOdbSubnet, scope constructs.Construct, id *string, config *DataGoogleOracleDatabaseOdbSubnetConfig) {
 	_init_.Initialize()
 

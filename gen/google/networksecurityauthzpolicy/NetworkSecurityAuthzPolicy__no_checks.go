@@ -80,6 +80,10 @@ func (n *jsiiProxy_NetworkSecurityAuthzPolicy) validatePutHttpRulesParameters(va
 	return nil
 }
 
+func (n *jsiiProxy_NetworkSecurityAuthzPolicy) validatePutNetworkRulesParameters(value interface{}) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityAuthzPolicy) validatePutTargetParameters(value *NetworkSecurityAuthzPolicyTarget) error {
 	return nil
 }
@@ -113,6 +117,10 @@ func (j *jsiiProxy_NetworkSecurityAuthzPolicy) validateSetConnectionParameters(v
 }
 
 func (j *jsiiProxy_NetworkSecurityAuthzPolicy) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetworkSecurityAuthzPolicy) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

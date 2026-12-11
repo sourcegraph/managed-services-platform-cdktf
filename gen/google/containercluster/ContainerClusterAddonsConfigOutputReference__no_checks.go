@@ -44,6 +44,10 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validateInterpol
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutAgentSandboxConfigParameters(value *ContainerClusterAddonsConfigAgentSandboxConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutCloudrunConfigParameters(value *ContainerClusterAddonsConfigCloudrunConfig) error {
 	return nil
 }
@@ -72,6 +76,10 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutGkeBa
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutHighScaleCheckpointingConfigParameters(value *ContainerClusterAddonsConfigHighScaleCheckpointingConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutHorizontalPodAutoscalingParameters(value *ContainerClusterAddonsConfigHorizontalPodAutoscaling) error {
 	return nil
 }
@@ -88,7 +96,15 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutNetwo
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutNodeReadinessConfigParameters(value *ContainerClusterAddonsConfigNodeReadinessConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutParallelstoreCsiDriverConfigParameters(value *ContainerClusterAddonsConfigParallelstoreCsiDriverConfig) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutPodSnapshotConfigParameters(value *ContainerClusterAddonsConfigPodSnapshotConfig) error {
 	return nil
 }
 
@@ -97,6 +113,10 @@ func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutRayOp
 }
 
 func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutSliceControllerConfigParameters(value *ContainerClusterAddonsConfigSliceControllerConfig) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterAddonsConfigOutputReference) validatePutSlurmOperatorConfigParameters(value *ContainerClusterAddonsConfigSlurmOperatorConfig) error {
 	return nil
 }
 

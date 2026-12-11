@@ -48,6 +48,10 @@ func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validatePutAut
 	return nil
 }
 
+func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validatePutMaintenancePolicyParameters(value interface{}) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validatePutManagementParameters(value *GoogleContainerClusterNodePoolManagement) error {
 	return nil
 }
@@ -85,6 +89,10 @@ func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validateSetCom
 }
 
 func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleContainerClusterNodePoolOutputReference) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
 	return nil
 }
 

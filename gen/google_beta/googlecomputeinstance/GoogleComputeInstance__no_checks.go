@@ -132,6 +132,10 @@ func (g *jsiiProxy_GoogleComputeInstance) validatePutTimeoutsParameters(value *G
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeInstance) validatePutWorkloadIdentityConfigParameters(value *GoogleComputeInstanceWorkloadIdentityConfig) error {
+	return nil
+}
+
 func validateGoogleComputeInstance_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -161,6 +165,10 @@ func (j *jsiiProxy_GoogleComputeInstance) validateSetConnectionParameters(val in
 }
 
 func (j *jsiiProxy_GoogleComputeInstance) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeInstance) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

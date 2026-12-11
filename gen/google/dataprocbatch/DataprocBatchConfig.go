@@ -23,13 +23,25 @@ type DataprocBatchConfig struct {
 	//
 	// This value must be 4-63 characters. Valid characters are /[a-z][0-9]-/.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#batch_id DataprocBatch#batch_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#batch_id DataprocBatch#batch_id}
 	BatchId *string `field:"optional" json:"batchId" yaml:"batchId"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#deletion_policy DataprocBatch#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// environment_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#environment_config DataprocBatch#environment_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#environment_config DataprocBatch#environment_config}
 	EnvironmentConfig *DataprocBatchEnvironmentConfig `field:"optional" json:"environmentConfig" yaml:"environmentConfig"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#id DataprocBatch#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#id DataprocBatch#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -39,37 +51,37 @@ type DataprocBatchConfig struct {
 	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#labels DataprocBatch#labels}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#labels DataprocBatch#labels}
 	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
 	// The location in which the batch will be created in.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#location DataprocBatch#location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#location DataprocBatch#location}
 	Location *string `field:"optional" json:"location" yaml:"location"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#project DataprocBatch#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#project DataprocBatch#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// pyspark_batch block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#pyspark_batch DataprocBatch#pyspark_batch}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#pyspark_batch DataprocBatch#pyspark_batch}
 	PysparkBatch *DataprocBatchPysparkBatch `field:"optional" json:"pysparkBatch" yaml:"pysparkBatch"`
 	// runtime_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#runtime_config DataprocBatch#runtime_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#runtime_config DataprocBatch#runtime_config}
 	RuntimeConfig *DataprocBatchRuntimeConfig `field:"optional" json:"runtimeConfig" yaml:"runtimeConfig"`
 	// spark_batch block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#spark_batch DataprocBatch#spark_batch}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#spark_batch DataprocBatch#spark_batch}
 	SparkBatch *DataprocBatchSparkBatch `field:"optional" json:"sparkBatch" yaml:"sparkBatch"`
 	// spark_r_batch block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#spark_r_batch DataprocBatch#spark_r_batch}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#spark_r_batch DataprocBatch#spark_r_batch}
 	SparkRBatch *DataprocBatchSparkRBatch `field:"optional" json:"sparkRBatch" yaml:"sparkRBatch"`
 	// spark_sql_batch block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#spark_sql_batch DataprocBatch#spark_sql_batch}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#spark_sql_batch DataprocBatch#spark_sql_batch}
 	SparkSqlBatch *DataprocBatchSparkSqlBatch `field:"optional" json:"sparkSqlBatch" yaml:"sparkSqlBatch"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch#timeouts DataprocBatch#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dataproc_batch#timeouts DataprocBatch#timeouts}
 	Timeouts *DataprocBatchTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

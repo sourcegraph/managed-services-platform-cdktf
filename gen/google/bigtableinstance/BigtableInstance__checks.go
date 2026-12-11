@@ -376,6 +376,14 @@ func (j *jsiiProxy_BigtableInstance) validateSetCountParameters(val interface{})
 	return nil
 }
 
+func (j *jsiiProxy_BigtableInstance) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_BigtableInstance) validateSetDeletionProtectionParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -397,6 +405,14 @@ func (j *jsiiProxy_BigtableInstance) validateSetDeletionProtectionParameters(val
 }
 
 func (j *jsiiProxy_BigtableInstance) validateSetDisplayNameParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_BigtableInstance) validateSetEditionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/dialogflowcxgenerator/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dialogflow_cx_generator google_dialogflow_cx_generator}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dialogflow_cx_generator google_dialogflow_cx_generator}.
 type DialogflowCxGenerator interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type DialogflowCxGenerator interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -129,6 +132,7 @@ type DialogflowCxGenerator interface {
 	PutPlaceholders(value interface{})
 	PutPromptText(value *DialogflowCxGeneratorPromptText)
 	PutTimeouts(value *DialogflowCxGeneratorTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	ResetLanguageCode()
 	ResetLlmModelSettings()
@@ -192,6 +196,26 @@ func (j *jsiiProxy_DialogflowCxGenerator) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DialogflowCxGenerator) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DialogflowCxGenerator) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -508,7 +532,7 @@ func (j *jsiiProxy_DialogflowCxGenerator) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dialogflow_cx_generator google_dialogflow_cx_generator} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dialogflow_cx_generator google_dialogflow_cx_generator} Resource.
 func NewDialogflowCxGenerator(scope constructs.Construct, id *string, config *DialogflowCxGeneratorConfig) DialogflowCxGenerator {
 	_init_.Initialize()
 
@@ -526,7 +550,7 @@ func NewDialogflowCxGenerator(scope constructs.Construct, id *string, config *Di
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dialogflow_cx_generator google_dialogflow_cx_generator} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/dialogflow_cx_generator google_dialogflow_cx_generator} Resource.
 func NewDialogflowCxGenerator_Override(d DialogflowCxGenerator, scope constructs.Construct, id *string, config *DialogflowCxGeneratorConfig) {
 	_init_.Initialize()
 
@@ -555,6 +579,17 @@ func (j *jsiiProxy_DialogflowCxGenerator)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DialogflowCxGenerator)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1054,6 +1089,14 @@ func (d *jsiiProxy_DialogflowCxGenerator) PutTimeouts(value *DialogflowCxGenerat
 		d,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DialogflowCxGenerator) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/servicedirectorynamespaceiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_namespace_iam_member google_service_directory_namespace_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/service_directory_namespace_iam_member google_service_directory_namespace_iam_member}.
 type ServiceDirectoryNamespaceIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -411,7 +411,7 @@ func (j *jsiiProxy_ServiceDirectoryNamespaceIamMember) TerraformResourceType() *
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_namespace_iam_member google_service_directory_namespace_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/service_directory_namespace_iam_member google_service_directory_namespace_iam_member} Resource.
 func NewServiceDirectoryNamespaceIamMember(scope constructs.Construct, id *string, config *ServiceDirectoryNamespaceIamMemberConfig) ServiceDirectoryNamespaceIamMember {
 	_init_.Initialize()
 
@@ -429,7 +429,7 @@ func NewServiceDirectoryNamespaceIamMember(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_namespace_iam_member google_service_directory_namespace_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/service_directory_namespace_iam_member google_service_directory_namespace_iam_member} Resource.
 func NewServiceDirectoryNamespaceIamMember_Override(s ServiceDirectoryNamespaceIamMember, scope constructs.Construct, id *string, config *ServiceDirectoryNamespaceIamMemberConfig) {
 	_init_.Initialize()
 

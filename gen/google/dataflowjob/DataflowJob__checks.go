@@ -353,6 +353,14 @@ func (j *jsiiProxy_DataflowJob) validateSetCountParameters(val interface{}) erro
 	return nil
 }
 
+func (j *jsiiProxy_DataflowJob) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DataflowJob) validateSetEnableStreamingEngineParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

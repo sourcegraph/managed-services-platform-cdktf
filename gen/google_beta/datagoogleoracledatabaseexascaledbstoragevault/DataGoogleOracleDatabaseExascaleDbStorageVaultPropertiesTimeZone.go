@@ -1,0 +1,6 @@
+package datagoogleoracledatabaseexascaledbstoragevault
+
+
+type DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZone struct {
+}
+

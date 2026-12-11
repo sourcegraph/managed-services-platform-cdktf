@@ -3,7 +3,7 @@ name: google_beta
 provider:
   # https://registry.terraform.io/providers/hashicorp/google-beta/latest
   source: registry.terraform.io/hashicorp/google-beta
-  version: 7.31.0
+  version: 7.46.2
 
 target:
   language: go

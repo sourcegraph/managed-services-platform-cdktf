@@ -72,6 +72,10 @@ func (g *jsiiProxy_GoogleDataplexDataProduct) validateOverrideLogicalIdParameter
 	return nil
 }
 
+func (g *jsiiProxy_GoogleDataplexDataProduct) validatePutAccessApprovalConfigParameters(value *GoogleDataplexDataProductAccessApprovalConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleDataplexDataProduct) validatePutAccessGroupsParameters(value interface{}) error {
 	return nil
 }
@@ -108,11 +112,19 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDataProductIdParameters
 	return nil
 }
 
+func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetDisplayNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) validateSetIconParameters(val *string) error {
 	return nil
 }
 

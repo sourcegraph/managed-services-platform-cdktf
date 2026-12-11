@@ -44,6 +44,10 @@ func (a *jsiiProxy_AccessContextManagerServicePerimeterIngressPolicyIngressFromS
 	return nil
 }
 
+func (a *jsiiProxy_AccessContextManagerServicePerimeterIngressPolicyIngressFromSourcesOutputReference) validatePutPscEndpointParameters(value *AccessContextManagerServicePerimeterIngressPolicyIngressFromSourcesPscEndpoint) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerServicePerimeterIngressPolicyIngressFromSourcesOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

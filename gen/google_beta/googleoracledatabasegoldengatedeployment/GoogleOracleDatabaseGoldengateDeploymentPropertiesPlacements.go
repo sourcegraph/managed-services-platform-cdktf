@@ -1,0 +1,6 @@
+package googleoracledatabasegoldengatedeployment
+
+
+type GoogleOracleDatabaseGoldengateDeploymentPropertiesPlacements struct {
+}
+

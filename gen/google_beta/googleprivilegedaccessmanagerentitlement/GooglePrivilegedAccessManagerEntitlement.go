@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleprivilegedaccessmanagerentitlement/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_privileged_access_manager_entitlement google_privileged_access_manager_entitlement}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_privileged_access_manager_entitlement google_privileged_access_manager_entitlement}.
 type GooglePrivilegedAccessManagerEntitlement interface {
 	cdktf.TerraformResource
 	AdditionalNotificationTargets() GooglePrivilegedAccessManagerEntitlementAdditionalNotificationTargetsOutputReference
@@ -29,6 +29,9 @@ type GooglePrivilegedAccessManagerEntitlement interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -141,6 +144,7 @@ type GooglePrivilegedAccessManagerEntitlement interface {
 	PutTimeouts(value *GooglePrivilegedAccessManagerEntitlementTimeouts)
 	ResetAdditionalNotificationTargets()
 	ResetApprovalWorkflow()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -249,6 +253,26 @@ func (j *jsiiProxy_GooglePrivilegedAccessManagerEntitlement) CreateTime() *strin
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GooglePrivilegedAccessManagerEntitlement) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GooglePrivilegedAccessManagerEntitlement) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -595,7 +619,7 @@ func (j *jsiiProxy_GooglePrivilegedAccessManagerEntitlement) UpdateTime() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_privileged_access_manager_entitlement google_privileged_access_manager_entitlement} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_privileged_access_manager_entitlement google_privileged_access_manager_entitlement} Resource.
 func NewGooglePrivilegedAccessManagerEntitlement(scope constructs.Construct, id *string, config *GooglePrivilegedAccessManagerEntitlementConfig) GooglePrivilegedAccessManagerEntitlement {
 	_init_.Initialize()
 
@@ -613,7 +637,7 @@ func NewGooglePrivilegedAccessManagerEntitlement(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_privileged_access_manager_entitlement google_privileged_access_manager_entitlement} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_privileged_access_manager_entitlement google_privileged_access_manager_entitlement} Resource.
 func NewGooglePrivilegedAccessManagerEntitlement_Override(g GooglePrivilegedAccessManagerEntitlement, scope constructs.Construct, id *string, config *GooglePrivilegedAccessManagerEntitlementConfig) {
 	_init_.Initialize()
 
@@ -642,6 +666,17 @@ func (j *jsiiProxy_GooglePrivilegedAccessManagerEntitlement)SetCount(val interfa
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GooglePrivilegedAccessManagerEntitlement)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1178,6 +1213,14 @@ func (g *jsiiProxy_GooglePrivilegedAccessManagerEntitlement) ResetApprovalWorkfl
 	_jsii_.InvokeVoid(
 		g,
 		"resetApprovalWorkflow",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GooglePrivilegedAccessManagerEntitlement) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

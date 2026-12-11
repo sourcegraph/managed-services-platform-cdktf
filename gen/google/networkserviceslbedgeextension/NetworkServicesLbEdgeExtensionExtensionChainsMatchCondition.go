@@ -4,7 +4,7 @@ package networkserviceslbedgeextension
 type NetworkServicesLbEdgeExtensionExtensionChainsMatchCondition struct {
 	// A Common Expression Language (CEL) expression that is used to match requests for which the extension chain is executed.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_services_lb_edge_extension#cel_expression NetworkServicesLbEdgeExtension#cel_expression}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_services_lb_edge_extension#cel_expression NetworkServicesLbEdgeExtension#cel_expression}
 	CelExpression *string `field:"required" json:"celExpression" yaml:"celExpression"`
 }
 

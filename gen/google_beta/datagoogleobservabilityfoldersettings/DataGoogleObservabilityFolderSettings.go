@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagoogleobservabilityfoldersettings/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_observability_folder_settings google_observability_folder_settings}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_observability_folder_settings google_observability_folder_settings}.
 type DataGoogleObservabilityFolderSettings interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -352,7 +352,7 @@ func (j *jsiiProxy_DataGoogleObservabilityFolderSettings) TerraformResourceType(
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_observability_folder_settings google_observability_folder_settings} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_observability_folder_settings google_observability_folder_settings} Data Source.
 func NewDataGoogleObservabilityFolderSettings(scope constructs.Construct, id *string, config *DataGoogleObservabilityFolderSettingsConfig) DataGoogleObservabilityFolderSettings {
 	_init_.Initialize()
 
@@ -370,7 +370,7 @@ func NewDataGoogleObservabilityFolderSettings(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_observability_folder_settings google_observability_folder_settings} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_observability_folder_settings google_observability_folder_settings} Data Source.
 func NewDataGoogleObservabilityFolderSettings_Override(d DataGoogleObservabilityFolderSettings, scope constructs.Construct, id *string, config *DataGoogleObservabilityFolderSettingsConfig) {
 	_init_.Initialize()
 

@@ -1,0 +1,8 @@
+package containercluster
+
+
+type ContainerClusterAddonsConfigHighScaleCheckpointingConfig struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_cluster#enabled ContainerCluster#enabled}.
+	Enabled interface{} `field:"required" json:"enabled" yaml:"enabled"`
+}
+

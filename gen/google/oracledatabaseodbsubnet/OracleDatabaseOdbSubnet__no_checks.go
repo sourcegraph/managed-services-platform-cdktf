@@ -104,6 +104,10 @@ func (j *jsiiProxy_OracleDatabaseOdbSubnet) validateSetCountParameters(val inter
 	return nil
 }
 
+func (j *jsiiProxy_OracleDatabaseOdbSubnet) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_OracleDatabaseOdbSubnet) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }

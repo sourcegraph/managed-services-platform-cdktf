@@ -9,12 +9,15 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/appenginestandardappversion/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/app_engine_standard_app_version google_app_engine_standard_app_version}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/app_engine_standard_app_version google_app_engine_standard_app_version}.
 type AppEngineStandardAppVersion interface {
 	cdktf.TerraformResource
 	AppEngineApis() interface{}
 	SetAppEngineApis(val interface{})
 	AppEngineApisInput() interface{}
+	AppEngineBundledServices() *[]*string
+	SetAppEngineBundledServices(val *[]*string)
+	AppEngineBundledServicesInput() *[]*string
 	AutomaticScaling() AppEngineStandardAppVersionAutomaticScalingOutputReference
 	AutomaticScalingInput() *AppEngineStandardAppVersionAutomaticScaling
 	BasicScaling() AppEngineStandardAppVersionBasicScalingOutputReference
@@ -34,6 +37,9 @@ type AppEngineStandardAppVersion interface {
 	DeleteServiceOnDestroy() interface{}
 	SetDeleteServiceOnDestroy(val interface{})
 	DeleteServiceOnDestroyInput() interface{}
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -172,9 +178,11 @@ type AppEngineStandardAppVersion interface {
 	PutTimeouts(value *AppEngineStandardAppVersionTimeouts)
 	PutVpcAccessConnector(value *AppEngineStandardAppVersionVpcAccessConnector)
 	ResetAppEngineApis()
+	ResetAppEngineBundledServices()
 	ResetAutomaticScaling()
 	ResetBasicScaling()
 	ResetDeleteServiceOnDestroy()
+	ResetDeletionPolicy()
 	ResetEnvVariables()
 	ResetHandlers()
 	ResetId()
@@ -226,6 +234,26 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) AppEngineApisInput() interface{}
 	_jsii_.Get(
 		j,
 		"appEngineApisInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion) AppEngineBundledServices() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"appEngineBundledServices",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion) AppEngineBundledServicesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"appEngineBundledServicesInput",
 		&returns,
 	)
 	return returns
@@ -326,6 +354,26 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) DeleteServiceOnDestroyInput() in
 	_jsii_.Get(
 		j,
 		"deleteServiceOnDestroyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -842,7 +890,7 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) VpcAccessConnectorInput() *AppEn
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/app_engine_standard_app_version google_app_engine_standard_app_version} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/app_engine_standard_app_version google_app_engine_standard_app_version} Resource.
 func NewAppEngineStandardAppVersion(scope constructs.Construct, id *string, config *AppEngineStandardAppVersionConfig) AppEngineStandardAppVersion {
 	_init_.Initialize()
 
@@ -860,7 +908,7 @@ func NewAppEngineStandardAppVersion(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/app_engine_standard_app_version google_app_engine_standard_app_version} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/app_engine_standard_app_version google_app_engine_standard_app_version} Resource.
 func NewAppEngineStandardAppVersion_Override(a AppEngineStandardAppVersion, scope constructs.Construct, id *string, config *AppEngineStandardAppVersionConfig) {
 	_init_.Initialize()
 
@@ -878,6 +926,17 @@ func (j *jsiiProxy_AppEngineStandardAppVersion)SetAppEngineApis(val interface{})
 	_jsii_.Set(
 		j,
 		"appEngineApis",
+		val,
+	)
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion)SetAppEngineBundledServices(val *[]*string) {
+	if err := j.validateSetAppEngineBundledServicesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"appEngineBundledServices",
 		val,
 	)
 }
@@ -911,6 +970,17 @@ func (j *jsiiProxy_AppEngineStandardAppVersion)SetDeleteServiceOnDestroy(val int
 	_jsii_.Set(
 		j,
 		"deleteServiceOnDestroy",
+		val,
+	)
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1553,6 +1623,14 @@ func (a *jsiiProxy_AppEngineStandardAppVersion) ResetAppEngineApis() {
 	)
 }
 
+func (a *jsiiProxy_AppEngineStandardAppVersion) ResetAppEngineBundledServices() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetAppEngineBundledServices",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_AppEngineStandardAppVersion) ResetAutomaticScaling() {
 	_jsii_.InvokeVoid(
 		a,
@@ -1573,6 +1651,14 @@ func (a *jsiiProxy_AppEngineStandardAppVersion) ResetDeleteServiceOnDestroy() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetDeleteServiceOnDestroy",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AppEngineStandardAppVersion) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

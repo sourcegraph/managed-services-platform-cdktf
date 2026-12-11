@@ -64,6 +64,7 @@ type GoogleGkeHubFeatureSpecWorkloadidentityOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetScopeTenancyPool()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -447,6 +448,14 @@ func (g *jsiiProxy_GoogleGkeHubFeatureSpecWorkloadidentityOutputReference) Inter
 	)
 
 	return returns
+}
+
+func (g *jsiiProxy_GoogleGkeHubFeatureSpecWorkloadidentityOutputReference) ResetScopeTenancyPool() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetScopeTenancyPool",
+		nil, // no parameters
+	)
 }
 
 func (g *jsiiProxy_GoogleGkeHubFeatureSpecWorkloadidentityOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

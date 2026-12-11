@@ -1,0 +1,6 @@
+package googlecomputeglobalvmextensionpolicy
+
+
+type GoogleComputeGlobalVmExtensionPolicyRolloutOperationRolloutStatusPreviousRolloutLocationRolloutStatus struct {
+}
+

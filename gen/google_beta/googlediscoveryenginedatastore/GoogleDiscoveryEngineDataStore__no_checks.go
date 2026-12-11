@@ -100,6 +100,10 @@ func validateGoogleDiscoveryEngineDataStore_IsTerraformResourceParameters(x inte
 	return nil
 }
 
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) validateSetAclEnabledParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) validateSetCreateAdvancedSite
 }
 
 func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) validateSetDataStoreIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleDiscoveryEngineDataStore) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeregioncompositehealthcheck/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_region_composite_health_check google_compute_region_composite_health_check}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_region_composite_health_check google_compute_region_composite_health_check}.
 type ComputeRegionCompositeHealthCheck interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type ComputeRegionCompositeHealthCheck interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreationTimestamp() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -126,6 +129,7 @@ type ComputeRegionCompositeHealthCheck interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ComputeRegionCompositeHealthCheckTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetHealthSources()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -196,6 +200,26 @@ func (j *jsiiProxy_ComputeRegionCompositeHealthCheck) CreationTimestamp() *strin
 	_jsii_.Get(
 		j,
 		"creationTimestamp",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionCompositeHealthCheck) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionCompositeHealthCheck) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -492,7 +516,7 @@ func (j *jsiiProxy_ComputeRegionCompositeHealthCheck) TimeoutsInput() interface{
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_region_composite_health_check google_compute_region_composite_health_check} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_region_composite_health_check google_compute_region_composite_health_check} Resource.
 func NewComputeRegionCompositeHealthCheck(scope constructs.Construct, id *string, config *ComputeRegionCompositeHealthCheckConfig) ComputeRegionCompositeHealthCheck {
 	_init_.Initialize()
 
@@ -510,7 +534,7 @@ func NewComputeRegionCompositeHealthCheck(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_region_composite_health_check google_compute_region_composite_health_check} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/compute_region_composite_health_check google_compute_region_composite_health_check} Resource.
 func NewComputeRegionCompositeHealthCheck_Override(c ComputeRegionCompositeHealthCheck, scope constructs.Construct, id *string, config *ComputeRegionCompositeHealthCheckConfig) {
 	_init_.Initialize()
 
@@ -539,6 +563,17 @@ func (j *jsiiProxy_ComputeRegionCompositeHealthCheck)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRegionCompositeHealthCheck)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1016,6 +1051,14 @@ func (c *jsiiProxy_ComputeRegionCompositeHealthCheck) PutTimeouts(value *Compute
 		c,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ComputeRegionCompositeHealthCheck) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

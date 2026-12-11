@@ -46,6 +46,9 @@ type GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference int
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	UseProjectServiceAccount() interface{}
+	SetUseProjectServiceAccount(val interface{})
+	UseProjectServiceAccountInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -70,6 +73,7 @@ type GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference int
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetUseProjectServiceAccount()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -215,6 +219,26 @@ func (j *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutpu
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference) UseProjectServiceAccount() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"useProjectServiceAccount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference) UseProjectServiceAccountInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"useProjectServiceAccountInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewGoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference {
 	_init_.Initialize()
@@ -327,6 +351,17 @@ func (j *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutpu
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference)SetUseProjectServiceAccount(val interface{}) {
+	if err := j.validateSetUseProjectServiceAccountParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"useProjectServiceAccount",
 		val,
 	)
 }
@@ -515,6 +550,14 @@ func (g *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutpu
 	)
 
 	return returns
+}
+
+func (g *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference) ResetUseProjectServiceAccount() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetUseProjectServiceAccount",
+		nil, // no parameters
+	)
 }
 
 func (g *jsiiProxy_GoogleBackupDrRestoreWorkloadRegionDiskTargetEnvironmentOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

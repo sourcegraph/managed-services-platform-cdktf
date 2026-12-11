@@ -100,6 +100,10 @@ func (j *jsiiProxy_GoogleComputeFirewallPolicy) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_GoogleComputeFirewallPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleComputeFirewallPolicy) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

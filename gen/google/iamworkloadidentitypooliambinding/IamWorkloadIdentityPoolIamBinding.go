@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iamworkloadidentitypooliambinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_iam_binding google_iam_workload_identity_pool_iam_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_iam_binding google_iam_workload_identity_pool_iam_binding}.
 type IamWorkloadIdentityPoolIamBinding interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -435,7 +435,7 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolIamBinding) WorkloadIdentityPoolIdInpu
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_iam_binding google_iam_workload_identity_pool_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_iam_binding google_iam_workload_identity_pool_iam_binding} Resource.
 func NewIamWorkloadIdentityPoolIamBinding(scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolIamBindingConfig) IamWorkloadIdentityPoolIamBinding {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewIamWorkloadIdentityPoolIamBinding(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_workload_identity_pool_iam_binding google_iam_workload_identity_pool_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/iam_workload_identity_pool_iam_binding google_iam_workload_identity_pool_iam_binding} Resource.
 func NewIamWorkloadIdentityPoolIamBinding_Override(i IamWorkloadIdentityPoolIamBinding, scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolIamBindingConfig) {
 	_init_.Initialize()
 

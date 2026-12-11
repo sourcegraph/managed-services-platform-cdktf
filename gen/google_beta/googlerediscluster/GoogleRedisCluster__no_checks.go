@@ -124,6 +124,10 @@ func validateGoogleRedisCluster_IsTerraformResourceParameters(x interface{}) err
 	return nil
 }
 
+func (j *jsiiProxy_GoogleRedisCluster) validateSetAclPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleRedisCluster) validateSetAuthorizationModeParameters(val *string) error {
 	return nil
 }
@@ -133,6 +137,10 @@ func (j *jsiiProxy_GoogleRedisCluster) validateSetConnectionParameters(val inter
 }
 
 func (j *jsiiProxy_GoogleRedisCluster) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleRedisCluster) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

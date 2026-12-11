@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleobservabilityprojectsettings/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_observability_project_settings google_observability_project_settings}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_observability_project_settings google_observability_project_settings}.
 type GoogleObservabilityProjectSettings interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -448,7 +448,7 @@ func (j *jsiiProxy_GoogleObservabilityProjectSettings) TimeoutsInput() interface
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_observability_project_settings google_observability_project_settings} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_observability_project_settings google_observability_project_settings} Resource.
 func NewGoogleObservabilityProjectSettings(scope constructs.Construct, id *string, config *GoogleObservabilityProjectSettingsConfig) GoogleObservabilityProjectSettings {
 	_init_.Initialize()
 
@@ -466,7 +466,7 @@ func NewGoogleObservabilityProjectSettings(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_observability_project_settings google_observability_project_settings} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_observability_project_settings google_observability_project_settings} Resource.
 func NewGoogleObservabilityProjectSettings_Override(g GoogleObservabilityProjectSettings, scope constructs.Construct, id *string, config *GoogleObservabilityProjectSettingsConfig) {
 	_init_.Initialize()
 

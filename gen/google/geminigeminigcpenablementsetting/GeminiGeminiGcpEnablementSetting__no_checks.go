@@ -100,6 +100,10 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetCountParameters(
 	return nil
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetDisableWebGroundingParameters(val interface{}) error {
 	return nil
 }

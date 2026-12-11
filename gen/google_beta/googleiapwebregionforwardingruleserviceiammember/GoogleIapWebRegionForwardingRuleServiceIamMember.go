@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleiapwebregionforwardingruleserviceiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member}.
 type GoogleIapWebRegionForwardingRuleServiceIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -459,7 +459,7 @@ func (j *jsiiProxy_GoogleIapWebRegionForwardingRuleServiceIamMember) TerraformRe
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
 func NewGoogleIapWebRegionForwardingRuleServiceIamMember(scope constructs.Construct, id *string, config *GoogleIapWebRegionForwardingRuleServiceIamMemberConfig) GoogleIapWebRegionForwardingRuleServiceIamMember {
 	_init_.Initialize()
 
@@ -477,7 +477,7 @@ func NewGoogleIapWebRegionForwardingRuleServiceIamMember(scope constructs.Constr
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member} Resource.
 func NewGoogleIapWebRegionForwardingRuleServiceIamMember_Override(g GoogleIapWebRegionForwardingRuleServiceIamMember, scope constructs.Construct, id *string, config *GoogleIapWebRegionForwardingRuleServiceIamMemberConfig) {
 	_init_.Initialize()
 

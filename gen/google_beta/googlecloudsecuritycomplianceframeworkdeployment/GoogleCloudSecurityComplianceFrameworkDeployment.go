@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecloudsecuritycomplianceframeworkdeployment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_cloud_security_compliance_framework_deployment google_cloud_security_compliance_framework_deployment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_cloud_security_compliance_framework_deployment google_cloud_security_compliance_framework_deployment}.
 type GoogleCloudSecurityComplianceFrameworkDeployment interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -29,6 +29,9 @@ type GoogleCloudSecurityComplianceFrameworkDeployment interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -67,6 +70,9 @@ type GoogleCloudSecurityComplianceFrameworkDeployment interface {
 	Organization() *string
 	SetOrganization(val *string)
 	OrganizationInput() *string
+	Parent() *string
+	SetParent(val *string)
+	ParentInput() *string
 	// Experimental.
 	Provider() cdktf.TerraformProvider
 	// Experimental.
@@ -136,11 +142,15 @@ type GoogleCloudSecurityComplianceFrameworkDeployment interface {
 	PutFramework(value *GoogleCloudSecurityComplianceFrameworkDeploymentFramework)
 	PutTargetResourceConfig(value *GoogleCloudSecurityComplianceFrameworkDeploymentTargetResourceConfig)
 	PutTimeouts(value *GoogleCloudSecurityComplianceFrameworkDeploymentTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
+	ResetLocation()
+	ResetOrganization()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetParent()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -245,6 +255,26 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) CreateTime(
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -460,6 +490,26 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) Organizatio
 	return returns
 }
 
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) Parent() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"parent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ParentInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"parentInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) Provider() cdktf.TerraformProvider {
 	var returns cdktf.TerraformProvider
 	_jsii_.Get(
@@ -581,7 +631,7 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) UpdateTime(
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_cloud_security_compliance_framework_deployment google_cloud_security_compliance_framework_deployment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_cloud_security_compliance_framework_deployment google_cloud_security_compliance_framework_deployment} Resource.
 func NewGoogleCloudSecurityComplianceFrameworkDeployment(scope constructs.Construct, id *string, config *GoogleCloudSecurityComplianceFrameworkDeploymentConfig) GoogleCloudSecurityComplianceFrameworkDeployment {
 	_init_.Initialize()
 
@@ -599,7 +649,7 @@ func NewGoogleCloudSecurityComplianceFrameworkDeployment(scope constructs.Constr
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_cloud_security_compliance_framework_deployment google_cloud_security_compliance_framework_deployment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_cloud_security_compliance_framework_deployment google_cloud_security_compliance_framework_deployment} Resource.
 func NewGoogleCloudSecurityComplianceFrameworkDeployment_Override(g GoogleCloudSecurityComplianceFrameworkDeployment, scope constructs.Construct, id *string, config *GoogleCloudSecurityComplianceFrameworkDeploymentConfig) {
 	_init_.Initialize()
 
@@ -628,6 +678,17 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment)SetCount(val
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -710,6 +771,17 @@ func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment)SetOrganizat
 	_jsii_.Set(
 		j,
 		"organization",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment)SetParent(val *string) {
+	if err := j.validateSetParentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"parent",
 		val,
 	)
 }
@@ -1130,6 +1202,14 @@ func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) PutTimeouts
 	)
 }
 
+func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetDescription() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1146,10 +1226,34 @@ func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetId() {
 	)
 }
 
+func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetLocation() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetLocation",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetOrganization() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetOrganization",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleCloudSecurityComplianceFrameworkDeployment) ResetParent() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetParent",
 		nil, // no parameters
 	)
 }

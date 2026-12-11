@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebiglakeicebergnamespaceiampolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy}.
 type GoogleBiglakeIcebergNamespaceIamPolicy interface {
 	cdktf.TerraformResource
 	Catalog() *string
@@ -411,7 +411,7 @@ func (j *jsiiProxy_GoogleBiglakeIcebergNamespaceIamPolicy) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
 func NewGoogleBiglakeIcebergNamespaceIamPolicy(scope constructs.Construct, id *string, config *GoogleBiglakeIcebergNamespaceIamPolicyConfig) GoogleBiglakeIcebergNamespaceIamPolicy {
 	_init_.Initialize()
 
@@ -429,7 +429,7 @@ func NewGoogleBiglakeIcebergNamespaceIamPolicy(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
 func NewGoogleBiglakeIcebergNamespaceIamPolicy_Override(g GoogleBiglakeIcebergNamespaceIamPolicy, scope constructs.Construct, id *string, config *GoogleBiglakeIcebergNamespaceIamPolicyConfig) {
 	_init_.Initialize()
 

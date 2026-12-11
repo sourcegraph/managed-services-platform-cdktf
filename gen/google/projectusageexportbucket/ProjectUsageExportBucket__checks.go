@@ -353,6 +353,14 @@ func (j *jsiiProxy_ProjectUsageExportBucket) validateSetCountParameters(val inte
 	return nil
 }
 
+func (j *jsiiProxy_ProjectUsageExportBucket) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ProjectUsageExportBucket) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

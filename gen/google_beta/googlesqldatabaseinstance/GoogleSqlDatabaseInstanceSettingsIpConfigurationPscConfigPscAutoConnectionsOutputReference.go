@@ -34,9 +34,12 @@ type GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnections
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	InstanceAutoDnsStatus() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	IpAddress() *string
+	ServiceConnectionPolicy() *string
+	ServiceConnectionPolicyCreationResult() *string
 	Status() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -46,6 +49,7 @@ type GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnections
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	WriteEndpointAutoDnsStatus() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -176,6 +180,16 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscA
 	return returns
 }
 
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference) InstanceAutoDnsStatus() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"instanceAutoDnsStatus",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference) InternalValue() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -191,6 +205,26 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscA
 	_jsii_.Get(
 		j,
 		"ipAddress",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference) ServiceConnectionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceConnectionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference) ServiceConnectionPolicyCreationResult() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceConnectionPolicyCreationResult",
 		&returns,
 	)
 	return returns
@@ -221,6 +255,16 @@ func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscA
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleSqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference) WriteEndpointAutoDnsStatus() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"writeEndpointAutoDnsStatus",
 		&returns,
 	)
 	return returns

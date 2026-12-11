@@ -40,6 +40,8 @@ type GoogleModelArmorTemplateTemplateMetadataOutputReference interface {
 	EnforcementType() *string
 	SetEnforcementType(val *string)
 	EnforcementTypeInput() *string
+	FilterVersionSelector() GoogleModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference
+	FilterVersionSelectorInput() *GoogleModelArmorTemplateTemplateMetadataFilterVersionSelector
 	// Experimental.
 	Fqn() *string
 	IgnorePartialInvocationFailures() interface{}
@@ -87,12 +89,14 @@ type GoogleModelArmorTemplateTemplateMetadataOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutFilterVersionSelector(value *GoogleModelArmorTemplateTemplateMetadataFilterVersionSelector)
 	PutMultiLanguageDetection(value *GoogleModelArmorTemplateTemplateMetadataMultiLanguageDetection)
 	ResetCustomLlmResponseSafetyErrorCode()
 	ResetCustomLlmResponseSafetyErrorMessage()
 	ResetCustomPromptSafetyErrorCode()
 	ResetCustomPromptSafetyErrorMessage()
 	ResetEnforcementType()
+	ResetFilterVersionSelector()
 	ResetIgnorePartialInvocationFailures()
 	ResetLogSanitizeOperations()
 	ResetLogTemplateOperations()
@@ -237,6 +241,26 @@ func (j *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) Enfo
 	_jsii_.Get(
 		j,
 		"enforcementTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) FilterVersionSelector() GoogleModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference {
+	var returns GoogleModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference
+	_jsii_.Get(
+		j,
+		"filterVersionSelector",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) FilterVersionSelectorInput() *GoogleModelArmorTemplateTemplateMetadataFilterVersionSelector {
+	var returns *GoogleModelArmorTemplateTemplateMetadataFilterVersionSelector
+	_jsii_.Get(
+		j,
+		"filterVersionSelectorInput",
 		&returns,
 	)
 	return returns
@@ -719,6 +743,17 @@ func (g *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) Inte
 	return returns
 }
 
+func (g *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) PutFilterVersionSelector(value *GoogleModelArmorTemplateTemplateMetadataFilterVersionSelector) {
+	if err := g.validatePutFilterVersionSelectorParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putFilterVersionSelector",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) PutMultiLanguageDetection(value *GoogleModelArmorTemplateTemplateMetadataMultiLanguageDetection) {
 	if err := g.validatePutMultiLanguageDetectionParameters(value); err != nil {
 		panic(err)
@@ -766,6 +801,14 @@ func (g *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) Rese
 	_jsii_.InvokeVoid(
 		g,
 		"resetEnforcementType",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleModelArmorTemplateTemplateMetadataOutputReference) ResetFilterVersionSelector() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetFilterVersionSelector",
 		nil, // no parameters
 	)
 }

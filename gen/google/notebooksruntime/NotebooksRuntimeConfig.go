@@ -21,17 +21,29 @@ type NotebooksRuntimeConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// A reference to the zone where the machine resides.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#location NotebooksRuntime#location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#location NotebooksRuntime#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
 	// The name specified for the Notebook runtime.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#name NotebooksRuntime#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#name NotebooksRuntime#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// access_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#access_config NotebooksRuntime#access_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#access_config NotebooksRuntime#access_config}
 	AccessConfig *NotebooksRuntimeAccessConfig `field:"optional" json:"accessConfig" yaml:"accessConfig"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#id NotebooksRuntime#id}.
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#deletion_policy NotebooksRuntime#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#id NotebooksRuntime#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -49,21 +61,21 @@ type NotebooksRuntimeConfig struct {
 	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#labels NotebooksRuntime#labels}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#labels NotebooksRuntime#labels}
 	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#project NotebooksRuntime#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#project NotebooksRuntime#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// software_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#software_config NotebooksRuntime#software_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#software_config NotebooksRuntime#software_config}
 	SoftwareConfig *NotebooksRuntimeSoftwareConfig `field:"optional" json:"softwareConfig" yaml:"softwareConfig"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#timeouts NotebooksRuntime#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#timeouts NotebooksRuntime#timeouts}
 	Timeouts *NotebooksRuntimeTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 	// virtual_machine block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/notebooks_runtime#virtual_machine NotebooksRuntime#virtual_machine}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/notebooks_runtime#virtual_machine NotebooksRuntime#virtual_machine}
 	VirtualMachine *NotebooksRuntimeVirtualMachine `field:"optional" json:"virtualMachine" yaml:"virtualMachine"`
 }
 

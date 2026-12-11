@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/securesourcemanagerrepository/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_repository google_secure_source_manager_repository}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/secure_source_manager_repository google_secure_source_manager_repository}.
 type SecureSourceManagerRepository interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -77,6 +77,11 @@ type SecureSourceManagerRepository interface {
 	RepositoryId() *string
 	SetRepositoryId(val *string)
 	RepositoryIdInput() *string
+	ScanConfig() SecureSourceManagerRepositoryScanConfigOutputReference
+	ScanConfigInput() *SecureSourceManagerRepositoryScanConfig
+	ServiceAccount() *string
+	SetServiceAccount(val *string)
+	ServiceAccountInput() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -132,6 +137,7 @@ type SecureSourceManagerRepository interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutInitialConfig(value *SecureSourceManagerRepositoryInitialConfig)
+	PutScanConfig(value *SecureSourceManagerRepositoryScanConfig)
 	PutTimeouts(value *SecureSourceManagerRepositoryTimeouts)
 	ResetDeletionPolicy()
 	ResetDescription()
@@ -141,6 +147,8 @@ type SecureSourceManagerRepository interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetScanConfig()
+	ResetServiceAccount()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -470,6 +478,46 @@ func (j *jsiiProxy_SecureSourceManagerRepository) RepositoryIdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_SecureSourceManagerRepository) ScanConfig() SecureSourceManagerRepositoryScanConfigOutputReference {
+	var returns SecureSourceManagerRepositoryScanConfigOutputReference
+	_jsii_.Get(
+		j,
+		"scanConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SecureSourceManagerRepository) ScanConfigInput() *SecureSourceManagerRepositoryScanConfig {
+	var returns *SecureSourceManagerRepositoryScanConfig
+	_jsii_.Get(
+		j,
+		"scanConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SecureSourceManagerRepository) ServiceAccount() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceAccount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SecureSourceManagerRepository) ServiceAccountInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceAccountInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SecureSourceManagerRepository) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -551,7 +599,7 @@ func (j *jsiiProxy_SecureSourceManagerRepository) Uris() SecureSourceManagerRepo
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_repository google_secure_source_manager_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/secure_source_manager_repository google_secure_source_manager_repository} Resource.
 func NewSecureSourceManagerRepository(scope constructs.Construct, id *string, config *SecureSourceManagerRepositoryConfig) SecureSourceManagerRepository {
 	_init_.Initialize()
 
@@ -569,7 +617,7 @@ func NewSecureSourceManagerRepository(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_repository google_secure_source_manager_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/secure_source_manager_repository google_secure_source_manager_repository} Resource.
 func NewSecureSourceManagerRepository_Override(s SecureSourceManagerRepository, scope constructs.Construct, id *string, config *SecureSourceManagerRepositoryConfig) {
 	_init_.Initialize()
 
@@ -721,6 +769,17 @@ func (j *jsiiProxy_SecureSourceManagerRepository)SetRepositoryId(val *string) {
 	_jsii_.Set(
 		j,
 		"repositoryId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SecureSourceManagerRepository)SetServiceAccount(val *string) {
+	if err := j.validateSetServiceAccountParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceAccount",
 		val,
 	)
 }
@@ -1089,6 +1148,17 @@ func (s *jsiiProxy_SecureSourceManagerRepository) PutInitialConfig(value *Secure
 	)
 }
 
+func (s *jsiiProxy_SecureSourceManagerRepository) PutScanConfig(value *SecureSourceManagerRepositoryScanConfig) {
+	if err := s.validatePutScanConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putScanConfig",
+		[]interface{}{value},
+	)
+}
+
 func (s *jsiiProxy_SecureSourceManagerRepository) PutTimeouts(value *SecureSourceManagerRepositoryTimeouts) {
 	if err := s.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1144,6 +1214,22 @@ func (s *jsiiProxy_SecureSourceManagerRepository) ResetProject() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SecureSourceManagerRepository) ResetScanConfig() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetScanConfig",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SecureSourceManagerRepository) ResetServiceAccount() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetServiceAccount",
 		nil, // no parameters
 	)
 }

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleartifactregistrypackages/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_packages google_artifact_registry_packages}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_packages google_artifact_registry_packages}.
 type DataGoogleArtifactRegistryPackages interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -367,7 +367,7 @@ func (j *jsiiProxy_DataGoogleArtifactRegistryPackages) TerraformResourceType() *
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_packages google_artifact_registry_packages} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_packages google_artifact_registry_packages} Data Source.
 func NewDataGoogleArtifactRegistryPackages(scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryPackagesConfig) DataGoogleArtifactRegistryPackages {
 	_init_.Initialize()
 
@@ -385,7 +385,7 @@ func NewDataGoogleArtifactRegistryPackages(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_packages google_artifact_registry_packages} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/data-sources/artifact_registry_packages google_artifact_registry_packages} Data Source.
 func NewDataGoogleArtifactRegistryPackages_Override(d DataGoogleArtifactRegistryPackages, scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryPackagesConfig) {
 	_init_.Initialize()
 

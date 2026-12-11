@@ -1,3 +1,3 @@
 # `google_container_analysis_occurrence`
 
-Refer to the Terraform Registry for docs: [`google_container_analysis_occurrence`](https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_analysis_occurrence).
+Refer to the Terraform Registry for docs: [`google_container_analysis_occurrence`](https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_analysis_occurrence).

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlefirestorefield/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firestore_field google_firestore_field}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firestore_field google_firestore_field}.
 type GoogleFirestoreField interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type GoogleFirestoreField interface {
 	Database() *string
 	SetDatabase(val *string)
 	DatabaseInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -70,6 +73,9 @@ type GoogleFirestoreField interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	SkipWait() interface{}
+	SetSkipWait(val interface{})
+	SkipWaitInput() interface{}
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -127,12 +133,14 @@ type GoogleFirestoreField interface {
 	PutTimeouts(value *GoogleFirestoreFieldTimeouts)
 	PutTtlConfig(value *GoogleFirestoreFieldTtlConfig)
 	ResetDatabase()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetIndexConfig()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetSkipWait()
 	ResetTimeouts()
 	ResetTtlConfig()
 	SynthesizeAttributes() *map[string]interface{}
@@ -228,6 +236,26 @@ func (j *jsiiProxy_GoogleFirestoreField) DatabaseInput() *string {
 	_jsii_.Get(
 		j,
 		"databaseInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirestoreField) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirestoreField) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -413,6 +441,26 @@ func (j *jsiiProxy_GoogleFirestoreField) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleFirestoreField) SkipWait() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"skipWait",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleFirestoreField) SkipWaitInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"skipWaitInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleFirestoreField) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -484,7 +532,7 @@ func (j *jsiiProxy_GoogleFirestoreField) TtlConfigInput() *GoogleFirestoreFieldT
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firestore_field google_firestore_field} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firestore_field google_firestore_field} Resource.
 func NewGoogleFirestoreField(scope constructs.Construct, id *string, config *GoogleFirestoreFieldConfig) GoogleFirestoreField {
 	_init_.Initialize()
 
@@ -502,7 +550,7 @@ func NewGoogleFirestoreField(scope constructs.Construct, id *string, config *Goo
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_firestore_field google_firestore_field} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_firestore_field google_firestore_field} Resource.
 func NewGoogleFirestoreField_Override(g GoogleFirestoreField, scope constructs.Construct, id *string, config *GoogleFirestoreFieldConfig) {
 	_init_.Initialize()
 
@@ -553,6 +601,17 @@ func (j *jsiiProxy_GoogleFirestoreField)SetDatabase(val *string) {
 	_jsii_.Set(
 		j,
 		"database",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleFirestoreField)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -632,6 +691,17 @@ func (j *jsiiProxy_GoogleFirestoreField)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleFirestoreField)SetSkipWait(val interface{}) {
+	if err := j.validateSetSkipWaitParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"skipWait",
 		val,
 	)
 }
@@ -1030,6 +1100,14 @@ func (g *jsiiProxy_GoogleFirestoreField) ResetDatabase() {
 	)
 }
 
+func (g *jsiiProxy_GoogleFirestoreField) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleFirestoreField) ResetId() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1058,6 +1136,14 @@ func (g *jsiiProxy_GoogleFirestoreField) ResetProject() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleFirestoreField) ResetSkipWait() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetSkipWait",
 		nil, // no parameters
 	)
 }

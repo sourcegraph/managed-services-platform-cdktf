@@ -1,0 +1,95 @@
+package gkehubrolloutsequence
+
+import (
+	"github.com/hashicorp/terraform-cdk-go/cdktf"
+)
+
+type GkeHubRolloutSequenceConfig struct {
+	// Experimental.
+	Connection interface{} `field:"optional" json:"connection" yaml:"connection"`
+	// Experimental.
+	Count interface{} `field:"optional" json:"count" yaml:"count"`
+	// Experimental.
+	DependsOn *[]cdktf.ITerraformDependable `field:"optional" json:"dependsOn" yaml:"dependsOn"`
+	// Experimental.
+	ForEach cdktf.ITerraformIterator `field:"optional" json:"forEach" yaml:"forEach"`
+	// Experimental.
+	Lifecycle *cdktf.TerraformResourceLifecycle `field:"optional" json:"lifecycle" yaml:"lifecycle"`
+	// Experimental.
+	Provider cdktf.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
+	// Experimental.
+	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
+	// The user-provided identifier of the RolloutSequence.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#rollout_sequence_id GkeHubRolloutSequence#rollout_sequence_id}
+	RolloutSequenceId *string `field:"required" json:"rolloutSequenceId" yaml:"rolloutSequenceId"`
+	// stages block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#stages GkeHubRolloutSequence#stages}
+	Stages interface{} `field:"required" json:"stages" yaml:"stages"`
+	// auto_upgrade_config block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#auto_upgrade_config GkeHubRolloutSequence#auto_upgrade_config}
+	AutoUpgradeConfig *GkeHubRolloutSequenceAutoUpgradeConfig `field:"optional" json:"autoUpgradeConfig" yaml:"autoUpgradeConfig"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#deletion_policy GkeHubRolloutSequence#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Human readable display name of the Rollout Sequence.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#display_name GkeHubRolloutSequence#display_name}
+	DisplayName *string `field:"optional" json:"displayName" yaml:"displayName"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#id GkeHubRolloutSequence#id}.
+	//
+	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
+	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+	Id *string `field:"optional" json:"id" yaml:"id"`
+	// ignored_clusters_selector block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#ignored_clusters_selector GkeHubRolloutSequence#ignored_clusters_selector}
+	IgnoredClustersSelector *GkeHubRolloutSequenceIgnoredClustersSelector `field:"optional" json:"ignoredClustersSelector" yaml:"ignoredClustersSelector"`
+	// Labels for this Rollout Sequence.
+	//
+	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
+	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#labels GkeHubRolloutSequence#labels}
+	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
+	// Minimum control plane version that the clusters in the sequence should be upgraded to.
+	//
+	// Setting this field will cause the creation of a rollout to the specified version.
+	// Any rollout of the same type already running on the first stage of the sequence will be cancelled to allow for the creation of the new rollout.
+	// Should be a valid [semantic version](https://semver.org/).
+	// Version aliases are supported, as described in the [cluster version docs](https://docs.cloud.google.com/kubernetes-engine/versioning#specifying_cluster_version).
+	// Note that the 'latest' and '-' aliases are not supported for this field.
+	// Supported formats: '1.X', '1.X.Y', '1.X.Y-gke.N'.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#min_control_plane_version GkeHubRolloutSequence#min_control_plane_version}
+	MinControlPlaneVersion *string `field:"optional" json:"minControlPlaneVersion" yaml:"minControlPlaneVersion"`
+	// Minimum node version that the clusters in the sequence should be upgraded to.
+	//
+	// Setting this field will cause the creation of a rollout to the specified version.
+	// Any rollout of the same type already running on the first stage of the sequence will be cancelled to allow for the creation of the new rollout.
+	// Should be a valid [semantic version](https://semver.org/).
+	// Version aliases are supported, as described in the [cluster version docs](https://docs.cloud.google.com/kubernetes-engine/versioning#specifying_cluster_version).
+	// Note that the 'latest' and '-' aliases are not supported for this field.
+	// Supported formats: '1.X', '1.X.Y', '1.X.Y-gke.N'.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#min_node_version GkeHubRolloutSequence#min_node_version}
+	MinNodeVersion *string `field:"optional" json:"minNodeVersion" yaml:"minNodeVersion"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#project GkeHubRolloutSequence#project}.
+	Project *string `field:"optional" json:"project" yaml:"project"`
+	// timeouts block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/gke_hub_rollout_sequence#timeouts GkeHubRolloutSequence#timeouts}
+	Timeouts *GkeHubRolloutSequenceTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
+}
+

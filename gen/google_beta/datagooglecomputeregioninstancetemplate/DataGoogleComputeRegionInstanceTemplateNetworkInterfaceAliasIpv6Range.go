@@ -1,0 +1,6 @@
+package datagooglecomputeregioninstancetemplate
+
+
+type DataGoogleComputeRegionInstanceTemplateNetworkInterfaceAliasIpv6Range struct {
+}
+

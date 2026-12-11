@@ -116,6 +116,10 @@ func (j *jsiiProxy_GoogleOrganizationPolicy) validateSetCountParameters(val inte
 	return nil
 }
 
+func (j *jsiiProxy_GoogleOrganizationPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GoogleOrganizationPolicy) validateSetIdParameters(val *string) error {
 	return nil
 }

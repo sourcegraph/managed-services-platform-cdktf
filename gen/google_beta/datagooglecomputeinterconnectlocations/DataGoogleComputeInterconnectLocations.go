@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/datagooglecomputeinterconnectlocations/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_compute_interconnect_locations google_compute_interconnect_locations}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_compute_interconnect_locations google_compute_interconnect_locations}.
 type DataGoogleComputeInterconnectLocations interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -297,7 +297,7 @@ func (j *jsiiProxy_DataGoogleComputeInterconnectLocations) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_compute_interconnect_locations google_compute_interconnect_locations} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_compute_interconnect_locations google_compute_interconnect_locations} Data Source.
 func NewDataGoogleComputeInterconnectLocations(scope constructs.Construct, id *string, config *DataGoogleComputeInterconnectLocationsConfig) DataGoogleComputeInterconnectLocations {
 	_init_.Initialize()
 
@@ -315,7 +315,7 @@ func NewDataGoogleComputeInterconnectLocations(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_compute_interconnect_locations google_compute_interconnect_locations} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_compute_interconnect_locations google_compute_interconnect_locations} Data Source.
 func NewDataGoogleComputeInterconnectLocations_Override(d DataGoogleComputeInterconnectLocations, scope constructs.Construct, id *string, config *DataGoogleComputeInterconnectLocationsConfig) {
 	_init_.Initialize()
 

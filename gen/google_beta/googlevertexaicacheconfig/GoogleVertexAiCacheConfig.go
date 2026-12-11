@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlevertexaicacheconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_cache_config google_vertex_ai_cache_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_cache_config google_vertex_ai_cache_config}.
 type GoogleVertexAiCacheConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -389,7 +389,7 @@ func (j *jsiiProxy_GoogleVertexAiCacheConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
 func NewGoogleVertexAiCacheConfig(scope constructs.Construct, id *string, config *GoogleVertexAiCacheConfigConfig) GoogleVertexAiCacheConfig {
 	_init_.Initialize()
 
@@ -407,7 +407,7 @@ func NewGoogleVertexAiCacheConfig(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
 func NewGoogleVertexAiCacheConfig_Override(g GoogleVertexAiCacheConfig, scope constructs.Construct, id *string, config *GoogleVertexAiCacheConfigConfig) {
 	_init_.Initialize()
 

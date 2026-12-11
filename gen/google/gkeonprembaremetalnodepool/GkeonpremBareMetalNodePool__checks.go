@@ -372,6 +372,14 @@ func (j *jsiiProxy_GkeonpremBareMetalNodePool) validateSetCountParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_GkeonpremBareMetalNodePool) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GkeonpremBareMetalNodePool) validateSetDisplayNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

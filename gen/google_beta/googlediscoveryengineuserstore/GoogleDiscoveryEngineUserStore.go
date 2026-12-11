@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlediscoveryengineuserstore/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store}.
 type GoogleDiscoveryEngineUserStore interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -485,7 +485,7 @@ func (j *jsiiProxy_GoogleDiscoveryEngineUserStore) UserStoreIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store} Resource.
 func NewGoogleDiscoveryEngineUserStore(scope constructs.Construct, id *string, config *GoogleDiscoveryEngineUserStoreConfig) GoogleDiscoveryEngineUserStore {
 	_init_.Initialize()
 
@@ -503,7 +503,7 @@ func NewGoogleDiscoveryEngineUserStore(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store} Resource.
 func NewGoogleDiscoveryEngineUserStore_Override(g GoogleDiscoveryEngineUserStore, scope constructs.Construct, id *string, config *GoogleDiscoveryEngineUserStoreConfig) {
 	_init_.Initialize()
 

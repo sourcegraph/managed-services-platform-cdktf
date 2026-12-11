@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleapigeesecurityfeedback/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_apigee_security_feedback google_apigee_security_feedback}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_apigee_security_feedback google_apigee_security_feedback}.
 type GoogleApigeeSecurityFeedback interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type GoogleApigeeSecurityFeedback interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -132,6 +135,7 @@ type GoogleApigeeSecurityFeedback interface {
 	PutFeedbackContexts(value interface{})
 	PutTimeouts(value *GoogleApigeeSecurityFeedbackTimeouts)
 	ResetComment()
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -222,6 +226,26 @@ func (j *jsiiProxy_GoogleApigeeSecurityFeedback) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleApigeeSecurityFeedback) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleApigeeSecurityFeedback) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -528,7 +552,7 @@ func (j *jsiiProxy_GoogleApigeeSecurityFeedback) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_apigee_security_feedback google_apigee_security_feedback} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_apigee_security_feedback google_apigee_security_feedback} Resource.
 func NewGoogleApigeeSecurityFeedback(scope constructs.Construct, id *string, config *GoogleApigeeSecurityFeedbackConfig) GoogleApigeeSecurityFeedback {
 	_init_.Initialize()
 
@@ -546,7 +570,7 @@ func NewGoogleApigeeSecurityFeedback(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_apigee_security_feedback google_apigee_security_feedback} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_apigee_security_feedback google_apigee_security_feedback} Resource.
 func NewGoogleApigeeSecurityFeedback_Override(g GoogleApigeeSecurityFeedback, scope constructs.Construct, id *string, config *GoogleApigeeSecurityFeedbackConfig) {
 	_init_.Initialize()
 
@@ -586,6 +610,17 @@ func (j *jsiiProxy_GoogleApigeeSecurityFeedback)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleApigeeSecurityFeedback)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1081,6 +1116,14 @@ func (g *jsiiProxy_GoogleApigeeSecurityFeedback) ResetComment() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetComment",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleApigeeSecurityFeedback) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

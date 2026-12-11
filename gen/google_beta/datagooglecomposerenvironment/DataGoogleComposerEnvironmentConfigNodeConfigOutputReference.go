@@ -49,6 +49,7 @@ type DataGoogleComposerEnvironmentConfigNodeConfigOutputReference interface {
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	TrafficRoutingConfig() DataGoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfigList
 	Zone() *string
 	// Experimental.
 	ComputeFqn() *string
@@ -274,6 +275,16 @@ func (j *jsiiProxy_DataGoogleComposerEnvironmentConfigNodeConfigOutputReference)
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComposerEnvironmentConfigNodeConfigOutputReference) TrafficRoutingConfig() DataGoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfigList {
+	var returns DataGoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfigList
+	_jsii_.Get(
+		j,
+		"trafficRoutingConfig",
 		&returns,
 	)
 	return returns

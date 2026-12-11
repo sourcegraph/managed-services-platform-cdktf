@@ -72,6 +72,10 @@ func (g *jsiiProxy_GoogleComputeOrganizationSecurityPolicy) validateOverrideLogi
 	return nil
 }
 
+func (g *jsiiProxy_GoogleComputeOrganizationSecurityPolicy) validatePutAdvancedOptionsConfigParameters(value *GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfig) error {
+	return nil
+}
+
 func (g *jsiiProxy_GoogleComputeOrganizationSecurityPolicy) validatePutTimeoutsParameters(value *GoogleComputeOrganizationSecurityPolicyTimeouts) error {
 	return nil
 }
@@ -97,6 +101,10 @@ func (j *jsiiProxy_GoogleComputeOrganizationSecurityPolicy) validateSetConnectio
 }
 
 func (j *jsiiProxy_GoogleComputeOrganizationSecurityPolicy) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GoogleComputeOrganizationSecurityPolicy) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

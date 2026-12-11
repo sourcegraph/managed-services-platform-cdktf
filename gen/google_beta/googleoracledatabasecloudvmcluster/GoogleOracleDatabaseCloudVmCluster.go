@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googleoracledatabasecloudvmcluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster}.
 type GoogleOracleDatabaseCloudVmCluster interface {
 	cdktf.TerraformResource
 	BackupOdbSubnet() *string
@@ -37,6 +37,9 @@ type GoogleOracleDatabaseCloudVmCluster interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -51,6 +54,9 @@ type GoogleOracleDatabaseCloudVmCluster interface {
 	ExadataInfrastructure() *string
 	SetExadataInfrastructure(val *string)
 	ExadataInfrastructureInput() *string
+	ExascaleDbStorageVault() *string
+	SetExascaleDbStorageVault(val *string)
+	ExascaleDbStorageVaultInput() *string
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -62,6 +68,7 @@ type GoogleOracleDatabaseCloudVmCluster interface {
 	GcpOracleZone() *string
 	Id() *string
 	SetId(val *string)
+	IdentityConnector() GoogleOracleDatabaseCloudVmClusterIdentityConnectorList
 	IdInput() *string
 	Labels() *map[string]*string
 	SetLabels(val *map[string]*string)
@@ -157,8 +164,10 @@ type GoogleOracleDatabaseCloudVmCluster interface {
 	ResetBackupOdbSubnet()
 	ResetBackupSubnetCidr()
 	ResetCidr()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDisplayName()
+	ResetExascaleDbStorageVault()
 	ResetId()
 	ResetLabels()
 	ResetNetwork()
@@ -318,6 +327,26 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) DeletionProtection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -398,6 +427,26 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ExadataInfrastructureInpu
 	return returns
 }
 
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ExascaleDbStorageVault() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exascaleDbStorageVault",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ExascaleDbStorageVaultInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exascaleDbStorageVaultInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ForEach() cdktf.ITerraformIterator {
 	var returns cdktf.ITerraformIterator
 	_jsii_.Get(
@@ -443,6 +492,16 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) Id() *string {
 	_jsii_.Get(
 		j,
 		"id",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) IdentityConnector() GoogleOracleDatabaseCloudVmClusterIdentityConnectorList {
+	var returns GoogleOracleDatabaseCloudVmClusterIdentityConnectorList
+	_jsii_.Get(
+		j,
+		"identityConnector",
 		&returns,
 	)
 	return returns
@@ -719,7 +778,7 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) TimeoutsInput() interface
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
 func NewGoogleOracleDatabaseCloudVmCluster(scope constructs.Construct, id *string, config *GoogleOracleDatabaseCloudVmClusterConfig) GoogleOracleDatabaseCloudVmCluster {
 	_init_.Initialize()
 
@@ -737,7 +796,7 @@ func NewGoogleOracleDatabaseCloudVmCluster(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
 func NewGoogleOracleDatabaseCloudVmCluster_Override(g GoogleOracleDatabaseCloudVmCluster, scope constructs.Construct, id *string, config *GoogleOracleDatabaseCloudVmClusterConfig) {
 	_init_.Initialize()
 
@@ -814,6 +873,17 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster)SetCount(val interface{}) 
 	)
 }
 
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster)SetDeletionProtection(val interface{}) {
 	if err := j.validateSetDeletionProtectionParameters(val); err != nil {
 		panic(err)
@@ -851,6 +921,17 @@ func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster)SetExadataInfrastructure(v
 	_jsii_.Set(
 		j,
 		"exadataInfrastructure",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleOracleDatabaseCloudVmCluster)SetExascaleDbStorageVault(val *string) {
+	if err := j.validateSetExascaleDbStorageVaultParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"exascaleDbStorageVault",
 		val,
 	)
 }
@@ -1369,6 +1450,14 @@ func (g *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ResetCidr() {
 	)
 }
 
+func (g *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1381,6 +1470,14 @@ func (g *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ResetDisplayName() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDisplayName",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleOracleDatabaseCloudVmCluster) ResetExascaleDbStorageVault() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetExascaleDbStorageVault",
 		nil, // no parameters
 	)
 }

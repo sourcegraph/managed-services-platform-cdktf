@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networkconnectivityregionalendpoint/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_regional_endpoint google_network_connectivity_regional_endpoint}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_connectivity_regional_endpoint google_network_connectivity_regional_endpoint}.
 type NetworkConnectivityRegionalEndpoint interface {
 	cdktf.TerraformResource
 	AccessType() *string
@@ -31,6 +31,9 @@ type NetworkConnectivityRegionalEndpoint interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -143,6 +146,7 @@ type NetworkConnectivityRegionalEndpoint interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *NetworkConnectivityRegionalEndpointTimeouts)
 	ResetAddress()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -256,6 +260,26 @@ func (j *jsiiProxy_NetworkConnectivityRegionalEndpoint) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkConnectivityRegionalEndpoint) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkConnectivityRegionalEndpoint) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -622,7 +646,7 @@ func (j *jsiiProxy_NetworkConnectivityRegionalEndpoint) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_regional_endpoint google_network_connectivity_regional_endpoint} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_connectivity_regional_endpoint google_network_connectivity_regional_endpoint} Resource.
 func NewNetworkConnectivityRegionalEndpoint(scope constructs.Construct, id *string, config *NetworkConnectivityRegionalEndpointConfig) NetworkConnectivityRegionalEndpoint {
 	_init_.Initialize()
 
@@ -640,7 +664,7 @@ func NewNetworkConnectivityRegionalEndpoint(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_regional_endpoint google_network_connectivity_regional_endpoint} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/network_connectivity_regional_endpoint google_network_connectivity_regional_endpoint} Resource.
 func NewNetworkConnectivityRegionalEndpoint_Override(n NetworkConnectivityRegionalEndpoint, scope constructs.Construct, id *string, config *NetworkConnectivityRegionalEndpointConfig) {
 	_init_.Initialize()
 
@@ -691,6 +715,17 @@ func (j *jsiiProxy_NetworkConnectivityRegionalEndpoint)SetCount(val interface{})
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkConnectivityRegionalEndpoint)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1208,6 +1243,14 @@ func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) ResetAddress() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetAddress",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

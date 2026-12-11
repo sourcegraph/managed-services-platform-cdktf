@@ -9,9 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googledataplexdataproduct/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dataplex_data_product google_dataplex_data_product}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dataplex_data_product google_dataplex_data_product}.
 type GoogleDataplexDataProduct interface {
 	cdktf.TerraformResource
+	AccessApprovalConfig() GoogleDataplexDataProductAccessApprovalConfigOutputReference
+	AccessApprovalConfigInput() *GoogleDataplexDataProductAccessApprovalConfig
 	AccessGroups() GoogleDataplexDataProductAccessGroupsList
 	AccessGroupsInput() interface{}
 	AssetCount() *float64
@@ -31,6 +33,9 @@ type GoogleDataplexDataProduct interface {
 	DataProductId() *string
 	SetDataProductId(val *string)
 	DataProductIdInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -51,6 +56,9 @@ type GoogleDataplexDataProduct interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	Icon() *string
+	SetIcon(val *string)
+	IconInput() *string
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
@@ -64,6 +72,7 @@ type GoogleDataplexDataProduct interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	Name() *string
 	// The tree node.
 	Node() constructs.Node
 	OwnerEmails() *[]*string
@@ -136,10 +145,14 @@ type GoogleDataplexDataProduct interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutAccessApprovalConfig(value *GoogleDataplexDataProductAccessApprovalConfig)
 	PutAccessGroups(value interface{})
 	PutTimeouts(value *GoogleDataplexDataProductTimeouts)
+	ResetAccessApprovalConfig()
 	ResetAccessGroups()
+	ResetDeletionPolicy()
 	ResetDescription()
+	ResetIcon()
 	ResetId()
 	ResetLabels()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -163,6 +176,26 @@ type GoogleDataplexDataProduct interface {
 // The jsii proxy struct for GoogleDataplexDataProduct
 type jsiiProxy_GoogleDataplexDataProduct struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) AccessApprovalConfig() GoogleDataplexDataProductAccessApprovalConfigOutputReference {
+	var returns GoogleDataplexDataProductAccessApprovalConfigOutputReference
+	_jsii_.Get(
+		j,
+		"accessApprovalConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) AccessApprovalConfigInput() *GoogleDataplexDataProductAccessApprovalConfig {
+	var returns *GoogleDataplexDataProductAccessApprovalConfig
+	_jsii_.Get(
+		j,
+		"accessApprovalConfigInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_GoogleDataplexDataProduct) AccessGroups() GoogleDataplexDataProductAccessGroupsList {
@@ -260,6 +293,26 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) DataProductIdInput() *string {
 	_jsii_.Get(
 		j,
 		"dataProductIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -365,6 +418,26 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) FriendlyUniqueId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleDataplexDataProduct) Icon() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"icon",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) IconInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"iconInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleDataplexDataProduct) Id() *string {
 	var returns *string
 	_jsii_.Get(
@@ -430,6 +503,16 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) LocationInput() *string {
 	_jsii_.Get(
 		j,
 		"locationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct) Name() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"name",
 		&returns,
 	)
 	return returns
@@ -596,7 +679,7 @@ func (j *jsiiProxy_GoogleDataplexDataProduct) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dataplex_data_product google_dataplex_data_product} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dataplex_data_product google_dataplex_data_product} Resource.
 func NewGoogleDataplexDataProduct(scope constructs.Construct, id *string, config *GoogleDataplexDataProductConfig) GoogleDataplexDataProduct {
 	_init_.Initialize()
 
@@ -614,7 +697,7 @@ func NewGoogleDataplexDataProduct(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_dataplex_data_product google_dataplex_data_product} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_dataplex_data_product google_dataplex_data_product} Resource.
 func NewGoogleDataplexDataProduct_Override(g GoogleDataplexDataProduct, scope constructs.Construct, id *string, config *GoogleDataplexDataProductConfig) {
 	_init_.Initialize()
 
@@ -658,6 +741,17 @@ func (j *jsiiProxy_GoogleDataplexDataProduct)SetDataProductId(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleDataplexDataProduct)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleDataplexDataProduct)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -692,6 +786,17 @@ func (j *jsiiProxy_GoogleDataplexDataProduct)SetForEach(val cdktf.ITerraformIter
 	_jsii_.Set(
 		j,
 		"forEach",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataplexDataProduct)SetIcon(val *string) {
+	if err := j.validateSetIconParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"icon",
 		val,
 	)
 }
@@ -1134,6 +1239,17 @@ func (g *jsiiProxy_GoogleDataplexDataProduct) OverrideLogicalId(newLogicalId *st
 	)
 }
 
+func (g *jsiiProxy_GoogleDataplexDataProduct) PutAccessApprovalConfig(value *GoogleDataplexDataProductAccessApprovalConfig) {
+	if err := g.validatePutAccessApprovalConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putAccessApprovalConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleDataplexDataProduct) PutAccessGroups(value interface{}) {
 	if err := g.validatePutAccessGroupsParameters(value); err != nil {
 		panic(err)
@@ -1156,6 +1272,14 @@ func (g *jsiiProxy_GoogleDataplexDataProduct) PutTimeouts(value *GoogleDataplexD
 	)
 }
 
+func (g *jsiiProxy_GoogleDataplexDataProduct) ResetAccessApprovalConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAccessApprovalConfig",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleDataplexDataProduct) ResetAccessGroups() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1164,10 +1288,26 @@ func (g *jsiiProxy_GoogleDataplexDataProduct) ResetAccessGroups() {
 	)
 }
 
+func (g *jsiiProxy_GoogleDataplexDataProduct) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleDataplexDataProduct) ResetDescription() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleDataplexDataProduct) ResetIcon() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetIcon",
 		nil, // no parameters
 	)
 }

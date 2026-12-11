@@ -353,6 +353,14 @@ func (j *jsiiProxy_GoogleFirebaseHostingSite) validateSetCountParameters(val int
 	return nil
 }
 
+func (j *jsiiProxy_GoogleFirebaseHostingSite) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GoogleFirebaseHostingSite) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

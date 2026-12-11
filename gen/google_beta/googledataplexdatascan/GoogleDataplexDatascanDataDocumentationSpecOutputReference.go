@@ -10,6 +10,9 @@ import (
 
 type GoogleDataplexDatascanDataDocumentationSpecOutputReference interface {
 	cdktf.ComplexObject
+	CatalogPublishingEnabled() interface{}
+	SetCatalogPublishingEnabled(val interface{})
+	CatalogPublishingEnabledInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -61,6 +64,7 @@ type GoogleDataplexDatascanDataDocumentationSpecOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetCatalogPublishingEnabled()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -74,6 +78,26 @@ type GoogleDataplexDatascanDataDocumentationSpecOutputReference interface {
 // The jsii proxy struct for GoogleDataplexDatascanDataDocumentationSpecOutputReference
 type jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference) CatalogPublishingEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"catalogPublishingEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference) CatalogPublishingEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"catalogPublishingEnabledInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference) ComplexObjectIndex() interface{} {
@@ -171,6 +195,17 @@ func NewGoogleDataplexDatascanDataDocumentationSpecOutputReference_Override(g Go
 		"@cdktf/provider-google_beta.googleDataplexDatascan.GoogleDataplexDatascanDataDocumentationSpecOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		g,
+	)
+}
+
+func (j *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference)SetCatalogPublishingEnabled(val interface{}) {
+	if err := j.validateSetCatalogPublishingEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"catalogPublishingEnabled",
+		val,
 	)
 }
 
@@ -413,6 +448,14 @@ func (g *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference) I
 	)
 
 	return returns
+}
+
+func (g *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference) ResetCatalogPublishingEnabled() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetCatalogPublishingEnabled",
+		nil, // no parameters
+	)
 }
 
 func (g *jsiiProxy_GoogleDataplexDatascanDataDocumentationSpecOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

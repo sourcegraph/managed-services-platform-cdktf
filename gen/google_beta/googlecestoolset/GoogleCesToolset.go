@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlecestoolset/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_toolset google_ces_toolset}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_toolset google_ces_toolset}.
 type GoogleCesToolset interface {
 	cdktf.TerraformResource
 	App() *string
@@ -21,6 +21,8 @@ type GoogleCesToolset interface {
 	Connection() interface{}
 	// Experimental.
 	SetConnection(val interface{})
+	ConnectorToolset() GoogleCesToolsetConnectorToolsetOutputReference
+	ConnectorToolsetInput() *GoogleCesToolsetConnectorToolset
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
 	// Experimental.
@@ -28,6 +30,9 @@ type GoogleCesToolset interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -86,8 +91,13 @@ type GoogleCesToolset interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	Timeout() *string
+	SetTimeout(val *string)
+	TimeoutInput() *string
 	Timeouts() GoogleCesToolsetTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	ToolFakeConfig() GoogleCesToolsetToolFakeConfigOutputReference
+	ToolFakeConfigInput() *GoogleCesToolsetToolFakeConfig
 	ToolsetId() *string
 	SetToolsetId(val *string)
 	ToolsetIdInput() *string
@@ -135,9 +145,13 @@ type GoogleCesToolset interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutConnectorToolset(value *GoogleCesToolsetConnectorToolset)
 	PutMcpToolset(value *GoogleCesToolsetMcpToolset)
 	PutOpenApiToolset(value *GoogleCesToolsetOpenApiToolset)
 	PutTimeouts(value *GoogleCesToolsetTimeouts)
+	PutToolFakeConfig(value *GoogleCesToolsetToolFakeConfig)
+	ResetConnectorToolset()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisplayName()
 	ResetExecutionType()
@@ -148,7 +162,9 @@ type GoogleCesToolset interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetTimeout()
 	ResetTimeouts()
+	ResetToolFakeConfig()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -207,6 +223,26 @@ func (j *jsiiProxy_GoogleCesToolset) Connection() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleCesToolset) ConnectorToolset() GoogleCesToolsetConnectorToolsetOutputReference {
+	var returns GoogleCesToolsetConnectorToolsetOutputReference
+	_jsii_.Get(
+		j,
+		"connectorToolset",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesToolset) ConnectorToolsetInput() *GoogleCesToolsetConnectorToolset {
+	var returns *GoogleCesToolsetConnectorToolset
+	_jsii_.Get(
+		j,
+		"connectorToolsetInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleCesToolset) ConstructNodeMetadata() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -232,6 +268,26 @@ func (j *jsiiProxy_GoogleCesToolset) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesToolset) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesToolset) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -537,6 +593,26 @@ func (j *jsiiProxy_GoogleCesToolset) TerraformResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleCesToolset) Timeout() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"timeout",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesToolset) TimeoutInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"timeoutInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleCesToolset) Timeouts() GoogleCesToolsetTimeoutsOutputReference {
 	var returns GoogleCesToolsetTimeoutsOutputReference
 	_jsii_.Get(
@@ -552,6 +628,26 @@ func (j *jsiiProxy_GoogleCesToolset) TimeoutsInput() interface{} {
 	_jsii_.Get(
 		j,
 		"timeoutsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesToolset) ToolFakeConfig() GoogleCesToolsetToolFakeConfigOutputReference {
+	var returns GoogleCesToolsetToolFakeConfigOutputReference
+	_jsii_.Get(
+		j,
+		"toolFakeConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleCesToolset) ToolFakeConfigInput() *GoogleCesToolsetToolFakeConfig {
+	var returns *GoogleCesToolsetToolFakeConfig
+	_jsii_.Get(
+		j,
+		"toolFakeConfigInput",
 		&returns,
 	)
 	return returns
@@ -588,7 +684,7 @@ func (j *jsiiProxy_GoogleCesToolset) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_toolset google_ces_toolset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_toolset google_ces_toolset} Resource.
 func NewGoogleCesToolset(scope constructs.Construct, id *string, config *GoogleCesToolsetConfig) GoogleCesToolset {
 	_init_.Initialize()
 
@@ -606,7 +702,7 @@ func NewGoogleCesToolset(scope constructs.Construct, id *string, config *GoogleC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_ces_toolset google_ces_toolset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_ces_toolset google_ces_toolset} Resource.
 func NewGoogleCesToolset_Override(g GoogleCesToolset, scope constructs.Construct, id *string, config *GoogleCesToolsetConfig) {
 	_init_.Initialize()
 
@@ -646,6 +742,17 @@ func (j *jsiiProxy_GoogleCesToolset)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleCesToolset)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -758,6 +865,17 @@ func (j *jsiiProxy_GoogleCesToolset)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleCesToolset)SetTimeout(val *string) {
+	if err := j.validateSetTimeoutParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"timeout",
 		val,
 	)
 }
@@ -1126,6 +1244,17 @@ func (g *jsiiProxy_GoogleCesToolset) OverrideLogicalId(newLogicalId *string) {
 	)
 }
 
+func (g *jsiiProxy_GoogleCesToolset) PutConnectorToolset(value *GoogleCesToolsetConnectorToolset) {
+	if err := g.validatePutConnectorToolsetParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putConnectorToolset",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GoogleCesToolset) PutMcpToolset(value *GoogleCesToolsetMcpToolset) {
 	if err := g.validatePutMcpToolsetParameters(value); err != nil {
 		panic(err)
@@ -1156,6 +1285,33 @@ func (g *jsiiProxy_GoogleCesToolset) PutTimeouts(value *GoogleCesToolsetTimeouts
 		g,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleCesToolset) PutToolFakeConfig(value *GoogleCesToolsetToolFakeConfig) {
+	if err := g.validatePutToolFakeConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putToolFakeConfig",
+		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GoogleCesToolset) ResetConnectorToolset() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetConnectorToolset",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleCesToolset) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 
@@ -1223,10 +1379,26 @@ func (g *jsiiProxy_GoogleCesToolset) ResetProject() {
 	)
 }
 
+func (g *jsiiProxy_GoogleCesToolset) ResetTimeout() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetTimeout",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleCesToolset) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleCesToolset) ResetToolFakeConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetToolFakeConfig",
 		nil, // no parameters
 	)
 }

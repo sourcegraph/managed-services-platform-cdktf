@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google_beta/googlebackupdrbackupvault/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_backup_dr_backup_vault google_backup_dr_backup_vault}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_backup_dr_backup_vault google_backup_dr_backup_vault}.
 type GoogleBackupDrBackupVault interface {
 	cdktf.TerraformResource
 	AccessRestriction() *string
@@ -45,6 +45,9 @@ type GoogleBackupDrBackupVault interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	Deletable() cdktf.IResolvable
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -65,6 +68,9 @@ type GoogleBackupDrBackupVault interface {
 	ForceDeleteInput() interface{}
 	ForceUpdate() interface{}
 	SetForceUpdate(val interface{})
+	ForceUpdateAccessRestriction() interface{}
+	SetForceUpdateAccessRestriction(val interface{})
+	ForceUpdateAccessRestrictionInput() interface{}
 	ForceUpdateInput() interface{}
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
@@ -172,11 +178,13 @@ type GoogleBackupDrBackupVault interface {
 	ResetAllowMissing()
 	ResetAnnotations()
 	ResetBackupRetentionInheritance()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetEffectiveTime()
 	ResetEncryptionConfig()
 	ResetForceDelete()
 	ResetForceUpdate()
+	ResetForceUpdateAccessRestriction()
 	ResetId()
 	ResetIgnoreBackupPlanReferences()
 	ResetIgnoreInactiveDatasources()
@@ -394,6 +402,26 @@ func (j *jsiiProxy_GoogleBackupDrBackupVault) Deletable() cdktf.IResolvable {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleBackupDrBackupVault) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBackupDrBackupVault) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleBackupDrBackupVault) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -519,6 +547,26 @@ func (j *jsiiProxy_GoogleBackupDrBackupVault) ForceUpdate() interface{} {
 	_jsii_.Get(
 		j,
 		"forceUpdate",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBackupDrBackupVault) ForceUpdateAccessRestriction() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"forceUpdateAccessRestriction",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleBackupDrBackupVault) ForceUpdateAccessRestrictionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"forceUpdateAccessRestrictionInput",
 		&returns,
 	)
 	return returns
@@ -855,7 +903,7 @@ func (j *jsiiProxy_GoogleBackupDrBackupVault) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_backup_dr_backup_vault google_backup_dr_backup_vault} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_backup_dr_backup_vault google_backup_dr_backup_vault} Resource.
 func NewGoogleBackupDrBackupVault(scope constructs.Construct, id *string, config *GoogleBackupDrBackupVaultConfig) GoogleBackupDrBackupVault {
 	_init_.Initialize()
 
@@ -873,7 +921,7 @@ func NewGoogleBackupDrBackupVault(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_backup_dr_backup_vault google_backup_dr_backup_vault} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_backup_dr_backup_vault google_backup_dr_backup_vault} Resource.
 func NewGoogleBackupDrBackupVault_Override(g GoogleBackupDrBackupVault, scope constructs.Construct, id *string, config *GoogleBackupDrBackupVaultConfig) {
 	_init_.Initialize()
 
@@ -972,6 +1020,17 @@ func (j *jsiiProxy_GoogleBackupDrBackupVault)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_GoogleBackupDrBackupVault)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleBackupDrBackupVault)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -1020,6 +1079,17 @@ func (j *jsiiProxy_GoogleBackupDrBackupVault)SetForceUpdate(val interface{}) {
 	_jsii_.Set(
 		j,
 		"forceUpdate",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleBackupDrBackupVault)SetForceUpdateAccessRestriction(val interface{}) {
+	if err := j.validateSetForceUpdateAccessRestrictionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"forceUpdateAccessRestriction",
 		val,
 	)
 }
@@ -1535,6 +1605,14 @@ func (g *jsiiProxy_GoogleBackupDrBackupVault) ResetBackupRetentionInheritance() 
 	)
 }
 
+func (g *jsiiProxy_GoogleBackupDrBackupVault) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleBackupDrBackupVault) ResetDescription() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1571,6 +1649,14 @@ func (g *jsiiProxy_GoogleBackupDrBackupVault) ResetForceUpdate() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetForceUpdate",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleBackupDrBackupVault) ResetForceUpdateAccessRestriction() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetForceUpdateAccessRestriction",
 		nil, // no parameters
 	)
 }

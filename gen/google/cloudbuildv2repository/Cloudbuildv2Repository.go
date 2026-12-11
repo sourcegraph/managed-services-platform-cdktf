@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cloudbuildv2repository/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloudbuildv2_repository google_cloudbuildv2_repository}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/cloudbuildv2_repository google_cloudbuildv2_repository}.
 type Cloudbuildv2Repository interface {
 	cdktf.TerraformResource
 	Annotations() *map[string]*string
@@ -28,6 +28,9 @@ type Cloudbuildv2Repository interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -130,6 +133,7 @@ type Cloudbuildv2Repository interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *Cloudbuildv2RepositoryTimeouts)
 	ResetAnnotations()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetLocation()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -220,6 +224,26 @@ func (j *jsiiProxy_Cloudbuildv2Repository) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Cloudbuildv2Repository) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Cloudbuildv2Repository) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -516,7 +540,7 @@ func (j *jsiiProxy_Cloudbuildv2Repository) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloudbuildv2_repository google_cloudbuildv2_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/cloudbuildv2_repository google_cloudbuildv2_repository} Resource.
 func NewCloudbuildv2Repository(scope constructs.Construct, id *string, config *Cloudbuildv2RepositoryConfig) Cloudbuildv2Repository {
 	_init_.Initialize()
 
@@ -534,7 +558,7 @@ func NewCloudbuildv2Repository(scope constructs.Construct, id *string, config *C
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloudbuildv2_repository google_cloudbuildv2_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/cloudbuildv2_repository google_cloudbuildv2_repository} Resource.
 func NewCloudbuildv2Repository_Override(c Cloudbuildv2Repository, scope constructs.Construct, id *string, config *Cloudbuildv2RepositoryConfig) {
 	_init_.Initialize()
 
@@ -574,6 +598,17 @@ func (j *jsiiProxy_Cloudbuildv2Repository)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Cloudbuildv2Repository)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1058,6 +1093,14 @@ func (c *jsiiProxy_Cloudbuildv2Repository) ResetAnnotations() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetAnnotations",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_Cloudbuildv2Repository) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

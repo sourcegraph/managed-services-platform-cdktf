@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/chronicledatatablerow/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/chronicle_data_table_row google_chronicle_data_table_row}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/chronicle_data_table_row google_chronicle_data_table_row}.
 type ChronicleDataTableRow interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -29,6 +29,9 @@ type ChronicleDataTableRow interface {
 	SetDataTableId(val *string)
 	DataTableIdInput() *string
 	DataTableRow() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -129,6 +132,7 @@ type ChronicleDataTableRow interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ChronicleDataTableRowTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -229,6 +233,26 @@ func (j *jsiiProxy_ChronicleDataTableRow) DataTableRow() *string {
 	_jsii_.Get(
 		j,
 		"dataTableRow",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ChronicleDataTableRow) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ChronicleDataTableRow) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -515,7 +539,7 @@ func (j *jsiiProxy_ChronicleDataTableRow) ValuesInput() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/chronicle_data_table_row google_chronicle_data_table_row} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/chronicle_data_table_row google_chronicle_data_table_row} Resource.
 func NewChronicleDataTableRow(scope constructs.Construct, id *string, config *ChronicleDataTableRowConfig) ChronicleDataTableRow {
 	_init_.Initialize()
 
@@ -533,7 +557,7 @@ func NewChronicleDataTableRow(scope constructs.Construct, id *string, config *Ch
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/chronicle_data_table_row google_chronicle_data_table_row} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/chronicle_data_table_row google_chronicle_data_table_row} Resource.
 func NewChronicleDataTableRow_Override(c ChronicleDataTableRow, scope constructs.Construct, id *string, config *ChronicleDataTableRowConfig) {
 	_init_.Initialize()
 
@@ -573,6 +597,17 @@ func (j *jsiiProxy_ChronicleDataTableRow)SetDataTableId(val *string) {
 	_jsii_.Set(
 		j,
 		"dataTableId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ChronicleDataTableRow)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1050,6 +1085,14 @@ func (c *jsiiProxy_ChronicleDataTableRow) PutTimeouts(value *ChronicleDataTableR
 		c,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ChronicleDataTableRow) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

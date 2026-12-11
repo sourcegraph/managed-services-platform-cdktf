@@ -10,11 +10,11 @@ type GoogleChronicleFeedDetailsTrellixHxHostsSettings struct {
 	// - or -
 	// https://htapdeviceproxy.md.mandiant.net/dphb/hx//
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
 	Endpoint *string `field:"required" json:"endpoint" yaml:"endpoint"`
 	// authentication block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
 	Authentication *GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication `field:"optional" json:"authentication" yaml:"authentication"`
 }
 

@@ -21,37 +21,37 @@ type ContainerAzureNodePoolConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// autoscaling block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#autoscaling ContainerAzureNodePool#autoscaling}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#autoscaling ContainerAzureNodePool#autoscaling}
 	Autoscaling *ContainerAzureNodePoolAutoscaling `field:"required" json:"autoscaling" yaml:"autoscaling"`
 	// The azureCluster for the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#cluster ContainerAzureNodePool#cluster}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#cluster ContainerAzureNodePool#cluster}
 	Cluster *string `field:"required" json:"cluster" yaml:"cluster"`
 	// config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#config ContainerAzureNodePool#config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#config ContainerAzureNodePool#config}
 	Config *ContainerAzureNodePoolConfigA `field:"required" json:"config" yaml:"config"`
 	// The location for the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#location ContainerAzureNodePool#location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#location ContainerAzureNodePool#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
 	// max_pods_constraint block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#max_pods_constraint ContainerAzureNodePool#max_pods_constraint}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#max_pods_constraint ContainerAzureNodePool#max_pods_constraint}
 	MaxPodsConstraint *ContainerAzureNodePoolMaxPodsConstraint `field:"required" json:"maxPodsConstraint" yaml:"maxPodsConstraint"`
 	// The name of this resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#name ContainerAzureNodePool#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#name ContainerAzureNodePool#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// The ARM ID of the subnet where the node pool VMs run.
 	//
 	// Make sure it's a subnet under the virtual network in the cluster configuration.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#subnet_id ContainerAzureNodePool#subnet_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#subnet_id ContainerAzureNodePool#subnet_id}
 	SubnetId *string `field:"required" json:"subnetId" yaml:"subnetId"`
 	// The Kubernetes version (e.g. `1.19.10-gke.1000`) running on this node pool.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#version ContainerAzureNodePool#version}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#version ContainerAzureNodePool#version}
 	Version *string `field:"required" json:"version" yaml:"version"`
 	// Optional.
 	//
@@ -60,28 +60,40 @@ type ContainerAzureNodePoolConfig struct {
 	// **Note**: This field is non-authoritative, and will only manage the annotations present in your configuration.
 	// Please refer to the field `effective_annotations` for all of the annotations present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#annotations ContainerAzureNodePool#annotations}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#annotations ContainerAzureNodePool#annotations}
 	Annotations *map[string]*string `field:"optional" json:"annotations" yaml:"annotations"`
 	// Optional. The Azure availability zone of the nodes in this nodepool. When unspecified, it defaults to `1`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#azure_availability_zone ContainerAzureNodePool#azure_availability_zone}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#azure_availability_zone ContainerAzureNodePool#azure_availability_zone}
 	AzureAvailabilityZone *string `field:"optional" json:"azureAvailabilityZone" yaml:"azureAvailabilityZone"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#id ContainerAzureNodePool#id}.
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#deletion_policy ContainerAzureNodePool#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#id ContainerAzureNodePool#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
 	// management block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#management ContainerAzureNodePool#management}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#management ContainerAzureNodePool#management}
 	Management *ContainerAzureNodePoolManagement `field:"optional" json:"management" yaml:"management"`
 	// The project for the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#project ContainerAzureNodePool#project}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#project ContainerAzureNodePool#project}
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_azure_node_pool#timeouts ContainerAzureNodePool#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/container_azure_node_pool#timeouts ContainerAzureNodePool#timeouts}
 	Timeouts *ContainerAzureNodePoolTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

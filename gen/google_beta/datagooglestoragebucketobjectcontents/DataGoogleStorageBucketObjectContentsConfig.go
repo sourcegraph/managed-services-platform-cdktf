@@ -19,16 +19,16 @@ type DataGoogleStorageBucketObjectContentsConfig struct {
 	Provider cdktf.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_storage_bucket_object_contents#bucket DataGoogleStorageBucketObjectContents#bucket}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_storage_bucket_object_contents#bucket DataGoogleStorageBucketObjectContents#bucket}.
 	Bucket *string `field:"required" json:"bucket" yaml:"bucket"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_storage_bucket_object_contents#id DataGoogleStorageBucketObjectContents#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_storage_bucket_object_contents#id DataGoogleStorageBucketObjectContents#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_storage_bucket_object_contents#match_glob DataGoogleStorageBucketObjectContents#match_glob}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_storage_bucket_object_contents#match_glob DataGoogleStorageBucketObjectContents#match_glob}.
 	MatchGlob *string `field:"optional" json:"matchGlob" yaml:"matchGlob"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.31.0/docs/data-sources/google_storage_bucket_object_contents#prefix DataGoogleStorageBucketObjectContents#prefix}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/7.46.2/docs/data-sources/google_storage_bucket_object_contents#prefix DataGoogleStorageBucketObjectContents#prefix}.
 	Prefix *string `field:"optional" json:"prefix" yaml:"prefix"`
 }
 

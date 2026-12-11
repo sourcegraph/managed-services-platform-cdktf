@@ -41,6 +41,7 @@ type DataGoogleContainerClusterNodePoolNodeConfigOutputReference interface {
 	// Experimental.
 	Fqn() *string
 	GcfsConfig() DataGoogleContainerClusterNodePoolNodeConfigGcfsConfigList
+	GpudirectStrategy() *string
 	GuestAccelerator() DataGoogleContainerClusterNodePoolNodeConfigGuestAcceleratorList
 	Gvnic() DataGoogleContainerClusterNodePoolNodeConfigGvnicList
 	HostMaintenancePolicy() DataGoogleContainerClusterNodePoolNodeConfigHostMaintenancePolicyList
@@ -59,6 +60,7 @@ type DataGoogleContainerClusterNodePoolNodeConfigOutputReference interface {
 	Metadata() cdktf.StringMap
 	MinCpuPlatform() *string
 	NodeGroup() *string
+	NodeImageConfig() DataGoogleContainerClusterNodePoolNodeConfigNodeImageConfigList
 	OauthScopes() *[]*string
 	Preemptible() cdktf.IResolvable
 	ReservationAffinity() DataGoogleContainerClusterNodePoolNodeConfigReservationAffinityList
@@ -73,6 +75,7 @@ type DataGoogleContainerClusterNodePoolNodeConfigOutputReference interface {
 	StoragePools() *[]*string
 	Tags() *[]*string
 	Taint() DataGoogleContainerClusterNodePoolNodeConfigTaintList
+	TaintConfig() DataGoogleContainerClusterNodePoolNodeConfigTaintConfigList
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -302,6 +305,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) 
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) GpudirectStrategy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gpudirectStrategy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) GuestAccelerator() DataGoogleContainerClusterNodePoolNodeConfigGuestAcceleratorList {
 	var returns DataGoogleContainerClusterNodePoolNodeConfigGuestAcceleratorList
 	_jsii_.Get(
@@ -472,6 +485,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) 
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) NodeImageConfig() DataGoogleContainerClusterNodePoolNodeConfigNodeImageConfigList {
+	var returns DataGoogleContainerClusterNodePoolNodeConfigNodeImageConfigList
+	_jsii_.Get(
+		j,
+		"nodeImageConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) OauthScopes() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -607,6 +630,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) 
 	_jsii_.Get(
 		j,
 		"taint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterNodePoolNodeConfigOutputReference) TaintConfig() DataGoogleContainerClusterNodePoolNodeConfigTaintConfigList {
+	var returns DataGoogleContainerClusterNodePoolNodeConfigTaintConfigList
+	_jsii_.Get(
+		j,
+		"taintConfig",
 		&returns,
 	)
 	return returns

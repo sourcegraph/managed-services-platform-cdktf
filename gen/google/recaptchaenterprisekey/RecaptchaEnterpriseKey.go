@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/recaptchaenterprisekey/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key}.
 type RecaptchaEnterpriseKey interface {
 	cdktf.TerraformResource
 	AndroidSettings() RecaptchaEnterpriseKeyAndroidSettingsOutputReference
@@ -27,6 +27,9 @@ type RecaptchaEnterpriseKey interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -136,6 +139,7 @@ type RecaptchaEnterpriseKey interface {
 	PutWafSettings(value *RecaptchaEnterpriseKeyWafSettings)
 	PutWebSettings(value *RecaptchaEnterpriseKeyWebSettings)
 	ResetAndroidSettings()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetIosSettings()
 	ResetLabels()
@@ -230,6 +234,26 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -566,7 +590,7 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) WebSettingsInput() *RecaptchaEnterpri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
 func NewRecaptchaEnterpriseKey(scope constructs.Construct, id *string, config *RecaptchaEnterpriseKeyConfig) RecaptchaEnterpriseKey {
 	_init_.Initialize()
 
@@ -584,7 +608,7 @@ func NewRecaptchaEnterpriseKey(scope constructs.Construct, id *string, config *R
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.46.2/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
 func NewRecaptchaEnterpriseKey_Override(r RecaptchaEnterpriseKey, scope constructs.Construct, id *string, config *RecaptchaEnterpriseKeyConfig) {
 	_init_.Initialize()
 
@@ -613,6 +637,17 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1130,6 +1165,14 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetAndroidSettings() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetAndroidSettings",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
