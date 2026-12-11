@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/dataprocbatch/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch google_dataproc_batch}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataproc_batch google_dataproc_batch}.
 type DataprocBatch interface {
 	cdktf.TerraformResource
 	BatchId() *string
@@ -29,6 +29,9 @@ type DataprocBatch interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	Creator() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -150,6 +153,7 @@ type DataprocBatch interface {
 	PutSparkSqlBatch(value *DataprocBatchSparkSqlBatch)
 	PutTimeouts(value *DataprocBatchTimeouts)
 	ResetBatchId()
+	ResetDeletionPolicy()
 	ResetEnvironmentConfig()
 	ResetId()
 	ResetLabels()
@@ -257,6 +261,26 @@ func (j *jsiiProxy_DataprocBatch) Creator() *string {
 	_jsii_.Get(
 		j,
 		"creator",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataprocBatch) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataprocBatch) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -703,7 +727,7 @@ func (j *jsiiProxy_DataprocBatch) Uuid() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch google_dataproc_batch} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataproc_batch google_dataproc_batch} Resource.
 func NewDataprocBatch(scope constructs.Construct, id *string, config *DataprocBatchConfig) DataprocBatch {
 	_init_.Initialize()
 
@@ -721,7 +745,7 @@ func NewDataprocBatch(scope constructs.Construct, id *string, config *DataprocBa
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dataproc_batch google_dataproc_batch} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataproc_batch google_dataproc_batch} Resource.
 func NewDataprocBatch_Override(d DataprocBatch, scope constructs.Construct, id *string, config *DataprocBatchConfig) {
 	_init_.Initialize()
 
@@ -761,6 +785,17 @@ func (j *jsiiProxy_DataprocBatch)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataprocBatch)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1289,6 +1324,14 @@ func (d *jsiiProxy_DataprocBatch) ResetBatchId() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetBatchId",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataprocBatch) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

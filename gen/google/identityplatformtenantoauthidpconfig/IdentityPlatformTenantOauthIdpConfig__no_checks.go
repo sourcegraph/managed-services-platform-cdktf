@@ -72,6 +72,10 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validateOverrideLogical
 	return nil
 }
 
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validatePutResponseTypeParameters(value *IdentityPlatformTenantOauthIdpConfigResponseType) error {
+	return nil
+}
+
 func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validatePutTimeoutsParameters(value *IdentityPlatformTenantOauthIdpConfigTimeouts) error {
 	return nil
 }
@@ -105,6 +109,10 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validateSetConnectionPa
 }
 
 func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

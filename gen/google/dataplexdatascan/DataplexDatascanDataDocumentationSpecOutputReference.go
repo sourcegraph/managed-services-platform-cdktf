@@ -10,6 +10,9 @@ import (
 
 type DataplexDatascanDataDocumentationSpecOutputReference interface {
 	cdktf.ComplexObject
+	CatalogPublishingEnabled() interface{}
+	SetCatalogPublishingEnabled(val interface{})
+	CatalogPublishingEnabledInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -27,8 +30,14 @@ type DataplexDatascanDataDocumentationSpecOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	GenerationScopes() *[]*string
+	SetGenerationScopes(val *[]*string)
+	GenerationScopesInput() *[]*string
 	InternalValue() *DataplexDatascanDataDocumentationSpec
 	SetInternalValue(val *DataplexDatascanDataDocumentationSpec)
+	SqlDialect() *string
+	SetSqlDialect(val *string)
+	SqlDialectInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -61,6 +70,9 @@ type DataplexDatascanDataDocumentationSpecOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetCatalogPublishingEnabled()
+	ResetGenerationScopes()
+	ResetSqlDialect()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -74,6 +86,26 @@ type DataplexDatascanDataDocumentationSpecOutputReference interface {
 // The jsii proxy struct for DataplexDatascanDataDocumentationSpecOutputReference
 type jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) CatalogPublishingEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"catalogPublishingEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) CatalogPublishingEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"catalogPublishingEnabledInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) ComplexObjectIndex() interface{} {
@@ -116,11 +148,51 @@ func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) Fqn() *
 	return returns
 }
 
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) GenerationScopes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"generationScopes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) GenerationScopesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"generationScopesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) InternalValue() *DataplexDatascanDataDocumentationSpec {
 	var returns *DataplexDatascanDataDocumentationSpec
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) SqlDialect() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sqlDialect",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) SqlDialectInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sqlDialectInput",
 		&returns,
 	)
 	return returns
@@ -174,6 +246,17 @@ func NewDataplexDatascanDataDocumentationSpecOutputReference_Override(d Dataplex
 	)
 }
 
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetCatalogPublishingEnabled(val interface{}) {
+	if err := j.validateSetCatalogPublishingEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"catalogPublishingEnabled",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetComplexObjectIndex(val interface{}) {
 	if err := j.validateSetComplexObjectIndexParameters(val); err != nil {
 		panic(err)
@@ -196,6 +279,17 @@ func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetCompl
 	)
 }
 
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetGenerationScopes(val *[]*string) {
+	if err := j.validateSetGenerationScopesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"generationScopes",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetInternalValue(val *DataplexDatascanDataDocumentationSpec) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -203,6 +297,17 @@ func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetInter
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference)SetSqlDialect(val *string) {
+	if err := j.validateSetSqlDialectParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"sqlDialect",
 		val,
 	)
 }
@@ -413,6 +518,30 @@ func (d *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) Interpo
 	)
 
 	return returns
+}
+
+func (d *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) ResetCatalogPublishingEnabled() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetCatalogPublishingEnabled",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) ResetGenerationScopes() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetGenerationScopes",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) ResetSqlDialect() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetSqlDialect",
+		nil, // no parameters
+	)
 }
 
 func (d *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

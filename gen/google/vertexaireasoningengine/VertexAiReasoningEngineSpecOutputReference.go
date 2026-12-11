@@ -13,6 +13,8 @@ type VertexAiReasoningEngineSpecOutputReference interface {
 	AgentFramework() *string
 	SetAgentFramework(val *string)
 	AgentFrameworkInput() *string
+	BuildSpec() VertexAiReasoningEngineSpecBuildSpecOutputReference
+	BuildSpecInput() *VertexAiReasoningEngineSpecBuildSpec
 	ClassMethods() *string
 	SetClassMethods(val *string)
 	ClassMethodsInput() *string
@@ -82,11 +84,13 @@ type VertexAiReasoningEngineSpecOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutBuildSpec(value *VertexAiReasoningEngineSpecBuildSpec)
 	PutContainerSpec(value *VertexAiReasoningEngineSpecContainerSpec)
 	PutDeploymentSpec(value *VertexAiReasoningEngineSpecDeploymentSpec)
 	PutPackageSpec(value *VertexAiReasoningEngineSpecPackageSpec)
 	PutSourceCodeSpec(value *VertexAiReasoningEngineSpecSourceCodeSpec)
 	ResetAgentFramework()
+	ResetBuildSpec()
 	ResetClassMethods()
 	ResetContainerSpec()
 	ResetDeploymentSpec()
@@ -124,6 +128,26 @@ func (j *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) AgentFrameworkInp
 	_jsii_.Get(
 		j,
 		"agentFrameworkInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) BuildSpec() VertexAiReasoningEngineSpecBuildSpecOutputReference {
+	var returns VertexAiReasoningEngineSpecBuildSpecOutputReference
+	_jsii_.Get(
+		j,
+		"buildSpec",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) BuildSpecInput() *VertexAiReasoningEngineSpecBuildSpec {
+	var returns *VertexAiReasoningEngineSpecBuildSpec
+	_jsii_.Get(
+		j,
+		"buildSpecInput",
 		&returns,
 	)
 	return returns
@@ -662,6 +686,17 @@ func (v *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) InterpolationForA
 	return returns
 }
 
+func (v *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) PutBuildSpec(value *VertexAiReasoningEngineSpecBuildSpec) {
+	if err := v.validatePutBuildSpecParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		v,
+		"putBuildSpec",
+		[]interface{}{value},
+	)
+}
+
 func (v *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) PutContainerSpec(value *VertexAiReasoningEngineSpecContainerSpec) {
 	if err := v.validatePutContainerSpecParameters(value); err != nil {
 		panic(err)
@@ -710,6 +745,14 @@ func (v *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) ResetAgentFramewo
 	_jsii_.InvokeVoid(
 		v,
 		"resetAgentFramework",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiReasoningEngineSpecOutputReference) ResetBuildSpec() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetBuildSpec",
 		nil, // no parameters
 	)
 }

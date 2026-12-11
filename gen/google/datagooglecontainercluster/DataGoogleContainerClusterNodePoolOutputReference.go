@@ -11,6 +11,7 @@ import (
 type DataGoogleContainerClusterNodePoolOutputReference interface {
 	cdktf.ComplexObject
 	Autoscaling() DataGoogleContainerClusterNodePoolAutoscalingList
+	BestEffortProvisioning() DataGoogleContainerClusterNodePoolBestEffortProvisioningList
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -28,10 +29,12 @@ type DataGoogleContainerClusterNodePoolOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IgnoreNodeCountChanges() cdktf.IResolvable
 	InitialNodeCount() *float64
 	InstanceGroupUrls() *[]*string
 	InternalValue() *DataGoogleContainerClusterNodePool
 	SetInternalValue(val *DataGoogleContainerClusterNodePool)
+	MaintenancePolicy() DataGoogleContainerClusterNodePoolMaintenancePolicyList
 	ManagedInstanceGroupUrls() *[]*string
 	Management() DataGoogleContainerClusterNodePoolManagementList
 	MaxPodsPerNode() *float64
@@ -103,6 +106,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) Autoscalin
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) BestEffortProvisioning() DataGoogleContainerClusterNodePoolBestEffortProvisioningList {
+	var returns DataGoogleContainerClusterNodePoolBestEffortProvisioningList
+	_jsii_.Get(
+		j,
+		"bestEffortProvisioning",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) ComplexObjectIndex() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -143,6 +156,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) Fqn() *str
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) IgnoreNodeCountChanges() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) InitialNodeCount() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -168,6 +191,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) InternalVa
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterNodePoolOutputReference) MaintenancePolicy() DataGoogleContainerClusterNodePoolMaintenancePolicyList {
+	var returns DataGoogleContainerClusterNodePoolMaintenancePolicyList
+	_jsii_.Get(
+		j,
+		"maintenancePolicy",
 		&returns,
 	)
 	return returns

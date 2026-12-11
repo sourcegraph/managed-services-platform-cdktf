@@ -35,6 +35,7 @@ type DataGoogleCloudRunV2JobTemplateTemplateOutputReference interface {
 	SetInternalValue(val *DataGoogleCloudRunV2JobTemplateTemplate)
 	MaxRetries() *float64
 	NodeSelector() DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorList
+	Sandboxes() DataGoogleCloudRunV2JobTemplateTemplateSandboxesList
 	ServiceAccount() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -191,6 +192,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2JobTemplateTemplateOutputReference) NodeS
 	_jsii_.Get(
 		j,
 		"nodeSelector",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2JobTemplateTemplateOutputReference) Sandboxes() DataGoogleCloudRunV2JobTemplateTemplateSandboxesList {
+	var returns DataGoogleCloudRunV2JobTemplateTemplateSandboxesList
+	_jsii_.Get(
+		j,
+		"sandboxes",
 		&returns,
 	)
 	return returns

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/storagemanagedfolder/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/storage_managed_folder google_storage_managed_folder}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder google_storage_managed_folder}.
 type StorageManagedFolder interface {
 	cdktf.TerraformResource
 	Bucket() *string
@@ -28,6 +28,9 @@ type StorageManagedFolder interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -64,6 +67,8 @@ type StorageManagedFolder interface {
 	Provisioners() *[]interface{}
 	// Experimental.
 	SetProvisioners(val *[]interface{})
+	RapidCacheConfig() StorageManagedFolderRapidCacheConfigOutputReference
+	RapidCacheConfigInput() *StorageManagedFolderRapidCacheConfig
 	// Experimental.
 	RawOverrides() interface{}
 	SelfLink() *string
@@ -119,12 +124,15 @@ type StorageManagedFolder interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutRapidCacheConfig(value *StorageManagedFolderRapidCacheConfig)
 	PutTimeouts(value *StorageManagedFolderTimeouts)
+	ResetDeletionPolicy()
 	ResetForceDestroy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetRapidCacheConfig()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -209,6 +217,26 @@ func (j *jsiiProxy_StorageManagedFolder) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_StorageManagedFolder) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_StorageManagedFolder) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -364,6 +392,26 @@ func (j *jsiiProxy_StorageManagedFolder) Provisioners() *[]interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_StorageManagedFolder) RapidCacheConfig() StorageManagedFolderRapidCacheConfigOutputReference {
+	var returns StorageManagedFolderRapidCacheConfigOutputReference
+	_jsii_.Get(
+		j,
+		"rapidCacheConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_StorageManagedFolder) RapidCacheConfigInput() *StorageManagedFolderRapidCacheConfig {
+	var returns *StorageManagedFolderRapidCacheConfig
+	_jsii_.Get(
+		j,
+		"rapidCacheConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_StorageManagedFolder) RawOverrides() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -445,7 +493,7 @@ func (j *jsiiProxy_StorageManagedFolder) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/storage_managed_folder google_storage_managed_folder} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder google_storage_managed_folder} Resource.
 func NewStorageManagedFolder(scope constructs.Construct, id *string, config *StorageManagedFolderConfig) StorageManagedFolder {
 	_init_.Initialize()
 
@@ -463,7 +511,7 @@ func NewStorageManagedFolder(scope constructs.Construct, id *string, config *Sto
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/storage_managed_folder google_storage_managed_folder} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder google_storage_managed_folder} Resource.
 func NewStorageManagedFolder_Override(s StorageManagedFolder, scope constructs.Construct, id *string, config *StorageManagedFolderConfig) {
 	_init_.Initialize()
 
@@ -503,6 +551,17 @@ func (j *jsiiProxy_StorageManagedFolder)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_StorageManagedFolder)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -939,6 +998,17 @@ func (s *jsiiProxy_StorageManagedFolder) OverrideLogicalId(newLogicalId *string)
 	)
 }
 
+func (s *jsiiProxy_StorageManagedFolder) PutRapidCacheConfig(value *StorageManagedFolderRapidCacheConfig) {
+	if err := s.validatePutRapidCacheConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putRapidCacheConfig",
+		[]interface{}{value},
+	)
+}
+
 func (s *jsiiProxy_StorageManagedFolder) PutTimeouts(value *StorageManagedFolderTimeouts) {
 	if err := s.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -947,6 +1017,14 @@ func (s *jsiiProxy_StorageManagedFolder) PutTimeouts(value *StorageManagedFolder
 		s,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (s *jsiiProxy_StorageManagedFolder) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 
@@ -970,6 +1048,14 @@ func (s *jsiiProxy_StorageManagedFolder) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_StorageManagedFolder) ResetRapidCacheConfig() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetRapidCacheConfig",
 		nil, // no parameters
 	)
 }

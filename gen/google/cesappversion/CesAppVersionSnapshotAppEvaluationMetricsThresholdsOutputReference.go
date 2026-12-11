@@ -28,8 +28,10 @@ type CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference interfac
 	// Experimental.
 	Fqn() *string
 	GoldenEvaluationMetricsThresholds() CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList
+	GoldenHallucinationMetricBehavior() *string
 	InternalValue() *CesAppVersionSnapshotAppEvaluationMetricsThresholds
 	SetInternalValue(val *CesAppVersionSnapshotAppEvaluationMetricsThresholds)
+	ScenarioHallucinationMetricBehavior() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -127,11 +129,31 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputRefe
 	return returns
 }
 
+func (j *jsiiProxy_CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference) GoldenHallucinationMetricBehavior() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"goldenHallucinationMetricBehavior",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference) InternalValue() *CesAppVersionSnapshotAppEvaluationMetricsThresholds {
 	var returns *CesAppVersionSnapshotAppEvaluationMetricsThresholds
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference) ScenarioHallucinationMetricBehavior() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"scenarioHallucinationMetricBehavior",
 		&returns,
 	)
 	return returns

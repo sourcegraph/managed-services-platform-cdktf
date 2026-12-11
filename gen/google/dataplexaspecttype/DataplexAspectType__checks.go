@@ -361,6 +361,14 @@ func (j *jsiiProxy_DataplexAspectType) validateSetDataClassificationParameters(v
 	return nil
 }
 
+func (j *jsiiProxy_DataplexAspectType) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DataplexAspectType) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

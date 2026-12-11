@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleaccesscontextmanagersupportedservices/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/access_context_manager_supported_services google_access_context_manager_supported_services}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/access_context_manager_supported_services google_access_context_manager_supported_services}.
 type DataGoogleAccessContextManagerSupportedServices interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -273,7 +273,7 @@ func (j *jsiiProxy_DataGoogleAccessContextManagerSupportedServices) TerraformRes
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/access_context_manager_supported_services google_access_context_manager_supported_services} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/access_context_manager_supported_services google_access_context_manager_supported_services} Data Source.
 func NewDataGoogleAccessContextManagerSupportedServices(scope constructs.Construct, id *string, config *DataGoogleAccessContextManagerSupportedServicesConfig) DataGoogleAccessContextManagerSupportedServices {
 	_init_.Initialize()
 
@@ -291,7 +291,7 @@ func NewDataGoogleAccessContextManagerSupportedServices(scope constructs.Constru
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/access_context_manager_supported_services google_access_context_manager_supported_services} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/access_context_manager_supported_services google_access_context_manager_supported_services} Data Source.
 func NewDataGoogleAccessContextManagerSupportedServices_Override(d DataGoogleAccessContextManagerSupportedServices, scope constructs.Construct, id *string, config *DataGoogleAccessContextManagerSupportedServicesConfig) {
 	_init_.Initialize()
 

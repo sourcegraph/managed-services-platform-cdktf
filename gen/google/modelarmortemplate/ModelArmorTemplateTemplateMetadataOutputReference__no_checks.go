@@ -44,6 +44,10 @@ func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateIn
 	return nil
 }
 
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validatePutFilterVersionSelectorParameters(value *ModelArmorTemplateTemplateMetadataFilterVersionSelector) error {
+	return nil
+}
+
 func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validatePutMultiLanguageDetectionParameters(value *ModelArmorTemplateTemplateMetadataMultiLanguageDetection) error {
 	return nil
 }
@@ -76,6 +80,10 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateSe
 	return nil
 }
 
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateSetDataResidencyCompliantParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateSetEnforcementTypeParameters(val *string) error {
 	return nil
 }
@@ -93,6 +101,10 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateSe
 }
 
 func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateSetLogTemplateOperationsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) validateSetModalitiesParameters(val *[]*string) error {
 	return nil
 }
 

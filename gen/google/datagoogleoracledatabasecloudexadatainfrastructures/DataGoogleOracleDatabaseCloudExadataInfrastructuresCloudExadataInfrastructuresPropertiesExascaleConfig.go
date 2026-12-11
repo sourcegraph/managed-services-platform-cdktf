@@ -1,0 +1,6 @@
+package datagoogleoracledatabasecloudexadatainfrastructures
+
+
+type DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfig struct {
+}
+

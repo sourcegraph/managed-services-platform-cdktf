@@ -38,6 +38,8 @@ type ContainerClusterNodeConfigKubeletConfigOutputReference interface {
 	CpuManagerPolicy() *string
 	SetCpuManagerPolicy(val *string)
 	CpuManagerPolicyInput() *string
+	CrashLoopBackOff() ContainerClusterNodeConfigKubeletConfigCrashLoopBackOffOutputReference
+	CrashLoopBackOffInput() *ContainerClusterNodeConfigKubeletConfigCrashLoopBackOff
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -79,6 +81,12 @@ type ContainerClusterNodeConfigKubeletConfigOutputReference interface {
 	PodPidsLimit() *float64
 	SetPodPidsLimit(val *float64)
 	PodPidsLimitInput() *float64
+	ShutdownGracePeriodCriticalPodsSeconds() *float64
+	SetShutdownGracePeriodCriticalPodsSeconds(val *float64)
+	ShutdownGracePeriodCriticalPodsSecondsInput() *float64
+	ShutdownGracePeriodSeconds() *float64
+	SetShutdownGracePeriodSeconds(val *float64)
+	ShutdownGracePeriodSecondsInput() *float64
 	SingleProcessOomKill() interface{}
 	SetSingleProcessOomKill(val interface{})
 	SingleProcessOomKillInput() interface{}
@@ -116,6 +124,7 @@ type ContainerClusterNodeConfigKubeletConfigOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutCrashLoopBackOff(value *ContainerClusterNodeConfigKubeletConfigCrashLoopBackOff)
 	PutEvictionMinimumReclaim(value *ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim)
 	PutEvictionSoft(value *ContainerClusterNodeConfigKubeletConfigEvictionSoft)
 	PutEvictionSoftGracePeriod(value *ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod)
@@ -127,6 +136,7 @@ type ContainerClusterNodeConfigKubeletConfigOutputReference interface {
 	ResetCpuCfsQuota()
 	ResetCpuCfsQuotaPeriod()
 	ResetCpuManagerPolicy()
+	ResetCrashLoopBackOff()
 	ResetEvictionMaxPodGracePeriodSeconds()
 	ResetEvictionMinimumReclaim()
 	ResetEvictionSoft()
@@ -139,6 +149,8 @@ type ContainerClusterNodeConfigKubeletConfigOutputReference interface {
 	ResetMaxParallelImagePulls()
 	ResetMemoryManager()
 	ResetPodPidsLimit()
+	ResetShutdownGracePeriodCriticalPodsSeconds()
+	ResetShutdownGracePeriodSeconds()
 	ResetSingleProcessOomKill()
 	ResetTopologyManager()
 	// Produce the Token's value at resolution time.
@@ -291,6 +303,26 @@ func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) CpuMa
 	_jsii_.Get(
 		j,
 		"cpuManagerPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) CrashLoopBackOff() ContainerClusterNodeConfigKubeletConfigCrashLoopBackOffOutputReference {
+	var returns ContainerClusterNodeConfigKubeletConfigCrashLoopBackOffOutputReference
+	_jsii_.Get(
+		j,
+		"crashLoopBackOff",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) CrashLoopBackOffInput() *ContainerClusterNodeConfigKubeletConfigCrashLoopBackOff {
+	var returns *ContainerClusterNodeConfigKubeletConfigCrashLoopBackOff
+	_jsii_.Get(
+		j,
+		"crashLoopBackOffInput",
 		&returns,
 	)
 	return returns
@@ -561,6 +593,46 @@ func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) PodPi
 	_jsii_.Get(
 		j,
 		"podPidsLimitInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ShutdownGracePeriodCriticalPodsSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"shutdownGracePeriodCriticalPodsSeconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ShutdownGracePeriodCriticalPodsSecondsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"shutdownGracePeriodCriticalPodsSecondsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ShutdownGracePeriodSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"shutdownGracePeriodSeconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ShutdownGracePeriodSecondsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"shutdownGracePeriodSecondsInput",
 		&returns,
 	)
 	return returns
@@ -841,6 +913,28 @@ func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference)SetPod
 	)
 }
 
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference)SetShutdownGracePeriodCriticalPodsSeconds(val *float64) {
+	if err := j.validateSetShutdownGracePeriodCriticalPodsSecondsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"shutdownGracePeriodCriticalPodsSeconds",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference)SetShutdownGracePeriodSeconds(val *float64) {
+	if err := j.validateSetShutdownGracePeriodSecondsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"shutdownGracePeriodSeconds",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference)SetSingleProcessOomKill(val interface{}) {
 	if err := j.validateSetSingleProcessOomKillParameters(val); err != nil {
 		panic(err)
@@ -1060,6 +1154,17 @@ func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) Inter
 	return returns
 }
 
+func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) PutCrashLoopBackOff(value *ContainerClusterNodeConfigKubeletConfigCrashLoopBackOff) {
+	if err := c.validatePutCrashLoopBackOffParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putCrashLoopBackOff",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) PutEvictionMinimumReclaim(value *ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim) {
 	if err := c.validatePutEvictionMinimumReclaimParameters(value); err != nil {
 		panic(err)
@@ -1163,6 +1268,14 @@ func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) Reset
 	)
 }
 
+func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ResetCrashLoopBackOff() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetCrashLoopBackOff",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ResetEvictionMaxPodGracePeriodSeconds() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1255,6 +1368,22 @@ func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) Reset
 	_jsii_.InvokeVoid(
 		c,
 		"resetPodPidsLimit",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ResetShutdownGracePeriodCriticalPodsSeconds() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetShutdownGracePeriodCriticalPodsSeconds",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerClusterNodeConfigKubeletConfigOutputReference) ResetShutdownGracePeriodSeconds() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetShutdownGracePeriodSeconds",
 		nil, // no parameters
 	)
 }

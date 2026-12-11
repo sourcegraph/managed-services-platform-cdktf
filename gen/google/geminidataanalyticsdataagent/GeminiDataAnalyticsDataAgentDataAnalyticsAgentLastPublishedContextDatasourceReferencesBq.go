@@ -1,0 +1,6 @@
+package geminidataanalyticsdataagent
+
+
+type GeminiDataAnalyticsDataAgentDataAnalyticsAgentLastPublishedContextDatasourceReferencesBq struct {
+}
+

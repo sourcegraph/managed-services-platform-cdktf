@@ -48,6 +48,10 @@ func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputO
 	return nil
 }
 
+func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) validatePutToolCallInfoParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

@@ -1,0 +1,6 @@
+package migrationcenterreport
+
+
+type MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBuckets struct {
+}
+

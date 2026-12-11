@@ -9,9 +9,10 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/managedkafkacluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/managed_kafka_cluster google_managed_kafka_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/managed_kafka_cluster google_managed_kafka_cluster}.
 type ManagedKafkaCluster interface {
 	cdktf.TerraformResource
+	BootstrapAddress() *string
 	BrokerCapacityConfig() ManagedKafkaClusterBrokerCapacityConfigOutputReference
 	BrokerCapacityConfigInput() *ManagedKafkaClusterBrokerCapacityConfig
 	CapacityConfig() ManagedKafkaClusterCapacityConfigOutputReference
@@ -32,6 +33,9 @@ type ManagedKafkaCluster interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -50,6 +54,9 @@ type ManagedKafkaCluster interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	KafkaVersion() *string
+	SetKafkaVersion(val *string)
+	KafkaVersionInput() *string
 	Labels() *map[string]*string
 	SetLabels(val *map[string]*string)
 	LabelsInput() *map[string]*string
@@ -74,6 +81,7 @@ type ManagedKafkaCluster interface {
 	Provisioners() *[]interface{}
 	// Experimental.
 	SetProvisioners(val *[]interface{})
+	PublicClusterDetails() ManagedKafkaClusterPublicClusterDetailsList
 	// Experimental.
 	RawOverrides() interface{}
 	RebalanceConfig() ManagedKafkaClusterRebalanceConfigOutputReference
@@ -141,7 +149,9 @@ type ManagedKafkaCluster interface {
 	PutTimeouts(value *ManagedKafkaClusterTimeouts)
 	PutTlsConfig(value *ManagedKafkaClusterTlsConfig)
 	ResetBrokerCapacityConfig()
+	ResetDeletionPolicy()
 	ResetId()
+	ResetKafkaVersion()
 	ResetLabels()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -166,6 +176,16 @@ type ManagedKafkaCluster interface {
 // The jsii proxy struct for ManagedKafkaCluster
 type jsiiProxy_ManagedKafkaCluster struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_ManagedKafkaCluster) BootstrapAddress() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"bootstrapAddress",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ManagedKafkaCluster) BrokerCapacityConfig() ManagedKafkaClusterBrokerCapacityConfigOutputReference {
@@ -278,6 +298,26 @@ func (j *jsiiProxy_ManagedKafkaCluster) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ManagedKafkaCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ManagedKafkaCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ManagedKafkaCluster) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -363,6 +403,26 @@ func (j *jsiiProxy_ManagedKafkaCluster) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ManagedKafkaCluster) KafkaVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"kafkaVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ManagedKafkaCluster) KafkaVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"kafkaVersionInput",
 		&returns,
 	)
 	return returns
@@ -473,6 +533,16 @@ func (j *jsiiProxy_ManagedKafkaCluster) Provisioners() *[]interface{} {
 	_jsii_.Get(
 		j,
 		"provisioners",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ManagedKafkaCluster) PublicClusterDetails() ManagedKafkaClusterPublicClusterDetailsList {
+	var returns ManagedKafkaClusterPublicClusterDetailsList
+	_jsii_.Get(
+		j,
+		"publicClusterDetails",
 		&returns,
 	)
 	return returns
@@ -609,7 +679,7 @@ func (j *jsiiProxy_ManagedKafkaCluster) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/managed_kafka_cluster google_managed_kafka_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/managed_kafka_cluster google_managed_kafka_cluster} Resource.
 func NewManagedKafkaCluster(scope constructs.Construct, id *string, config *ManagedKafkaClusterConfig) ManagedKafkaCluster {
 	_init_.Initialize()
 
@@ -627,7 +697,7 @@ func NewManagedKafkaCluster(scope constructs.Construct, id *string, config *Mana
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/managed_kafka_cluster google_managed_kafka_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/managed_kafka_cluster google_managed_kafka_cluster} Resource.
 func NewManagedKafkaCluster_Override(m ManagedKafkaCluster, scope constructs.Construct, id *string, config *ManagedKafkaClusterConfig) {
 	_init_.Initialize()
 
@@ -671,6 +741,17 @@ func (j *jsiiProxy_ManagedKafkaCluster)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_ManagedKafkaCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ManagedKafkaCluster)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -694,6 +775,17 @@ func (j *jsiiProxy_ManagedKafkaCluster)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ManagedKafkaCluster)SetKafkaVersion(val *string) {
+	if err := j.validateSetKafkaVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"kafkaVersion",
 		val,
 	)
 }
@@ -1188,10 +1280,26 @@ func (m *jsiiProxy_ManagedKafkaCluster) ResetBrokerCapacityConfig() {
 	)
 }
 
+func (m *jsiiProxy_ManagedKafkaCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_ManagedKafkaCluster) ResetId() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_ManagedKafkaCluster) ResetKafkaVersion() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetKafkaVersion",
 		nil, // no parameters
 	)
 }

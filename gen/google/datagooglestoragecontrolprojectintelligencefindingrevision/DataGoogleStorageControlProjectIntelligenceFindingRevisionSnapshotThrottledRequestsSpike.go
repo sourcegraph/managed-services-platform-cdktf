@@ -1,0 +1,6 @@
+package datagooglestoragecontrolprojectintelligencefindingrevision
+
+
+type DataGoogleStorageControlProjectIntelligenceFindingRevisionSnapshotThrottledRequestsSpike struct {
+}
+

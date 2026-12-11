@@ -386,6 +386,14 @@ func (j *jsiiProxy_ApigeeEnvironment) validateSetCountParameters(val interface{}
 	return nil
 }
 
+func (j *jsiiProxy_ApigeeEnvironment) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ApigeeEnvironment) validateSetDeploymentTypeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

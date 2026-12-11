@@ -112,6 +112,10 @@ func (j *jsiiProxy_OsConfigV2PolicyOrchestratorForOrganization) validateSetCount
 	return nil
 }
 
+func (j *jsiiProxy_OsConfigV2PolicyOrchestratorForOrganization) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_OsConfigV2PolicyOrchestratorForOrganization) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

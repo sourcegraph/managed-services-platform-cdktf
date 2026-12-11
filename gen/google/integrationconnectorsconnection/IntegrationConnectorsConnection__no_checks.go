@@ -108,6 +108,10 @@ func (i *jsiiProxy_IntegrationConnectorsConnection) validatePutTimeoutsParameter
 	return nil
 }
 
+func (i *jsiiProxy_IntegrationConnectorsConnection) validatePutTrafficShapingConfigsParameters(value interface{}) error {
+	return nil
+}
+
 func validateIntegrationConnectorsConnection_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -124,6 +128,14 @@ func validateIntegrationConnectorsConnection_IsTerraformResourceParameters(x int
 	return nil
 }
 
+func (j *jsiiProxy_IntegrationConnectorsConnection) validateSetAsyncOperationsEnabledParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) validateSetAuthOverrideEnabledParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_IntegrationConnectorsConnection) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -133,6 +145,10 @@ func (j *jsiiProxy_IntegrationConnectorsConnection) validateSetConnectorVersionP
 }
 
 func (j *jsiiProxy_IntegrationConnectorsConnection) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

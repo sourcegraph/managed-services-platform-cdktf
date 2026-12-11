@@ -32,7 +32,11 @@ type DataGoogleComputeDiskDiskEncryptionKeyOutputReference interface {
 	KmsKeySelfLink() *string
 	KmsKeyServiceAccount() *string
 	RawKey() *string
+	RawKeyWo() *string
+	RawKeyWoVersion() *string
 	RsaEncryptedKey() *string
+	RsaEncryptedKeyWo() *string
+	RsaEncryptedKeyWoVersion() *string
 	Sha256() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -161,11 +165,51 @@ func (j *jsiiProxy_DataGoogleComputeDiskDiskEncryptionKeyOutputReference) RawKey
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleComputeDiskDiskEncryptionKeyOutputReference) RawKeyWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"rawKeyWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeDiskDiskEncryptionKeyOutputReference) RawKeyWoVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"rawKeyWoVersion",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleComputeDiskDiskEncryptionKeyOutputReference) RsaEncryptedKey() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"rsaEncryptedKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeDiskDiskEncryptionKeyOutputReference) RsaEncryptedKeyWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"rsaEncryptedKeyWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeDiskDiskEncryptionKeyOutputReference) RsaEncryptedKeyWoVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"rsaEncryptedKeyWoVersion",
 		&returns,
 	)
 	return returns

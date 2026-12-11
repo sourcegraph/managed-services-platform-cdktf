@@ -9,12 +9,13 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/colabschedule/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/colab_schedule google_colab_schedule}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/colab_schedule google_colab_schedule}.
 type ColabSchedule interface {
 	cdktf.TerraformResource
 	AllowQueueing() interface{}
 	SetAllowQueueing(val interface{})
 	AllowQueueingInput() interface{}
+	CatchUp() cdktf.IResolvable
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	// Experimental.
@@ -29,9 +30,15 @@ type ColabSchedule interface {
 	SetCount(val interface{})
 	CreateNotebookExecutionJobRequest() ColabScheduleCreateNotebookExecutionJobRequestOutputReference
 	CreateNotebookExecutionJobRequestInput() *ColabScheduleCreateNotebookExecutionJobRequest
+	CreatePipelineJobRequest() ColabScheduleCreatePipelineJobRequestOutputReference
+	CreatePipelineJobRequestInput() *ColabScheduleCreatePipelineJobRequest
+	CreateTime() *string
 	Cron() *string
 	SetCron(val *string)
 	CronInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -56,6 +63,9 @@ type ColabSchedule interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	LastPauseTime() *string
+	LastResumeTime() *string
+	LastScheduledRunResponse() ColabScheduleLastScheduledRunResponseList
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -63,6 +73,9 @@ type ColabSchedule interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	MaxConcurrentActiveRunCount() *string
+	SetMaxConcurrentActiveRunCount(val *string)
+	MaxConcurrentActiveRunCountInput() *string
 	MaxConcurrentRunCount() *string
 	SetMaxConcurrentRunCount(val *string)
 	MaxConcurrentRunCountInput() *string
@@ -70,6 +83,7 @@ type ColabSchedule interface {
 	SetMaxRunCount(val *string)
 	MaxRunCountInput() *string
 	Name() *string
+	NextRunTime() *string
 	// The tree node.
 	Node() constructs.Node
 	Project() *string
@@ -85,6 +99,7 @@ type ColabSchedule interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	StartedRunCount() *string
 	StartTime() *string
 	SetStartTime(val *string)
 	StartTimeInput() *string
@@ -97,6 +112,7 @@ type ColabSchedule interface {
 	TerraformResourceType() *string
 	Timeouts() ColabScheduleTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	UpdateTime() *string
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -141,11 +157,16 @@ type ColabSchedule interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutCreateNotebookExecutionJobRequest(value *ColabScheduleCreateNotebookExecutionJobRequest)
+	PutCreatePipelineJobRequest(value *ColabScheduleCreatePipelineJobRequest)
 	PutTimeouts(value *ColabScheduleTimeouts)
 	ResetAllowQueueing()
+	ResetCreateNotebookExecutionJobRequest()
+	ResetCreatePipelineJobRequest()
+	ResetDeletionPolicy()
 	ResetDesiredState()
 	ResetEndTime()
 	ResetId()
+	ResetMaxConcurrentActiveRunCount()
 	ResetMaxRunCount()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -186,6 +207,16 @@ func (j *jsiiProxy_ColabSchedule) AllowQueueingInput() interface{} {
 	_jsii_.Get(
 		j,
 		"allowQueueingInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) CatchUp() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"catchUp",
 		&returns,
 	)
 	return returns
@@ -251,6 +282,36 @@ func (j *jsiiProxy_ColabSchedule) CreateNotebookExecutionJobRequestInput() *Cola
 	return returns
 }
 
+func (j *jsiiProxy_ColabSchedule) CreatePipelineJobRequest() ColabScheduleCreatePipelineJobRequestOutputReference {
+	var returns ColabScheduleCreatePipelineJobRequestOutputReference
+	_jsii_.Get(
+		j,
+		"createPipelineJobRequest",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) CreatePipelineJobRequestInput() *ColabScheduleCreatePipelineJobRequest {
+	var returns *ColabScheduleCreatePipelineJobRequest
+	_jsii_.Get(
+		j,
+		"createPipelineJobRequestInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) CreateTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createTime",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ColabSchedule) Cron() *string {
 	var returns *string
 	_jsii_.Get(
@@ -266,6 +327,26 @@ func (j *jsiiProxy_ColabSchedule) CronInput() *string {
 	_jsii_.Get(
 		j,
 		"cronInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -391,6 +472,36 @@ func (j *jsiiProxy_ColabSchedule) IdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ColabSchedule) LastPauseTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastPauseTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) LastResumeTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastResumeTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) LastScheduledRunResponse() ColabScheduleLastScheduledRunResponseList {
+	var returns ColabScheduleLastScheduledRunResponseList
+	_jsii_.Get(
+		j,
+		"lastScheduledRunResponse",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ColabSchedule) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -416,6 +527,26 @@ func (j *jsiiProxy_ColabSchedule) LocationInput() *string {
 	_jsii_.Get(
 		j,
 		"locationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) MaxConcurrentActiveRunCount() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"maxConcurrentActiveRunCount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) MaxConcurrentActiveRunCountInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"maxConcurrentActiveRunCountInput",
 		&returns,
 	)
 	return returns
@@ -466,6 +597,16 @@ func (j *jsiiProxy_ColabSchedule) Name() *string {
 	_jsii_.Get(
 		j,
 		"name",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) NextRunTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nextRunTime",
 		&returns,
 	)
 	return returns
@@ -526,6 +667,16 @@ func (j *jsiiProxy_ColabSchedule) RawOverrides() interface{} {
 	_jsii_.Get(
 		j,
 		"rawOverrides",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabSchedule) StartedRunCount() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"startedRunCount",
 		&returns,
 	)
 	return returns
@@ -611,8 +762,18 @@ func (j *jsiiProxy_ColabSchedule) TimeoutsInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_ColabSchedule) UpdateTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updateTime",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/colab_schedule google_colab_schedule} Resource.
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/colab_schedule google_colab_schedule} Resource.
 func NewColabSchedule(scope constructs.Construct, id *string, config *ColabScheduleConfig) ColabSchedule {
 	_init_.Initialize()
 
@@ -630,7 +791,7 @@ func NewColabSchedule(scope constructs.Construct, id *string, config *ColabSched
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/colab_schedule google_colab_schedule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/colab_schedule google_colab_schedule} Resource.
 func NewColabSchedule_Override(c ColabSchedule, scope constructs.Construct, id *string, config *ColabScheduleConfig) {
 	_init_.Initialize()
 
@@ -681,6 +842,17 @@ func (j *jsiiProxy_ColabSchedule)SetCron(val *string) {
 	_jsii_.Set(
 		j,
 		"cron",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ColabSchedule)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -763,6 +935,17 @@ func (j *jsiiProxy_ColabSchedule)SetLocation(val *string) {
 	_jsii_.Set(
 		j,
 		"location",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ColabSchedule)SetMaxConcurrentActiveRunCount(val *string) {
+	if err := j.validateSetMaxConcurrentActiveRunCountParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"maxConcurrentActiveRunCount",
 		val,
 	)
 }
@@ -1194,6 +1377,17 @@ func (c *jsiiProxy_ColabSchedule) PutCreateNotebookExecutionJobRequest(value *Co
 	)
 }
 
+func (c *jsiiProxy_ColabSchedule) PutCreatePipelineJobRequest(value *ColabScheduleCreatePipelineJobRequest) {
+	if err := c.validatePutCreatePipelineJobRequestParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putCreatePipelineJobRequest",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ColabSchedule) PutTimeouts(value *ColabScheduleTimeouts) {
 	if err := c.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1209,6 +1403,30 @@ func (c *jsiiProxy_ColabSchedule) ResetAllowQueueing() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetAllowQueueing",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabSchedule) ResetCreateNotebookExecutionJobRequest() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetCreateNotebookExecutionJobRequest",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabSchedule) ResetCreatePipelineJobRequest() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetCreatePipelineJobRequest",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabSchedule) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1233,6 +1451,14 @@ func (c *jsiiProxy_ColabSchedule) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabSchedule) ResetMaxConcurrentActiveRunCount() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetMaxConcurrentActiveRunCount",
 		nil, // no parameters
 	)
 }

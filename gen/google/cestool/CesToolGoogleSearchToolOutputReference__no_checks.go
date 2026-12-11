@@ -44,6 +44,10 @@ func (c *jsiiProxy_CesToolGoogleSearchToolOutputReference) validateInterpolation
 	return nil
 }
 
+func (c *jsiiProxy_CesToolGoogleSearchToolOutputReference) validatePutPromptConfigParameters(value *CesToolGoogleSearchToolPromptConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesToolGoogleSearchToolOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

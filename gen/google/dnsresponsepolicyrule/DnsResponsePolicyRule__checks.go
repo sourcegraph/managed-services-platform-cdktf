@@ -356,6 +356,14 @@ func (j *jsiiProxy_DnsResponsePolicyRule) validateSetCountParameters(val interfa
 	return nil
 }
 
+func (j *jsiiProxy_DnsResponsePolicyRule) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DnsResponsePolicyRule) validateSetDnsNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

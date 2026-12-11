@@ -76,7 +76,19 @@ func (c *jsiiProxy_CesDeployment) validatePutChannelProfileParameters(value *Ces
 	return nil
 }
 
+func (c *jsiiProxy_CesDeployment) validatePutInstagramCredentialsParameters(value *CesDeploymentInstagramCredentials) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesDeployment) validatePutModelSettingsParameters(value *CesDeploymentModelSettings) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesDeployment) validatePutTimeoutsParameters(value *CesDeploymentTimeouts) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesDeployment) validatePutWhatsappCredentialsParameters(value *CesDeploymentWhatsappCredentials) error {
 	return nil
 }
 
@@ -112,6 +124,10 @@ func (j *jsiiProxy_CesDeployment) validateSetCountParameters(val interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_CesDeployment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_CesDeployment) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }
@@ -125,6 +141,10 @@ func (j *jsiiProxy_CesDeployment) validateSetLifecycleParameters(val *cdktf.Terr
 }
 
 func (j *jsiiProxy_CesDeployment) validateSetLocationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CesDeployment) validateSetModalityParameters(val *string) error {
 	return nil
 }
 

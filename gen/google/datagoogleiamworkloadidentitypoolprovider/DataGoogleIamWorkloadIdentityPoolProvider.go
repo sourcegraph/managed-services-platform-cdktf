@@ -9,9 +9,10 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleiamworkloadidentitypoolprovider/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider}.
 type DataGoogleIamWorkloadIdentityPoolProvider interface {
 	cdktf.TerraformDataSource
+	ActorProviders() *[]*string
 	AttributeCondition() *string
 	AttributeMapping() cdktf.StringMap
 	Aws() DataGoogleIamWorkloadIdentityPoolProviderAwsList
@@ -23,6 +24,7 @@ type DataGoogleIamWorkloadIdentityPoolProvider interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -122,6 +124,16 @@ type jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider struct {
 	internal.Type__cdktfTerraformDataSource
 }
 
+func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) ActorProviders() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"actorProviders",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) AttributeCondition() *string {
 	var returns *string
 	_jsii_.Get(
@@ -177,6 +189,16 @@ func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) Count() interface{
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -453,7 +475,7 @@ func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) X509() DataGoogleI
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Data Source.
 func NewDataGoogleIamWorkloadIdentityPoolProvider(scope constructs.Construct, id *string, config *DataGoogleIamWorkloadIdentityPoolProviderConfig) DataGoogleIamWorkloadIdentityPoolProvider {
 	_init_.Initialize()
 
@@ -471,7 +493,7 @@ func NewDataGoogleIamWorkloadIdentityPoolProvider(scope constructs.Construct, id
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Data Source.
 func NewDataGoogleIamWorkloadIdentityPoolProvider_Override(d DataGoogleIamWorkloadIdentityPoolProvider, scope constructs.Construct, id *string, config *DataGoogleIamWorkloadIdentityPoolProviderConfig) {
 	_init_.Initialize()
 

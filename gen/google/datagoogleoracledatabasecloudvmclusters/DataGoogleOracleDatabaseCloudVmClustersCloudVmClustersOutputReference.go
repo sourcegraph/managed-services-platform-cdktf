@@ -30,19 +30,23 @@ type DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference inter
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	DisplayName() *string
 	EffectiveLabels() cdktf.StringMap
 	ExadataInfrastructure() *string
+	ExascaleDbStorageVault() *string
 	// Experimental.
 	Fqn() *string
 	GcpOracleZone() *string
+	IdentityConnector() DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersIdentityConnectorList
 	InternalValue() *DataGoogleOracleDatabaseCloudVmClustersCloudVmClusters
 	SetInternalValue(val *DataGoogleOracleDatabaseCloudVmClustersCloudVmClusters)
 	Labels() cdktf.StringMap
 	Location() *string
 	Name() *string
 	Network() *string
+	OdbDnsZone() *string
 	OdbNetwork() *string
 	OdbSubnet() *string
 	Project() *string
@@ -175,6 +179,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputR
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference) DeletionProtection() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 	_jsii_.Get(
@@ -215,6 +229,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputR
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference) ExascaleDbStorageVault() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exascaleDbStorageVault",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -230,6 +254,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputR
 	_jsii_.Get(
 		j,
 		"gcpOracleZone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference) IdentityConnector() DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersIdentityConnectorList {
+	var returns DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersIdentityConnectorList
+	_jsii_.Get(
+		j,
+		"identityConnector",
 		&returns,
 	)
 	return returns
@@ -280,6 +314,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputR
 	_jsii_.Get(
 		j,
 		"network",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersOutputReference) OdbDnsZone() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"odbDnsZone",
 		&returns,
 	)
 	return returns

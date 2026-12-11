@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglemonitoringappengineservice/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/monitoring_app_engine_service google_monitoring_app_engine_service}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/monitoring_app_engine_service google_monitoring_app_engine_service}.
 type DataGoogleMonitoringAppEngineService interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -20,6 +20,7 @@ type DataGoogleMonitoringAppEngineService interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -138,6 +139,16 @@ func (j *jsiiProxy_DataGoogleMonitoringAppEngineService) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleMonitoringAppEngineService) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -364,7 +375,7 @@ func (j *jsiiProxy_DataGoogleMonitoringAppEngineService) UserLabels() cdktf.Stri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/monitoring_app_engine_service google_monitoring_app_engine_service} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/monitoring_app_engine_service google_monitoring_app_engine_service} Data Source.
 func NewDataGoogleMonitoringAppEngineService(scope constructs.Construct, id *string, config *DataGoogleMonitoringAppEngineServiceConfig) DataGoogleMonitoringAppEngineService {
 	_init_.Initialize()
 
@@ -382,7 +393,7 @@ func NewDataGoogleMonitoringAppEngineService(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/monitoring_app_engine_service google_monitoring_app_engine_service} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/monitoring_app_engine_service google_monitoring_app_engine_service} Data Source.
 func NewDataGoogleMonitoringAppEngineService_Override(d DataGoogleMonitoringAppEngineService, scope constructs.Construct, id *string, config *DataGoogleMonitoringAppEngineServiceConfig) {
 	_init_.Initialize()
 

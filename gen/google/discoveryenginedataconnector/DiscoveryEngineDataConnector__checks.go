@@ -288,6 +288,17 @@ func (d *jsiiProxy_DiscoveryEngineDataConnector) validatePutEntitiesParameters(v
 	return nil
 }
 
+func (d *jsiiProxy_DiscoveryEngineDataConnector) validatePutMetadataParameters(value *DiscoveryEngineDataConnectorMetadata) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineDataConnector) validatePutTimeoutsParameters(value *DiscoveryEngineDataConnectorTimeouts) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -489,6 +500,14 @@ func (j *jsiiProxy_DiscoveryEngineDataConnector) validateSetDataSourceVersionPar
 	return nil
 }
 
+func (j *jsiiProxy_DiscoveryEngineDataConnector) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DiscoveryEngineDataConnector) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -648,6 +667,14 @@ func (j *jsiiProxy_DiscoveryEngineDataConnector) validateSetStaticIpEnabledParam
 }
 
 func (j *jsiiProxy_DiscoveryEngineDataConnector) validateSetSyncModeParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DiscoveryEngineDataConnector) validateSetTagParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

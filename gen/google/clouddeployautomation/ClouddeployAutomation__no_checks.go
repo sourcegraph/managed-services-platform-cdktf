@@ -112,6 +112,10 @@ func (j *jsiiProxy_ClouddeployAutomation) validateSetCountParameters(val interfa
 	return nil
 }
 
+func (j *jsiiProxy_ClouddeployAutomation) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ClouddeployAutomation) validateSetDeliveryPipelineParameters(val *string) error {
 	return nil
 }

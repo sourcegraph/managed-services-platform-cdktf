@@ -100,6 +100,10 @@ func (j *jsiiProxy_ApigeeApiDeployment) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_ApigeeApiDeployment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ApigeeApiDeployment) validateSetEnvironmentParameters(val *string) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (j *jsiiProxy_ApigeeApiDeployment) validateSetProxyIdParameters(val *string
 }
 
 func (j *jsiiProxy_ApigeeApiDeployment) validateSetRevisionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ApigeeApiDeployment) validateSetServiceAccountParameters(val *string) error {
 	return nil
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/sccv2organizationnotificationconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_v2_organization_notification_config google_scc_v2_organization_notification_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_v2_organization_notification_config google_scc_v2_organization_notification_config}.
 type SccV2OrganizationNotificationConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,12 @@ type SccV2OrganizationNotificationConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionNotificationsEnabled() interface{}
+	SetDeletionNotificationsEnabled(val interface{})
+	DeletionNotificationsEnabledInput() interface{}
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -127,6 +133,8 @@ type SccV2OrganizationNotificationConfig interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutStreamingConfig(value *SccV2OrganizationNotificationConfigStreamingConfig)
 	PutTimeouts(value *SccV2OrganizationNotificationConfigTimeouts)
+	ResetDeletionNotificationsEnabled()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLocation()
@@ -207,6 +215,46 @@ func (j *jsiiProxy_SccV2OrganizationNotificationConfig) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SccV2OrganizationNotificationConfig) DeletionNotificationsEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"deletionNotificationsEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SccV2OrganizationNotificationConfig) DeletionNotificationsEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"deletionNotificationsEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SccV2OrganizationNotificationConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SccV2OrganizationNotificationConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -493,7 +541,7 @@ func (j *jsiiProxy_SccV2OrganizationNotificationConfig) TimeoutsInput() interfac
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_v2_organization_notification_config google_scc_v2_organization_notification_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_v2_organization_notification_config google_scc_v2_organization_notification_config} Resource.
 func NewSccV2OrganizationNotificationConfig(scope constructs.Construct, id *string, config *SccV2OrganizationNotificationConfigConfig) SccV2OrganizationNotificationConfig {
 	_init_.Initialize()
 
@@ -511,7 +559,7 @@ func NewSccV2OrganizationNotificationConfig(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/scc_v2_organization_notification_config google_scc_v2_organization_notification_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_v2_organization_notification_config google_scc_v2_organization_notification_config} Resource.
 func NewSccV2OrganizationNotificationConfig_Override(s SccV2OrganizationNotificationConfig, scope constructs.Construct, id *string, config *SccV2OrganizationNotificationConfigConfig) {
 	_init_.Initialize()
 
@@ -551,6 +599,28 @@ func (j *jsiiProxy_SccV2OrganizationNotificationConfig)SetCount(val interface{})
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SccV2OrganizationNotificationConfig)SetDeletionNotificationsEnabled(val interface{}) {
+	if err := j.validateSetDeletionNotificationsEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionNotificationsEnabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SccV2OrganizationNotificationConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1028,6 +1098,22 @@ func (s *jsiiProxy_SccV2OrganizationNotificationConfig) PutTimeouts(value *SccV2
 		s,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (s *jsiiProxy_SccV2OrganizationNotificationConfig) ResetDeletionNotificationsEnabled() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionNotificationsEnabled",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SccV2OrganizationNotificationConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

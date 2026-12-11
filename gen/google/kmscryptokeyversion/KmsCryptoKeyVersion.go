@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/kmscryptokeyversion/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/kms_crypto_key_version google_kms_crypto_key_version}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_crypto_key_version google_kms_crypto_key_version}.
 type KmsCryptoKeyVersion interface {
 	cdktf.TerraformResource
 	Algorithm() *string
@@ -29,6 +29,9 @@ type KmsCryptoKeyVersion interface {
 	CryptoKey() *string
 	SetCryptoKey(val *string)
 	CryptoKeyInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -121,6 +124,7 @@ type KmsCryptoKeyVersion interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutExternalProtectionLevelOptions(value *KmsCryptoKeyVersionExternalProtectionLevelOptions)
 	PutTimeouts(value *KmsCryptoKeyVersionTimeouts)
+	ResetDeletionPolicy()
 	ResetExternalProtectionLevelOptions()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -221,6 +225,26 @@ func (j *jsiiProxy_KmsCryptoKeyVersion) CryptoKeyInput() *string {
 	_jsii_.Get(
 		j,
 		"cryptoKeyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_KmsCryptoKeyVersion) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_KmsCryptoKeyVersion) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -457,7 +481,7 @@ func (j *jsiiProxy_KmsCryptoKeyVersion) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/kms_crypto_key_version google_kms_crypto_key_version} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_crypto_key_version google_kms_crypto_key_version} Resource.
 func NewKmsCryptoKeyVersion(scope constructs.Construct, id *string, config *KmsCryptoKeyVersionConfig) KmsCryptoKeyVersion {
 	_init_.Initialize()
 
@@ -475,7 +499,7 @@ func NewKmsCryptoKeyVersion(scope constructs.Construct, id *string, config *KmsC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/kms_crypto_key_version google_kms_crypto_key_version} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_crypto_key_version google_kms_crypto_key_version} Resource.
 func NewKmsCryptoKeyVersion_Override(k KmsCryptoKeyVersion, scope constructs.Construct, id *string, config *KmsCryptoKeyVersionConfig) {
 	_init_.Initialize()
 
@@ -515,6 +539,17 @@ func (j *jsiiProxy_KmsCryptoKeyVersion)SetCryptoKey(val *string) {
 	_jsii_.Set(
 		j,
 		"cryptoKey",
+		val,
+	)
+}
+
+func (j *jsiiProxy_KmsCryptoKeyVersion)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -959,6 +994,14 @@ func (k *jsiiProxy_KmsCryptoKeyVersion) PutTimeouts(value *KmsCryptoKeyVersionTi
 		k,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (k *jsiiProxy_KmsCryptoKeyVersion) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		k,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

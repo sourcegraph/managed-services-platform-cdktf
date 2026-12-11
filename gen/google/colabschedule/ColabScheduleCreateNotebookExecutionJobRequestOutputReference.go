@@ -30,7 +30,11 @@ type ColabScheduleCreateNotebookExecutionJobRequestOutputReference interface {
 	InternalValue() *ColabScheduleCreateNotebookExecutionJobRequest
 	SetInternalValue(val *ColabScheduleCreateNotebookExecutionJobRequest)
 	NotebookExecutionJob() ColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobOutputReference
+	NotebookExecutionJobId() *string
 	NotebookExecutionJobInput() *ColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJob
+	Parent() *string
+	SetParent(val *string)
+	ParentInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -64,6 +68,7 @@ type ColabScheduleCreateNotebookExecutionJobRequestOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutNotebookExecutionJob(value *ColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJob)
+	ResetParent()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -139,11 +144,41 @@ func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference
 	return returns
 }
 
+func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference) NotebookExecutionJobId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"notebookExecutionJobId",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference) NotebookExecutionJobInput() *ColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJob {
 	var returns *ColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJob
 	_jsii_.Get(
 		j,
 		"notebookExecutionJobInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference) Parent() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"parent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference) ParentInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"parentInput",
 		&returns,
 	)
 	return returns
@@ -226,6 +261,17 @@ func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference)SetParent(val *string) {
+	if err := j.validateSetParentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"parent",
 		val,
 	)
 }
@@ -446,6 +492,14 @@ func (c *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference
 		c,
 		"putNotebookExecutionJob",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ColabScheduleCreateNotebookExecutionJobRequestOutputReference) ResetParent() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetParent",
+		nil, // no parameters
 	)
 }
 

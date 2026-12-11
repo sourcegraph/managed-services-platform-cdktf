@@ -4,30 +4,30 @@ package computeurlmap
 type ComputeUrlMapDefaultRouteActionCachePolicy struct {
 	// Bypass the cache when the specified request headers are matched by name, e.g. Pragma or Authorization headers. Values are case-insensitive. Up to 5 header names can be specified. The cache is bypassed for all cacheMode values.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#cache_bypass_request_header_names ComputeUrlMap#cache_bypass_request_header_names}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#cache_bypass_request_header_names ComputeUrlMap#cache_bypass_request_header_names}
 	CacheBypassRequestHeaderNames *[]*string `field:"optional" json:"cacheBypassRequestHeaderNames" yaml:"cacheBypassRequestHeaderNames"`
 	// cache_key_policy block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#cache_key_policy ComputeUrlMap#cache_key_policy}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#cache_key_policy ComputeUrlMap#cache_key_policy}
 	CacheKeyPolicy *ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy `field:"optional" json:"cacheKeyPolicy" yaml:"cacheKeyPolicy"`
 	// Specifies the cache setting for all responses from this route.
 	//
 	// If not
 	// specified, Cloud CDN uses CACHE_ALL_STATIC mode. Possible values: ["USE_ORIGIN_HEADERS", "FORCE_CACHE_ALL", "CACHE_ALL_STATIC"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#cache_mode ComputeUrlMap#cache_mode}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#cache_mode ComputeUrlMap#cache_mode}
 	CacheMode *string `field:"optional" json:"cacheMode" yaml:"cacheMode"`
 	// client_ttl block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#client_ttl ComputeUrlMap#client_ttl}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#client_ttl ComputeUrlMap#client_ttl}
 	ClientTtl *ComputeUrlMapDefaultRouteActionCachePolicyClientTtl `field:"optional" json:"clientTtl" yaml:"clientTtl"`
 	// default_ttl block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#default_ttl ComputeUrlMap#default_ttl}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#default_ttl ComputeUrlMap#default_ttl}
 	DefaultTtl *ComputeUrlMapDefaultRouteActionCachePolicyDefaultTtl `field:"optional" json:"defaultTtl" yaml:"defaultTtl"`
 	// max_ttl block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#max_ttl ComputeUrlMap#max_ttl}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#max_ttl ComputeUrlMap#max_ttl}
 	MaxTtl *ComputeUrlMapDefaultRouteActionCachePolicyMaxTtl `field:"optional" json:"maxTtl" yaml:"maxTtl"`
 	// Negative caching allows per-status code TTLs to be set, in order to apply fine-grained caching for common errors or redirects.
 	//
@@ -46,22 +46,22 @@ type ComputeUrlMapDefaultRouteActionCachePolicy struct {
 	// These defaults can be overridden in negativeCachingPolicy. If not
 	// specified, Cloud CDN applies negative caching by default.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#negative_caching ComputeUrlMap#negative_caching}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#negative_caching ComputeUrlMap#negative_caching}
 	NegativeCaching interface{} `field:"optional" json:"negativeCaching" yaml:"negativeCaching"`
 	// negative_caching_policy block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#negative_caching_policy ComputeUrlMap#negative_caching_policy}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#negative_caching_policy ComputeUrlMap#negative_caching_policy}
 	NegativeCachingPolicy interface{} `field:"optional" json:"negativeCachingPolicy" yaml:"negativeCachingPolicy"`
 	// If true then Cloud CDN will combine multiple concurrent cache fill requests into a small number of requests to the origin.
 	//
 	// If not specified,
 	// Cloud CDN applies request coalescing by default.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#request_coalescing ComputeUrlMap#request_coalescing}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#request_coalescing ComputeUrlMap#request_coalescing}
 	RequestCoalescing interface{} `field:"optional" json:"requestCoalescing" yaml:"requestCoalescing"`
 	// serve_while_stale block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#serve_while_stale ComputeUrlMap#serve_while_stale}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#serve_while_stale ComputeUrlMap#serve_while_stale}
 	ServeWhileStale *ComputeUrlMapDefaultRouteActionCachePolicyServeWhileStale `field:"optional" json:"serveWhileStale" yaml:"serveWhileStale"`
 }
 

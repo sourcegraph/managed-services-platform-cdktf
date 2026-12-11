@@ -120,6 +120,10 @@ func (j *jsiiProxy_CloudRunV2Job) validateSetCountParameters(val interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_CloudRunV2Job) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_CloudRunV2Job) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -153,6 +157,18 @@ func (j *jsiiProxy_CloudRunV2Job) validateSetProjectParameters(val *string) erro
 }
 
 func (j *jsiiProxy_CloudRunV2Job) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2Job) validateSetRunExecutionTokenParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2Job) validateSetStartExecutionTokenParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2Job) validateSetTagsParameters(val *map[string]*string) error {
 	return nil
 }
 

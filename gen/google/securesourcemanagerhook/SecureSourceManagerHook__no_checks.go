@@ -104,6 +104,10 @@ func (j *jsiiProxy_SecureSourceManagerHook) validateSetCountParameters(val inter
 	return nil
 }
 
+func (j *jsiiProxy_SecureSourceManagerHook) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SecureSourceManagerHook) validateSetDisabledParameters(val interface{}) error {
 	return nil
 }
@@ -141,6 +145,10 @@ func (j *jsiiProxy_SecureSourceManagerHook) validateSetRepositoryIdParameters(va
 }
 
 func (j *jsiiProxy_SecureSourceManagerHook) validateSetSensitiveQueryStringParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SecureSourceManagerHook) validateSetServiceAccountAuthParameters(val interface{}) error {
 	return nil
 }
 

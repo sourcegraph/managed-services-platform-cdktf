@@ -31,6 +31,9 @@ type NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference i
 	FailOpen() interface{}
 	SetFailOpen(val interface{})
 	FailOpenInput() interface{}
+	ForwardAttributes() *[]*string
+	SetForwardAttributes(val *[]*string)
+	ForwardAttributesInput() *[]*string
 	ForwardHeaders() *[]*string
 	SetForwardHeaders(val *[]*string)
 	ForwardHeadersInput() *[]*string
@@ -44,6 +47,9 @@ type NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference i
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	ObservabilityMode() interface{}
+	SetObservabilityMode(val interface{})
+	ObservabilityModeInput() interface{}
 	Service() *string
 	SetService(val *string)
 	ServiceInput() *string
@@ -87,8 +93,10 @@ type NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference i
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetAuthority()
 	ResetFailOpen()
+	ResetForwardAttributes()
 	ResetForwardHeaders()
 	ResetMetadata()
+	ResetObservabilityMode()
 	ResetSupportedEvents()
 	ResetTimeout()
 	// Produce the Token's value at resolution time.
@@ -176,6 +184,26 @@ func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOut
 	return returns
 }
 
+func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ForwardAttributes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"forwardAttributes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ForwardAttributesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"forwardAttributesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ForwardHeaders() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -251,6 +279,26 @@ func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOut
 	_jsii_.Get(
 		j,
 		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ObservabilityMode() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"observabilityMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ObservabilityModeInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"observabilityModeInput",
 		&returns,
 	)
 	return returns
@@ -408,6 +456,17 @@ func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOut
 	)
 }
 
+func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference)SetForwardAttributes(val *[]*string) {
+	if err := j.validateSetForwardAttributesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"forwardAttributes",
+		val,
+	)
+}
+
 func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference)SetForwardHeaders(val *[]*string) {
 	if err := j.validateSetForwardHeadersParameters(val); err != nil {
 		panic(err)
@@ -448,6 +507,17 @@ func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOut
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference)SetObservabilityMode(val interface{}) {
+	if err := j.validateSetObservabilityModeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"observabilityMode",
 		val,
 	)
 }
@@ -709,6 +779,14 @@ func (n *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOut
 	)
 }
 
+func (n *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ResetForwardAttributes() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetForwardAttributes",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ResetForwardHeaders() {
 	_jsii_.InvokeVoid(
 		n,
@@ -721,6 +799,14 @@ func (n *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOut
 	_jsii_.InvokeVoid(
 		n,
 		"resetMetadata",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkServicesLbTrafficExtensionExtensionChainsExtensionsOutputReference) ResetObservabilityMode() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetObservabilityMode",
 		nil, // no parameters
 	)
 }

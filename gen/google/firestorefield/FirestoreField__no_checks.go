@@ -116,6 +116,10 @@ func (j *jsiiProxy_FirestoreField) validateSetDatabaseParameters(val *string) er
 	return nil
 }
 
+func (j *jsiiProxy_FirestoreField) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_FirestoreField) validateSetFieldParameters(val *string) error {
 	return nil
 }
@@ -133,6 +137,10 @@ func (j *jsiiProxy_FirestoreField) validateSetProjectParameters(val *string) err
 }
 
 func (j *jsiiProxy_FirestoreField) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_FirestoreField) validateSetSkipWaitParameters(val interface{}) error {
 	return nil
 }
 

@@ -30,6 +30,7 @@ type BigqueryAnalyticsHubListingSubscriptionLinkedResourcesOutputReference inter
 	InternalValue() *BigqueryAnalyticsHubListingSubscriptionLinkedResources
 	SetInternalValue(val *BigqueryAnalyticsHubListingSubscriptionLinkedResources)
 	LinkedDataset() *string
+	LinkedPubsubSubscription() *string
 	Listing() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -133,6 +134,16 @@ func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscriptionLinkedResourcesOutputR
 	_jsii_.Get(
 		j,
 		"linkedDataset",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscriptionLinkedResourcesOutputReference) LinkedPubsubSubscription() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"linkedPubsubSubscription",
 		&returns,
 	)
 	return returns

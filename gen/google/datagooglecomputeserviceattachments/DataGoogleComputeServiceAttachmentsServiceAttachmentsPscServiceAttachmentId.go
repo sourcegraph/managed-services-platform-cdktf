@@ -1,0 +1,6 @@
+package datagooglecomputeserviceattachments
+
+
+type DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentId struct {
+}
+

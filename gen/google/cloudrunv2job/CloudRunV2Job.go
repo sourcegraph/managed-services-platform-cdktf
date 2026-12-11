@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cloudrunv2job/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_job google_cloud_run_v2_job}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_job google_cloud_run_v2_job}.
 type CloudRunV2Job interface {
 	cdktf.TerraformResource
 	Annotations() *map[string]*string
@@ -39,6 +39,9 @@ type CloudRunV2Job interface {
 	CreateTime() *string
 	Creator() *string
 	DeleteTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -98,6 +101,15 @@ type CloudRunV2Job interface {
 	// Experimental.
 	RawOverrides() interface{}
 	Reconciling() cdktf.IResolvable
+	RunExecutionToken() *string
+	SetRunExecutionToken(val *string)
+	RunExecutionTokenInput() *string
+	StartExecutionToken() *string
+	SetStartExecutionToken(val *string)
+	StartExecutionTokenInput() *string
+	Tags() *map[string]*string
+	SetTags(val *map[string]*string)
+	TagsInput() *map[string]*string
 	Template() CloudRunV2JobTemplateOutputReference
 	TemplateInput() *CloudRunV2JobTemplate
 	TerminalCondition() CloudRunV2JobTerminalConditionList
@@ -162,6 +174,7 @@ type CloudRunV2Job interface {
 	ResetBinaryAuthorization()
 	ResetClient()
 	ResetClientVersion()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetId()
 	ResetLabels()
@@ -170,6 +183,9 @@ type CloudRunV2Job interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetRunExecutionToken()
+	ResetStartExecutionToken()
+	ResetTags()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -344,6 +360,26 @@ func (j *jsiiProxy_CloudRunV2Job) DeleteTime() *string {
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -679,6 +715,66 @@ func (j *jsiiProxy_CloudRunV2Job) Reconciling() cdktf.IResolvable {
 	return returns
 }
 
+func (j *jsiiProxy_CloudRunV2Job) RunExecutionToken() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runExecutionToken",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) RunExecutionTokenInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runExecutionTokenInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) StartExecutionToken() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"startExecutionToken",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) StartExecutionTokenInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"startExecutionTokenInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) Tags() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"tags",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Job) TagsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"tagsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudRunV2Job) Template() CloudRunV2JobTemplateOutputReference {
 	var returns CloudRunV2JobTemplateOutputReference
 	_jsii_.Get(
@@ -790,7 +886,7 @@ func (j *jsiiProxy_CloudRunV2Job) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_job google_cloud_run_v2_job} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_job google_cloud_run_v2_job} Resource.
 func NewCloudRunV2Job(scope constructs.Construct, id *string, config *CloudRunV2JobConfig) CloudRunV2Job {
 	_init_.Initialize()
 
@@ -808,7 +904,7 @@ func NewCloudRunV2Job(scope constructs.Construct, id *string, config *CloudRunV2
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_job google_cloud_run_v2_job} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_job google_cloud_run_v2_job} Resource.
 func NewCloudRunV2Job_Override(c CloudRunV2Job, scope constructs.Construct, id *string, config *CloudRunV2JobConfig) {
 	_init_.Initialize()
 
@@ -870,6 +966,17 @@ func (j *jsiiProxy_CloudRunV2Job)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2Job)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -993,6 +1100,39 @@ func (j *jsiiProxy_CloudRunV2Job)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2Job)SetRunExecutionToken(val *string) {
+	if err := j.validateSetRunExecutionTokenParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"runExecutionToken",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2Job)SetStartExecutionToken(val *string) {
+	if err := j.validateSetStartExecutionTokenParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"startExecutionToken",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2Job)SetTags(val *map[string]*string) {
+	if err := j.validateSetTagsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"tags",
 		val,
 	)
 }
@@ -1415,6 +1555,14 @@ func (c *jsiiProxy_CloudRunV2Job) ResetClientVersion() {
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2Job) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2Job) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1459,6 +1607,30 @@ func (c *jsiiProxy_CloudRunV2Job) ResetProject() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2Job) ResetRunExecutionToken() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetRunExecutionToken",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2Job) ResetStartExecutionToken() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetStartExecutionToken",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2Job) ResetTags() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetTags",
 		nil, // no parameters
 	)
 }

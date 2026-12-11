@@ -34,6 +34,7 @@ type DataGoogleOracleDatabaseCloudExadataInfrastructurePropertiesOutputReference
 	DataStorageSizeTb() *float64
 	DbNodeStorageSizeGb() *float64
 	DbServerVersion() *string
+	ExascaleConfig() DataGoogleOracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfigList
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DataGoogleOracleDatabaseCloudExadataInfrastructureProperties
@@ -218,6 +219,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructurePropertiesO
 	_jsii_.Get(
 		j,
 		"dbServerVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructurePropertiesOutputReference) ExascaleConfig() DataGoogleOracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfigList {
+	var returns DataGoogleOracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfigList
+	_jsii_.Get(
+		j,
+		"exascaleConfig",
 		&returns,
 	)
 	return returns

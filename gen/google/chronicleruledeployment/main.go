@@ -61,6 +61,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "projectInput", GoGetter: "ProjectInput"},
 			_jsii_.MemberProperty{JsiiProperty: "provider", GoGetter: "Provider"},
 			_jsii_.MemberProperty{JsiiProperty: "provisioners", GoGetter: "Provisioners"},
+			_jsii_.MemberMethod{JsiiMethod: "putScheduleCustomizations", GoMethod: "PutScheduleCustomizations"},
 			_jsii_.MemberMethod{JsiiMethod: "putTimeouts", GoMethod: "PutTimeouts"},
 			_jsii_.MemberProperty{JsiiProperty: "rawOverrides", GoGetter: "RawOverrides"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAlerting", GoMethod: "ResetAlerting"},
@@ -70,11 +71,14 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetOverrideLogicalId", GoMethod: "ResetOverrideLogicalId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetProject", GoMethod: "ResetProject"},
 			_jsii_.MemberMethod{JsiiMethod: "resetRunFrequency", GoMethod: "ResetRunFrequency"},
+			_jsii_.MemberMethod{JsiiMethod: "resetScheduleCustomizations", GoMethod: "ResetScheduleCustomizations"},
 			_jsii_.MemberMethod{JsiiMethod: "resetTimeouts", GoMethod: "ResetTimeouts"},
 			_jsii_.MemberProperty{JsiiProperty: "rule", GoGetter: "Rule"},
 			_jsii_.MemberProperty{JsiiProperty: "ruleInput", GoGetter: "RuleInput"},
 			_jsii_.MemberProperty{JsiiProperty: "runFrequency", GoGetter: "RunFrequency"},
 			_jsii_.MemberProperty{JsiiProperty: "runFrequencyInput", GoGetter: "RunFrequencyInput"},
+			_jsii_.MemberProperty{JsiiProperty: "scheduleCustomizations", GoGetter: "ScheduleCustomizations"},
+			_jsii_.MemberProperty{JsiiProperty: "scheduleCustomizationsInput", GoGetter: "ScheduleCustomizationsInput"},
 			_jsii_.MemberMethod{JsiiMethod: "synthesizeAttributes", GoMethod: "SynthesizeAttributes"},
 			_jsii_.MemberMethod{JsiiMethod: "synthesizeHclAttributes", GoMethod: "SynthesizeHclAttributes"},
 			_jsii_.MemberProperty{JsiiProperty: "terraformGeneratorMetadata", GoGetter: "TerraformGeneratorMetadata"},
@@ -96,6 +100,48 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@cdktf/provider-google.chronicleRuleDeployment.ChronicleRuleDeploymentConfig",
 		reflect.TypeOf((*ChronicleRuleDeploymentConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@cdktf/provider-google.chronicleRuleDeployment.ChronicleRuleDeploymentScheduleCustomizations",
+		reflect.TypeOf((*ChronicleRuleDeploymentScheduleCustomizations)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktf/provider-google.chronicleRuleDeployment.ChronicleRuleDeploymentScheduleCustomizationsOutputReference",
+		reflect.TypeOf((*ChronicleRuleDeploymentScheduleCustomizationsOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "ensureEnrichmentCompleteness", GoGetter: "EnsureEnrichmentCompleteness"},
+			_jsii_.MemberProperty{JsiiProperty: "ensureEnrichmentCompletenessInput", GoGetter: "EnsureEnrichmentCompletenessInput"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "lateArrivingDataAdjustment", GoGetter: "LateArrivingDataAdjustment"},
+			_jsii_.MemberProperty{JsiiProperty: "lateArrivingDataAdjustmentInput", GoGetter: "LateArrivingDataAdjustmentInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resetEnsureEnrichmentCompleteness", GoMethod: "ResetEnsureEnrichmentCompleteness"},
+			_jsii_.MemberMethod{JsiiMethod: "resetLateArrivingDataAdjustment", GoMethod: "ResetLateArrivingDataAdjustment"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_ChronicleRuleDeploymentScheduleCustomizationsOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktfComplexObject)
+			return &j
+		},
 	)
 	_jsii_.RegisterStruct(
 		"@cdktf/provider-google.chronicleRuleDeployment.ChronicleRuleDeploymentTimeouts",

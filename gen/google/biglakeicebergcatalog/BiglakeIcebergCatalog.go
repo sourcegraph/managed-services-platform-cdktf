@@ -9,10 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/biglakeicebergcatalog/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_catalog google_biglake_iceberg_catalog}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog google_biglake_iceberg_catalog}.
 type BiglakeIcebergCatalog interface {
 	cdktf.TerraformResource
 	BiglakeServiceAccount() *string
+	BiglakeServiceAccountId() *string
 	CatalogType() *string
 	SetCatalogType(val *string)
 	CatalogTypeInput() *string
@@ -33,10 +34,20 @@ type BiglakeIcebergCatalog interface {
 	SetCredentialMode(val *string)
 	CredentialModeInput() *string
 	DefaultLocation() *string
+	SetDefaultLocation(val *string)
+	DefaultLocationInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
+	FederatedCatalogOptions() BiglakeIcebergCatalogFederatedCatalogOptionsOutputReference
+	FederatedCatalogOptionsInput() *BiglakeIcebergCatalogFederatedCatalogOptions
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -74,6 +85,8 @@ type BiglakeIcebergCatalog interface {
 	// Experimental.
 	RawOverrides() interface{}
 	Replicas() BiglakeIcebergCatalogReplicasList
+	RestrictedLocationsConfig() BiglakeIcebergCatalogRestrictedLocationsConfigOutputReference
+	RestrictedLocationsConfigInput() *BiglakeIcebergCatalogRestrictedLocationsConfig
 	StorageRegions() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -127,14 +140,21 @@ type BiglakeIcebergCatalog interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutFederatedCatalogOptions(value *BiglakeIcebergCatalogFederatedCatalogOptions)
+	PutRestrictedLocationsConfig(value *BiglakeIcebergCatalogRestrictedLocationsConfig)
 	PutTimeouts(value *BiglakeIcebergCatalogTimeouts)
 	ResetCredentialMode()
+	ResetDefaultLocation()
+	ResetDeletionPolicy()
+	ResetDescription()
+	ResetFederatedCatalogOptions()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetPrimaryLocation()
 	ResetProject()
+	ResetRestrictedLocationsConfig()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -159,6 +179,16 @@ func (j *jsiiProxy_BiglakeIcebergCatalog) BiglakeServiceAccount() *string {
 	_jsii_.Get(
 		j,
 		"biglakeServiceAccount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) BiglakeServiceAccountId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"biglakeServiceAccountId",
 		&returns,
 	)
 	return returns
@@ -264,11 +294,81 @@ func (j *jsiiProxy_BiglakeIcebergCatalog) DefaultLocation() *string {
 	return returns
 }
 
+func (j *jsiiProxy_BiglakeIcebergCatalog) DefaultLocationInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultLocationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BiglakeIcebergCatalog) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) FederatedCatalogOptions() BiglakeIcebergCatalogFederatedCatalogOptionsOutputReference {
+	var returns BiglakeIcebergCatalogFederatedCatalogOptionsOutputReference
+	_jsii_.Get(
+		j,
+		"federatedCatalogOptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) FederatedCatalogOptionsInput() *BiglakeIcebergCatalogFederatedCatalogOptions {
+	var returns *BiglakeIcebergCatalogFederatedCatalogOptions
+	_jsii_.Get(
+		j,
+		"federatedCatalogOptionsInput",
 		&returns,
 	)
 	return returns
@@ -444,6 +544,26 @@ func (j *jsiiProxy_BiglakeIcebergCatalog) Replicas() BiglakeIcebergCatalogReplic
 	return returns
 }
 
+func (j *jsiiProxy_BiglakeIcebergCatalog) RestrictedLocationsConfig() BiglakeIcebergCatalogRestrictedLocationsConfigOutputReference {
+	var returns BiglakeIcebergCatalogRestrictedLocationsConfigOutputReference
+	_jsii_.Get(
+		j,
+		"restrictedLocationsConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog) RestrictedLocationsConfigInput() *BiglakeIcebergCatalogRestrictedLocationsConfig {
+	var returns *BiglakeIcebergCatalogRestrictedLocationsConfig
+	_jsii_.Get(
+		j,
+		"restrictedLocationsConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BiglakeIcebergCatalog) StorageRegions() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -515,7 +635,7 @@ func (j *jsiiProxy_BiglakeIcebergCatalog) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
 func NewBiglakeIcebergCatalog(scope constructs.Construct, id *string, config *BiglakeIcebergCatalogConfig) BiglakeIcebergCatalog {
 	_init_.Initialize()
 
@@ -533,7 +653,7 @@ func NewBiglakeIcebergCatalog(scope constructs.Construct, id *string, config *Bi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog google_biglake_iceberg_catalog} Resource.
 func NewBiglakeIcebergCatalog_Override(b BiglakeIcebergCatalog, scope constructs.Construct, id *string, config *BiglakeIcebergCatalogConfig) {
 	_init_.Initialize()
 
@@ -588,10 +708,43 @@ func (j *jsiiProxy_BiglakeIcebergCatalog)SetCredentialMode(val *string) {
 	)
 }
 
+func (j *jsiiProxy_BiglakeIcebergCatalog)SetDefaultLocation(val *string) {
+	if err := j.validateSetDefaultLocationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"defaultLocation",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_BiglakeIcebergCatalog)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dependsOn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BiglakeIcebergCatalog)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -1031,6 +1184,28 @@ func (b *jsiiProxy_BiglakeIcebergCatalog) OverrideLogicalId(newLogicalId *string
 	)
 }
 
+func (b *jsiiProxy_BiglakeIcebergCatalog) PutFederatedCatalogOptions(value *BiglakeIcebergCatalogFederatedCatalogOptions) {
+	if err := b.validatePutFederatedCatalogOptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putFederatedCatalogOptions",
+		[]interface{}{value},
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergCatalog) PutRestrictedLocationsConfig(value *BiglakeIcebergCatalogRestrictedLocationsConfig) {
+	if err := b.validatePutRestrictedLocationsConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putRestrictedLocationsConfig",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BiglakeIcebergCatalog) PutTimeouts(value *BiglakeIcebergCatalogTimeouts) {
 	if err := b.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1046,6 +1221,38 @@ func (b *jsiiProxy_BiglakeIcebergCatalog) ResetCredentialMode() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetCredentialMode",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergCatalog) ResetDefaultLocation() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDefaultLocation",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergCatalog) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergCatalog) ResetDescription() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergCatalog) ResetFederatedCatalogOptions() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetFederatedCatalogOptions",
 		nil, // no parameters
 	)
 }
@@ -1078,6 +1285,14 @@ func (b *jsiiProxy_BiglakeIcebergCatalog) ResetProject() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BiglakeIcebergCatalog) ResetRestrictedLocationsConfig() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetRestrictedLocationsConfig",
 		nil, // no parameters
 	)
 }

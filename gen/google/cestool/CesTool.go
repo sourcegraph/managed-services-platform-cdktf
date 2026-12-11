@@ -9,9 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cestool/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_tool google_ces_tool}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_tool google_ces_tool}.
 type CesTool interface {
 	cdktf.TerraformResource
+	AgentTool() CesToolAgentToolOutputReference
+	AgentToolInput() *CesToolAgentTool
 	App() *string
 	SetApp(val *string)
 	AppInput() *string
@@ -23,6 +25,7 @@ type CesTool interface {
 	Connection() interface{}
 	// Experimental.
 	SetConnection(val interface{})
+	ConnectorTool() CesToolConnectorToolList
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
 	// Experimental.
@@ -32,6 +35,9 @@ type CesTool interface {
 	CreateTime() *string
 	DataStoreTool() CesToolDataStoreToolOutputReference
 	DataStoreToolInput() *CesToolDataStoreTool
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -41,6 +47,8 @@ type CesTool interface {
 	ExecutionType() *string
 	SetExecutionType(val *string)
 	ExecutionTypeInput() *string
+	FileSearchTool() CesToolFileSearchToolOutputReference
+	FileSearchToolInput() *CesToolFileSearchTool
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -62,6 +70,7 @@ type CesTool interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	McpTool() CesToolMcpToolList
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
@@ -81,6 +90,7 @@ type CesTool interface {
 	PythonFunctionInput() *CesToolPythonFunction
 	// Experimental.
 	RawOverrides() interface{}
+	RemoteAgentTool() CesToolRemoteAgentToolList
 	SystemTool() CesToolSystemToolList
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -88,12 +98,19 @@ type CesTool interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	Timeout() *string
+	SetTimeout(val *string)
+	TimeoutInput() *string
 	Timeouts() CesToolTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	ToolFakeConfig() CesToolToolFakeConfigOutputReference
+	ToolFakeConfigInput() *CesToolToolFakeConfig
 	ToolId() *string
 	SetToolId(val *string)
 	ToolIdInput() *string
 	UpdateTime() *string
+	WidgetTool() CesToolWidgetToolOutputReference
+	WidgetToolInput() *CesToolWidgetTool
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -137,14 +154,21 @@ type CesTool interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutAgentTool(value *CesToolAgentTool)
 	PutClientFunction(value *CesToolClientFunction)
 	PutDataStoreTool(value *CesToolDataStoreTool)
+	PutFileSearchTool(value *CesToolFileSearchTool)
 	PutGoogleSearchTool(value *CesToolGoogleSearchTool)
 	PutPythonFunction(value *CesToolPythonFunction)
 	PutTimeouts(value *CesToolTimeouts)
+	PutToolFakeConfig(value *CesToolToolFakeConfig)
+	PutWidgetTool(value *CesToolWidgetTool)
+	ResetAgentTool()
 	ResetClientFunction()
 	ResetDataStoreTool()
+	ResetDeletionPolicy()
 	ResetExecutionType()
+	ResetFileSearchTool()
 	ResetGoogleSearchTool()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -152,7 +176,10 @@ type CesTool interface {
 	ResetOverrideLogicalId()
 	ResetProject()
 	ResetPythonFunction()
+	ResetTimeout()
 	ResetTimeouts()
+	ResetToolFakeConfig()
+	ResetWidgetTool()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -169,6 +196,26 @@ type CesTool interface {
 // The jsii proxy struct for CesTool
 type jsiiProxy_CesTool struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_CesTool) AgentTool() CesToolAgentToolOutputReference {
+	var returns CesToolAgentToolOutputReference
+	_jsii_.Get(
+		j,
+		"agentTool",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) AgentToolInput() *CesToolAgentTool {
+	var returns *CesToolAgentTool
+	_jsii_.Get(
+		j,
+		"agentToolInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_CesTool) App() *string {
@@ -231,6 +278,16 @@ func (j *jsiiProxy_CesTool) Connection() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CesTool) ConnectorTool() CesToolConnectorToolList {
+	var returns CesToolConnectorToolList
+	_jsii_.Get(
+		j,
+		"connectorTool",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesTool) ConstructNodeMetadata() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -281,6 +338,26 @@ func (j *jsiiProxy_CesTool) DataStoreToolInput() *CesToolDataStoreTool {
 	return returns
 }
 
+func (j *jsiiProxy_CesTool) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesTool) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -326,6 +403,26 @@ func (j *jsiiProxy_CesTool) ExecutionTypeInput() *string {
 	_jsii_.Get(
 		j,
 		"executionTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) FileSearchTool() CesToolFileSearchToolOutputReference {
+	var returns CesToolFileSearchToolOutputReference
+	_jsii_.Get(
+		j,
+		"fileSearchTool",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) FileSearchToolInput() *CesToolFileSearchTool {
+	var returns *CesToolFileSearchTool
+	_jsii_.Get(
+		j,
+		"fileSearchToolInput",
 		&returns,
 	)
 	return returns
@@ -441,6 +538,16 @@ func (j *jsiiProxy_CesTool) LocationInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CesTool) McpTool() CesToolMcpToolList {
+	var returns CesToolMcpToolList
+	_jsii_.Get(
+		j,
+		"mcpTool",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesTool) Name() *string {
 	var returns *string
 	_jsii_.Get(
@@ -541,6 +648,16 @@ func (j *jsiiProxy_CesTool) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CesTool) RemoteAgentTool() CesToolRemoteAgentToolList {
+	var returns CesToolRemoteAgentToolList
+	_jsii_.Get(
+		j,
+		"remoteAgentTool",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesTool) SystemTool() CesToolSystemToolList {
 	var returns CesToolSystemToolList
 	_jsii_.Get(
@@ -581,6 +698,26 @@ func (j *jsiiProxy_CesTool) TerraformResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CesTool) Timeout() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"timeout",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) TimeoutInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"timeoutInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesTool) Timeouts() CesToolTimeoutsOutputReference {
 	var returns CesToolTimeoutsOutputReference
 	_jsii_.Get(
@@ -596,6 +733,26 @@ func (j *jsiiProxy_CesTool) TimeoutsInput() interface{} {
 	_jsii_.Get(
 		j,
 		"timeoutsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) ToolFakeConfig() CesToolToolFakeConfigOutputReference {
+	var returns CesToolToolFakeConfigOutputReference
+	_jsii_.Get(
+		j,
+		"toolFakeConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesTool) ToolFakeConfigInput() *CesToolToolFakeConfig {
+	var returns *CesToolToolFakeConfig
+	_jsii_.Get(
+		j,
+		"toolFakeConfigInput",
 		&returns,
 	)
 	return returns
@@ -631,8 +788,28 @@ func (j *jsiiProxy_CesTool) UpdateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CesTool) WidgetTool() CesToolWidgetToolOutputReference {
+	var returns CesToolWidgetToolOutputReference
+	_jsii_.Get(
+		j,
+		"widgetTool",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_tool google_ces_tool} Resource.
+func (j *jsiiProxy_CesTool) WidgetToolInput() *CesToolWidgetTool {
+	var returns *CesToolWidgetTool
+	_jsii_.Get(
+		j,
+		"widgetToolInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_tool google_ces_tool} Resource.
 func NewCesTool(scope constructs.Construct, id *string, config *CesToolConfig) CesTool {
 	_init_.Initialize()
 
@@ -650,7 +827,7 @@ func NewCesTool(scope constructs.Construct, id *string, config *CesToolConfig) C
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_tool google_ces_tool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_tool google_ces_tool} Resource.
 func NewCesTool_Override(c CesTool, scope constructs.Construct, id *string, config *CesToolConfig) {
 	_init_.Initialize()
 
@@ -690,6 +867,17 @@ func (j *jsiiProxy_CesTool)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesTool)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -780,6 +968,17 @@ func (j *jsiiProxy_CesTool)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesTool)SetTimeout(val *string) {
+	if err := j.validateSetTimeoutParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"timeout",
 		val,
 	)
 }
@@ -1148,6 +1347,17 @@ func (c *jsiiProxy_CesTool) OverrideLogicalId(newLogicalId *string) {
 	)
 }
 
+func (c *jsiiProxy_CesTool) PutAgentTool(value *CesToolAgentTool) {
+	if err := c.validatePutAgentToolParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putAgentTool",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesTool) PutClientFunction(value *CesToolClientFunction) {
 	if err := c.validatePutClientFunctionParameters(value); err != nil {
 		panic(err)
@@ -1166,6 +1376,17 @@ func (c *jsiiProxy_CesTool) PutDataStoreTool(value *CesToolDataStoreTool) {
 	_jsii_.InvokeVoid(
 		c,
 		"putDataStoreTool",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CesTool) PutFileSearchTool(value *CesToolFileSearchTool) {
+	if err := c.validatePutFileSearchToolParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putFileSearchTool",
 		[]interface{}{value},
 	)
 }
@@ -1203,6 +1424,36 @@ func (c *jsiiProxy_CesTool) PutTimeouts(value *CesToolTimeouts) {
 	)
 }
 
+func (c *jsiiProxy_CesTool) PutToolFakeConfig(value *CesToolToolFakeConfig) {
+	if err := c.validatePutToolFakeConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putToolFakeConfig",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CesTool) PutWidgetTool(value *CesToolWidgetTool) {
+	if err := c.validatePutWidgetToolParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putWidgetTool",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CesTool) ResetAgentTool() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetAgentTool",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesTool) ResetClientFunction() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1219,10 +1470,26 @@ func (c *jsiiProxy_CesTool) ResetDataStoreTool() {
 	)
 }
 
+func (c *jsiiProxy_CesTool) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesTool) ResetExecutionType() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetExecutionType",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesTool) ResetFileSearchTool() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetFileSearchTool",
 		nil, // no parameters
 	)
 }
@@ -1267,10 +1534,34 @@ func (c *jsiiProxy_CesTool) ResetPythonFunction() {
 	)
 }
 
+func (c *jsiiProxy_CesTool) ResetTimeout() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetTimeout",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesTool) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesTool) ResetToolFakeConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetToolFakeConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesTool) ResetWidgetTool() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetWidgetTool",
 		nil, // no parameters
 	)
 }

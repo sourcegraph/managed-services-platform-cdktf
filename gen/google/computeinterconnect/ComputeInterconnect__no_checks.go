@@ -72,6 +72,10 @@ func (c *jsiiProxy_ComputeInterconnect) validateOverrideLogicalIdParameters(newL
 	return nil
 }
 
+func (c *jsiiProxy_ComputeInterconnect) validatePutApplicationAwareInterconnectParameters(value *ComputeInterconnectApplicationAwareInterconnect) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInterconnect) validatePutMacsecParameters(value *ComputeInterconnectMacsec) error {
 	return nil
 }
@@ -100,6 +104,10 @@ func validateComputeInterconnect_IsTerraformResourceParameters(x interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_ComputeInterconnect) validateSetAaiEnabledParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeInterconnect) validateSetAdminEnabledParameters(val interface{}) error {
 	return nil
 }
@@ -113,6 +121,10 @@ func (j *jsiiProxy_ComputeInterconnect) validateSetCountParameters(val interface
 }
 
 func (j *jsiiProxy_ComputeInterconnect) validateSetCustomerNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeInterconnect) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/bigquerydatatransferconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_data_transfer_config google_bigquery_data_transfer_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_data_transfer_config google_bigquery_data_transfer_config}.
 type BigqueryDataTransferConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type BigqueryDataTransferConfig interface {
 	DataSourceId() *string
 	SetDataSourceId(val *string)
 	DataSourceIdInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -92,6 +95,8 @@ type BigqueryDataTransferConfig interface {
 	ScheduleInput() *string
 	ScheduleOptions() BigqueryDataTransferConfigScheduleOptionsOutputReference
 	ScheduleOptionsInput() *BigqueryDataTransferConfigScheduleOptions
+	ScheduleOptionsV2() BigqueryDataTransferConfigScheduleOptionsV2OutputReference
+	ScheduleOptionsV2Input() *BigqueryDataTransferConfigScheduleOptionsV2
 	SensitiveParams() BigqueryDataTransferConfigSensitiveParamsOutputReference
 	SensitiveParamsInput() *BigqueryDataTransferConfigSensitiveParams
 	ServiceAccountName() *string
@@ -151,9 +156,11 @@ type BigqueryDataTransferConfig interface {
 	PutEmailPreferences(value *BigqueryDataTransferConfigEmailPreferences)
 	PutEncryptionConfiguration(value *BigqueryDataTransferConfigEncryptionConfiguration)
 	PutScheduleOptions(value *BigqueryDataTransferConfigScheduleOptions)
+	PutScheduleOptionsV2(value *BigqueryDataTransferConfigScheduleOptionsV2)
 	PutSensitiveParams(value *BigqueryDataTransferConfigSensitiveParams)
 	PutTimeouts(value *BigqueryDataTransferConfigTimeouts)
 	ResetDataRefreshWindowDays()
+	ResetDeletionPolicy()
 	ResetDestinationDatasetId()
 	ResetDisabled()
 	ResetEmailPreferences()
@@ -167,6 +174,7 @@ type BigqueryDataTransferConfig interface {
 	ResetProject()
 	ResetSchedule()
 	ResetScheduleOptions()
+	ResetScheduleOptionsV2()
 	ResetSensitiveParams()
 	ResetServiceAccountName()
 	ResetTimeouts()
@@ -263,6 +271,26 @@ func (j *jsiiProxy_BigqueryDataTransferConfig) DataSourceIdInput() *string {
 	_jsii_.Get(
 		j,
 		"dataSourceIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryDataTransferConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryDataTransferConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -608,6 +636,26 @@ func (j *jsiiProxy_BigqueryDataTransferConfig) ScheduleOptionsInput() *BigqueryD
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryDataTransferConfig) ScheduleOptionsV2() BigqueryDataTransferConfigScheduleOptionsV2OutputReference {
+	var returns BigqueryDataTransferConfigScheduleOptionsV2OutputReference
+	_jsii_.Get(
+		j,
+		"scheduleOptionsV2",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryDataTransferConfig) ScheduleOptionsV2Input() *BigqueryDataTransferConfigScheduleOptionsV2 {
+	var returns *BigqueryDataTransferConfigScheduleOptionsV2
+	_jsii_.Get(
+		j,
+		"scheduleOptionsV2Input",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryDataTransferConfig) SensitiveParams() BigqueryDataTransferConfigSensitiveParamsOutputReference {
 	var returns BigqueryDataTransferConfigSensitiveParamsOutputReference
 	_jsii_.Get(
@@ -699,7 +747,7 @@ func (j *jsiiProxy_BigqueryDataTransferConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_data_transfer_config google_bigquery_data_transfer_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_data_transfer_config google_bigquery_data_transfer_config} Resource.
 func NewBigqueryDataTransferConfig(scope constructs.Construct, id *string, config *BigqueryDataTransferConfigConfig) BigqueryDataTransferConfig {
 	_init_.Initialize()
 
@@ -717,7 +765,7 @@ func NewBigqueryDataTransferConfig(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_data_transfer_config google_bigquery_data_transfer_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_data_transfer_config google_bigquery_data_transfer_config} Resource.
 func NewBigqueryDataTransferConfig_Override(b BigqueryDataTransferConfig, scope constructs.Construct, id *string, config *BigqueryDataTransferConfigConfig) {
 	_init_.Initialize()
 
@@ -768,6 +816,17 @@ func (j *jsiiProxy_BigqueryDataTransferConfig)SetDataSourceId(val *string) {
 	_jsii_.Set(
 		j,
 		"dataSourceId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryDataTransferConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1314,6 +1373,17 @@ func (b *jsiiProxy_BigqueryDataTransferConfig) PutScheduleOptions(value *Bigquer
 	)
 }
 
+func (b *jsiiProxy_BigqueryDataTransferConfig) PutScheduleOptionsV2(value *BigqueryDataTransferConfigScheduleOptionsV2) {
+	if err := b.validatePutScheduleOptionsV2Parameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putScheduleOptionsV2",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BigqueryDataTransferConfig) PutSensitiveParams(value *BigqueryDataTransferConfigSensitiveParams) {
 	if err := b.validatePutSensitiveParamsParameters(value); err != nil {
 		panic(err)
@@ -1340,6 +1410,14 @@ func (b *jsiiProxy_BigqueryDataTransferConfig) ResetDataRefreshWindowDays() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetDataRefreshWindowDays",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryDataTransferConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1428,6 +1506,14 @@ func (b *jsiiProxy_BigqueryDataTransferConfig) ResetScheduleOptions() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetScheduleOptions",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryDataTransferConfig) ResetScheduleOptionsV2() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetScheduleOptionsV2",
 		nil, // no parameters
 	)
 }

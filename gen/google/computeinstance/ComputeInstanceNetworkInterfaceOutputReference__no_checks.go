@@ -68,6 +68,10 @@ func (j *jsiiProxy_ComputeInstanceNetworkInterfaceOutputReference) validateSetCo
 	return nil
 }
 
+func (j *jsiiProxy_ComputeInstanceNetworkInterfaceOutputReference) validateSetEnableVpcScopedDnsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeInstanceNetworkInterfaceOutputReference) validateSetIgmpQueryParameters(val *string) error {
 	return nil
 }
@@ -101,6 +105,10 @@ func (j *jsiiProxy_ComputeInstanceNetworkInterfaceOutputReference) validateSetNi
 }
 
 func (j *jsiiProxy_ComputeInstanceNetworkInterfaceOutputReference) validateSetQueueCountParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeInstanceNetworkInterfaceOutputReference) validateSetServiceClassIdParameters(val *string) error {
 	return nil
 }
 

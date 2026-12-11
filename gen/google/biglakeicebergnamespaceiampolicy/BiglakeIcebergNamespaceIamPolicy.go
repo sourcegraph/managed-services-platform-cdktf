@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/biglakeicebergnamespaceiampolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy}.
 type BiglakeIcebergNamespaceIamPolicy interface {
 	cdktf.TerraformResource
 	Catalog() *string
@@ -411,7 +411,7 @@ func (j *jsiiProxy_BiglakeIcebergNamespaceIamPolicy) TerraformResourceType() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
 func NewBiglakeIcebergNamespaceIamPolicy(scope constructs.Construct, id *string, config *BiglakeIcebergNamespaceIamPolicyConfig) BiglakeIcebergNamespaceIamPolicy {
 	_init_.Initialize()
 
@@ -429,7 +429,7 @@ func NewBiglakeIcebergNamespaceIamPolicy(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_namespace_iam_policy google_biglake_iceberg_namespace_iam_policy} Resource.
 func NewBiglakeIcebergNamespaceIamPolicy_Override(b BiglakeIcebergNamespaceIamPolicy, scope constructs.Construct, id *string, config *BiglakeIcebergNamespaceIamPolicyConfig) {
 	_init_.Initialize()
 

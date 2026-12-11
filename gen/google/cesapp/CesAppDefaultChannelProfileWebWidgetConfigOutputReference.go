@@ -32,6 +32,8 @@ type CesAppDefaultChannelProfileWebWidgetConfigOutputReference interface {
 	Modality() *string
 	SetModality(val *string)
 	ModalityInput() *string
+	SecuritySettings() CesAppDefaultChannelProfileWebWidgetConfigSecuritySettingsOutputReference
+	SecuritySettingsInput() *CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -70,7 +72,9 @@ type CesAppDefaultChannelProfileWebWidgetConfigOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutSecuritySettings(value *CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings)
 	ResetModality()
+	ResetSecuritySettings()
 	ResetTheme()
 	ResetWebWidgetTitle()
 	// Produce the Token's value at resolution time.
@@ -153,6 +157,26 @@ func (j *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) Mo
 	_jsii_.Get(
 		j,
 		"modalityInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) SecuritySettings() CesAppDefaultChannelProfileWebWidgetConfigSecuritySettingsOutputReference {
+	var returns CesAppDefaultChannelProfileWebWidgetConfigSecuritySettingsOutputReference
+	_jsii_.Get(
+		j,
+		"securitySettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) SecuritySettingsInput() *CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings {
+	var returns *CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings
+	_jsii_.Get(
+		j,
+		"securitySettingsInput",
 		&returns,
 	)
 	return returns
@@ -520,10 +544,29 @@ func (c *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) In
 	return returns
 }
 
+func (c *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) PutSecuritySettings(value *CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings) {
+	if err := c.validatePutSecuritySettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSecuritySettings",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) ResetModality() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetModality",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesAppDefaultChannelProfileWebWidgetConfigOutputReference) ResetSecuritySettings() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSecuritySettings",
 		nil, // no parameters
 	)
 }

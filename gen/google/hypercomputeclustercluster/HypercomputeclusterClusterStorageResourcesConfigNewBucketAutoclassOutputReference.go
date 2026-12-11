@@ -32,6 +32,9 @@ type HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputRef
 	Fqn() *string
 	InternalValue() *HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclass
 	SetInternalValue(val *HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclass)
+	TerminalStorageClass() *string
+	SetTerminalStorageClass(val *string)
+	TerminalStorageClassInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -64,6 +67,7 @@ type HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputRef
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetTerminalStorageClass()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -144,6 +148,26 @@ func (j *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAuto
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference) TerminalStorageClass() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"terminalStorageClass",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference) TerminalStorageClassInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"terminalStorageClassInput",
 		&returns,
 	)
 	return returns
@@ -237,6 +261,17 @@ func (j *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAuto
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference)SetTerminalStorageClass(val *string) {
+	if err := j.validateSetTerminalStorageClassParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"terminalStorageClass",
 		val,
 	)
 }
@@ -447,6 +482,14 @@ func (h *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAuto
 	)
 
 	return returns
+}
+
+func (h *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference) ResetTerminalStorageClass() {
+	_jsii_.InvokeVoid(
+		h,
+		"resetTerminalStorageClass",
+		nil, // no parameters
+	)
 }
 
 func (h *jsiiProxy_HypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

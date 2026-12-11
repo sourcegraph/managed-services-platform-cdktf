@@ -4,7 +4,11 @@ package accesscontextmanagergcpuseraccessbinding
 type AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScope struct {
 	// restricted_client_application block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/access_context_manager_gcp_user_access_binding#restricted_client_application AccessContextManagerGcpUserAccessBinding#restricted_client_application}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/access_context_manager_gcp_user_access_binding#restricted_client_application AccessContextManagerGcpUserAccessBinding#restricted_client_application}
 	RestrictedClientApplication *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedClientApplication `field:"optional" json:"restrictedClientApplication" yaml:"restrictedClientApplication"`
+	// restricted_project block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/access_context_manager_gcp_user_access_binding#restricted_project AccessContextManagerGcpUserAccessBinding#restricted_project}
+	RestrictedProject *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProject `field:"optional" json:"restrictedProject" yaml:"restrictedProject"`
 }
 

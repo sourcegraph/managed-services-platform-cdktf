@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/deploymentmanagerdeployment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment}.
 type DeploymentManagerDeployment interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type DeploymentManagerDeployment interface {
 	DeletePolicy() *string
 	SetDeletePolicy(val *string)
 	DeletePolicyInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -136,6 +139,7 @@ type DeploymentManagerDeployment interface {
 	PutTimeouts(value *DeploymentManagerDeploymentTimeouts)
 	ResetCreatePolicy()
 	ResetDeletePolicy()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -238,6 +242,26 @@ func (j *jsiiProxy_DeploymentManagerDeployment) DeletePolicyInput() *string {
 	_jsii_.Get(
 		j,
 		"deletePolicyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentManagerDeployment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentManagerDeployment) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -554,7 +578,7 @@ func (j *jsiiProxy_DeploymentManagerDeployment) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment} Resource.
 func NewDeploymentManagerDeployment(scope constructs.Construct, id *string, config *DeploymentManagerDeploymentConfig) DeploymentManagerDeployment {
 	_init_.Initialize()
 
@@ -572,7 +596,7 @@ func NewDeploymentManagerDeployment(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment} Resource.
 func NewDeploymentManagerDeployment_Override(d DeploymentManagerDeployment, scope constructs.Construct, id *string, config *DeploymentManagerDeploymentConfig) {
 	_init_.Initialize()
 
@@ -623,6 +647,17 @@ func (j *jsiiProxy_DeploymentManagerDeployment)SetDeletePolicy(val *string) {
 	_jsii_.Set(
 		j,
 		"deletePolicy",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DeploymentManagerDeployment)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1126,6 +1161,14 @@ func (d *jsiiProxy_DeploymentManagerDeployment) ResetDeletePolicy() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetDeletePolicy",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DeploymentManagerDeployment) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

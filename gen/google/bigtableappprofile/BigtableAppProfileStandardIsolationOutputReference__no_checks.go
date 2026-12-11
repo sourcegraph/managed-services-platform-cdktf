@@ -44,6 +44,10 @@ func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) validateI
 	return nil
 }
 
+func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) validatePutMemoryConfigParameters(value *BigtableAppProfileStandardIsolationMemoryConfig) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

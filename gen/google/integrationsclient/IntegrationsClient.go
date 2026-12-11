@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/integrationsclient/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integrations_client google_integrations_client}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integrations_client google_integrations_client}.
 type IntegrationsClient interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -29,6 +29,9 @@ type IntegrationsClient interface {
 	CreateSampleIntegrations() interface{}
 	SetCreateSampleIntegrations(val interface{})
 	CreateSampleIntegrationsInput() interface{}
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -66,9 +69,6 @@ type IntegrationsClient interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
-	RunAsServiceAccount() *string
-	SetRunAsServiceAccount(val *string)
-	RunAsServiceAccountInput() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -124,12 +124,12 @@ type IntegrationsClient interface {
 	PutTimeouts(value *IntegrationsClientTimeouts)
 	ResetCloudKmsConfig()
 	ResetCreateSampleIntegrations()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
-	ResetRunAsServiceAccount()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -224,6 +224,26 @@ func (j *jsiiProxy_IntegrationsClient) CreateSampleIntegrationsInput() interface
 	_jsii_.Get(
 		j,
 		"createSampleIntegrationsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationsClient) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationsClient) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -379,26 +399,6 @@ func (j *jsiiProxy_IntegrationsClient) RawOverrides() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_IntegrationsClient) RunAsServiceAccount() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"runAsServiceAccount",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_IntegrationsClient) RunAsServiceAccountInput() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"runAsServiceAccountInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_IntegrationsClient) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -450,7 +450,7 @@ func (j *jsiiProxy_IntegrationsClient) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integrations_client google_integrations_client} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integrations_client google_integrations_client} Resource.
 func NewIntegrationsClient(scope constructs.Construct, id *string, config *IntegrationsClientConfig) IntegrationsClient {
 	_init_.Initialize()
 
@@ -468,7 +468,7 @@ func NewIntegrationsClient(scope constructs.Construct, id *string, config *Integ
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integrations_client google_integrations_client} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integrations_client google_integrations_client} Resource.
 func NewIntegrationsClient_Override(i IntegrationsClient, scope constructs.Construct, id *string, config *IntegrationsClientConfig) {
 	_init_.Initialize()
 
@@ -508,6 +508,17 @@ func (j *jsiiProxy_IntegrationsClient)SetCreateSampleIntegrations(val interface{
 	_jsii_.Set(
 		j,
 		"createSampleIntegrations",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationsClient)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -587,17 +598,6 @@ func (j *jsiiProxy_IntegrationsClient)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
-		val,
-	)
-}
-
-func (j *jsiiProxy_IntegrationsClient)SetRunAsServiceAccount(val *string) {
-	if err := j.validateSetRunAsServiceAccountParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"runAsServiceAccount",
 		val,
 	)
 }
@@ -993,6 +993,14 @@ func (i *jsiiProxy_IntegrationsClient) ResetCreateSampleIntegrations() {
 	)
 }
 
+func (i *jsiiProxy_IntegrationsClient) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (i *jsiiProxy_IntegrationsClient) ResetId() {
 	_jsii_.InvokeVoid(
 		i,
@@ -1013,14 +1021,6 @@ func (i *jsiiProxy_IntegrationsClient) ResetProject() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetProject",
-		nil, // no parameters
-	)
-}
-
-func (i *jsiiProxy_IntegrationsClient) ResetRunAsServiceAccount() {
-	_jsii_.InvokeVoid(
-		i,
-		"resetRunAsServiceAccount",
 		nil, // no parameters
 	)
 }

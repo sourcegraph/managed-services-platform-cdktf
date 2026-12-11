@@ -8,7 +8,7 @@ type SecureSourceManagerHookPushOption struct {
 	// reported. Examples: main, {main,release*}.
 	// See https://pkg.go.dev/github.com/gobwas/glob documentation.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_hook#branch_filter SecureSourceManagerHook#branch_filter}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secure_source_manager_hook#branch_filter SecureSourceManagerHook#branch_filter}
 	BranchFilter *string `field:"optional" json:"branchFilter" yaml:"branchFilter"`
 }
 

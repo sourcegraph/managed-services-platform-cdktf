@@ -1,0 +1,6 @@
+package dataformrepositoryreleaseconfig
+
+
+type DataformRepositoryReleaseConfigRecentScheduledReleaseRecords struct {
+}
+

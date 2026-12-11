@@ -18,6 +18,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "constructNodeMetadata", GoGetter: "ConstructNodeMetadata"},
 			_jsii_.MemberProperty{JsiiProperty: "count", GoGetter: "Count"},
 			_jsii_.MemberProperty{JsiiProperty: "createTime", GoGetter: "CreateTime"},
+			_jsii_.MemberProperty{JsiiProperty: "deletionPolicy", GoGetter: "DeletionPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "deletionPolicyInput", GoGetter: "DeletionPolicyInput"},
 			_jsii_.MemberProperty{JsiiProperty: "dependsOn", GoGetter: "DependsOn"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
 			_jsii_.MemberProperty{JsiiProperty: "descriptionInput", GoGetter: "DescriptionInput"},
@@ -58,6 +60,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "putTimeouts", GoMethod: "PutTimeouts"},
 			_jsii_.MemberMethod{JsiiMethod: "putTriggers", GoMethod: "PutTriggers"},
 			_jsii_.MemberProperty{JsiiProperty: "rawOverrides", GoGetter: "RawOverrides"},
+			_jsii_.MemberMethod{JsiiMethod: "resetDeletionPolicy", GoMethod: "ResetDeletionPolicy"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDescription", GoMethod: "ResetDescription"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDisplayName", GoMethod: "ResetDisplayName"},
 			_jsii_.MemberMethod{JsiiMethod: "resetId", GoMethod: "ResetId"},
@@ -362,8 +365,6 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "jobNotificationEmails", GoGetter: "JobNotificationEmails"},
 			_jsii_.MemberProperty{JsiiProperty: "jobNotificationEmailsInput", GoGetter: "JobNotificationEmailsInput"},
-			_jsii_.MemberProperty{JsiiProperty: "publishFindingsToCloudDataCatalog", GoGetter: "PublishFindingsToCloudDataCatalog"},
-			_jsii_.MemberProperty{JsiiProperty: "publishFindingsToCloudDataCatalogInput", GoGetter: "PublishFindingsToCloudDataCatalogInput"},
 			_jsii_.MemberProperty{JsiiProperty: "publishFindingsToDataplexCatalog", GoGetter: "PublishFindingsToDataplexCatalog"},
 			_jsii_.MemberProperty{JsiiProperty: "publishFindingsToDataplexCatalogInput", GoGetter: "PublishFindingsToDataplexCatalogInput"},
 			_jsii_.MemberProperty{JsiiProperty: "publishSummaryToCscc", GoGetter: "PublishSummaryToCscc"},
@@ -374,7 +375,6 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "pubSubInput", GoGetter: "PubSubInput"},
 			_jsii_.MemberMethod{JsiiMethod: "putDeidentify", GoMethod: "PutDeidentify"},
 			_jsii_.MemberMethod{JsiiMethod: "putJobNotificationEmails", GoMethod: "PutJobNotificationEmails"},
-			_jsii_.MemberMethod{JsiiMethod: "putPublishFindingsToCloudDataCatalog", GoMethod: "PutPublishFindingsToCloudDataCatalog"},
 			_jsii_.MemberMethod{JsiiMethod: "putPublishFindingsToDataplexCatalog", GoMethod: "PutPublishFindingsToDataplexCatalog"},
 			_jsii_.MemberMethod{JsiiMethod: "putPublishSummaryToCscc", GoMethod: "PutPublishSummaryToCscc"},
 			_jsii_.MemberMethod{JsiiMethod: "putPublishToStackdriver", GoMethod: "PutPublishToStackdriver"},
@@ -382,7 +382,6 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "putSaveFindings", GoMethod: "PutSaveFindings"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDeidentify", GoMethod: "ResetDeidentify"},
 			_jsii_.MemberMethod{JsiiMethod: "resetJobNotificationEmails", GoMethod: "ResetJobNotificationEmails"},
-			_jsii_.MemberMethod{JsiiMethod: "resetPublishFindingsToCloudDataCatalog", GoMethod: "ResetPublishFindingsToCloudDataCatalog"},
 			_jsii_.MemberMethod{JsiiMethod: "resetPublishFindingsToDataplexCatalog", GoMethod: "ResetPublishFindingsToDataplexCatalog"},
 			_jsii_.MemberMethod{JsiiMethod: "resetPublishSummaryToCscc", GoMethod: "ResetPublishSummaryToCscc"},
 			_jsii_.MemberMethod{JsiiMethod: "resetPublishToStackdriver", GoMethod: "ResetPublishToStackdriver"},
@@ -435,42 +434,6 @@ func init() {
 		},
 		func() interface{} {
 			j := jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsPubSubOutputReference{}
-			_jsii_.InitJsiiProxy(&j.Type__cdktfComplexObject)
-			return &j
-		},
-	)
-	_jsii_.RegisterStruct(
-		"@cdktf/provider-google.dataLossPreventionJobTrigger.DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog",
-		reflect.TypeOf((*DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog)(nil)).Elem(),
-	)
-	_jsii_.RegisterClass(
-		"@cdktf/provider-google.dataLossPreventionJobTrigger.DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalogOutputReference",
-		reflect.TypeOf((*DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalogOutputReference)(nil)).Elem(),
-		[]_jsii_.Member{
-			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
-			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
-			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
-			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
-			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
-			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
-			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
-			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
-			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
-			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
-			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
-			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
-			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
-		},
-		func() interface{} {
-			j := jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalogOutputReference{}
 			_jsii_.InitJsiiProxy(&j.Type__cdktfComplexObject)
 			return &j
 		},

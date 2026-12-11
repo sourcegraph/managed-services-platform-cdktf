@@ -90,6 +90,17 @@ func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfilePostgresqlOutputRefe
 	return nil
 }
 
+func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference) validatePutPrivateConnectivityParameters(value *DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference) validatePutSslParameters(value *DatabaseMigrationServiceConnectionProfilePostgresqlSsl) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -183,6 +194,14 @@ func (j *jsiiProxy_DatabaseMigrationServiceConnectionProfilePostgresqlOutputRefe
 }
 
 func (j *jsiiProxy_DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference) validateSetDatabaseParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

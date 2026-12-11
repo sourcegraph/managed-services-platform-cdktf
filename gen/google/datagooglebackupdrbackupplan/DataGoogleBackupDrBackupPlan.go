@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglebackupdrbackupplan/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_backup_plan google_backup_dr_backup_plan}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_backup_plan google_backup_dr_backup_plan}.
 type DataGoogleBackupDrBackupPlan interface {
 	cdktf.TerraformDataSource
 	BackupPlanId() *string
@@ -20,6 +20,7 @@ type DataGoogleBackupDrBackupPlan interface {
 	BackupVaultServiceAccount() *string
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
+	ComputeInstanceBackupPlanProperties() DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesList
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
 	// Experimental.
@@ -27,12 +28,14 @@ type DataGoogleBackupDrBackupPlan interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
 	Description() *string
 	DiskBackupPlanProperties() DataGoogleBackupDrBackupPlanDiskBackupPlanPropertiesList
+	EffectiveLabels() cdktf.StringMap
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -44,6 +47,7 @@ type DataGoogleBackupDrBackupPlan interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	Labels() cdktf.StringMap
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -69,6 +73,7 @@ type DataGoogleBackupDrBackupPlan interface {
 	SupportedResourceTypes() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
+	TerraformLabels() cdktf.StringMap
 	// Experimental.
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
@@ -183,6 +188,16 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) CdktfStack() cdktf.TerraformSta
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) ComputeInstanceBackupPlanProperties() DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesList {
+	var returns DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesList
+	_jsii_.Get(
+		j,
+		"computeInstanceBackupPlanProperties",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) ConstructNodeMetadata() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -213,6 +228,16 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -238,6 +263,16 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) DiskBackupPlanProperties() Data
 	_jsii_.Get(
 		j,
 		"diskBackupPlanProperties",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) EffectiveLabels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"effectiveLabels",
 		&returns,
 	)
 	return returns
@@ -288,6 +323,16 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) Labels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"labels",
 		&returns,
 	)
 	return returns
@@ -433,6 +478,16 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) TerraformGeneratorMetadata() *c
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) TerraformLabels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"terraformLabels",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) TerraformMetaArguments() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -464,7 +519,7 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlan) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_backup_plan google_backup_dr_backup_plan} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_backup_plan google_backup_dr_backup_plan} Data Source.
 func NewDataGoogleBackupDrBackupPlan(scope constructs.Construct, id *string, config *DataGoogleBackupDrBackupPlanConfig) DataGoogleBackupDrBackupPlan {
 	_init_.Initialize()
 
@@ -482,7 +537,7 @@ func NewDataGoogleBackupDrBackupPlan(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_backup_plan google_backup_dr_backup_plan} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_backup_plan google_backup_dr_backup_plan} Data Source.
 func NewDataGoogleBackupDrBackupPlan_Override(d DataGoogleBackupDrBackupPlan, scope constructs.Construct, id *string, config *DataGoogleBackupDrBackupPlanConfig) {
 	_init_.Initialize()
 

@@ -235,6 +235,17 @@ func (b *jsiiProxy_BackupDrBackupPlan) validatePutBackupRulesParameters(value in
 	return nil
 }
 
+func (b *jsiiProxy_BackupDrBackupPlan) validatePutComputeInstanceBackupPlanPropertiesParameters(value *BackupDrBackupPlanComputeInstanceBackupPlanProperties) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (b *jsiiProxy_BackupDrBackupPlan) validatePutDiskBackupPlanPropertiesParameters(value *BackupDrBackupPlanDiskBackupPlanProperties) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -403,6 +414,14 @@ func (j *jsiiProxy_BackupDrBackupPlan) validateSetCountParameters(val interface{
 	return nil
 }
 
+func (j *jsiiProxy_BackupDrBackupPlan) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_BackupDrBackupPlan) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -412,6 +431,14 @@ func (j *jsiiProxy_BackupDrBackupPlan) validateSetDescriptionParameters(val *str
 }
 
 func (j *jsiiProxy_BackupDrBackupPlan) validateSetIdParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_BackupDrBackupPlan) validateSetLabelsParameters(val *map[string]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

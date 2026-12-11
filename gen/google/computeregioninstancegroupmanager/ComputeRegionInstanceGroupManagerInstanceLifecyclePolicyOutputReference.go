@@ -35,6 +35,11 @@ type ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference int
 	Fqn() *string
 	InternalValue() *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicy
 	SetInternalValue(val *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicy)
+	OnFailedHealthCheck() *string
+	SetOnFailedHealthCheck(val *string)
+	OnFailedHealthCheckInput() *string
+	OnRepair() ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepairOutputReference
+	OnRepairInput() *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepair
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,8 +72,11 @@ type ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference int
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutOnRepair(value *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepair)
 	ResetDefaultActionOnFailure()
 	ResetForceUpdateOnRepair()
+	ResetOnFailedHealthCheck()
+	ResetOnRepair()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -174,6 +182,46 @@ func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutpu
 	return returns
 }
 
+func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) OnFailedHealthCheck() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"onFailedHealthCheck",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) OnFailedHealthCheckInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"onFailedHealthCheckInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) OnRepair() ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepairOutputReference {
+	var returns ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepairOutputReference
+	_jsii_.Get(
+		j,
+		"onRepair",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) OnRepairInput() *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepair {
+	var returns *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepair
+	_jsii_.Get(
+		j,
+		"onRepairInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -273,6 +321,17 @@ func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutpu
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference)SetOnFailedHealthCheck(val *string) {
+	if err := j.validateSetOnFailedHealthCheckParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"onFailedHealthCheck",
 		val,
 	)
 }
@@ -485,6 +544,17 @@ func (c *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutpu
 	return returns
 }
 
+func (c *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) PutOnRepair(value *ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepair) {
+	if err := c.validatePutOnRepairParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putOnRepair",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) ResetDefaultActionOnFailure() {
 	_jsii_.InvokeVoid(
 		c,
@@ -497,6 +567,22 @@ func (c *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutpu
 	_jsii_.InvokeVoid(
 		c,
 		"resetForceUpdateOnRepair",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) ResetOnFailedHealthCheck() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetOnFailedHealthCheck",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOutputReference) ResetOnRepair() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetOnRepair",
 		nil, // no parameters
 	)
 }

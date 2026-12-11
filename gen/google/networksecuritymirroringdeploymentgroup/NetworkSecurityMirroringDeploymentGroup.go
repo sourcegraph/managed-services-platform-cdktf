@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networksecuritymirroringdeploymentgroup/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_mirroring_deployment_group google_network_security_mirroring_deployment_group}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_security_mirroring_deployment_group google_network_security_mirroring_deployment_group}.
 type NetworkSecurityMirroringDeploymentGroup interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -26,6 +26,9 @@ type NetworkSecurityMirroringDeploymentGroup interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -134,6 +137,7 @@ type NetworkSecurityMirroringDeploymentGroup interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *NetworkSecurityMirroringDeploymentGroupTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -215,6 +219,26 @@ func (j *jsiiProxy_NetworkSecurityMirroringDeploymentGroup) CreateTime() *string
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityMirroringDeploymentGroup) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecurityMirroringDeploymentGroup) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -571,7 +595,7 @@ func (j *jsiiProxy_NetworkSecurityMirroringDeploymentGroup) UpdateTime() *string
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_mirroring_deployment_group google_network_security_mirroring_deployment_group} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_security_mirroring_deployment_group google_network_security_mirroring_deployment_group} Resource.
 func NewNetworkSecurityMirroringDeploymentGroup(scope constructs.Construct, id *string, config *NetworkSecurityMirroringDeploymentGroupConfig) NetworkSecurityMirroringDeploymentGroup {
 	_init_.Initialize()
 
@@ -589,7 +613,7 @@ func NewNetworkSecurityMirroringDeploymentGroup(scope constructs.Construct, id *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_mirroring_deployment_group google_network_security_mirroring_deployment_group} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_security_mirroring_deployment_group google_network_security_mirroring_deployment_group} Resource.
 func NewNetworkSecurityMirroringDeploymentGroup_Override(n NetworkSecurityMirroringDeploymentGroup, scope constructs.Construct, id *string, config *NetworkSecurityMirroringDeploymentGroupConfig) {
 	_init_.Initialize()
 
@@ -618,6 +642,17 @@ func (j *jsiiProxy_NetworkSecurityMirroringDeploymentGroup)SetCount(val interfac
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkSecurityMirroringDeploymentGroup)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1106,6 +1141,14 @@ func (n *jsiiProxy_NetworkSecurityMirroringDeploymentGroup) PutTimeouts(value *N
 		n,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (n *jsiiProxy_NetworkSecurityMirroringDeploymentGroup) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/hypercomputeclustercluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/hypercomputecluster_cluster google_hypercomputecluster_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/hypercomputecluster_cluster google_hypercomputecluster_cluster}.
 type HypercomputeclusterCluster interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type HypercomputeclusterCluster interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -141,10 +144,10 @@ type HypercomputeclusterCluster interface {
 	PutStorageResources(value interface{})
 	PutTimeouts(value *HypercomputeclusterClusterTimeouts)
 	ResetComputeResources()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
-	ResetNetworkResources()
 	ResetOrchestrator()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -255,6 +258,26 @@ func (j *jsiiProxy_HypercomputeclusterCluster) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_HypercomputeclusterCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_HypercomputeclusterCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -611,7 +634,7 @@ func (j *jsiiProxy_HypercomputeclusterCluster) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/hypercomputecluster_cluster google_hypercomputecluster_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/hypercomputecluster_cluster google_hypercomputecluster_cluster} Resource.
 func NewHypercomputeclusterCluster(scope constructs.Construct, id *string, config *HypercomputeclusterClusterConfig) HypercomputeclusterCluster {
 	_init_.Initialize()
 
@@ -629,7 +652,7 @@ func NewHypercomputeclusterCluster(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/hypercomputecluster_cluster google_hypercomputecluster_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/hypercomputecluster_cluster google_hypercomputecluster_cluster} Resource.
 func NewHypercomputeclusterCluster_Override(h HypercomputeclusterCluster, scope constructs.Construct, id *string, config *HypercomputeclusterClusterConfig) {
 	_init_.Initialize()
 
@@ -669,6 +692,17 @@ func (j *jsiiProxy_HypercomputeclusterCluster)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_HypercomputeclusterCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1190,6 +1224,14 @@ func (h *jsiiProxy_HypercomputeclusterCluster) ResetComputeResources() {
 	)
 }
 
+func (h *jsiiProxy_HypercomputeclusterCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		h,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (h *jsiiProxy_HypercomputeclusterCluster) ResetDescription() {
 	_jsii_.InvokeVoid(
 		h,
@@ -1210,14 +1252,6 @@ func (h *jsiiProxy_HypercomputeclusterCluster) ResetLabels() {
 	_jsii_.InvokeVoid(
 		h,
 		"resetLabels",
-		nil, // no parameters
-	)
-}
-
-func (h *jsiiProxy_HypercomputeclusterCluster) ResetNetworkResources() {
-	_jsii_.InvokeVoid(
-		h,
-		"resetNetworkResources",
 		nil, // no parameters
 	)
 }

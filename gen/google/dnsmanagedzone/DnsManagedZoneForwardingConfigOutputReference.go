@@ -29,6 +29,8 @@ type DnsManagedZoneForwardingConfigOutputReference interface {
 	Fqn() *string
 	InternalValue() *DnsManagedZoneForwardingConfig
 	SetInternalValue(val *DnsManagedZoneForwardingConfig)
+	OutboundEndpoints() DnsManagedZoneForwardingConfigOutboundEndpointsList
+	OutboundEndpointsInput() interface{}
 	TargetNameServers() DnsManagedZoneForwardingConfigTargetNameServersList
 	TargetNameServersInput() interface{}
 	// Experimental.
@@ -63,7 +65,9 @@ type DnsManagedZoneForwardingConfigOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutOutboundEndpoints(value interface{})
 	PutTargetNameServers(value interface{})
+	ResetOutboundEndpoints()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -124,6 +128,26 @@ func (j *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) InternalValue(
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) OutboundEndpoints() DnsManagedZoneForwardingConfigOutboundEndpointsList {
+	var returns DnsManagedZoneForwardingConfigOutboundEndpointsList
+	_jsii_.Get(
+		j,
+		"outboundEndpoints",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) OutboundEndpointsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"outboundEndpointsInput",
 		&returns,
 	)
 	return returns
@@ -438,6 +462,17 @@ func (d *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) InterpolationF
 	return returns
 }
 
+func (d *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) PutOutboundEndpoints(value interface{}) {
+	if err := d.validatePutOutboundEndpointsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putOutboundEndpoints",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) PutTargetNameServers(value interface{}) {
 	if err := d.validatePutTargetNameServersParameters(value); err != nil {
 		panic(err)
@@ -446,6 +481,14 @@ func (d *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) PutTargetNameS
 		d,
 		"putTargetNameServers",
 		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DnsManagedZoneForwardingConfigOutputReference) ResetOutboundEndpoints() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetOutboundEndpoints",
+		nil, // no parameters
 	)
 }
 

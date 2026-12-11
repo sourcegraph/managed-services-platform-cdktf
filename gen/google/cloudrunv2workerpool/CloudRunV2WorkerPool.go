@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cloudrunv2workerpool/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_worker_pool google_cloud_run_v2_worker_pool}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_worker_pool google_cloud_run_v2_worker_pool}.
 type CloudRunV2WorkerPool interface {
 	cdktf.TerraformResource
 	Annotations() *map[string]*string
@@ -38,10 +38,10 @@ type CloudRunV2WorkerPool interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	Creator() *string
-	CustomAudiences() *[]*string
-	SetCustomAudiences(val *[]*string)
-	CustomAudiencesInput() *[]*string
 	DeleteTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -175,7 +175,7 @@ type CloudRunV2WorkerPool interface {
 	ResetBinaryAuthorization()
 	ResetClient()
 	ResetClientVersion()
-	ResetCustomAudiences()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
 	ResetId()
@@ -356,31 +356,31 @@ func (j *jsiiProxy_CloudRunV2WorkerPool) Creator() *string {
 	return returns
 }
 
-func (j *jsiiProxy_CloudRunV2WorkerPool) CustomAudiences() *[]*string {
-	var returns *[]*string
-	_jsii_.Get(
-		j,
-		"customAudiences",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_CloudRunV2WorkerPool) CustomAudiencesInput() *[]*string {
-	var returns *[]*string
-	_jsii_.Get(
-		j,
-		"customAudiencesInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_CloudRunV2WorkerPool) DeleteTime() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"deleteTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPool) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPool) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -897,7 +897,7 @@ func (j *jsiiProxy_CloudRunV2WorkerPool) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_worker_pool google_cloud_run_v2_worker_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_worker_pool google_cloud_run_v2_worker_pool} Resource.
 func NewCloudRunV2WorkerPool(scope constructs.Construct, id *string, config *CloudRunV2WorkerPoolConfig) CloudRunV2WorkerPool {
 	_init_.Initialize()
 
@@ -915,7 +915,7 @@ func NewCloudRunV2WorkerPool(scope constructs.Construct, id *string, config *Clo
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_run_v2_worker_pool google_cloud_run_v2_worker_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_worker_pool google_cloud_run_v2_worker_pool} Resource.
 func NewCloudRunV2WorkerPool_Override(c CloudRunV2WorkerPool, scope constructs.Construct, id *string, config *CloudRunV2WorkerPoolConfig) {
 	_init_.Initialize()
 
@@ -981,13 +981,13 @@ func (j *jsiiProxy_CloudRunV2WorkerPool)SetCount(val interface{}) {
 	)
 }
 
-func (j *jsiiProxy_CloudRunV2WorkerPool)SetCustomAudiences(val *[]*string) {
-	if err := j.validateSetCustomAudiencesParameters(val); err != nil {
+func (j *jsiiProxy_CloudRunV2WorkerPool)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
 		panic(err)
 	}
 	_jsii_.Set(
 		j,
-		"customAudiences",
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1566,10 +1566,10 @@ func (c *jsiiProxy_CloudRunV2WorkerPool) ResetClientVersion() {
 	)
 }
 
-func (c *jsiiProxy_CloudRunV2WorkerPool) ResetCustomAudiences() {
+func (c *jsiiProxy_CloudRunV2WorkerPool) ResetDeletionPolicy() {
 	_jsii_.InvokeVoid(
 		c,
-		"resetCustomAudiences",
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

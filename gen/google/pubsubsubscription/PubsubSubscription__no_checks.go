@@ -76,6 +76,10 @@ func (p *jsiiProxy_PubsubSubscription) validatePutBigqueryConfigParameters(value
 	return nil
 }
 
+func (p *jsiiProxy_PubsubSubscription) validatePutBigtableConfigParameters(value *PubsubSubscriptionBigtableConfig) error {
+	return nil
+}
+
 func (p *jsiiProxy_PubsubSubscription) validatePutCloudStorageConfigParameters(value *PubsubSubscriptionCloudStorageConfig) error {
 	return nil
 }
@@ -129,6 +133,10 @@ func (j *jsiiProxy_PubsubSubscription) validateSetConnectionParameters(val inter
 }
 
 func (j *jsiiProxy_PubsubSubscription) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_PubsubSubscription) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

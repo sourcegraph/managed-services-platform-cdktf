@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computetargettcpproxy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_target_tcp_proxy google_compute_target_tcp_proxy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_target_tcp_proxy google_compute_target_tcp_proxy}.
 type ComputeTargetTcpProxy interface {
 	cdktf.TerraformResource
 	BackendService() *string
@@ -28,6 +28,9 @@ type ComputeTargetTcpProxy interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreationTimestamp() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -50,6 +53,9 @@ type ComputeTargetTcpProxy interface {
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
 	SetLifecycle(val *cdktf.TerraformResourceLifecycle)
+	LoadBalancingScheme() *string
+	SetLoadBalancingScheme(val *string)
+	LoadBalancingSchemeInput() *string
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
@@ -129,8 +135,10 @@ type ComputeTargetTcpProxy interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ComputeTargetTcpProxyTimeouts)
 	ResetBackendService()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
+	ResetLoadBalancingScheme()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -226,6 +234,26 @@ func (j *jsiiProxy_ComputeTargetTcpProxy) CreationTimestamp() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ComputeTargetTcpProxy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeTargetTcpProxy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeTargetTcpProxy) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -311,6 +339,26 @@ func (j *jsiiProxy_ComputeTargetTcpProxy) Lifecycle() *cdktf.TerraformResourceLi
 	_jsii_.Get(
 		j,
 		"lifecycle",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeTargetTcpProxy) LoadBalancingScheme() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"loadBalancingScheme",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeTargetTcpProxy) LoadBalancingSchemeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"loadBalancingSchemeInput",
 		&returns,
 	)
 	return returns
@@ -507,7 +555,7 @@ func (j *jsiiProxy_ComputeTargetTcpProxy) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_target_tcp_proxy google_compute_target_tcp_proxy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_target_tcp_proxy google_compute_target_tcp_proxy} Resource.
 func NewComputeTargetTcpProxy(scope constructs.Construct, id *string, config *ComputeTargetTcpProxyConfig) ComputeTargetTcpProxy {
 	_init_.Initialize()
 
@@ -525,7 +573,7 @@ func NewComputeTargetTcpProxy(scope constructs.Construct, id *string, config *Co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_target_tcp_proxy google_compute_target_tcp_proxy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_target_tcp_proxy google_compute_target_tcp_proxy} Resource.
 func NewComputeTargetTcpProxy_Override(c ComputeTargetTcpProxy, scope constructs.Construct, id *string, config *ComputeTargetTcpProxyConfig) {
 	_init_.Initialize()
 
@@ -565,6 +613,17 @@ func (j *jsiiProxy_ComputeTargetTcpProxy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeTargetTcpProxy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -614,6 +673,17 @@ func (j *jsiiProxy_ComputeTargetTcpProxy)SetLifecycle(val *cdktf.TerraformResour
 	_jsii_.Set(
 		j,
 		"lifecycle",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeTargetTcpProxy)SetLoadBalancingScheme(val *string) {
+	if err := j.validateSetLoadBalancingSchemeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"loadBalancingScheme",
 		val,
 	)
 }
@@ -1053,6 +1123,14 @@ func (c *jsiiProxy_ComputeTargetTcpProxy) ResetBackendService() {
 	)
 }
 
+func (c *jsiiProxy_ComputeTargetTcpProxy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeTargetTcpProxy) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1065,6 +1143,14 @@ func (c *jsiiProxy_ComputeTargetTcpProxy) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeTargetTcpProxy) ResetLoadBalancingScheme() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetLoadBalancingScheme",
 		nil, // no parameters
 	)
 }

@@ -1,0 +1,6 @@
+package bigquerydatatransferdatasourceenrollment
+
+
+type BigqueryDataTransferDataSourceEnrollmentParameters struct {
+}
+

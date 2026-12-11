@@ -2,9 +2,9 @@ package bigqueryreservationgroup
 
 
 type BigqueryReservationGroupTimeouts struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation_group#create BigqueryReservationGroup#create}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation_group#create BigqueryReservationGroup#create}.
 	Create *string `field:"optional" json:"create" yaml:"create"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation_group#delete BigqueryReservationGroup#delete}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation_group#delete BigqueryReservationGroup#delete}.
 	Delete *string `field:"optional" json:"delete" yaml:"delete"`
 }
 

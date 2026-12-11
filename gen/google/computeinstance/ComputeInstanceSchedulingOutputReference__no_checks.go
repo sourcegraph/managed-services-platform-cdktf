@@ -60,6 +60,10 @@ func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) validatePutOnInstan
 	return nil
 }
 
+func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) validatePutPreemptionNoticeDurationParameters(value *ComputeInstanceSchedulingPreemptionNoticeDuration) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }
@@ -77,6 +81,10 @@ func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) validateSetComplexO
 }
 
 func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) validateSetHostErrorTimeoutSecondsParameters(val *float64) error {
 	return nil
 }
 

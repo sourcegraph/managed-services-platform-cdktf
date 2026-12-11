@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/iamfolderspolicybinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_folders_policy_binding google_iam_folders_policy_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_folders_policy_binding google_iam_folders_policy_binding}.
 type IamFoldersPolicyBinding interface {
 	cdktf.TerraformResource
 	Annotations() *map[string]*string
@@ -30,6 +30,9 @@ type IamFoldersPolicyBinding interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -143,6 +146,7 @@ type IamFoldersPolicyBinding interface {
 	PutTimeouts(value *IamFoldersPolicyBindingTimeouts)
 	ResetAnnotations()
 	ResetCondition()
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -253,6 +257,26 @@ func (j *jsiiProxy_IamFoldersPolicyBinding) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamFoldersPolicyBinding) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamFoldersPolicyBinding) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -619,7 +643,7 @@ func (j *jsiiProxy_IamFoldersPolicyBinding) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_folders_policy_binding google_iam_folders_policy_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_folders_policy_binding google_iam_folders_policy_binding} Resource.
 func NewIamFoldersPolicyBinding(scope constructs.Construct, id *string, config *IamFoldersPolicyBindingConfig) IamFoldersPolicyBinding {
 	_init_.Initialize()
 
@@ -637,7 +661,7 @@ func NewIamFoldersPolicyBinding(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/iam_folders_policy_binding google_iam_folders_policy_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_folders_policy_binding google_iam_folders_policy_binding} Resource.
 func NewIamFoldersPolicyBinding_Override(i IamFoldersPolicyBinding, scope constructs.Construct, id *string, config *IamFoldersPolicyBindingConfig) {
 	_init_.Initialize()
 
@@ -677,6 +701,17 @@ func (j *jsiiProxy_IamFoldersPolicyBinding)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamFoldersPolicyBinding)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1202,6 +1237,14 @@ func (i *jsiiProxy_IamFoldersPolicyBinding) ResetCondition() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetCondition",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamFoldersPolicyBinding) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

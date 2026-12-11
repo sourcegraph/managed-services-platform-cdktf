@@ -28,6 +28,7 @@ type DataGoogleComputeBackendServiceTlsSettingsOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	Identity() *string
 	InternalValue() *DataGoogleComputeBackendServiceTlsSettings
 	SetInternalValue(val *DataGoogleComputeBackendServiceTlsSettings)
 	Sni() *string
@@ -124,6 +125,16 @@ func (j *jsiiProxy_DataGoogleComputeBackendServiceTlsSettingsOutputReference) Fq
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeBackendServiceTlsSettingsOutputReference) Identity() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"identity",
 		&returns,
 	)
 	return returns

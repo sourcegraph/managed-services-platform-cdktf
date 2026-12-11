@@ -28,6 +28,9 @@ type CloudRunV2JobTemplateOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DelayExecution() interface{}
+	SetDelayExecution(val interface{})
+	DelayExecutionInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *CloudRunV2JobTemplate
@@ -77,6 +80,7 @@ type CloudRunV2JobTemplateOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutTemplate(value *CloudRunV2JobTemplateTemplate)
 	ResetAnnotations()
+	ResetDelayExecution()
 	ResetLabels()
 	ResetParallelism()
 	ResetTaskCount()
@@ -140,6 +144,26 @@ func (j *jsiiProxy_CloudRunV2JobTemplateOutputReference) CreationStack() *[]*str
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateOutputReference) DelayExecution() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"delayExecution",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateOutputReference) DelayExecutionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"delayExecutionInput",
 		&returns,
 	)
 	return returns
@@ -322,6 +346,17 @@ func (j *jsiiProxy_CloudRunV2JobTemplateOutputReference)SetComplexObjectIsFromSe
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateOutputReference)SetDelayExecution(val interface{}) {
+	if err := j.validateSetDelayExecutionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"delayExecution",
 		val,
 	)
 }
@@ -593,6 +628,14 @@ func (c *jsiiProxy_CloudRunV2JobTemplateOutputReference) ResetAnnotations() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetAnnotations",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2JobTemplateOutputReference) ResetDelayExecution() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDelayExecution",
 		nil, // no parameters
 	)
 }

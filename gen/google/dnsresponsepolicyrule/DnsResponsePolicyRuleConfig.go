@@ -21,30 +21,42 @@ type DnsResponsePolicyRuleConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The DNS name (wildcard or exact) to apply this rule to. Must be unique within the Response Policy Rule.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#dns_name DnsResponsePolicyRule#dns_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#dns_name DnsResponsePolicyRule#dns_name}
 	DnsName *string `field:"required" json:"dnsName" yaml:"dnsName"`
 	// Identifies the response policy addressed by this request.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#response_policy DnsResponsePolicyRule#response_policy}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#response_policy DnsResponsePolicyRule#response_policy}
 	ResponsePolicy *string `field:"required" json:"responsePolicy" yaml:"responsePolicy"`
 	// An identifier for this rule. Must be unique with the ResponsePolicy.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#rule_name DnsResponsePolicyRule#rule_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#rule_name DnsResponsePolicyRule#rule_name}
 	RuleName *string `field:"required" json:"ruleName" yaml:"ruleName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#id DnsResponsePolicyRule#id}.
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#deletion_policy DnsResponsePolicyRule#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#id DnsResponsePolicyRule#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
 	// local_data block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#local_data DnsResponsePolicyRule#local_data}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#local_data DnsResponsePolicyRule#local_data}
 	LocalData *DnsResponsePolicyRuleLocalData `field:"optional" json:"localData" yaml:"localData"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#project DnsResponsePolicyRule#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#project DnsResponsePolicyRule#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/dns_response_policy_rule#timeouts DnsResponsePolicyRule#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dns_response_policy_rule#timeouts DnsResponsePolicyRule#timeouts}
 	Timeouts *DnsResponsePolicyRuleTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

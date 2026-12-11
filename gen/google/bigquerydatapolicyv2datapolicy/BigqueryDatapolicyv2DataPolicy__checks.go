@@ -204,6 +204,17 @@ func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateOverrideLogicalIdPara
 	return nil
 }
 
+func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validatePutDataGovernanceTagParameters(value *BigqueryDatapolicyv2DataPolicyDataGovernanceTag) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validatePutDataMaskingPolicyParameters(value *BigqueryDatapolicyv2DataPolicyDataMaskingPolicy) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -365,6 +376,14 @@ func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateSetDataPolicyIdParame
 }
 
 func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateSetDataPolicyTypeParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateSetDeletionPolicyParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

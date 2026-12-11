@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecomputereservationsubblock/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_reservation_sub_block google_compute_reservation_sub_block}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_reservation_sub_block google_compute_reservation_sub_block}.
 type DataGoogleComputeReservationSubBlock interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -500,7 +500,7 @@ func (j *jsiiProxy_DataGoogleComputeReservationSubBlock) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_reservation_sub_block google_compute_reservation_sub_block} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_reservation_sub_block google_compute_reservation_sub_block} Data Source.
 func NewDataGoogleComputeReservationSubBlock(scope constructs.Construct, id *string, config *DataGoogleComputeReservationSubBlockConfig) DataGoogleComputeReservationSubBlock {
 	_init_.Initialize()
 
@@ -518,7 +518,7 @@ func NewDataGoogleComputeReservationSubBlock(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_reservation_sub_block google_compute_reservation_sub_block} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_reservation_sub_block google_compute_reservation_sub_block} Data Source.
 func NewDataGoogleComputeReservationSubBlock_Override(d DataGoogleComputeReservationSubBlock, scope constructs.Construct, id *string, config *DataGoogleComputeReservationSubBlockConfig) {
 	_init_.Initialize()
 

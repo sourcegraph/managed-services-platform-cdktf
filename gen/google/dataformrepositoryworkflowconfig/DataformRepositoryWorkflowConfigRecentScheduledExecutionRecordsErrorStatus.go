@@ -1,0 +1,6 @@
+package dataformrepositoryworkflowconfig
+
+
+type DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatus struct {
+}
+

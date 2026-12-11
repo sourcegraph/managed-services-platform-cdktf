@@ -1,0 +1,6 @@
+package datagooglecomputeserviceattachments
+
+
+type DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpoints struct {
+}
+

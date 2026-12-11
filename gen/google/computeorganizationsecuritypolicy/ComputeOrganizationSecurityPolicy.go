@@ -9,9 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeorganizationsecuritypolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_organization_security_policy google_compute_organization_security_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_organization_security_policy google_compute_organization_security_policy}.
 type ComputeOrganizationSecurityPolicy interface {
 	cdktf.TerraformResource
+	AdvancedOptionsConfig() ComputeOrganizationSecurityPolicyAdvancedOptionsConfigOutputReference
+	AdvancedOptionsConfigInput() *ComputeOrganizationSecurityPolicyAdvancedOptionsConfig
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	// Experimental.
@@ -24,6 +26,9 @@ type ComputeOrganizationSecurityPolicy interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -123,7 +128,10 @@ type ComputeOrganizationSecurityPolicy interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutAdvancedOptionsConfig(value *ComputeOrganizationSecurityPolicyAdvancedOptionsConfig)
 	PutTimeouts(value *ComputeOrganizationSecurityPolicyTimeouts)
+	ResetAdvancedOptionsConfig()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisplayName()
 	ResetId()
@@ -149,6 +157,26 @@ type ComputeOrganizationSecurityPolicy interface {
 // The jsii proxy struct for ComputeOrganizationSecurityPolicy
 type jsiiProxy_ComputeOrganizationSecurityPolicy struct {
 	internal.Type__cdktfTerraformResource
+}
+
+func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) AdvancedOptionsConfig() ComputeOrganizationSecurityPolicyAdvancedOptionsConfigOutputReference {
+	var returns ComputeOrganizationSecurityPolicyAdvancedOptionsConfigOutputReference
+	_jsii_.Get(
+		j,
+		"advancedOptionsConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) AdvancedOptionsConfigInput() *ComputeOrganizationSecurityPolicyAdvancedOptionsConfig {
+	var returns *ComputeOrganizationSecurityPolicyAdvancedOptionsConfig
+	_jsii_.Get(
+		j,
+		"advancedOptionsConfigInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) CdktfStack() cdktf.TerraformStack {
@@ -186,6 +214,26 @@ func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -472,7 +520,7 @@ func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) TypeInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_organization_security_policy google_compute_organization_security_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_organization_security_policy google_compute_organization_security_policy} Resource.
 func NewComputeOrganizationSecurityPolicy(scope constructs.Construct, id *string, config *ComputeOrganizationSecurityPolicyConfig) ComputeOrganizationSecurityPolicy {
 	_init_.Initialize()
 
@@ -490,7 +538,7 @@ func NewComputeOrganizationSecurityPolicy(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_organization_security_policy google_compute_organization_security_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_organization_security_policy google_compute_organization_security_policy} Resource.
 func NewComputeOrganizationSecurityPolicy_Override(c ComputeOrganizationSecurityPolicy, scope constructs.Construct, id *string, config *ComputeOrganizationSecurityPolicyConfig) {
 	_init_.Initialize()
 
@@ -519,6 +567,17 @@ func (j *jsiiProxy_ComputeOrganizationSecurityPolicy)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeOrganizationSecurityPolicy)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -988,6 +1047,17 @@ func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) OverrideLogicalId(newLogic
 	)
 }
 
+func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) PutAdvancedOptionsConfig(value *ComputeOrganizationSecurityPolicyAdvancedOptionsConfig) {
+	if err := c.validatePutAdvancedOptionsConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putAdvancedOptionsConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) PutTimeouts(value *ComputeOrganizationSecurityPolicyTimeouts) {
 	if err := c.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -996,6 +1066,22 @@ func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) PutTimeouts(value *Compute
 		c,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) ResetAdvancedOptionsConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetAdvancedOptionsConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

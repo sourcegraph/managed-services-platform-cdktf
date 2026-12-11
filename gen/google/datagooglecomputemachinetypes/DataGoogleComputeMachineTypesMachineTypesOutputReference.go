@@ -11,6 +11,7 @@ import (
 type DataGoogleComputeMachineTypesMachineTypesOutputReference interface {
 	cdktf.ComplexObject
 	Accelerators() DataGoogleComputeMachineTypesMachineTypesAcceleratorsList
+	Architecture() *string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -91,6 +92,16 @@ func (j *jsiiProxy_DataGoogleComputeMachineTypesMachineTypesOutputReference) Acc
 	_jsii_.Get(
 		j,
 		"accelerators",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeMachineTypesMachineTypesOutputReference) Architecture() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"architecture",
 		&returns,
 	)
 	return returns

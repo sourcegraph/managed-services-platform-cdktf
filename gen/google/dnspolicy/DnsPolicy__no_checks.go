@@ -112,6 +112,10 @@ func (j *jsiiProxy_DnsPolicy) validateSetCountParameters(val interface{}) error 
 	return nil
 }
 
+func (j *jsiiProxy_DnsPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DnsPolicy) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

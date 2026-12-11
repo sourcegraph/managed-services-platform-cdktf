@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeserviceattachment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_service_attachment google_compute_service_attachment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_service_attachment google_compute_service_attachment}.
 type ComputeServiceAttachment interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -33,6 +33,9 @@ type ComputeServiceAttachment interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -65,6 +68,9 @@ type ComputeServiceAttachment interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	NatIpsPerEndpoint() *float64
+	SetNatIpsPerEndpoint(val *float64)
+	NatIpsPerEndpointInput() *float64
 	NatSubnets() *[]*string
 	SetNatSubnets(val *[]*string)
 	NatSubnetsInput() *[]*string
@@ -97,6 +103,7 @@ type ComputeServiceAttachment interface {
 	SendPropagatedConnectionLimitIfZero() interface{}
 	SetSendPropagatedConnectionLimitIfZero(val interface{})
 	SendPropagatedConnectionLimitIfZeroInput() interface{}
+	ServiceAttachmentId() *float64
 	ShowNatIps() interface{}
 	SetShowNatIps(val interface{})
 	ShowNatIpsInput() interface{}
@@ -158,9 +165,11 @@ type ComputeServiceAttachment interface {
 	PutTimeouts(value *ComputeServiceAttachmentTimeouts)
 	ResetConsumerAcceptLists()
 	ResetConsumerRejectLists()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDomainNames()
 	ResetId()
+	ResetNatIpsPerEndpoint()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -294,6 +303,26 @@ func (j *jsiiProxy_ComputeServiceAttachment) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -454,6 +483,26 @@ func (j *jsiiProxy_ComputeServiceAttachment) NameInput() *string {
 	_jsii_.Get(
 		j,
 		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment) NatIpsPerEndpoint() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"natIpsPerEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment) NatIpsPerEndpointInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"natIpsPerEndpointInput",
 		&returns,
 	)
 	return returns
@@ -639,6 +688,16 @@ func (j *jsiiProxy_ComputeServiceAttachment) SendPropagatedConnectionLimitIfZero
 	return returns
 }
 
+func (j *jsiiProxy_ComputeServiceAttachment) ServiceAttachmentId() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"serviceAttachmentId",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeServiceAttachment) ShowNatIps() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -730,7 +789,7 @@ func (j *jsiiProxy_ComputeServiceAttachment) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_service_attachment google_compute_service_attachment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_service_attachment google_compute_service_attachment} Resource.
 func NewComputeServiceAttachment(scope constructs.Construct, id *string, config *ComputeServiceAttachmentConfig) ComputeServiceAttachment {
 	_init_.Initialize()
 
@@ -748,7 +807,7 @@ func NewComputeServiceAttachment(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_service_attachment google_compute_service_attachment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_service_attachment google_compute_service_attachment} Resource.
 func NewComputeServiceAttachment_Override(c ComputeServiceAttachment, scope constructs.Construct, id *string, config *ComputeServiceAttachmentConfig) {
 	_init_.Initialize()
 
@@ -799,6 +858,17 @@ func (j *jsiiProxy_ComputeServiceAttachment)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -881,6 +951,17 @@ func (j *jsiiProxy_ComputeServiceAttachment)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment)SetNatIpsPerEndpoint(val *float64) {
+	if err := j.validateSetNatIpsPerEndpointParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"natIpsPerEndpoint",
 		val,
 	)
 }
@@ -1383,6 +1464,14 @@ func (c *jsiiProxy_ComputeServiceAttachment) ResetConsumerRejectLists() {
 	)
 }
 
+func (c *jsiiProxy_ComputeServiceAttachment) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeServiceAttachment) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1403,6 +1492,14 @@ func (c *jsiiProxy_ComputeServiceAttachment) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeServiceAttachment) ResetNatIpsPerEndpoint() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetNatIpsPerEndpoint",
 		nil, // no parameters
 	)
 }

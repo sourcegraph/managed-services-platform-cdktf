@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/identityplatforminboundsamlconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/identity_platform_inbound_saml_config google_identity_platform_inbound_saml_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_inbound_saml_config google_identity_platform_inbound_saml_config}.
 type IdentityPlatformInboundSamlConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type IdentityPlatformInboundSamlConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -125,6 +128,7 @@ type IdentityPlatformInboundSamlConfig interface {
 	PutIdpConfig(value *IdentityPlatformInboundSamlConfigIdpConfig)
 	PutSpConfig(value *IdentityPlatformInboundSamlConfigSpConfig)
 	PutTimeouts(value *IdentityPlatformInboundSamlConfigTimeouts)
+	ResetDeletionPolicy()
 	ResetEnabled()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -185,6 +189,26 @@ func (j *jsiiProxy_IdentityPlatformInboundSamlConfig) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IdentityPlatformInboundSamlConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IdentityPlatformInboundSamlConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -471,7 +495,7 @@ func (j *jsiiProxy_IdentityPlatformInboundSamlConfig) TimeoutsInput() interface{
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/identity_platform_inbound_saml_config google_identity_platform_inbound_saml_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_inbound_saml_config google_identity_platform_inbound_saml_config} Resource.
 func NewIdentityPlatformInboundSamlConfig(scope constructs.Construct, id *string, config *IdentityPlatformInboundSamlConfigConfig) IdentityPlatformInboundSamlConfig {
 	_init_.Initialize()
 
@@ -489,7 +513,7 @@ func NewIdentityPlatformInboundSamlConfig(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/identity_platform_inbound_saml_config google_identity_platform_inbound_saml_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_inbound_saml_config google_identity_platform_inbound_saml_config} Resource.
 func NewIdentityPlatformInboundSamlConfig_Override(i IdentityPlatformInboundSamlConfig, scope constructs.Construct, id *string, config *IdentityPlatformInboundSamlConfigConfig) {
 	_init_.Initialize()
 
@@ -518,6 +542,17 @@ func (j *jsiiProxy_IdentityPlatformInboundSamlConfig)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IdentityPlatformInboundSamlConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1006,6 +1041,14 @@ func (i *jsiiProxy_IdentityPlatformInboundSamlConfig) PutTimeouts(value *Identit
 		i,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (i *jsiiProxy_IdentityPlatformInboundSamlConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

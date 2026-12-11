@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/firebaserulesruleset/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/firebaserules_ruleset google_firebaserules_ruleset}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/firebaserules_ruleset google_firebaserules_ruleset}.
 type FirebaserulesRuleset interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type FirebaserulesRuleset interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -116,6 +119,7 @@ type FirebaserulesRuleset interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutSource(value *FirebaserulesRulesetSource)
 	PutTimeouts(value *FirebaserulesRulesetTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -185,6 +189,26 @@ func (j *jsiiProxy_FirebaserulesRuleset) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaserulesRuleset) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaserulesRuleset) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -411,7 +435,7 @@ func (j *jsiiProxy_FirebaserulesRuleset) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/firebaserules_ruleset google_firebaserules_ruleset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/firebaserules_ruleset google_firebaserules_ruleset} Resource.
 func NewFirebaserulesRuleset(scope constructs.Construct, id *string, config *FirebaserulesRulesetConfig) FirebaserulesRuleset {
 	_init_.Initialize()
 
@@ -429,7 +453,7 @@ func NewFirebaserulesRuleset(scope constructs.Construct, id *string, config *Fir
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/firebaserules_ruleset google_firebaserules_ruleset} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/firebaserules_ruleset google_firebaserules_ruleset} Resource.
 func NewFirebaserulesRuleset_Override(f FirebaserulesRuleset, scope constructs.Construct, id *string, config *FirebaserulesRulesetConfig) {
 	_init_.Initialize()
 
@@ -458,6 +482,17 @@ func (j *jsiiProxy_FirebaserulesRuleset)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_FirebaserulesRuleset)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -902,6 +937,14 @@ func (f *jsiiProxy_FirebaserulesRuleset) PutTimeouts(value *FirebaserulesRuleset
 		f,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (f *jsiiProxy_FirebaserulesRuleset) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

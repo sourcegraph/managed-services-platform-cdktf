@@ -406,6 +406,14 @@ func (j *jsiiProxy_SecretManagerSecret) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_SecretManagerSecret) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_SecretManagerSecret) validateSetDeletionProtectionParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -513,6 +521,14 @@ func (j *jsiiProxy_SecretManagerSecret) validateSetProvisionersParameters(val *[
 }
 
 func (j *jsiiProxy_SecretManagerSecret) validateSetSecretIdParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_SecretManagerSecret) validateSetSecretTypeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

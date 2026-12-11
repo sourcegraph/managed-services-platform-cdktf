@@ -209,17 +209,6 @@ func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutGvnicPa
 	return nil
 }
 
-func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutHostMaintenancePolicyParameters(value *ContainerClusterNodeConfigHostMaintenancePolicy) error {
-	if value == nil {
-		return fmt.Errorf("parameter value is required, but nil was provided")
-	}
-	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
-		return err
-	}
-
-	return nil
-}
-
 func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutKubeletConfigParameters(value *ContainerClusterNodeConfigKubeletConfig) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -248,6 +237,37 @@ func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutLocalNv
 	}
 	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutNodeImageConfigParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*ContainerClusterNodeConfigNodeImageConfig:
+		value := value.(*[]*ContainerClusterNodeConfigNodeImageConfig)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*ContainerClusterNodeConfigNodeImageConfig:
+		value_ := value.([]*ContainerClusterNodeConfigNodeImageConfig)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*ContainerClusterNodeConfigNodeImageConfig; received %#v (a %T)", value, value)
+		}
 	}
 
 	return nil
@@ -354,6 +374,17 @@ func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutTaintPa
 		if !_jsii_.IsAnonymousProxy(value) {
 			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*ContainerClusterNodeConfigTaint; received %#v (a %T)", value, value)
 		}
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterNodeConfigOutputReference) validatePutTaintConfigParameters(value *ContainerClusterNodeConfigTaintConfig) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
 	}
 
 	return nil
@@ -513,6 +544,14 @@ func (j *jsiiProxy_ContainerClusterNodeConfigOutputReference) validateSetFlexSta
 		if !_jsii_.IsAnonymousProxy(val) {
 			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktf.IResolvable; received %#v (a %T)", val, val)
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_ContainerClusterNodeConfigOutputReference) validateSetGpudirectStrategyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

@@ -1,0 +1,14 @@
+package chroniclefeed
+
+
+type ChronicleFeedDetailsServiceNowCmdbSettingsAuthentication struct {
+	// Secret of the account identified by user_name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+	Secret *string `field:"optional" json:"secret" yaml:"secret"`
+	// Username of an identity used for authentication.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+	User *string `field:"optional" json:"user" yaml:"user"`
+}
+

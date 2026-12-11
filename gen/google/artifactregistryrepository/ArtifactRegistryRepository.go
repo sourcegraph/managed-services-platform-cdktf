@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/artifactregistryrepository/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/artifact_registry_repository google_artifact_registry_repository}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/artifact_registry_repository google_artifact_registry_repository}.
 type ArtifactRegistryRepository interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type ArtifactRegistryRepository interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -37,6 +40,9 @@ type ArtifactRegistryRepository interface {
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
+	DisallowUnspecifiedMode() interface{}
+	SetDisallowUnspecifiedMode(val interface{})
+	DisallowUnspecifiedModeInput() interface{}
 	DockerConfig() ArtifactRegistryRepositoryDockerConfigOutputReference
 	DockerConfigInput() *ArtifactRegistryRepositoryDockerConfig
 	EffectiveLabels() cdktf.StringMap
@@ -75,6 +81,8 @@ type ArtifactRegistryRepository interface {
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
+	PlatformLogsConfig() ArtifactRegistryRepositoryPlatformLogsConfigOutputReference
+	PlatformLogsConfigInput() *ArtifactRegistryRepositoryPlatformLogsConfig
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -154,13 +162,16 @@ type ArtifactRegistryRepository interface {
 	PutCleanupPolicies(value interface{})
 	PutDockerConfig(value *ArtifactRegistryRepositoryDockerConfig)
 	PutMavenConfig(value *ArtifactRegistryRepositoryMavenConfig)
+	PutPlatformLogsConfig(value *ArtifactRegistryRepositoryPlatformLogsConfig)
 	PutRemoteRepositoryConfig(value *ArtifactRegistryRepositoryRemoteRepositoryConfig)
 	PutTimeouts(value *ArtifactRegistryRepositoryTimeouts)
 	PutVirtualRepositoryConfig(value *ArtifactRegistryRepositoryVirtualRepositoryConfig)
 	PutVulnerabilityScanningConfig(value *ArtifactRegistryRepositoryVulnerabilityScanningConfig)
 	ResetCleanupPolicies()
 	ResetCleanupPolicyDryRun()
+	ResetDeletionPolicy()
 	ResetDescription()
+	ResetDisallowUnspecifiedMode()
 	ResetDockerConfig()
 	ResetId()
 	ResetKmsKeyName()
@@ -171,6 +182,7 @@ type ArtifactRegistryRepository interface {
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetPlatformLogsConfig()
 	ResetProject()
 	ResetRemoteRepositoryConfig()
 	ResetTimeouts()
@@ -284,6 +296,26 @@ func (j *jsiiProxy_ArtifactRegistryRepository) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ArtifactRegistryRepository) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ArtifactRegistryRepository) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ArtifactRegistryRepository) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -309,6 +341,26 @@ func (j *jsiiProxy_ArtifactRegistryRepository) DescriptionInput() *string {
 	_jsii_.Get(
 		j,
 		"descriptionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ArtifactRegistryRepository) DisallowUnspecifiedMode() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disallowUnspecifiedMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ArtifactRegistryRepository) DisallowUnspecifiedModeInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disallowUnspecifiedModeInput",
 		&returns,
 	)
 	return returns
@@ -544,6 +596,26 @@ func (j *jsiiProxy_ArtifactRegistryRepository) Node() constructs.Node {
 	return returns
 }
 
+func (j *jsiiProxy_ArtifactRegistryRepository) PlatformLogsConfig() ArtifactRegistryRepositoryPlatformLogsConfigOutputReference {
+	var returns ArtifactRegistryRepositoryPlatformLogsConfigOutputReference
+	_jsii_.Get(
+		j,
+		"platformLogsConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ArtifactRegistryRepository) PlatformLogsConfigInput() *ArtifactRegistryRepositoryPlatformLogsConfig {
+	var returns *ArtifactRegistryRepositoryPlatformLogsConfig
+	_jsii_.Get(
+		j,
+		"platformLogsConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ArtifactRegistryRepository) Project() *string {
 	var returns *string
 	_jsii_.Get(
@@ -755,7 +827,7 @@ func (j *jsiiProxy_ArtifactRegistryRepository) VulnerabilityScanningConfigInput(
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/artifact_registry_repository google_artifact_registry_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/artifact_registry_repository google_artifact_registry_repository} Resource.
 func NewArtifactRegistryRepository(scope constructs.Construct, id *string, config *ArtifactRegistryRepositoryConfig) ArtifactRegistryRepository {
 	_init_.Initialize()
 
@@ -773,7 +845,7 @@ func NewArtifactRegistryRepository(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/artifact_registry_repository google_artifact_registry_repository} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/artifact_registry_repository google_artifact_registry_repository} Resource.
 func NewArtifactRegistryRepository_Override(a ArtifactRegistryRepository, scope constructs.Construct, id *string, config *ArtifactRegistryRepositoryConfig) {
 	_init_.Initialize()
 
@@ -817,6 +889,17 @@ func (j *jsiiProxy_ArtifactRegistryRepository)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_ArtifactRegistryRepository)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ArtifactRegistryRepository)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -832,6 +915,17 @@ func (j *jsiiProxy_ArtifactRegistryRepository)SetDescription(val *string) {
 	_jsii_.Set(
 		j,
 		"description",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ArtifactRegistryRepository)SetDisallowUnspecifiedMode(val interface{}) {
+	if err := j.validateSetDisallowUnspecifiedModeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"disallowUnspecifiedMode",
 		val,
 	)
 }
@@ -1348,6 +1442,17 @@ func (a *jsiiProxy_ArtifactRegistryRepository) PutMavenConfig(value *ArtifactReg
 	)
 }
 
+func (a *jsiiProxy_ArtifactRegistryRepository) PutPlatformLogsConfig(value *ArtifactRegistryRepositoryPlatformLogsConfig) {
+	if err := a.validatePutPlatformLogsConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putPlatformLogsConfig",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ArtifactRegistryRepository) PutRemoteRepositoryConfig(value *ArtifactRegistryRepositoryRemoteRepositoryConfig) {
 	if err := a.validatePutRemoteRepositoryConfigParameters(value); err != nil {
 		panic(err)
@@ -1408,10 +1513,26 @@ func (a *jsiiProxy_ArtifactRegistryRepository) ResetCleanupPolicyDryRun() {
 	)
 }
 
+func (a *jsiiProxy_ArtifactRegistryRepository) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ArtifactRegistryRepository) ResetDescription() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ArtifactRegistryRepository) ResetDisallowUnspecifiedMode() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDisallowUnspecifiedMode",
 		nil, // no parameters
 	)
 }
@@ -1476,6 +1597,14 @@ func (a *jsiiProxy_ArtifactRegistryRepository) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ArtifactRegistryRepository) ResetPlatformLogsConfig() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetPlatformLogsConfig",
 		nil, // no parameters
 	)
 }

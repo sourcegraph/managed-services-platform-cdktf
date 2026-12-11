@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cesapp/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_app google_ces_app}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app google_ces_app}.
 type CesApp interface {
 	cdktf.TerraformResource
 	AppId() *string
@@ -36,6 +36,9 @@ type CesApp interface {
 	DataStoreSettingsInput() *CesAppDataStoreSettings
 	DefaultChannelProfile() CesAppDefaultChannelProfileOutputReference
 	DefaultChannelProfileInput() *CesAppDefaultChannelProfile
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -47,6 +50,8 @@ type CesApp interface {
 	DisplayName() *string
 	SetDisplayName(val *string)
 	DisplayNameInput() *string
+	ErrorHandlingSettings() CesAppErrorHandlingSettingsOutputReference
+	ErrorHandlingSettingsInput() *CesAppErrorHandlingSettings
 	Etag() *string
 	EvaluationMetricsThresholds() CesAppEvaluationMetricsThresholdsOutputReference
 	EvaluationMetricsThresholdsInput() *CesAppEvaluationMetricsThresholds
@@ -76,6 +81,9 @@ type CesApp interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	Locked() interface{}
+	SetLocked(val interface{})
+	LockedInput() interface{}
 	LoggingSettings() CesAppLoggingSettingsOutputReference
 	LoggingSettingsInput() *CesAppLoggingSettings
 	Metadata() *map[string]*string
@@ -115,9 +123,14 @@ type CesApp interface {
 	TimeoutsInput() interface{}
 	TimeZoneSettings() CesAppTimeZoneSettingsOutputReference
 	TimeZoneSettingsInput() *CesAppTimeZoneSettings
+	ToolExecutionMode() *string
+	SetToolExecutionMode(val *string)
+	ToolExecutionModeInput() *string
 	UpdateTime() *string
 	VariableDeclarations() CesAppVariableDeclarationsList
 	VariableDeclarationsInput() interface{}
+	VpcScSettings() CesAppVpcScSettingsOutputReference
+	VpcScSettingsInput() *CesAppVpcScSettings
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -165,6 +178,7 @@ type CesApp interface {
 	PutClientCertificateSettings(value *CesAppClientCertificateSettings)
 	PutDataStoreSettings(value *CesAppDataStoreSettings)
 	PutDefaultChannelProfile(value *CesAppDefaultChannelProfile)
+	PutErrorHandlingSettings(value *CesAppErrorHandlingSettings)
 	PutEvaluationMetricsThresholds(value *CesAppEvaluationMetricsThresholds)
 	PutLanguageSettings(value *CesAppLanguageSettings)
 	PutLoggingSettings(value *CesAppLoggingSettings)
@@ -172,16 +186,20 @@ type CesApp interface {
 	PutTimeouts(value *CesAppTimeouts)
 	PutTimeZoneSettings(value *CesAppTimeZoneSettings)
 	PutVariableDeclarations(value interface{})
+	PutVpcScSettings(value *CesAppVpcScSettings)
 	ResetAudioProcessingConfig()
 	ResetClientCertificateSettings()
 	ResetDataStoreSettings()
 	ResetDefaultChannelProfile()
+	ResetDeletionPolicy()
 	ResetDescription()
+	ResetErrorHandlingSettings()
 	ResetEvaluationMetricsThresholds()
 	ResetGlobalInstruction()
 	ResetGuardrails()
 	ResetId()
 	ResetLanguageSettings()
+	ResetLocked()
 	ResetLoggingSettings()
 	ResetMetadata()
 	ResetModelSettings()
@@ -193,7 +211,9 @@ type CesApp interface {
 	ResetRootAgent()
 	ResetTimeouts()
 	ResetTimeZoneSettings()
+	ResetToolExecutionMode()
 	ResetVariableDeclarations()
+	ResetVpcScSettings()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -362,6 +382,26 @@ func (j *jsiiProxy_CesApp) DefaultChannelProfileInput() *CesAppDefaultChannelPro
 	return returns
 }
 
+func (j *jsiiProxy_CesApp) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesApp) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesApp) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -417,6 +457,26 @@ func (j *jsiiProxy_CesApp) DisplayNameInput() *string {
 	_jsii_.Get(
 		j,
 		"displayNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesApp) ErrorHandlingSettings() CesAppErrorHandlingSettingsOutputReference {
+	var returns CesAppErrorHandlingSettingsOutputReference
+	_jsii_.Get(
+		j,
+		"errorHandlingSettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesApp) ErrorHandlingSettingsInput() *CesAppErrorHandlingSettings {
+	var returns *CesAppErrorHandlingSettings
+	_jsii_.Get(
+		j,
+		"errorHandlingSettingsInput",
 		&returns,
 	)
 	return returns
@@ -587,6 +647,26 @@ func (j *jsiiProxy_CesApp) LocationInput() *string {
 	_jsii_.Get(
 		j,
 		"locationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesApp) Locked() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"locked",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesApp) LockedInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"lockedInput",
 		&returns,
 	)
 	return returns
@@ -832,6 +912,26 @@ func (j *jsiiProxy_CesApp) TimeZoneSettingsInput() *CesAppTimeZoneSettings {
 	return returns
 }
 
+func (j *jsiiProxy_CesApp) ToolExecutionMode() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"toolExecutionMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesApp) ToolExecutionModeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"toolExecutionModeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesApp) UpdateTime() *string {
 	var returns *string
 	_jsii_.Get(
@@ -862,8 +962,28 @@ func (j *jsiiProxy_CesApp) VariableDeclarationsInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CesApp) VpcScSettings() CesAppVpcScSettingsOutputReference {
+	var returns CesAppVpcScSettingsOutputReference
+	_jsii_.Get(
+		j,
+		"vpcScSettings",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_app google_ces_app} Resource.
+func (j *jsiiProxy_CesApp) VpcScSettingsInput() *CesAppVpcScSettings {
+	var returns *CesAppVpcScSettings
+	_jsii_.Get(
+		j,
+		"vpcScSettingsInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app google_ces_app} Resource.
 func NewCesApp(scope constructs.Construct, id *string, config *CesAppConfig) CesApp {
 	_init_.Initialize()
 
@@ -881,7 +1001,7 @@ func NewCesApp(scope constructs.Construct, id *string, config *CesAppConfig) Ces
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_app google_ces_app} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app google_ces_app} Resource.
 func NewCesApp_Override(c CesApp, scope constructs.Construct, id *string, config *CesAppConfig) {
 	_init_.Initialize()
 
@@ -921,6 +1041,17 @@ func (j *jsiiProxy_CesApp)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesApp)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1018,6 +1149,17 @@ func (j *jsiiProxy_CesApp)SetLocation(val *string) {
 	)
 }
 
+func (j *jsiiProxy_CesApp)SetLocked(val interface{}) {
+	if err := j.validateSetLockedParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"locked",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CesApp)SetMetadata(val *map[string]*string) {
 	if err := j.validateSetMetadataParameters(val); err != nil {
 		panic(err)
@@ -1077,6 +1219,17 @@ func (j *jsiiProxy_CesApp)SetRootAgent(val *string) {
 	_jsii_.Set(
 		j,
 		"rootAgent",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesApp)SetToolExecutionMode(val *string) {
+	if err := j.validateSetToolExecutionModeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"toolExecutionMode",
 		val,
 	)
 }
@@ -1478,6 +1631,17 @@ func (c *jsiiProxy_CesApp) PutDefaultChannelProfile(value *CesAppDefaultChannelP
 	)
 }
 
+func (c *jsiiProxy_CesApp) PutErrorHandlingSettings(value *CesAppErrorHandlingSettings) {
+	if err := c.validatePutErrorHandlingSettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putErrorHandlingSettings",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesApp) PutEvaluationMetricsThresholds(value *CesAppEvaluationMetricsThresholds) {
 	if err := c.validatePutEvaluationMetricsThresholdsParameters(value); err != nil {
 		panic(err)
@@ -1555,6 +1719,17 @@ func (c *jsiiProxy_CesApp) PutVariableDeclarations(value interface{}) {
 	)
 }
 
+func (c *jsiiProxy_CesApp) PutVpcScSettings(value *CesAppVpcScSettings) {
+	if err := c.validatePutVpcScSettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putVpcScSettings",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesApp) ResetAudioProcessingConfig() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1587,10 +1762,26 @@ func (c *jsiiProxy_CesApp) ResetDefaultChannelProfile() {
 	)
 }
 
+func (c *jsiiProxy_CesApp) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesApp) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesApp) ResetErrorHandlingSettings() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetErrorHandlingSettings",
 		nil, // no parameters
 	)
 }
@@ -1631,6 +1822,14 @@ func (c *jsiiProxy_CesApp) ResetLanguageSettings() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetLanguageSettings",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesApp) ResetLocked() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetLocked",
 		nil, // no parameters
 	)
 }
@@ -1707,10 +1906,26 @@ func (c *jsiiProxy_CesApp) ResetTimeZoneSettings() {
 	)
 }
 
+func (c *jsiiProxy_CesApp) ResetToolExecutionMode() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetToolExecutionMode",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesApp) ResetVariableDeclarations() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetVariableDeclarations",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesApp) ResetVpcScSettings() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetVpcScSettings",
 		nil, // no parameters
 	)
 }

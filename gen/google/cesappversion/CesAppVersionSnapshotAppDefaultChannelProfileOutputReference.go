@@ -43,6 +43,7 @@ type CesAppVersionSnapshotAppDefaultChannelProfileOutputReference interface {
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	WebWidgetConfig() CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList
+	WhatsappConfig() CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -207,6 +208,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppDefaultChannelProfileOutputReference)
 	_jsii_.Get(
 		j,
 		"webWidgetConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppDefaultChannelProfileOutputReference) WhatsappConfig() CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList {
+	var returns CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList
+	_jsii_.Get(
+		j,
+		"whatsappConfig",
 		&returns,
 	)
 	return returns

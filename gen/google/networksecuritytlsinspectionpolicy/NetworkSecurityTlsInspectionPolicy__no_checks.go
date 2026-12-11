@@ -96,6 +96,10 @@ func (j *jsiiProxy_NetworkSecurityTlsInspectionPolicy) validateSetCaPoolParamete
 	return nil
 }
 
+func (j *jsiiProxy_NetworkSecurityTlsInspectionPolicy) validateSetCertificateIssuanceModeParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NetworkSecurityTlsInspectionPolicy) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -105,6 +109,10 @@ func (j *jsiiProxy_NetworkSecurityTlsInspectionPolicy) validateSetCountParameter
 }
 
 func (j *jsiiProxy_NetworkSecurityTlsInspectionPolicy) validateSetCustomTlsFeaturesParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetworkSecurityTlsInspectionPolicy) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

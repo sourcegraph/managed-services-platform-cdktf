@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/colabnotebookexecution/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/colab_notebook_execution google_colab_notebook_execution}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/colab_notebook_execution google_colab_notebook_execution}.
 type ColabNotebookExecution interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type ColabNotebookExecution interface {
 	CustomEnvironmentSpecInput() *ColabNotebookExecutionCustomEnvironmentSpec
 	DataformRepositorySource() ColabNotebookExecutionDataformRepositorySourceOutputReference
 	DataformRepositorySourceInput() *ColabNotebookExecutionDataformRepositorySource
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -59,6 +62,9 @@ type ColabNotebookExecution interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	KernelName() *string
+	SetKernelName(val *string)
+	KernelNameInput() *string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -98,6 +104,8 @@ type ColabNotebookExecution interface {
 	TerraformResourceType() *string
 	Timeouts() ColabNotebookExecutionTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	WorkbenchRuntime() ColabNotebookExecutionWorkbenchRuntimeOutputReference
+	WorkbenchRuntimeInput() *ColabNotebookExecutionWorkbenchRuntime
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -146,13 +154,16 @@ type ColabNotebookExecution interface {
 	PutDirectNotebookSource(value *ColabNotebookExecutionDirectNotebookSource)
 	PutGcsNotebookSource(value *ColabNotebookExecutionGcsNotebookSource)
 	PutTimeouts(value *ColabNotebookExecutionTimeouts)
+	PutWorkbenchRuntime(value *ColabNotebookExecutionWorkbenchRuntime)
 	ResetCustomEnvironmentSpec()
 	ResetDataformRepositorySource()
+	ResetDeletionPolicy()
 	ResetDirectNotebookSource()
 	ResetExecutionTimeout()
 	ResetExecutionUser()
 	ResetGcsNotebookSource()
 	ResetId()
+	ResetKernelName()
 	ResetNotebookExecutionJobId()
 	ResetNotebookRuntimeTemplateResourceName()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -161,6 +172,7 @@ type ColabNotebookExecution interface {
 	ResetProject()
 	ResetServiceAccount()
 	ResetTimeouts()
+	ResetWorkbenchRuntime()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -254,6 +266,26 @@ func (j *jsiiProxy_ColabNotebookExecution) DataformRepositorySourceInput() *Cola
 	_jsii_.Get(
 		j,
 		"dataformRepositorySourceInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabNotebookExecution) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabNotebookExecution) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -434,6 +466,26 @@ func (j *jsiiProxy_ColabNotebookExecution) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabNotebookExecution) KernelName() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"kernelName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ColabNotebookExecution) KernelNameInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"kernelNameInput",
 		&returns,
 	)
 	return returns
@@ -639,8 +691,28 @@ func (j *jsiiProxy_ColabNotebookExecution) TimeoutsInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_ColabNotebookExecution) WorkbenchRuntime() ColabNotebookExecutionWorkbenchRuntimeOutputReference {
+	var returns ColabNotebookExecutionWorkbenchRuntimeOutputReference
+	_jsii_.Get(
+		j,
+		"workbenchRuntime",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/colab_notebook_execution google_colab_notebook_execution} Resource.
+func (j *jsiiProxy_ColabNotebookExecution) WorkbenchRuntimeInput() *ColabNotebookExecutionWorkbenchRuntime {
+	var returns *ColabNotebookExecutionWorkbenchRuntime
+	_jsii_.Get(
+		j,
+		"workbenchRuntimeInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/colab_notebook_execution google_colab_notebook_execution} Resource.
 func NewColabNotebookExecution(scope constructs.Construct, id *string, config *ColabNotebookExecutionConfig) ColabNotebookExecution {
 	_init_.Initialize()
 
@@ -658,7 +730,7 @@ func NewColabNotebookExecution(scope constructs.Construct, id *string, config *C
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/colab_notebook_execution google_colab_notebook_execution} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/colab_notebook_execution google_colab_notebook_execution} Resource.
 func NewColabNotebookExecution_Override(c ColabNotebookExecution, scope constructs.Construct, id *string, config *ColabNotebookExecutionConfig) {
 	_init_.Initialize()
 
@@ -687,6 +759,17 @@ func (j *jsiiProxy_ColabNotebookExecution)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ColabNotebookExecution)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -758,6 +841,17 @@ func (j *jsiiProxy_ColabNotebookExecution)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ColabNotebookExecution)SetKernelName(val *string) {
+	if err := j.validateSetKernelNameParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"kernelName",
 		val,
 	)
 }
@@ -1255,6 +1349,17 @@ func (c *jsiiProxy_ColabNotebookExecution) PutTimeouts(value *ColabNotebookExecu
 	)
 }
 
+func (c *jsiiProxy_ColabNotebookExecution) PutWorkbenchRuntime(value *ColabNotebookExecutionWorkbenchRuntime) {
+	if err := c.validatePutWorkbenchRuntimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putWorkbenchRuntime",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ColabNotebookExecution) ResetCustomEnvironmentSpec() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1267,6 +1372,14 @@ func (c *jsiiProxy_ColabNotebookExecution) ResetDataformRepositorySource() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetDataformRepositorySource",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabNotebookExecution) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1307,6 +1420,14 @@ func (c *jsiiProxy_ColabNotebookExecution) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabNotebookExecution) ResetKernelName() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetKernelName",
 		nil, // no parameters
 	)
 }
@@ -1355,6 +1476,14 @@ func (c *jsiiProxy_ColabNotebookExecution) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ColabNotebookExecution) ResetWorkbenchRuntime() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetWorkbenchRuntime",
 		nil, // no parameters
 	)
 }

@@ -76,6 +76,10 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) validatePutAndroidSettingsParameters(
 	return nil
 }
 
+func (r *jsiiProxy_RecaptchaEnterpriseKey) validatePutExpressSettingsParameters(value *RecaptchaEnterpriseKeyExpressSettings) error {
+	return nil
+}
+
 func (r *jsiiProxy_RecaptchaEnterpriseKey) validatePutIosSettingsParameters(value *RecaptchaEnterpriseKeyIosSettings) error {
 	return nil
 }
@@ -85,6 +89,10 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) validatePutTestingOptionsParameters(v
 }
 
 func (r *jsiiProxy_RecaptchaEnterpriseKey) validatePutTimeoutsParameters(value *RecaptchaEnterpriseKeyTimeouts) error {
+	return nil
+}
+
+func (r *jsiiProxy_RecaptchaEnterpriseKey) validatePutUniversalSettingsParameters(value *RecaptchaEnterpriseKeyUniversalSettings) error {
 	return nil
 }
 
@@ -117,6 +125,10 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) validateSetConnectionParameters(val i
 }
 
 func (j *jsiiProxy_RecaptchaEnterpriseKey) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

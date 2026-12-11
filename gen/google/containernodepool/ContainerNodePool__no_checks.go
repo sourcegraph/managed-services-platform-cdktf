@@ -76,6 +76,14 @@ func (c *jsiiProxy_ContainerNodePool) validatePutAutoscalingParameters(value *Co
 	return nil
 }
 
+func (c *jsiiProxy_ContainerNodePool) validatePutBestEffortProvisioningParameters(value *ContainerNodePoolBestEffortProvisioning) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerNodePool) validatePutMaintenancePolicyParameters(value interface{}) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerNodePool) validatePutManagementParameters(value *ContainerNodePoolManagement) error {
 	return nil
 }
@@ -136,7 +144,15 @@ func (j *jsiiProxy_ContainerNodePool) validateSetCountParameters(val interface{}
 	return nil
 }
 
+func (j *jsiiProxy_ContainerNodePool) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ContainerNodePool) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ContainerNodePool) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
 	return nil
 }
 

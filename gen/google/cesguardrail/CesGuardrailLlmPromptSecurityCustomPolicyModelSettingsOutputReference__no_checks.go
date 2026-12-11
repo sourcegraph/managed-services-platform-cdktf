@@ -76,6 +76,10 @@ func (j *jsiiProxy_CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputR
 	return nil
 }
 
+func (j *jsiiProxy_CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputReference) validateSetThinkingLevelParameters(val *string) error {
+	return nil
+}
+
 func validateNewCesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

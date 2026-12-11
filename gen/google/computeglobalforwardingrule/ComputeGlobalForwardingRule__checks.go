@@ -297,6 +297,14 @@ func validateComputeGlobalForwardingRule_IsTerraformResourceParameters(x interfa
 	return nil
 }
 
+func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetBackendServiceParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetConnectionParameters(val interface{}) error {
 	switch val.(type) {
 	case *cdktf.SSHProvisionerConnection:
@@ -387,6 +395,14 @@ func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -420,6 +436,14 @@ func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetIdParameters(val *str
 }
 
 func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetIpAddressParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetIpAddressesParameters(val *[]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

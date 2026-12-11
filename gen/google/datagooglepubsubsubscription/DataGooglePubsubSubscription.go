@@ -9,11 +9,12 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglepubsubsubscription/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/pubsub_subscription google_pubsub_subscription}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/pubsub_subscription google_pubsub_subscription}.
 type DataGooglePubsubSubscription interface {
 	cdktf.TerraformDataSource
 	AckDeadlineSeconds() *float64
 	BigqueryConfig() DataGooglePubsubSubscriptionBigqueryConfigList
+	BigtableConfig() DataGooglePubsubSubscriptionBigtableConfigList
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	CloudStorageConfig() DataGooglePubsubSubscriptionCloudStorageConfigList
@@ -24,6 +25,7 @@ type DataGooglePubsubSubscription interface {
 	// Experimental.
 	SetCount(val interface{})
 	DeadLetterPolicy() DataGooglePubsubSubscriptionDeadLetterPolicyList
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -146,6 +148,16 @@ func (j *jsiiProxy_DataGooglePubsubSubscription) BigqueryConfig() DataGooglePubs
 	return returns
 }
 
+func (j *jsiiProxy_DataGooglePubsubSubscription) BigtableConfig() DataGooglePubsubSubscriptionBigtableConfigList {
+	var returns DataGooglePubsubSubscriptionBigtableConfigList
+	_jsii_.Get(
+		j,
+		"bigtableConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGooglePubsubSubscription) CdktfStack() cdktf.TerraformStack {
 	var returns cdktf.TerraformStack
 	_jsii_.Get(
@@ -191,6 +203,16 @@ func (j *jsiiProxy_DataGooglePubsubSubscription) DeadLetterPolicy() DataGooglePu
 	_jsii_.Get(
 		j,
 		"deadLetterPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGooglePubsubSubscription) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -507,7 +529,7 @@ func (j *jsiiProxy_DataGooglePubsubSubscription) Topic() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/pubsub_subscription google_pubsub_subscription} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/pubsub_subscription google_pubsub_subscription} Data Source.
 func NewDataGooglePubsubSubscription(scope constructs.Construct, id *string, config *DataGooglePubsubSubscriptionConfig) DataGooglePubsubSubscription {
 	_init_.Initialize()
 
@@ -525,7 +547,7 @@ func NewDataGooglePubsubSubscription(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/pubsub_subscription google_pubsub_subscription} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/pubsub_subscription google_pubsub_subscription} Data Source.
 func NewDataGooglePubsubSubscription_Override(d DataGooglePubsubSubscription, scope constructs.Construct, id *string, config *DataGooglePubsubSubscriptionConfig) {
 	_init_.Initialize()
 

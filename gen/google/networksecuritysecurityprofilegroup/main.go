@@ -22,6 +22,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "customInterceptProfileInput", GoGetter: "CustomInterceptProfileInput"},
 			_jsii_.MemberProperty{JsiiProperty: "customMirroringProfile", GoGetter: "CustomMirroringProfile"},
 			_jsii_.MemberProperty{JsiiProperty: "customMirroringProfileInput", GoGetter: "CustomMirroringProfileInput"},
+			_jsii_.MemberProperty{JsiiProperty: "deletionPolicy", GoGetter: "DeletionPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "deletionPolicyInput", GoGetter: "DeletionPolicyInput"},
 			_jsii_.MemberProperty{JsiiProperty: "dependsOn", GoGetter: "DependsOn"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
 			_jsii_.MemberProperty{JsiiProperty: "descriptionInput", GoGetter: "DescriptionInput"},
@@ -64,6 +66,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "rawOverrides", GoGetter: "RawOverrides"},
 			_jsii_.MemberMethod{JsiiMethod: "resetCustomInterceptProfile", GoMethod: "ResetCustomInterceptProfile"},
 			_jsii_.MemberMethod{JsiiMethod: "resetCustomMirroringProfile", GoMethod: "ResetCustomMirroringProfile"},
+			_jsii_.MemberMethod{JsiiMethod: "resetDeletionPolicy", GoMethod: "ResetDeletionPolicy"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDescription", GoMethod: "ResetDescription"},
 			_jsii_.MemberMethod{JsiiMethod: "resetId", GoMethod: "ResetId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetLabels", GoMethod: "ResetLabels"},
@@ -73,6 +76,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetThreatPreventionProfile", GoMethod: "ResetThreatPreventionProfile"},
 			_jsii_.MemberMethod{JsiiMethod: "resetTimeouts", GoMethod: "ResetTimeouts"},
 			_jsii_.MemberMethod{JsiiMethod: "resetUrlFilteringProfile", GoMethod: "ResetUrlFilteringProfile"},
+			_jsii_.MemberMethod{JsiiMethod: "resetWildfireAnalysisProfile", GoMethod: "ResetWildfireAnalysisProfile"},
 			_jsii_.MemberMethod{JsiiMethod: "synthesizeAttributes", GoMethod: "SynthesizeAttributes"},
 			_jsii_.MemberMethod{JsiiMethod: "synthesizeHclAttributes", GoMethod: "SynthesizeHclAttributes"},
 			_jsii_.MemberProperty{JsiiProperty: "terraformGeneratorMetadata", GoGetter: "TerraformGeneratorMetadata"},
@@ -90,6 +94,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "updateTime", GoGetter: "UpdateTime"},
 			_jsii_.MemberProperty{JsiiProperty: "urlFilteringProfile", GoGetter: "UrlFilteringProfile"},
 			_jsii_.MemberProperty{JsiiProperty: "urlFilteringProfileInput", GoGetter: "UrlFilteringProfileInput"},
+			_jsii_.MemberProperty{JsiiProperty: "wildfireAnalysisProfile", GoGetter: "WildfireAnalysisProfile"},
+			_jsii_.MemberProperty{JsiiProperty: "wildfireAnalysisProfileInput", GoGetter: "WildfireAnalysisProfileInput"},
 		},
 		func() interface{} {
 			j := jsiiProxy_NetworkSecuritySecurityProfileGroup{}

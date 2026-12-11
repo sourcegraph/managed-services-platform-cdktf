@@ -76,6 +76,10 @@ func (b *jsiiProxy_BigqueryReservation) validatePutAutoscaleParameters(value *Bi
 	return nil
 }
 
+func (b *jsiiProxy_BigqueryReservation) validatePutSchedulingPolicyParameters(value *BigqueryReservationSchedulingPolicy) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryReservation) validatePutTimeoutsParameters(value *BigqueryReservationTimeouts) error {
 	return nil
 }
@@ -108,6 +112,10 @@ func (j *jsiiProxy_BigqueryReservation) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_BigqueryReservation) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_BigqueryReservation) validateSetEditionParameters(val *string) error {
 	return nil
 }
@@ -117,6 +125,10 @@ func (j *jsiiProxy_BigqueryReservation) validateSetIdParameters(val *string) err
 }
 
 func (j *jsiiProxy_BigqueryReservation) validateSetIgnoreIdleSlotsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryReservation) validateSetLabelsParameters(val *map[string]*string) error {
 	return nil
 }
 

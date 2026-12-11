@@ -29,6 +29,8 @@ type CesAppAudioProcessingConfigOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	CustomVoiceSamples() CesAppAudioProcessingConfigCustomVoiceSamplesList
+	CustomVoiceSamplesInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InactivityTimeout() *string
@@ -72,9 +74,11 @@ type CesAppAudioProcessingConfigOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutAmbientSoundConfig(value *CesAppAudioProcessingConfigAmbientSoundConfig)
 	PutBargeInConfig(value *CesAppAudioProcessingConfigBargeInConfig)
+	PutCustomVoiceSamples(value interface{})
 	PutSynthesizeSpeechConfigs(value interface{})
 	ResetAmbientSoundConfig()
 	ResetBargeInConfig()
+	ResetCustomVoiceSamples()
 	ResetInactivityTimeout()
 	ResetSynthesizeSpeechConfigs()
 	// Produce the Token's value at resolution time.
@@ -157,6 +161,26 @@ func (j *jsiiProxy_CesAppAudioProcessingConfigOutputReference) CreationStack() *
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppAudioProcessingConfigOutputReference) CustomVoiceSamples() CesAppAudioProcessingConfigCustomVoiceSamplesList {
+	var returns CesAppAudioProcessingConfigCustomVoiceSamplesList
+	_jsii_.Get(
+		j,
+		"customVoiceSamples",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppAudioProcessingConfigOutputReference) CustomVoiceSamplesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"customVoiceSamplesInput",
 		&returns,
 	)
 	return returns
@@ -544,6 +568,17 @@ func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) PutBargeInConfig(
 	)
 }
 
+func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) PutCustomVoiceSamples(value interface{}) {
+	if err := c.validatePutCustomVoiceSamplesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putCustomVoiceSamples",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) PutSynthesizeSpeechConfigs(value interface{}) {
 	if err := c.validatePutSynthesizeSpeechConfigsParameters(value); err != nil {
 		panic(err)
@@ -567,6 +602,14 @@ func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) ResetBargeInConfi
 	_jsii_.InvokeVoid(
 		c,
 		"resetBargeInConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) ResetCustomVoiceSamples() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetCustomVoiceSamples",
 		nil, // no parameters
 	)
 }

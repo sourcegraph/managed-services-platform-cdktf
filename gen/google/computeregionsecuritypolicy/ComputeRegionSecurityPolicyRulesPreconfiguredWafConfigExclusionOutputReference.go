@@ -29,6 +29,8 @@ type ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputRefere
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	RequestBody() ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList
+	RequestBodyInput() interface{}
 	RequestCookie() ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieList
 	RequestCookieInput() interface{}
 	RequestHeader() ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderList
@@ -75,10 +77,12 @@ type ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputRefere
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutRequestBody(value interface{})
 	PutRequestCookie(value interface{})
 	PutRequestHeader(value interface{})
 	PutRequestQueryParam(value interface{})
 	PutRequestUri(value interface{})
+	ResetRequestBody()
 	ResetRequestCookie()
 	ResetRequestHeader()
 	ResetRequestQueryParam()
@@ -144,6 +148,26 @@ func (j *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusi
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputReference) RequestBody() ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList {
+	var returns ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList
+	_jsii_.Get(
+		j,
+		"requestBody",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputReference) RequestBodyInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requestBodyInput",
 		&returns,
 	)
 	return returns
@@ -580,6 +604,17 @@ func (c *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusi
 	return returns
 }
 
+func (c *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputReference) PutRequestBody(value interface{}) {
+	if err := c.validatePutRequestBodyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putRequestBody",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputReference) PutRequestCookie(value interface{}) {
 	if err := c.validatePutRequestCookieParameters(value); err != nil {
 		panic(err)
@@ -621,6 +656,14 @@ func (c *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusi
 		c,
 		"putRequestUri",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputReference) ResetRequestBody() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetRequestBody",
+		nil, // no parameters
 	)
 }
 

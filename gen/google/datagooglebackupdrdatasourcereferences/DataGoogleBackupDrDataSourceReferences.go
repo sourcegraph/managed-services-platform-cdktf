@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglebackupdrdatasourcereferences/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_data_source_references google_backup_dr_data_source_references}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_data_source_references google_backup_dr_data_source_references}.
 type DataGoogleBackupDrDataSourceReferences interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -54,9 +54,6 @@ type DataGoogleBackupDrDataSourceReferences interface {
 	SetProvider(val cdktf.TerraformProvider)
 	// Experimental.
 	RawOverrides() interface{}
-	ResourceType() *string
-	SetResourceType(val *string)
-	ResourceTypeInput() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -93,7 +90,6 @@ type DataGoogleBackupDrDataSourceReferences interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
-	ResetResourceType()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Adds this resource to the terraform JSON output.
@@ -293,26 +289,6 @@ func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences) RawOverrides() interf
 	return returns
 }
 
-func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences) ResourceType() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"resourceType",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences) ResourceTypeInput() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"resourceTypeInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -344,7 +320,7 @@ func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
 func NewDataGoogleBackupDrDataSourceReferences(scope constructs.Construct, id *string, config *DataGoogleBackupDrDataSourceReferencesConfig) DataGoogleBackupDrDataSourceReferences {
 	_init_.Initialize()
 
@@ -362,7 +338,7 @@ func NewDataGoogleBackupDrDataSourceReferences(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_data_source_references google_backup_dr_data_source_references} Data Source.
 func NewDataGoogleBackupDrDataSourceReferences_Override(d DataGoogleBackupDrDataSourceReferences, scope constructs.Construct, id *string, config *DataGoogleBackupDrDataSourceReferencesConfig) {
 	_init_.Initialize()
 
@@ -448,17 +424,6 @@ func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences)SetProvider(val cdktf.
 	_jsii_.Set(
 		j,
 		"provider",
-		val,
-	)
-}
-
-func (j *jsiiProxy_DataGoogleBackupDrDataSourceReferences)SetResourceType(val *string) {
-	if err := j.validateSetResourceTypeParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"resourceType",
 		val,
 	)
 }
@@ -768,14 +733,6 @@ func (d *jsiiProxy_DataGoogleBackupDrDataSourceReferences) ResetProject() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetProject",
-		nil, // no parameters
-	)
-}
-
-func (d *jsiiProxy_DataGoogleBackupDrDataSourceReferences) ResetResourceType() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetResourceType",
 		nil, // no parameters
 	)
 }

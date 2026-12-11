@@ -9,12 +9,17 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeinterconnect/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect google_compute_interconnect}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect google_compute_interconnect}.
 type ComputeInterconnect interface {
 	cdktf.TerraformResource
+	AaiEnabled() interface{}
+	SetAaiEnabled(val interface{})
+	AaiEnabledInput() interface{}
 	AdminEnabled() interface{}
 	SetAdminEnabled(val interface{})
 	AdminEnabledInput() interface{}
+	ApplicationAwareInterconnect() ComputeInterconnectApplicationAwareInterconnectOutputReference
+	ApplicationAwareInterconnectInput() *ComputeInterconnectApplicationAwareInterconnect
 	AvailableFeatures() *[]*string
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
@@ -33,6 +38,9 @@ type ComputeInterconnect interface {
 	CustomerName() *string
 	SetCustomerName(val *string)
 	CustomerNameInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -41,6 +49,7 @@ type ComputeInterconnect interface {
 	SetDescription(val *string)
 	DescriptionInput() *string
 	EffectiveLabels() cdktf.StringMap
+	EffectiveLocation() *string
 	ExpectedOutages() ComputeInterconnectExpectedOutagesList
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
@@ -169,11 +178,15 @@ type ComputeInterconnect interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutApplicationAwareInterconnect(value *ComputeInterconnectApplicationAwareInterconnect)
 	PutMacsec(value *ComputeInterconnectMacsec)
 	PutParams(value *ComputeInterconnectParams)
 	PutTimeouts(value *ComputeInterconnectTimeouts)
+	ResetAaiEnabled()
 	ResetAdminEnabled()
+	ResetApplicationAwareInterconnect()
 	ResetCustomerName()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -206,6 +219,26 @@ type jsiiProxy_ComputeInterconnect struct {
 	internal.Type__cdktfTerraformResource
 }
 
+func (j *jsiiProxy_ComputeInterconnect) AaiEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"aaiEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) AaiEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"aaiEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeInterconnect) AdminEnabled() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -221,6 +254,26 @@ func (j *jsiiProxy_ComputeInterconnect) AdminEnabledInput() interface{} {
 	_jsii_.Get(
 		j,
 		"adminEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) ApplicationAwareInterconnect() ComputeInterconnectApplicationAwareInterconnectOutputReference {
+	var returns ComputeInterconnectApplicationAwareInterconnectOutputReference
+	_jsii_.Get(
+		j,
+		"applicationAwareInterconnect",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) ApplicationAwareInterconnectInput() *ComputeInterconnectApplicationAwareInterconnect {
+	var returns *ComputeInterconnectApplicationAwareInterconnect
+	_jsii_.Get(
+		j,
+		"applicationAwareInterconnectInput",
 		&returns,
 	)
 	return returns
@@ -316,6 +369,26 @@ func (j *jsiiProxy_ComputeInterconnect) CustomerNameInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ComputeInterconnect) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeInterconnect) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -351,6 +424,16 @@ func (j *jsiiProxy_ComputeInterconnect) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInterconnect) EffectiveLocation() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveLocation",
 		&returns,
 	)
 	return returns
@@ -897,7 +980,7 @@ func (j *jsiiProxy_ComputeInterconnect) WireGroups() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect google_compute_interconnect} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect google_compute_interconnect} Resource.
 func NewComputeInterconnect(scope constructs.Construct, id *string, config *ComputeInterconnectConfig) ComputeInterconnect {
 	_init_.Initialize()
 
@@ -915,7 +998,7 @@ func NewComputeInterconnect(scope constructs.Construct, id *string, config *Comp
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect google_compute_interconnect} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect google_compute_interconnect} Resource.
 func NewComputeInterconnect_Override(c ComputeInterconnect, scope constructs.Construct, id *string, config *ComputeInterconnectConfig) {
 	_init_.Initialize()
 
@@ -923,6 +1006,17 @@ func NewComputeInterconnect_Override(c ComputeInterconnect, scope constructs.Con
 		"@cdktf/provider-google.computeInterconnect.ComputeInterconnect",
 		[]interface{}{scope, id, config},
 		c,
+	)
+}
+
+func (j *jsiiProxy_ComputeInterconnect)SetAaiEnabled(val interface{}) {
+	if err := j.validateSetAaiEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"aaiEnabled",
+		val,
 	)
 }
 
@@ -966,6 +1060,17 @@ func (j *jsiiProxy_ComputeInterconnect)SetCustomerName(val *string) {
 	_jsii_.Set(
 		j,
 		"customerName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeInterconnect)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1512,6 +1617,17 @@ func (c *jsiiProxy_ComputeInterconnect) OverrideLogicalId(newLogicalId *string) 
 	)
 }
 
+func (c *jsiiProxy_ComputeInterconnect) PutApplicationAwareInterconnect(value *ComputeInterconnectApplicationAwareInterconnect) {
+	if err := c.validatePutApplicationAwareInterconnectParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putApplicationAwareInterconnect",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeInterconnect) PutMacsec(value *ComputeInterconnectMacsec) {
 	if err := c.validatePutMacsecParameters(value); err != nil {
 		panic(err)
@@ -1545,6 +1661,14 @@ func (c *jsiiProxy_ComputeInterconnect) PutTimeouts(value *ComputeInterconnectTi
 	)
 }
 
+func (c *jsiiProxy_ComputeInterconnect) ResetAaiEnabled() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetAaiEnabled",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeInterconnect) ResetAdminEnabled() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1553,10 +1677,26 @@ func (c *jsiiProxy_ComputeInterconnect) ResetAdminEnabled() {
 	)
 }
 
+func (c *jsiiProxy_ComputeInterconnect) ResetApplicationAwareInterconnect() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetApplicationAwareInterconnect",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeInterconnect) ResetCustomerName() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetCustomerName",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInterconnect) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

@@ -1,0 +1,6 @@
+package agenticapplicationsanalystagentpersona
+
+
+type AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics struct {
+}
+

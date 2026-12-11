@@ -10,7 +10,6 @@ import (
 
 type ComputeInterconnectAttachmentGroupLogicalStructureRegionsMetrosFacilitiesZonesOutputReference interface {
 	cdktf.ComplexObject
-	Attachment() *[]*string
 	Attachments() *[]*string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -77,16 +76,6 @@ type ComputeInterconnectAttachmentGroupLogicalStructureRegionsMetrosFacilitiesZo
 // The jsii proxy struct for ComputeInterconnectAttachmentGroupLogicalStructureRegionsMetrosFacilitiesZonesOutputReference
 type jsiiProxy_ComputeInterconnectAttachmentGroupLogicalStructureRegionsMetrosFacilitiesZonesOutputReference struct {
 	internal.Type__cdktfComplexObject
-}
-
-func (j *jsiiProxy_ComputeInterconnectAttachmentGroupLogicalStructureRegionsMetrosFacilitiesZonesOutputReference) Attachment() *[]*string {
-	var returns *[]*string
-	_jsii_.Get(
-		j,
-		"attachment",
-		&returns,
-	)
-	return returns
 }
 
 func (j *jsiiProxy_ComputeInterconnectAttachmentGroupLogicalStructureRegionsMetrosFacilitiesZonesOutputReference) Attachments() *[]*string {

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleartifactregistryfile/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_file google_artifact_registry_file}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/artifact_registry_file google_artifact_registry_file}.
 type DataGoogleArtifactRegistryFile interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -503,7 +503,7 @@ func (j *jsiiProxy_DataGoogleArtifactRegistryFile) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_file google_artifact_registry_file} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/artifact_registry_file google_artifact_registry_file} Data Source.
 func NewDataGoogleArtifactRegistryFile(scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryFileConfig) DataGoogleArtifactRegistryFile {
 	_init_.Initialize()
 
@@ -521,7 +521,7 @@ func NewDataGoogleArtifactRegistryFile(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/artifact_registry_file google_artifact_registry_file} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/artifact_registry_file google_artifact_registry_file} Data Source.
 func NewDataGoogleArtifactRegistryFile_Override(d DataGoogleArtifactRegistryFile, scope constructs.Construct, id *string, config *DataGoogleArtifactRegistryFileConfig) {
 	_init_.Initialize()
 

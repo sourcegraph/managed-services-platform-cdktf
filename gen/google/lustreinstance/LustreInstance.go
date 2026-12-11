@@ -9,11 +9,12 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/lustreinstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance google_lustre_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance google_lustre_instance}.
 type LustreInstance interface {
 	cdktf.TerraformResource
 	AccessRulesOptions() LustreInstanceAccessRulesOptionsOutputReference
 	AccessRulesOptionsInput() *LustreInstanceAccessRulesOptions
+	AvailableVersion() *string
 	CapacityGib() *string
 	SetCapacityGib(val *string)
 	CapacityGibInput() *string
@@ -30,6 +31,9 @@ type LustreInstance interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -40,6 +44,7 @@ type LustreInstance interface {
 	DynamicTierOptions() LustreInstanceDynamicTierOptionsOutputReference
 	DynamicTierOptionsInput() *LustreInstanceDynamicTierOptions
 	EffectiveLabels() cdktf.StringMap
+	EffectiveVersion() *string
 	Filesystem() *string
 	SetFilesystem(val *string)
 	FilesystemInput() *string
@@ -103,6 +108,9 @@ type LustreInstance interface {
 	RawOverrides() interface{}
 	State() *string
 	StateReason() *string
+	TargetVersion() *string
+	SetTargetVersion(val *string)
+	TargetVersionInput() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	TerraformLabels() cdktf.StringMap
@@ -163,6 +171,7 @@ type LustreInstance interface {
 	PutMaintenancePolicy(value *LustreInstanceMaintenancePolicy)
 	PutTimeouts(value *LustreInstanceTimeouts)
 	ResetAccessRulesOptions()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDynamicTierOptions()
 	ResetGkeSupportEnabled()
@@ -176,6 +185,7 @@ type LustreInstance interface {
 	ResetPerUnitStorageThroughput()
 	ResetPlacementPolicy()
 	ResetProject()
+	ResetTargetVersion()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -210,6 +220,16 @@ func (j *jsiiProxy_LustreInstance) AccessRulesOptionsInput() *LustreInstanceAcce
 	_jsii_.Get(
 		j,
 		"accessRulesOptionsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LustreInstance) AvailableVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"availableVersion",
 		&returns,
 	)
 	return returns
@@ -285,6 +305,26 @@ func (j *jsiiProxy_LustreInstance) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_LustreInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LustreInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_LustreInstance) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -340,6 +380,16 @@ func (j *jsiiProxy_LustreInstance) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LustreInstance) EffectiveVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveVersion",
 		&returns,
 	)
 	return returns
@@ -705,6 +755,26 @@ func (j *jsiiProxy_LustreInstance) StateReason() *string {
 	return returns
 }
 
+func (j *jsiiProxy_LustreInstance) TargetVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"targetVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LustreInstance) TargetVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"targetVersionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_LustreInstance) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -796,7 +866,7 @@ func (j *jsiiProxy_LustreInstance) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance google_lustre_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance google_lustre_instance} Resource.
 func NewLustreInstance(scope constructs.Construct, id *string, config *LustreInstanceConfig) LustreInstance {
 	_init_.Initialize()
 
@@ -814,7 +884,7 @@ func NewLustreInstance(scope constructs.Construct, id *string, config *LustreIns
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance google_lustre_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance google_lustre_instance} Resource.
 func NewLustreInstance_Override(l LustreInstance, scope constructs.Construct, id *string, config *LustreInstanceConfig) {
 	_init_.Initialize()
 
@@ -854,6 +924,17 @@ func (j *jsiiProxy_LustreInstance)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LustreInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1032,6 +1113,17 @@ func (j *jsiiProxy_LustreInstance)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LustreInstance)SetTargetVersion(val *string) {
+	if err := j.validateSetTargetVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"targetVersion",
 		val,
 	)
 }
@@ -1441,6 +1533,14 @@ func (l *jsiiProxy_LustreInstance) ResetAccessRulesOptions() {
 	)
 }
 
+func (l *jsiiProxy_LustreInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (l *jsiiProxy_LustreInstance) ResetDescription() {
 	_jsii_.InvokeVoid(
 		l,
@@ -1525,6 +1625,14 @@ func (l *jsiiProxy_LustreInstance) ResetProject() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LustreInstance) ResetTargetVersion() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetTargetVersion",
 		nil, // no parameters
 	)
 }

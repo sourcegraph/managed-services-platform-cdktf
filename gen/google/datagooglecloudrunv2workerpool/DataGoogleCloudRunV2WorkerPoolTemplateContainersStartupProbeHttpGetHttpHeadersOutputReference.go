@@ -29,7 +29,7 @@ type DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHead
 	Fqn() *string
 	InternalValue() *DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders
 	SetInternalValue(val *DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeaders)
-	Port() *float64
+	Name() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -128,11 +128,11 @@ func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeH
 	return returns
 }
 
-func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference) Port() *float64 {
-	var returns *float64
+func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference) Name() *string {
+	var returns *string
 	_jsii_.Get(
 		j,
-		"port",
+		"name",
 		&returns,
 	)
 	return returns

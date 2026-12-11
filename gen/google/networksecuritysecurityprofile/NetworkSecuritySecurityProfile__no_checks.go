@@ -92,6 +92,10 @@ func (n *jsiiProxy_NetworkSecuritySecurityProfile) validatePutUrlFilteringProfil
 	return nil
 }
 
+func (n *jsiiProxy_NetworkSecuritySecurityProfile) validatePutWildfireAnalysisProfileParameters(value *NetworkSecuritySecurityProfileWildfireAnalysisProfile) error {
+	return nil
+}
+
 func validateNetworkSecuritySecurityProfile_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -113,6 +117,10 @@ func (j *jsiiProxy_NetworkSecuritySecurityProfile) validateSetConnectionParamete
 }
 
 func (j *jsiiProxy_NetworkSecuritySecurityProfile) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetworkSecuritySecurityProfile) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

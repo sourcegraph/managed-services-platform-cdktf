@@ -112,6 +112,10 @@ func (j *jsiiProxy_ComputeRouter) validateSetCountParameters(val interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_ComputeRouter) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeRouter) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -129,6 +133,10 @@ func (j *jsiiProxy_ComputeRouter) validateSetLifecycleParameters(val *cdktf.Terr
 }
 
 func (j *jsiiProxy_ComputeRouter) validateSetNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeRouter) validateSetNccGatewayParameters(val *string) error {
 	return nil
 }
 

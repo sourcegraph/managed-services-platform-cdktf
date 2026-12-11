@@ -132,6 +132,10 @@ func (c *jsiiProxy_ComputeInstanceFromTemplate) validatePutTimeoutsParameters(va
 	return nil
 }
 
+func (c *jsiiProxy_ComputeInstanceFromTemplate) validatePutWorkloadIdentityConfigParameters(value *ComputeInstanceFromTemplateWorkloadIdentityConfig) error {
+	return nil
+}
+
 func validateComputeInstanceFromTemplate_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -161,6 +165,10 @@ func (j *jsiiProxy_ComputeInstanceFromTemplate) validateSetConnectionParameters(
 }
 
 func (j *jsiiProxy_ComputeInstanceFromTemplate) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplate) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

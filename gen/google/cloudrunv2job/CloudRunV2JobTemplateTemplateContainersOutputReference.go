@@ -50,6 +50,9 @@ type CloudRunV2JobTemplateTemplateContainersOutputReference interface {
 	PortsInput() interface{}
 	Resources() CloudRunV2JobTemplateTemplateContainersResourcesOutputReference
 	ResourcesInput() *CloudRunV2JobTemplateTemplateContainersResources
+	SandboxLauncher() interface{}
+	SetSandboxLauncher(val interface{})
+	SandboxLauncherInput() interface{}
 	StartupProbe() CloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference
 	StartupProbeInput() *CloudRunV2JobTemplateTemplateContainersStartupProbe
 	// Experimental.
@@ -101,6 +104,7 @@ type CloudRunV2JobTemplateTemplateContainersOutputReference interface {
 	ResetName()
 	ResetPorts()
 	ResetResources()
+	ResetSandboxLauncher()
 	ResetStartupProbe()
 	ResetVolumeMounts()
 	ResetWorkingDir()
@@ -329,6 +333,26 @@ func (j *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference) Resou
 	return returns
 }
 
+func (j *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference) SandboxLauncher() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"sandboxLauncher",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference) SandboxLauncherInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"sandboxLauncherInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference) StartupProbe() CloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference {
 	var returns CloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference
 	_jsii_.Get(
@@ -521,6 +545,17 @@ func (j *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference)SetNam
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference)SetSandboxLauncher(val interface{}) {
+	if err := j.validateSetSandboxLauncherParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"sandboxLauncher",
 		val,
 	)
 }
@@ -851,6 +886,14 @@ func (c *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference) Reset
 	_jsii_.InvokeVoid(
 		c,
 		"resetResources",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2JobTemplateTemplateContainersOutputReference) ResetSandboxLauncher() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSandboxLauncher",
 		nil, // no parameters
 	)
 }

@@ -398,6 +398,14 @@ func (j *jsiiProxy_CloudSecurityComplianceFrameworkDeployment) validateSetCountP
 	return nil
 }
 
+func (j *jsiiProxy_CloudSecurityComplianceFrameworkDeployment) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CloudSecurityComplianceFrameworkDeployment) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -439,6 +447,14 @@ func (j *jsiiProxy_CloudSecurityComplianceFrameworkDeployment) validateSetLocati
 }
 
 func (j *jsiiProxy_CloudSecurityComplianceFrameworkDeployment) validateSetOrganizationParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceFrameworkDeployment) validateSetParentParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

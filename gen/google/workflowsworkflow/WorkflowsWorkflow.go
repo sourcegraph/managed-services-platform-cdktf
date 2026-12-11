@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/workflowsworkflow/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workflows_workflow google_workflows_workflow}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/workflows_workflow google_workflows_workflow}.
 type WorkflowsWorkflow interface {
 	cdktf.TerraformResource
 	CallLogLevel() *string
@@ -31,6 +31,9 @@ type WorkflowsWorkflow interface {
 	CryptoKeyName() *string
 	SetCryptoKeyName(val *string)
 	CryptoKeyNameInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -157,6 +160,7 @@ type WorkflowsWorkflow interface {
 	PutTimeouts(value *WorkflowsWorkflowTimeouts)
 	ResetCallLogLevel()
 	ResetCryptoKeyName()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
 	ResetExecutionHistoryLevel()
@@ -170,7 +174,6 @@ type WorkflowsWorkflow interface {
 	ResetProject()
 	ResetRegion()
 	ResetServiceAccount()
-	ResetSourceContents()
 	ResetTags()
 	ResetTimeouts()
 	ResetUserEnvVars()
@@ -277,6 +280,26 @@ func (j *jsiiProxy_WorkflowsWorkflow) CryptoKeyNameInput() *string {
 	_jsii_.Get(
 		j,
 		"cryptoKeyNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkflowsWorkflow) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkflowsWorkflow) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -733,7 +756,7 @@ func (j *jsiiProxy_WorkflowsWorkflow) UserEnvVarsInput() *map[string]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workflows_workflow google_workflows_workflow} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/workflows_workflow google_workflows_workflow} Resource.
 func NewWorkflowsWorkflow(scope constructs.Construct, id *string, config *WorkflowsWorkflowConfig) WorkflowsWorkflow {
 	_init_.Initialize()
 
@@ -751,7 +774,7 @@ func NewWorkflowsWorkflow(scope constructs.Construct, id *string, config *Workfl
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workflows_workflow google_workflows_workflow} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/workflows_workflow google_workflows_workflow} Resource.
 func NewWorkflowsWorkflow_Override(w WorkflowsWorkflow, scope constructs.Construct, id *string, config *WorkflowsWorkflowConfig) {
 	_init_.Initialize()
 
@@ -802,6 +825,17 @@ func (j *jsiiProxy_WorkflowsWorkflow)SetCryptoKeyName(val *string) {
 	_jsii_.Set(
 		j,
 		"cryptoKeyName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_WorkflowsWorkflow)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1375,6 +1409,14 @@ func (w *jsiiProxy_WorkflowsWorkflow) ResetCryptoKeyName() {
 	)
 }
 
+func (w *jsiiProxy_WorkflowsWorkflow) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		w,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (w *jsiiProxy_WorkflowsWorkflow) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		w,
@@ -1459,14 +1501,6 @@ func (w *jsiiProxy_WorkflowsWorkflow) ResetServiceAccount() {
 	_jsii_.InvokeVoid(
 		w,
 		"resetServiceAccount",
-		nil, // no parameters
-	)
-}
-
-func (w *jsiiProxy_WorkflowsWorkflow) ResetSourceContents() {
-	_jsii_.InvokeVoid(
-		w,
-		"resetSourceContents",
 		nil, // no parameters
 	)
 }

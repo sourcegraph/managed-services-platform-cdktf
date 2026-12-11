@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/apihubcuration/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apihub_curation google_apihub_curation}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_curation google_apihub_curation}.
 type ApihubCuration interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -28,6 +28,9 @@ type ApihubCuration interface {
 	CurationId() *string
 	SetCurationId(val *string)
 	CurationIdInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -132,6 +135,7 @@ type ApihubCuration interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutEndpoint(value *ApihubCurationEndpoint)
 	PutTimeouts(value *ApihubCurationTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -222,6 +226,26 @@ func (j *jsiiProxy_ApihubCuration) CurationIdInput() *string {
 	_jsii_.Get(
 		j,
 		"curationIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApihubCuration) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApihubCuration) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -548,7 +572,7 @@ func (j *jsiiProxy_ApihubCuration) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apihub_curation google_apihub_curation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_curation google_apihub_curation} Resource.
 func NewApihubCuration(scope constructs.Construct, id *string, config *ApihubCurationConfig) ApihubCuration {
 	_init_.Initialize()
 
@@ -566,7 +590,7 @@ func NewApihubCuration(scope constructs.Construct, id *string, config *ApihubCur
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apihub_curation google_apihub_curation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_curation google_apihub_curation} Resource.
 func NewApihubCuration_Override(a ApihubCuration, scope constructs.Construct, id *string, config *ApihubCurationConfig) {
 	_init_.Initialize()
 
@@ -606,6 +630,17 @@ func (j *jsiiProxy_ApihubCuration)SetCurationId(val *string) {
 	_jsii_.Set(
 		j,
 		"curationId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApihubCuration)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1083,6 +1118,14 @@ func (a *jsiiProxy_ApihubCuration) PutTimeouts(value *ApihubCurationTimeouts) {
 		a,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ApihubCuration) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

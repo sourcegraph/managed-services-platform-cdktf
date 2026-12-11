@@ -12,6 +12,7 @@ type DataGoogleSqlDatabaseInstancesInstancesOutputReference interface {
 	cdktf.ComplexObject
 	AvailableMaintenanceVersions() *[]*string
 	BackupdrBackup() *string
+	BlueGreenDeployment() DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeploymentList
 	Clone() DataGoogleSqlDatabaseInstancesInstancesCloneList
 	// the index of the complex object in a list.
 	// Experimental.
@@ -29,15 +30,20 @@ type DataGoogleSqlDatabaseInstancesInstancesOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DatabaseCenterIntegration() *string
 	DatabaseVersion() *string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	DnsName() *string
 	DnsNames() DataGoogleSqlDatabaseInstancesInstancesDnsNamesList
+	EncryptionConfidentialMode() cdktf.IResolvable
 	EncryptionKeyName() *string
+	EnforceNewSqlNetworkArchitecture() cdktf.IResolvable
 	FinalBackupDescription() *string
 	FirstIpAddress() *string
 	// Experimental.
 	Fqn() *string
+	IncludeReplicasForMajorVersionUpgrade() cdktf.IResolvable
 	InstanceType() *string
 	InternalValue() *DataGoogleSqlDatabaseInstancesInstances
 	SetInternalValue(val *DataGoogleSqlDatabaseInstancesInstances)
@@ -63,6 +69,7 @@ type DataGoogleSqlDatabaseInstancesInstancesOutputReference interface {
 	ServerCaCert() DataGoogleSqlDatabaseInstancesInstancesServerCaCertList
 	ServiceAccountEmailAddress() *string
 	Settings() DataGoogleSqlDatabaseInstancesInstancesSettingsList
+	SwitchTransactionLogsToCloudStorageEnabled() cdktf.IResolvable
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -130,6 +137,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) Backu
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) BlueGreenDeployment() DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeploymentList {
+	var returns DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeploymentList
+	_jsii_.Get(
+		j,
+		"blueGreenDeployment",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) Clone() DataGoogleSqlDatabaseInstancesInstancesCloneList {
 	var returns DataGoogleSqlDatabaseInstancesInstancesCloneList
 	_jsii_.Get(
@@ -180,11 +197,31 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) Creat
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) DatabaseCenterIntegration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"databaseCenterIntegration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) DatabaseVersion() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"databaseVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -220,11 +257,31 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) DnsNa
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) EncryptionConfidentialMode() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"encryptionConfidentialMode",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) EncryptionKeyName() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"encryptionKeyName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) EnforceNewSqlNetworkArchitecture() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"enforceNewSqlNetworkArchitecture",
 		&returns,
 	)
 	return returns
@@ -255,6 +312,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) Fqn()
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) IncludeReplicasForMajorVersionUpgrade() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"includeReplicasForMajorVersionUpgrade",
 		&returns,
 	)
 	return returns
@@ -495,6 +562,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) Setti
 	_jsii_.Get(
 		j,
 		"settings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesOutputReference) SwitchTransactionLogsToCloudStorageEnabled() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"switchTransactionLogsToCloudStorageEnabled",
 		&returns,
 	)
 	return returns

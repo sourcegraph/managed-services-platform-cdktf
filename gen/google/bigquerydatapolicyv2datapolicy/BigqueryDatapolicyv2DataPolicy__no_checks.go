@@ -72,6 +72,10 @@ func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateOverrideLogicalIdPara
 	return nil
 }
 
+func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validatePutDataGovernanceTagParameters(value *BigqueryDatapolicyv2DataPolicyDataGovernanceTag) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validatePutDataMaskingPolicyParameters(value *BigqueryDatapolicyv2DataPolicyDataMaskingPolicy) error {
 	return nil
 }
@@ -109,6 +113,10 @@ func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateSetDataPolicyIdParame
 }
 
 func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateSetDataPolicyTypeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecomputereservation/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_reservation google_compute_reservation}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_reservation google_compute_reservation}.
 type DataGoogleComputeReservation interface {
 	cdktf.TerraformDataSource
 	BlockNames() *[]*string
@@ -25,6 +25,7 @@ type DataGoogleComputeReservation interface {
 	CreationTimestamp() *string
 	DeleteAfterDuration() DataGoogleComputeReservationDeleteAfterDurationList
 	DeleteAtTime() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -50,6 +51,7 @@ type DataGoogleComputeReservation interface {
 	NameInput() *string
 	// The tree node.
 	Node() constructs.Node
+	Params() DataGoogleComputeReservationParamsList
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -59,7 +61,6 @@ type DataGoogleComputeReservation interface {
 	SetProvider(val cdktf.TerraformProvider)
 	// Experimental.
 	RawOverrides() interface{}
-	ReservationBlockCount() *float64
 	ReservationSharingPolicy() DataGoogleComputeReservationReservationSharingPolicyList
 	ResourceStatus() DataGoogleComputeReservationResourceStatusList
 	SatisfiesPzs() cdktf.IResolvable
@@ -205,6 +206,16 @@ func (j *jsiiProxy_DataGoogleComputeReservation) DeleteAtTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleComputeReservation) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleComputeReservation) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -325,6 +336,16 @@ func (j *jsiiProxy_DataGoogleComputeReservation) Node() constructs.Node {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleComputeReservation) Params() DataGoogleComputeReservationParamsList {
+	var returns DataGoogleComputeReservationParamsList
+	_jsii_.Get(
+		j,
+		"params",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleComputeReservation) Project() *string {
 	var returns *string
 	_jsii_.Get(
@@ -360,16 +381,6 @@ func (j *jsiiProxy_DataGoogleComputeReservation) RawOverrides() interface{} {
 	_jsii_.Get(
 		j,
 		"rawOverrides",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataGoogleComputeReservation) ReservationBlockCount() *float64 {
-	var returns *float64
-	_jsii_.Get(
-		j,
-		"reservationBlockCount",
 		&returns,
 	)
 	return returns
@@ -506,7 +517,7 @@ func (j *jsiiProxy_DataGoogleComputeReservation) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_reservation google_compute_reservation} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_reservation google_compute_reservation} Data Source.
 func NewDataGoogleComputeReservation(scope constructs.Construct, id *string, config *DataGoogleComputeReservationConfig) DataGoogleComputeReservation {
 	_init_.Initialize()
 
@@ -524,7 +535,7 @@ func NewDataGoogleComputeReservation(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_reservation google_compute_reservation} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_reservation google_compute_reservation} Data Source.
 func NewDataGoogleComputeReservation_Override(d DataGoogleComputeReservation, scope constructs.Construct, id *string, config *DataGoogleComputeReservationConfig) {
 	_init_.Initialize()
 

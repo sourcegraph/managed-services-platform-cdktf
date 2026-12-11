@@ -31,6 +31,7 @@ type CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackOutputReferenc
 	Fqn() *string
 	InternalValue() *CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback
 	SetInternalValue(val *CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback)
+	ProactiveExecutionEnabled() cdktf.IResolvable
 	PythonCode() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -144,6 +145,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackOutputReference) ProactiveExecutionEnabled() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"proactiveExecutionEnabled",
 		&returns,
 	)
 	return returns

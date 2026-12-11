@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/bigqueryreservation/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation google_bigquery_reservation}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation google_bigquery_reservation}.
 type BigqueryReservation interface {
 	cdktf.TerraformResource
 	Autoscale() BigqueryReservationAutoscaleOutputReference
@@ -29,6 +29,9 @@ type BigqueryReservation interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -36,6 +39,7 @@ type BigqueryReservation interface {
 	Edition() *string
 	SetEdition(val *string)
 	EditionInput() *string
+	EffectiveLabels() cdktf.StringMap
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -50,6 +54,9 @@ type BigqueryReservation interface {
 	IgnoreIdleSlots() interface{}
 	SetIgnoreIdleSlots(val interface{})
 	IgnoreIdleSlotsInput() interface{}
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -81,6 +88,8 @@ type BigqueryReservation interface {
 	ReservationGroup() *string
 	SetReservationGroup(val *string)
 	ReservationGroupInput() *string
+	SchedulingPolicy() BigqueryReservationSchedulingPolicyOutputReference
+	SchedulingPolicyInput() *BigqueryReservationSchedulingPolicy
 	SecondaryLocation() *string
 	SetSecondaryLocation(val *string)
 	SecondaryLocationInput() *string
@@ -89,6 +98,7 @@ type BigqueryReservation interface {
 	SlotCapacityInput() *float64
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
+	TerraformLabels() cdktf.StringMap
 	// Experimental.
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
@@ -139,18 +149,22 @@ type BigqueryReservation interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutAutoscale(value *BigqueryReservationAutoscale)
+	PutSchedulingPolicy(value *BigqueryReservationSchedulingPolicy)
 	PutTimeouts(value *BigqueryReservationTimeouts)
 	ResetAutoscale()
 	ResetConcurrency()
+	ResetDeletionPolicy()
 	ResetEdition()
 	ResetId()
 	ResetIgnoreIdleSlots()
+	ResetLabels()
 	ResetLocation()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
 	ResetReservationGroup()
+	ResetSchedulingPolicy()
 	ResetSecondaryLocation()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
@@ -251,6 +265,26 @@ func (j *jsiiProxy_BigqueryReservation) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryReservation) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservation) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryReservation) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -276,6 +310,16 @@ func (j *jsiiProxy_BigqueryReservation) EditionInput() *string {
 	_jsii_.Get(
 		j,
 		"editionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservation) EffectiveLabels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"effectiveLabels",
 		&returns,
 	)
 	return returns
@@ -346,6 +390,26 @@ func (j *jsiiProxy_BigqueryReservation) IgnoreIdleSlotsInput() interface{} {
 	_jsii_.Get(
 		j,
 		"ignoreIdleSlotsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservation) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservation) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
 		&returns,
 	)
 	return returns
@@ -511,6 +575,26 @@ func (j *jsiiProxy_BigqueryReservation) ReservationGroupInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryReservation) SchedulingPolicy() BigqueryReservationSchedulingPolicyOutputReference {
+	var returns BigqueryReservationSchedulingPolicyOutputReference
+	_jsii_.Get(
+		j,
+		"schedulingPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservation) SchedulingPolicyInput() *BigqueryReservationSchedulingPolicy {
+	var returns *BigqueryReservationSchedulingPolicy
+	_jsii_.Get(
+		j,
+		"schedulingPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryReservation) SecondaryLocation() *string {
 	var returns *string
 	_jsii_.Get(
@@ -561,6 +645,16 @@ func (j *jsiiProxy_BigqueryReservation) TerraformGeneratorMetadata() *cdktf.Terr
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryReservation) TerraformLabels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"terraformLabels",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryReservation) TerraformMetaArguments() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -602,7 +696,7 @@ func (j *jsiiProxy_BigqueryReservation) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation google_bigquery_reservation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation google_bigquery_reservation} Resource.
 func NewBigqueryReservation(scope constructs.Construct, id *string, config *BigqueryReservationConfig) BigqueryReservation {
 	_init_.Initialize()
 
@@ -620,7 +714,7 @@ func NewBigqueryReservation(scope constructs.Construct, id *string, config *Bigq
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation google_bigquery_reservation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation google_bigquery_reservation} Resource.
 func NewBigqueryReservation_Override(b BigqueryReservation, scope constructs.Construct, id *string, config *BigqueryReservationConfig) {
 	_init_.Initialize()
 
@@ -660,6 +754,17 @@ func (j *jsiiProxy_BigqueryReservation)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryReservation)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -709,6 +814,17 @@ func (j *jsiiProxy_BigqueryReservation)SetIgnoreIdleSlots(val interface{}) {
 	_jsii_.Set(
 		j,
 		"ignoreIdleSlots",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryReservation)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -1173,6 +1289,17 @@ func (b *jsiiProxy_BigqueryReservation) PutAutoscale(value *BigqueryReservationA
 	)
 }
 
+func (b *jsiiProxy_BigqueryReservation) PutSchedulingPolicy(value *BigqueryReservationSchedulingPolicy) {
+	if err := b.validatePutSchedulingPolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putSchedulingPolicy",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BigqueryReservation) PutTimeouts(value *BigqueryReservationTimeouts) {
 	if err := b.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1200,6 +1327,14 @@ func (b *jsiiProxy_BigqueryReservation) ResetConcurrency() {
 	)
 }
 
+func (b *jsiiProxy_BigqueryReservation) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (b *jsiiProxy_BigqueryReservation) ResetEdition() {
 	_jsii_.InvokeVoid(
 		b,
@@ -1220,6 +1355,14 @@ func (b *jsiiProxy_BigqueryReservation) ResetIgnoreIdleSlots() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetIgnoreIdleSlots",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryReservation) ResetLabels() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetLabels",
 		nil, // no parameters
 	)
 }
@@ -1252,6 +1395,14 @@ func (b *jsiiProxy_BigqueryReservation) ResetReservationGroup() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetReservationGroup",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryReservation) ResetSchedulingPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetSchedulingPolicy",
 		nil, // no parameters
 	)
 }

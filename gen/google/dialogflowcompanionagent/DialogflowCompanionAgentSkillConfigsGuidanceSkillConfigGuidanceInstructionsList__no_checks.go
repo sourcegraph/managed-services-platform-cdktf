@@ -1,0 +1,38 @@
+//go:build no_runtime_type_checking
+
+package dialogflowcompanionagent
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (d *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateAllWithMapKeyParameters(mapKeyAttributeName *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateGetParameters(index *float64) error {
+	return nil
+}
+
+func (d *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateResolveParameters(_context cdktf.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateSetInternalValueParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateSetTerraformResourceParameters(val cdktf.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList) validateSetWrapsSetParameters(val *bool) error {
+	return nil
+}
+
+func validateNewDialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsListParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) error {
+	return nil
+}
+

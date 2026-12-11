@@ -55,6 +55,12 @@ type SqlDatabaseInstanceSettingsOutputReference interface {
 	DatabaseFlagsInput() interface{}
 	DataCacheConfig() SqlDatabaseInstanceSettingsDataCacheConfigOutputReference
 	DataCacheConfigInput() *SqlDatabaseInstanceSettingsDataCacheConfig
+	DataDiskProvisionedIops() *float64
+	SetDataDiskProvisionedIops(val *float64)
+	DataDiskProvisionedIopsInput() *float64
+	DataDiskProvisionedThroughput() *float64
+	SetDataDiskProvisionedThroughput(val *float64)
+	DataDiskProvisionedThroughputInput() *float64
 	DeletionProtectionEnabled() interface{}
 	SetDeletionProtectionEnabled(val interface{})
 	DeletionProtectionEnabledInput() interface{}
@@ -105,6 +111,9 @@ type SqlDatabaseInstanceSettingsOutputReference interface {
 	PricingPlanInput() *string
 	ReadPoolAutoScaleConfig() SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigOutputReference
 	ReadPoolAutoScaleConfigInput() *SqlDatabaseInstanceSettingsReadPoolAutoScaleConfig
+	ReplicationLagMaxSeconds() *float64
+	SetReplicationLagMaxSeconds(val *float64)
+	ReplicationLagMaxSecondsInput() *float64
 	RetainBackupsOnDelete() interface{}
 	SetRetainBackupsOnDelete(val interface{})
 	RetainBackupsOnDeleteInput() interface{}
@@ -180,6 +189,8 @@ type SqlDatabaseInstanceSettingsOutputReference interface {
 	ResetDataApiAccess()
 	ResetDatabaseFlags()
 	ResetDataCacheConfig()
+	ResetDataDiskProvisionedIops()
+	ResetDataDiskProvisionedThroughput()
 	ResetDeletionProtectionEnabled()
 	ResetDenyMaintenancePeriod()
 	ResetDiskAutoresize()
@@ -198,6 +209,7 @@ type SqlDatabaseInstanceSettingsOutputReference interface {
 	ResetPasswordValidationPolicy()
 	ResetPricingPlan()
 	ResetReadPoolAutoScaleConfig()
+	ResetReplicationLagMaxSeconds()
 	ResetRetainBackupsOnDelete()
 	ResetSqlServerAuditConfig()
 	ResetTimeZone()
@@ -482,6 +494,46 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) DataCacheConfigIn
 	_jsii_.Get(
 		j,
 		"dataCacheConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) DataDiskProvisionedIops() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"dataDiskProvisionedIops",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) DataDiskProvisionedIopsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"dataDiskProvisionedIopsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) DataDiskProvisionedThroughput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"dataDiskProvisionedThroughput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) DataDiskProvisionedThroughputInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"dataDiskProvisionedThroughputInput",
 		&returns,
 	)
 	return returns
@@ -877,6 +929,26 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ReadPoolAutoScale
 	return returns
 }
 
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ReplicationLagMaxSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"replicationLagMaxSeconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ReplicationLagMaxSecondsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"replicationLagMaxSecondsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) RetainBackupsOnDelete() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -1123,6 +1195,28 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference)SetDataApiAccess(v
 	)
 }
 
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference)SetDataDiskProvisionedIops(val *float64) {
+	if err := j.validateSetDataDiskProvisionedIopsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dataDiskProvisionedIops",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference)SetDataDiskProvisionedThroughput(val *float64) {
+	if err := j.validateSetDataDiskProvisionedThroughputParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dataDiskProvisionedThroughput",
+		val,
+	)
+}
+
 func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference)SetDeletionProtectionEnabled(val interface{}) {
 	if err := j.validateSetDeletionProtectionEnabledParameters(val); err != nil {
 		panic(err)
@@ -1229,6 +1323,17 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference)SetPricingPlan(val
 	_jsii_.Set(
 		j,
 		"pricingPlan",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference)SetReplicationLagMaxSeconds(val *float64) {
+	if err := j.validateSetReplicationLagMaxSecondsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"replicationLagMaxSeconds",
 		val,
 	)
 }
@@ -1757,6 +1862,22 @@ func (s *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ResetDataCacheCon
 	)
 }
 
+func (s *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ResetDataDiskProvisionedIops() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDataDiskProvisionedIops",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ResetDataDiskProvisionedThroughput() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDataDiskProvisionedThroughput",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ResetDeletionProtectionEnabled() {
 	_jsii_.InvokeVoid(
 		s,
@@ -1897,6 +2018,14 @@ func (s *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ResetReadPoolAuto
 	_jsii_.InvokeVoid(
 		s,
 		"resetReadPoolAutoScaleConfig",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstanceSettingsOutputReference) ResetReplicationLagMaxSeconds() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetReplicationLagMaxSeconds",
 		nil, // no parameters
 	)
 }

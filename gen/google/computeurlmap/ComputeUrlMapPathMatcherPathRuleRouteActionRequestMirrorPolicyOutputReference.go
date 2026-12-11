@@ -32,6 +32,9 @@ type ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReferen
 	Fqn() *string
 	InternalValue() *ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy
 	SetInternalValue(val *ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy)
+	MirrorPercent() *float64
+	SetMirrorPercent(val *float64)
+	MirrorPercentInput() *float64
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -64,6 +67,7 @@ type ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReferen
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetMirrorPercent()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -144,6 +148,26 @@ func (j *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolic
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference) MirrorPercent() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"mirrorPercent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference) MirrorPercentInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"mirrorPercentInput",
 		&returns,
 	)
 	return returns
@@ -237,6 +261,17 @@ func (j *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolic
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference)SetMirrorPercent(val *float64) {
+	if err := j.validateSetMirrorPercentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"mirrorPercent",
 		val,
 	)
 }
@@ -447,6 +482,14 @@ func (c *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolic
 	)
 
 	return returns
+}
+
+func (c *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference) ResetMirrorPercent() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetMirrorPercent",
+		nil, // no parameters
+	)
 }
 
 func (c *jsiiProxy_ComputeUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

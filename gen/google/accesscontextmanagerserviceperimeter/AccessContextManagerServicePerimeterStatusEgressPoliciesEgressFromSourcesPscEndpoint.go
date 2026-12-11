@@ -1,0 +1,10 @@
+package accesscontextmanagerserviceperimeter
+
+
+type AccessContextManagerServicePerimeterStatusEgressPoliciesEgressFromSourcesPscEndpoint struct {
+	// The full resource name of the global forwarding rule that identifies a Private Service Connect endpoint. Forwarding rule format: '//compute.googleapis.com/projects/{PROJECT_ID}/global/forwardingRules/{FORWARDING_RULE_ID}'.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/access_context_manager_service_perimeter#forwarding_rule AccessContextManagerServicePerimeter#forwarding_rule}
+	ForwardingRule *string `field:"optional" json:"forwardingRule" yaml:"forwardingRule"`
+}
+

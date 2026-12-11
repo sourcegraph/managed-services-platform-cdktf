@@ -1,0 +1,6 @@
+package datalosspreventioncontentpolicy
+
+
+type DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps struct {
+}
+

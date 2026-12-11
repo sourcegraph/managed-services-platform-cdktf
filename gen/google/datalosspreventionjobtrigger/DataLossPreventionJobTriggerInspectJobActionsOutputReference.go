@@ -33,8 +33,6 @@ type DataLossPreventionJobTriggerInspectJobActionsOutputReference interface {
 	SetInternalValue(val interface{})
 	JobNotificationEmails() DataLossPreventionJobTriggerInspectJobActionsJobNotificationEmailsOutputReference
 	JobNotificationEmailsInput() *DataLossPreventionJobTriggerInspectJobActionsJobNotificationEmails
-	PublishFindingsToCloudDataCatalog() DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalogOutputReference
-	PublishFindingsToCloudDataCatalogInput() *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog
 	PublishFindingsToDataplexCatalog() DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToDataplexCatalogOutputReference
 	PublishFindingsToDataplexCatalogInput() *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToDataplexCatalog
 	PublishSummaryToCscc() DataLossPreventionJobTriggerInspectJobActionsPublishSummaryToCsccOutputReference
@@ -79,7 +77,6 @@ type DataLossPreventionJobTriggerInspectJobActionsOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutDeidentify(value *DataLossPreventionJobTriggerInspectJobActionsDeidentify)
 	PutJobNotificationEmails(value *DataLossPreventionJobTriggerInspectJobActionsJobNotificationEmails)
-	PutPublishFindingsToCloudDataCatalog(value *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog)
 	PutPublishFindingsToDataplexCatalog(value *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToDataplexCatalog)
 	PutPublishSummaryToCscc(value *DataLossPreventionJobTriggerInspectJobActionsPublishSummaryToCscc)
 	PutPublishToStackdriver(value *DataLossPreventionJobTriggerInspectJobActionsPublishToStackdriver)
@@ -87,7 +84,6 @@ type DataLossPreventionJobTriggerInspectJobActionsOutputReference interface {
 	PutSaveFindings(value *DataLossPreventionJobTriggerInspectJobActionsSaveFindings)
 	ResetDeidentify()
 	ResetJobNotificationEmails()
-	ResetPublishFindingsToCloudDataCatalog()
 	ResetPublishFindingsToDataplexCatalog()
 	ResetPublishSummaryToCscc()
 	ResetPublishToStackdriver()
@@ -193,26 +189,6 @@ func (j *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference)
 	_jsii_.Get(
 		j,
 		"jobNotificationEmailsInput",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference) PublishFindingsToCloudDataCatalog() DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalogOutputReference {
-	var returns DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalogOutputReference
-	_jsii_.Get(
-		j,
-		"publishFindingsToCloudDataCatalog",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference) PublishFindingsToCloudDataCatalogInput() *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog {
-	var returns *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog
-	_jsii_.Get(
-		j,
-		"publishFindingsToCloudDataCatalogInput",
 		&returns,
 	)
 	return returns
@@ -629,17 +605,6 @@ func (d *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference)
 	)
 }
 
-func (d *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference) PutPublishFindingsToCloudDataCatalog(value *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToCloudDataCatalog) {
-	if err := d.validatePutPublishFindingsToCloudDataCatalogParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		d,
-		"putPublishFindingsToCloudDataCatalog",
-		[]interface{}{value},
-	)
-}
-
 func (d *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference) PutPublishFindingsToDataplexCatalog(value *DataLossPreventionJobTriggerInspectJobActionsPublishFindingsToDataplexCatalog) {
 	if err := d.validatePutPublishFindingsToDataplexCatalogParameters(value); err != nil {
 		panic(err)
@@ -707,14 +672,6 @@ func (d *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference)
 	_jsii_.InvokeVoid(
 		d,
 		"resetJobNotificationEmails",
-		nil, // no parameters
-	)
-}
-
-func (d *jsiiProxy_DataLossPreventionJobTriggerInspectJobActionsOutputReference) ResetPublishFindingsToCloudDataCatalog() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetPublishFindingsToCloudDataCatalog",
 		nil, // no parameters
 	)
 }

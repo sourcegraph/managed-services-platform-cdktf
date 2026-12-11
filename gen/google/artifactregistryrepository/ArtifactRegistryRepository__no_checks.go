@@ -84,6 +84,10 @@ func (a *jsiiProxy_ArtifactRegistryRepository) validatePutMavenConfigParameters(
 	return nil
 }
 
+func (a *jsiiProxy_ArtifactRegistryRepository) validatePutPlatformLogsConfigParameters(value *ArtifactRegistryRepositoryPlatformLogsConfig) error {
+	return nil
+}
+
 func (a *jsiiProxy_ArtifactRegistryRepository) validatePutRemoteRepositoryConfigParameters(value *ArtifactRegistryRepositoryRemoteRepositoryConfig) error {
 	return nil
 }
@@ -128,7 +132,15 @@ func (j *jsiiProxy_ArtifactRegistryRepository) validateSetCountParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_ArtifactRegistryRepository) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ArtifactRegistryRepository) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ArtifactRegistryRepository) validateSetDisallowUnspecifiedModeParameters(val interface{}) error {
 	return nil
 }
 

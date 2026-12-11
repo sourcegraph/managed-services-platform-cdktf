@@ -9,10 +9,11 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecomputeaddress/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_address google_compute_address}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_address google_compute_address}.
 type DataGoogleComputeAddress interface {
 	cdktf.TerraformDataSource
 	Address() *string
+	AddressId() *string
 	AddressType() *string
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
@@ -127,6 +128,16 @@ func (j *jsiiProxy_DataGoogleComputeAddress) Address() *string {
 	_jsii_.Get(
 		j,
 		"address",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeAddress) AddressId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"addressId",
 		&returns,
 	)
 	return returns
@@ -443,7 +454,7 @@ func (j *jsiiProxy_DataGoogleComputeAddress) Users() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_address google_compute_address} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_address google_compute_address} Data Source.
 func NewDataGoogleComputeAddress(scope constructs.Construct, id *string, config *DataGoogleComputeAddressConfig) DataGoogleComputeAddress {
 	_init_.Initialize()
 
@@ -461,7 +472,7 @@ func NewDataGoogleComputeAddress(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_address google_compute_address} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_address google_compute_address} Data Source.
 func NewDataGoogleComputeAddress_Override(d DataGoogleComputeAddress, scope constructs.Construct, id *string, config *DataGoogleComputeAddressConfig) {
 	_init_.Initialize()
 

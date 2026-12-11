@@ -104,6 +104,10 @@ func (a *jsiiProxy_AppEngineStandardAppVersion) validatePutTimeoutsParameters(va
 	return nil
 }
 
+func (a *jsiiProxy_AppEngineStandardAppVersion) validatePutVpcAccessParameters(value *AppEngineStandardAppVersionVpcAccess) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppEngineStandardAppVersion) validatePutVpcAccessConnectorParameters(value *AppEngineStandardAppVersionVpcAccessConnector) error {
 	return nil
 }
@@ -128,6 +132,10 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetAppEngineApisParamete
 	return nil
 }
 
+func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetAppEngineBundledServicesParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -137,6 +145,10 @@ func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetCountParameters(val i
 }
 
 func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetDeleteServiceOnDestroyParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_AppEngineStandardAppVersion) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

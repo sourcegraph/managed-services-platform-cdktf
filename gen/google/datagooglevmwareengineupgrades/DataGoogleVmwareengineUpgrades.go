@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglevmwareengineupgrades/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/vmwareengine_upgrades google_vmwareengine_upgrades}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/vmwareengine_upgrades google_vmwareengine_upgrades}.
 type DataGoogleVmwareengineUpgrades interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -320,7 +320,7 @@ func (j *jsiiProxy_DataGoogleVmwareengineUpgrades) Upgrades() DataGoogleVmwareen
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/vmwareengine_upgrades google_vmwareengine_upgrades} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/vmwareengine_upgrades google_vmwareengine_upgrades} Data Source.
 func NewDataGoogleVmwareengineUpgrades(scope constructs.Construct, id *string, config *DataGoogleVmwareengineUpgradesConfig) DataGoogleVmwareengineUpgrades {
 	_init_.Initialize()
 
@@ -338,7 +338,7 @@ func NewDataGoogleVmwareengineUpgrades(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/vmwareengine_upgrades google_vmwareengine_upgrades} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/vmwareengine_upgrades google_vmwareengine_upgrades} Data Source.
 func NewDataGoogleVmwareengineUpgrades_Override(d DataGoogleVmwareengineUpgrades, scope constructs.Construct, id *string, config *DataGoogleVmwareengineUpgradesConfig) {
 	_init_.Initialize()
 

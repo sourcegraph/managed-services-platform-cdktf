@@ -257,6 +257,17 @@ func (c *jsiiProxy_ComputeRegionBackendService) validatePutCircuitBreakersParame
 	return nil
 }
 
+func (c *jsiiProxy_ComputeRegionBackendService) validatePutConnectionTrackingPolicyParameters(value *ComputeRegionBackendServiceConnectionTrackingPolicy) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionBackendService) validatePutConsistentHashParameters(value *ComputeRegionBackendServiceConsistentHash) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -555,6 +566,14 @@ func (j *jsiiProxy_ComputeRegionBackendService) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_ComputeRegionBackendService) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ComputeRegionBackendService) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -726,6 +745,14 @@ func (j *jsiiProxy_ComputeRegionBackendService) validateSetRegionParameters(val 
 }
 
 func (j *jsiiProxy_ComputeRegionBackendService) validateSetSecurityPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService) validateSetServiceLbPolicyParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

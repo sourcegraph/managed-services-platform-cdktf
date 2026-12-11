@@ -72,6 +72,10 @@ func (n *jsiiProxy_NetworkConnectivitySpoke) validateOverrideLogicalIdParameters
 	return nil
 }
 
+func (n *jsiiProxy_NetworkConnectivitySpoke) validatePutGatewayParameters(value *NetworkConnectivitySpokeGateway) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivitySpoke) validatePutLinkedInterconnectAttachmentsParameters(value *NetworkConnectivitySpokeLinkedInterconnectAttachments) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_NetworkConnectivitySpoke) validateSetConnectionParameters(val
 }
 
 func (j *jsiiProxy_NetworkConnectivitySpoke) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetworkConnectivitySpoke) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

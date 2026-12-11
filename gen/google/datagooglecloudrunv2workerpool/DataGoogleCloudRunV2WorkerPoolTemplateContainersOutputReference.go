@@ -37,6 +37,7 @@ type DataGoogleCloudRunV2WorkerPoolTemplateContainersOutputReference interface {
 	LivenessProbe() DataGoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeList
 	Name() *string
 	Resources() DataGoogleCloudRunV2WorkerPoolTemplateContainersResourcesList
+	SandboxLauncher() cdktf.IResolvable
 	StartupProbe() DataGoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeList
 	// Experimental.
 	TerraformAttribute() *string
@@ -212,6 +213,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateContainersOutputReferen
 	_jsii_.Get(
 		j,
 		"resources",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateContainersOutputReference) SandboxLauncher() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"sandboxLauncher",
 		&returns,
 	)
 	return returns

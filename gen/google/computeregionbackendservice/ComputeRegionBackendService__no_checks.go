@@ -84,6 +84,10 @@ func (c *jsiiProxy_ComputeRegionBackendService) validatePutCircuitBreakersParame
 	return nil
 }
 
+func (c *jsiiProxy_ComputeRegionBackendService) validatePutConnectionTrackingPolicyParameters(value *ComputeRegionBackendServiceConnectionTrackingPolicy) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionBackendService) validatePutConsistentHashParameters(value *ComputeRegionBackendServiceConsistentHash) error {
 	return nil
 }
@@ -164,6 +168,10 @@ func (j *jsiiProxy_ComputeRegionBackendService) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_ComputeRegionBackendService) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeRegionBackendService) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -225,6 +233,10 @@ func (j *jsiiProxy_ComputeRegionBackendService) validateSetRegionParameters(val 
 }
 
 func (j *jsiiProxy_ComputeRegionBackendService) validateSetSecurityPolicyParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService) validateSetServiceLbPolicyParameters(val *string) error {
 	return nil
 }
 

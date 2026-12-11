@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/servicedirectoryserviceiampolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy}.
 type ServiceDirectoryServiceIamPolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -364,7 +364,7 @@ func (j *jsiiProxy_ServiceDirectoryServiceIamPolicy) TerraformResourceType() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy} Resource.
 func NewServiceDirectoryServiceIamPolicy(scope constructs.Construct, id *string, config *ServiceDirectoryServiceIamPolicyConfig) ServiceDirectoryServiceIamPolicy {
 	_init_.Initialize()
 
@@ -382,7 +382,7 @@ func NewServiceDirectoryServiceIamPolicy(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy} Resource.
 func NewServiceDirectoryServiceIamPolicy_Override(s ServiceDirectoryServiceIamPolicy, scope constructs.Construct, id *string, config *ServiceDirectoryServiceIamPolicyConfig) {
 	_init_.Initialize()
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/oracledatabasecloudvmcluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster}.
 type OracleDatabaseCloudVmCluster interface {
 	cdktf.TerraformResource
 	BackupOdbSubnet() *string
@@ -37,6 +37,9 @@ type OracleDatabaseCloudVmCluster interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -51,6 +54,9 @@ type OracleDatabaseCloudVmCluster interface {
 	ExadataInfrastructure() *string
 	SetExadataInfrastructure(val *string)
 	ExadataInfrastructureInput() *string
+	ExascaleDbStorageVault() *string
+	SetExascaleDbStorageVault(val *string)
+	ExascaleDbStorageVaultInput() *string
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -62,6 +68,7 @@ type OracleDatabaseCloudVmCluster interface {
 	GcpOracleZone() *string
 	Id() *string
 	SetId(val *string)
+	IdentityConnector() OracleDatabaseCloudVmClusterIdentityConnectorList
 	IdInput() *string
 	Labels() *map[string]*string
 	SetLabels(val *map[string]*string)
@@ -79,6 +86,9 @@ type OracleDatabaseCloudVmCluster interface {
 	NetworkInput() *string
 	// The tree node.
 	Node() constructs.Node
+	OdbDnsZone() *string
+	SetOdbDnsZone(val *string)
+	OdbDnsZoneInput() *string
 	OdbNetwork() *string
 	SetOdbNetwork(val *string)
 	OdbNetworkInput() *string
@@ -157,11 +167,14 @@ type OracleDatabaseCloudVmCluster interface {
 	ResetBackupOdbSubnet()
 	ResetBackupSubnetCidr()
 	ResetCidr()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDisplayName()
+	ResetExascaleDbStorageVault()
 	ResetId()
 	ResetLabels()
 	ResetNetwork()
+	ResetOdbDnsZone()
 	ResetOdbNetwork()
 	ResetOdbSubnet()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -318,6 +331,26 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmCluster) DeletionProtection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -398,6 +431,26 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) ExadataInfrastructureInput() *s
 	return returns
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) ExascaleDbStorageVault() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exascaleDbStorageVault",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) ExascaleDbStorageVaultInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exascaleDbStorageVaultInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmCluster) ForEach() cdktf.ITerraformIterator {
 	var returns cdktf.ITerraformIterator
 	_jsii_.Get(
@@ -443,6 +496,16 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) Id() *string {
 	_jsii_.Get(
 		j,
 		"id",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) IdentityConnector() OracleDatabaseCloudVmClusterIdentityConnectorList {
+	var returns OracleDatabaseCloudVmClusterIdentityConnectorList
+	_jsii_.Get(
+		j,
+		"identityConnector",
 		&returns,
 	)
 	return returns
@@ -543,6 +606,26 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) OdbDnsZone() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"odbDnsZone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) OdbDnsZoneInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"odbDnsZoneInput",
 		&returns,
 	)
 	return returns
@@ -719,7 +802,7 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
 func NewOracleDatabaseCloudVmCluster(scope constructs.Construct, id *string, config *OracleDatabaseCloudVmClusterConfig) OracleDatabaseCloudVmCluster {
 	_init_.Initialize()
 
@@ -737,7 +820,7 @@ func NewOracleDatabaseCloudVmCluster(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Resource.
 func NewOracleDatabaseCloudVmCluster_Override(o OracleDatabaseCloudVmCluster, scope constructs.Construct, id *string, config *OracleDatabaseCloudVmClusterConfig) {
 	_init_.Initialize()
 
@@ -814,6 +897,17 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetDeletionProtection(val interface{}) {
 	if err := j.validateSetDeletionProtectionParameters(val); err != nil {
 		panic(err)
@@ -851,6 +945,17 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetExadataInfrastructure(val *st
 	_jsii_.Set(
 		j,
 		"exadataInfrastructure",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetExascaleDbStorageVault(val *string) {
+	if err := j.validateSetExascaleDbStorageVaultParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"exascaleDbStorageVault",
 		val,
 	)
 }
@@ -914,6 +1019,17 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetNetwork(val *string) {
 	_jsii_.Set(
 		j,
 		"network",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster)SetOdbDnsZone(val *string) {
+	if err := j.validateSetOdbDnsZoneParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"odbDnsZone",
 		val,
 	)
 }
@@ -1369,6 +1485,14 @@ func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetCidr() {
 	)
 }
 
+func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		o,
@@ -1381,6 +1505,14 @@ func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetDisplayName() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetDisplayName",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetExascaleDbStorageVault() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetExascaleDbStorageVault",
 		nil, // no parameters
 	)
 }
@@ -1405,6 +1537,14 @@ func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetNetwork() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetNetwork",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudVmCluster) ResetOdbDnsZone() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetOdbDnsZone",
 		nil, // no parameters
 	)
 }

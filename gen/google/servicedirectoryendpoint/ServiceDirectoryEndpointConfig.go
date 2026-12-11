@@ -21,17 +21,29 @@ type ServiceDirectoryEndpointConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The Resource ID must be 1-63 characters long, including digits, lowercase letters or the hyphen character.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#endpoint_id ServiceDirectoryEndpoint#endpoint_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#endpoint_id ServiceDirectoryEndpoint#endpoint_id}
 	EndpointId *string `field:"required" json:"endpointId" yaml:"endpointId"`
 	// The resource name of the service that this endpoint provides.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#service ServiceDirectoryEndpoint#service}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#service ServiceDirectoryEndpoint#service}
 	Service *string `field:"required" json:"service" yaml:"service"`
 	// IPv4 or IPv6 address of the endpoint.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#address ServiceDirectoryEndpoint#address}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#address ServiceDirectoryEndpoint#address}
 	Address *string `field:"optional" json:"address" yaml:"address"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#id ServiceDirectoryEndpoint#id}.
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#deletion_policy ServiceDirectoryEndpoint#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#id ServiceDirectoryEndpoint#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -43,21 +55,21 @@ type ServiceDirectoryEndpointConfig struct {
 	// up to 512 characters, spread across all key-value pairs.
 	// Metadata that goes beyond any these limits will be rejected.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#metadata ServiceDirectoryEndpoint#metadata}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#metadata ServiceDirectoryEndpoint#metadata}
 	Metadata *map[string]*string `field:"optional" json:"metadata" yaml:"metadata"`
 	// The URL to the network, such as projects/PROJECT_NUMBER/locations/global/networks/NETWORK_NAME.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#network ServiceDirectoryEndpoint#network}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#network ServiceDirectoryEndpoint#network}
 	Network *string `field:"optional" json:"network" yaml:"network"`
 	// Port that the endpoint is running on, must be in the range of [0, 65535].
 	//
 	// If unspecified, the default is 0.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#port ServiceDirectoryEndpoint#port}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#port ServiceDirectoryEndpoint#port}
 	Port *float64 `field:"optional" json:"port" yaml:"port"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/service_directory_endpoint#timeouts ServiceDirectoryEndpoint#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_endpoint#timeouts ServiceDirectoryEndpoint#timeouts}
 	Timeouts *ServiceDirectoryEndpointTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

@@ -76,6 +76,10 @@ func (j *jsiiProxy_MemorystoreInstanceZoneDistributionConfigOutputReference) val
 	return nil
 }
 
+func (j *jsiiProxy_MemorystoreInstanceZoneDistributionConfigOutputReference) validateSetZonesParameters(val *[]*string) error {
+	return nil
+}
+
 func validateNewMemorystoreInstanceZoneDistributionConfigOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

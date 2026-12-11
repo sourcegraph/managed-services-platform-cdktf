@@ -32,6 +32,8 @@ type DataGoogleComputeRegionBackendServiceLogConfigOutputReference interface {
 	SetInternalValue(val *DataGoogleComputeRegionBackendServiceLogConfig)
 	OptionalFields() *[]*string
 	OptionalMode() *string
+	RequestHeaders() DataGoogleComputeRegionBackendServiceLogConfigRequestHeadersList
+	ResponseHeaders() DataGoogleComputeRegionBackendServiceLogConfigResponseHeadersList
 	SampleRate() *float64
 	// Experimental.
 	TerraformAttribute() *string
@@ -155,6 +157,26 @@ func (j *jsiiProxy_DataGoogleComputeRegionBackendServiceLogConfigOutputReference
 	_jsii_.Get(
 		j,
 		"optionalMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeRegionBackendServiceLogConfigOutputReference) RequestHeaders() DataGoogleComputeRegionBackendServiceLogConfigRequestHeadersList {
+	var returns DataGoogleComputeRegionBackendServiceLogConfigRequestHeadersList
+	_jsii_.Get(
+		j,
+		"requestHeaders",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeRegionBackendServiceLogConfigOutputReference) ResponseHeaders() DataGoogleComputeRegionBackendServiceLogConfigResponseHeadersList {
+	var returns DataGoogleComputeRegionBackendServiceLogConfigResponseHeadersList
+	_jsii_.Get(
+		j,
+		"responseHeaders",
 		&returns,
 	)
 	return returns

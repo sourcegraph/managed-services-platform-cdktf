@@ -27,7 +27,7 @@ type LustreInstanceConfig struct {
 	// capacities](https://cloud.google.com/managed-lustre/docs/create-instance#performance-tiers)
 	// for specific minimums, maximums, and step sizes for each performance tier.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#capacity_gib LustreInstance#capacity_gib}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#capacity_gib LustreInstance#capacity_gib}
 	CapacityGib *string `field:"required" json:"capacityGib" yaml:"capacityGib"`
 	// The filesystem name for this instance.
 	//
@@ -35,7 +35,7 @@ type LustreInstanceConfig struct {
 	// tools, including when mounting the instance. Must be eight characters or
 	// less and can only contain letters and numbers.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#filesystem LustreInstance#filesystem}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#filesystem LustreInstance#filesystem}
 	Filesystem *string `field:"required" json:"filesystem" yaml:"filesystem"`
 	// The name of the Managed Lustre instance.
 	//
@@ -44,33 +44,45 @@ type LustreInstanceConfig struct {
 	// * Must be between 1-63 characters.
 	// * Must end with a number or a letter.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#instance_id LustreInstance#instance_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#instance_id LustreInstance#instance_id}
 	InstanceId *string `field:"required" json:"instanceId" yaml:"instanceId"`
 	// Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#location LustreInstance#location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#location LustreInstance#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
 	// The full name of the VPC network to which the instance is connected. Must be in the format 'projects/{project_id}/global/networks/{network_name}'.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#network LustreInstance#network}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#network LustreInstance#network}
 	Network *string `field:"required" json:"network" yaml:"network"`
 	// access_rules_options block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#access_rules_options LustreInstance#access_rules_options}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#access_rules_options LustreInstance#access_rules_options}
 	AccessRulesOptions *LustreInstanceAccessRulesOptions `field:"optional" json:"accessRulesOptions" yaml:"accessRulesOptions"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#deletion_policy LustreInstance#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// A user-readable description of the instance.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#description LustreInstance#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#description LustreInstance#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 	// dynamic_tier_options block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#dynamic_tier_options LustreInstance#dynamic_tier_options}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#dynamic_tier_options LustreInstance#dynamic_tier_options}
 	DynamicTierOptions *LustreInstanceDynamicTierOptions `field:"optional" json:"dynamicTierOptions" yaml:"dynamicTierOptions"`
 	// Indicates whether you want to enable support for GKE clients. By default, GKE clients are not supported.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#gke_support_enabled LustreInstance#gke_support_enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#gke_support_enabled LustreInstance#gke_support_enabled}
 	GkeSupportEnabled interface{} `field:"optional" json:"gkeSupportEnabled" yaml:"gkeSupportEnabled"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#id LustreInstance#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#id LustreInstance#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -83,18 +95,18 @@ type LustreInstanceConfig struct {
 	// The key format is:
 	// projects/{project}/locations/{location}/keyRings/{key_ring}/cryptoKeys/{key}
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#kms_key LustreInstance#kms_key}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#kms_key LustreInstance#kms_key}
 	KmsKey *string `field:"optional" json:"kmsKey" yaml:"kmsKey"`
 	// Labels as key value pairs.
 	//
 	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#labels LustreInstance#labels}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#labels LustreInstance#labels}
 	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
 	// maintenance_policy block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#maintenance_policy LustreInstance#maintenance_policy}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#maintenance_policy LustreInstance#maintenance_policy}
 	MaintenancePolicy *LustreInstanceMaintenancePolicy `field:"optional" json:"maintenancePolicy" yaml:"maintenancePolicy"`
 	// The throughput of the instance in MBps per TiB.
 	//
@@ -107,17 +119,32 @@ type LustreInstanceConfig struct {
 	// If the instance is using the Dynamic tier, this field must not be set or
 	// must be set to zero.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#per_unit_storage_throughput LustreInstance#per_unit_storage_throughput}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#per_unit_storage_throughput LustreInstance#per_unit_storage_throughput}
 	PerUnitStorageThroughput *string `field:"optional" json:"perUnitStorageThroughput" yaml:"perUnitStorageThroughput"`
 	// The placement policy name for the instance in the format of projects/{project}/locations/{location}/resourcePolicies/{resource_policy}.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#placement_policy LustreInstance#placement_policy}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#placement_policy LustreInstance#placement_policy}
 	PlacementPolicy *string `field:"optional" json:"placementPolicy" yaml:"placementPolicy"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#project LustreInstance#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#project LustreInstance#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
+	// The version to upgrade this instance to.
+	//
+	// Set this to the value reported in
+	// 'availableVersion', or to 'latest' to move to the newest version available
+	// at the time of the upgrade.
+	// This field cannot be set when the instance is created; new instances are
+	// always provisioned from the current release. It also cannot be changed in
+	// the same operation as 'capacityGib' or 'maintenancePolicy', and the
+	// instance must be ACTIVE and outside of the hour preceding a scheduled
+	// maintenance window.
+	// The API clears this field once the upgrade finishes, so it always reads
+	// back as empty on an idle instance.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#target_version LustreInstance#target_version}
+	TargetVersion *string `field:"optional" json:"targetVersion" yaml:"targetVersion"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/lustre_instance#timeouts LustreInstance#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/lustre_instance#timeouts LustreInstance#timeouts}
 	Timeouts *LustreInstanceTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

@@ -1,0 +1,34 @@
+//go:build no_runtime_type_checking
+
+package datagooglepubsubsubscription
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (d *jsiiProxy_DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaList) validateAllWithMapKeyParameters(mapKeyAttributeName *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaList) validateGetParameters(index *float64) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaList) validateResolveParameters(_context cdktf.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaList) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaList) validateSetTerraformResourceParameters(val cdktf.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaList) validateSetWrapsSetParameters(val *bool) error {
+	return nil
+}
+
+func validateNewDataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaListParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) error {
+	return nil
+}
+

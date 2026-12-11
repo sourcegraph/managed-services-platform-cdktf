@@ -32,6 +32,12 @@ type BigqueryConnectionCloudSqlCredentialOutputReference interface {
 	Password() *string
 	SetPassword(val *string)
 	PasswordInput() *string
+	PasswordWo() *string
+	SetPasswordWo(val *string)
+	PasswordWoInput() *string
+	PasswordWoVersion() *string
+	SetPasswordWoVersion(val *string)
+	PasswordWoVersionInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,6 +73,9 @@ type BigqueryConnectionCloudSqlCredentialOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetPassword()
+	ResetPasswordWo()
+	ResetPasswordWoVersion()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -147,6 +156,46 @@ func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) Password
 	_jsii_.Get(
 		j,
 		"passwordInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) PasswordWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) PasswordWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordWoInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) PasswordWoVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordWoVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) PasswordWoVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordWoVersionInput",
 		&returns,
 	)
 	return returns
@@ -260,6 +309,28 @@ func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference)SetPasswo
 	_jsii_.Set(
 		j,
 		"password",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference)SetPasswordWo(val *string) {
+	if err := j.validateSetPasswordWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"passwordWo",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference)SetPasswordWoVersion(val *string) {
+	if err := j.validateSetPasswordWoVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"passwordWoVersion",
 		val,
 	)
 }
@@ -481,6 +552,30 @@ func (b *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) Interpol
 	)
 
 	return returns
+}
+
+func (b *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) ResetPassword() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetPassword",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) ResetPasswordWo() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetPasswordWo",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) ResetPasswordWoVersion() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetPasswordWoVersion",
+		nil, // no parameters
+	)
 }
 
 func (b *jsiiProxy_BigqueryConnectionCloudSqlCredentialOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

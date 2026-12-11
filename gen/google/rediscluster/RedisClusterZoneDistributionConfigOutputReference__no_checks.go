@@ -76,6 +76,10 @@ func (j *jsiiProxy_RedisClusterZoneDistributionConfigOutputReference) validateSe
 	return nil
 }
 
+func (j *jsiiProxy_RedisClusterZoneDistributionConfigOutputReference) validateSetZonesParameters(val *[]*string) error {
+	return nil
+}
+
 func validateNewRedisClusterZoneDistributionConfigOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

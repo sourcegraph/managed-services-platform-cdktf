@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networkconnectivityhubiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_hub_iam_member google_network_connectivity_hub_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_connectivity_hub_iam_member google_network_connectivity_hub_iam_member}.
 type NetworkConnectivityHubIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -435,7 +435,7 @@ func (j *jsiiProxy_NetworkConnectivityHubIamMember) TerraformResourceType() *str
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_hub_iam_member google_network_connectivity_hub_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_connectivity_hub_iam_member google_network_connectivity_hub_iam_member} Resource.
 func NewNetworkConnectivityHubIamMember(scope constructs.Construct, id *string, config *NetworkConnectivityHubIamMemberConfig) NetworkConnectivityHubIamMember {
 	_init_.Initialize()
 
@@ -453,7 +453,7 @@ func NewNetworkConnectivityHubIamMember(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_hub_iam_member google_network_connectivity_hub_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_connectivity_hub_iam_member google_network_connectivity_hub_iam_member} Resource.
 func NewNetworkConnectivityHubIamMember_Override(n NetworkConnectivityHubIamMember, scope constructs.Construct, id *string, config *NetworkConnectivityHubIamMemberConfig) {
 	_init_.Initialize()
 

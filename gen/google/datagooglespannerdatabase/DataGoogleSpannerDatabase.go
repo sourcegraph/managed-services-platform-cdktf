@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglespannerdatabase/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/spanner_database google_spanner_database}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/spanner_database google_spanner_database}.
 type DataGoogleSpannerDatabase interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -23,6 +23,7 @@ type DataGoogleSpannerDatabase interface {
 	DatabaseDialect() *string
 	Ddl() *[]*string
 	DefaultTimeZone() *string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -174,6 +175,16 @@ func (j *jsiiProxy_DataGoogleSpannerDatabase) DefaultTimeZone() *string {
 	_jsii_.Get(
 		j,
 		"defaultTimeZone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSpannerDatabase) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -420,7 +431,7 @@ func (j *jsiiProxy_DataGoogleSpannerDatabase) VersionRetentionPeriod() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/spanner_database google_spanner_database} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/spanner_database google_spanner_database} Data Source.
 func NewDataGoogleSpannerDatabase(scope constructs.Construct, id *string, config *DataGoogleSpannerDatabaseConfig) DataGoogleSpannerDatabase {
 	_init_.Initialize()
 
@@ -438,7 +449,7 @@ func NewDataGoogleSpannerDatabase(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/spanner_database google_spanner_database} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/spanner_database google_spanner_database} Data Source.
 func NewDataGoogleSpannerDatabase_Override(d DataGoogleSpannerDatabase, scope constructs.Construct, id *string, config *DataGoogleSpannerDatabaseConfig) {
 	_init_.Initialize()
 

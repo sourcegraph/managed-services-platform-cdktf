@@ -101,6 +101,37 @@ func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputO
 	return nil
 }
 
+func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) validatePutToolCallInfoParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfo:
+		value := value.(*[]*DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfo)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfo:
+		value_ := value.([]*DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfo)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfo; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	if _context == nil {
 		return fmt.Errorf("parameter _context is required, but nil was provided")

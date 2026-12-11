@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networkconnectivityspoke/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_spoke google_network_connectivity_spoke}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_connectivity_spoke google_network_connectivity_spoke}.
 type NetworkConnectivitySpoke interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type NetworkConnectivitySpoke interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -41,6 +44,8 @@ type NetworkConnectivitySpoke interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	Gateway() NetworkConnectivitySpokeGatewayOutputReference
+	GatewayInput() *NetworkConnectivitySpokeGateway
 	Group() *string
 	SetGroup(val *string)
 	GroupInput() *string
@@ -144,13 +149,16 @@ type NetworkConnectivitySpoke interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutGateway(value *NetworkConnectivitySpokeGateway)
 	PutLinkedInterconnectAttachments(value *NetworkConnectivitySpokeLinkedInterconnectAttachments)
 	PutLinkedProducerVpcNetwork(value *NetworkConnectivitySpokeLinkedProducerVpcNetwork)
 	PutLinkedRouterApplianceInstances(value *NetworkConnectivitySpokeLinkedRouterApplianceInstances)
 	PutLinkedVpcNetwork(value *NetworkConnectivitySpokeLinkedVpcNetwork)
 	PutLinkedVpnTunnels(value *NetworkConnectivitySpokeLinkedVpnTunnels)
 	PutTimeouts(value *NetworkConnectivitySpokeTimeouts)
+	ResetDeletionPolicy()
 	ResetDescription()
+	ResetGateway()
 	ResetGroup()
 	ResetId()
 	ResetLabels()
@@ -232,6 +240,26 @@ func (j *jsiiProxy_NetworkConnectivitySpoke) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_NetworkConnectivitySpoke) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkConnectivitySpoke) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NetworkConnectivitySpoke) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -297,6 +325,26 @@ func (j *jsiiProxy_NetworkConnectivitySpoke) FriendlyUniqueId() *string {
 	_jsii_.Get(
 		j,
 		"friendlyUniqueId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkConnectivitySpoke) Gateway() NetworkConnectivitySpokeGatewayOutputReference {
+	var returns NetworkConnectivitySpokeGatewayOutputReference
+	_jsii_.Get(
+		j,
+		"gateway",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkConnectivitySpoke) GatewayInput() *NetworkConnectivitySpokeGateway {
+	var returns *NetworkConnectivitySpokeGateway
+	_jsii_.Get(
+		j,
+		"gatewayInput",
 		&returns,
 	)
 	return returns
@@ -693,7 +741,7 @@ func (j *jsiiProxy_NetworkConnectivitySpoke) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_spoke google_network_connectivity_spoke} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_connectivity_spoke google_network_connectivity_spoke} Resource.
 func NewNetworkConnectivitySpoke(scope constructs.Construct, id *string, config *NetworkConnectivitySpokeConfig) NetworkConnectivitySpoke {
 	_init_.Initialize()
 
@@ -711,7 +759,7 @@ func NewNetworkConnectivitySpoke(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_connectivity_spoke google_network_connectivity_spoke} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_connectivity_spoke google_network_connectivity_spoke} Resource.
 func NewNetworkConnectivitySpoke_Override(n NetworkConnectivitySpoke, scope constructs.Construct, id *string, config *NetworkConnectivitySpokeConfig) {
 	_init_.Initialize()
 
@@ -740,6 +788,17 @@ func (j *jsiiProxy_NetworkConnectivitySpoke)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkConnectivitySpoke)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1231,6 +1290,17 @@ func (n *jsiiProxy_NetworkConnectivitySpoke) OverrideLogicalId(newLogicalId *str
 	)
 }
 
+func (n *jsiiProxy_NetworkConnectivitySpoke) PutGateway(value *NetworkConnectivitySpokeGateway) {
+	if err := n.validatePutGatewayParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"putGateway",
+		[]interface{}{value},
+	)
+}
+
 func (n *jsiiProxy_NetworkConnectivitySpoke) PutLinkedInterconnectAttachments(value *NetworkConnectivitySpokeLinkedInterconnectAttachments) {
 	if err := n.validatePutLinkedInterconnectAttachmentsParameters(value); err != nil {
 		panic(err)
@@ -1297,10 +1367,26 @@ func (n *jsiiProxy_NetworkConnectivitySpoke) PutTimeouts(value *NetworkConnectiv
 	)
 }
 
+func (n *jsiiProxy_NetworkConnectivitySpoke) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NetworkConnectivitySpoke) ResetDescription() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkConnectivitySpoke) ResetGateway() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetGateway",
 		nil, // no parameters
 	)
 }

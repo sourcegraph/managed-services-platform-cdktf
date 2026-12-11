@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cloudsecuritycomplianceframework/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_security_compliance_framework google_cloud_security_compliance_framework}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_security_compliance_framework google_cloud_security_compliance_framework}.
 type CloudSecurityComplianceFramework interface {
 	cdktf.TerraformResource
 	Category() *[]*string
@@ -27,6 +27,9 @@ type CloudSecurityComplianceFramework interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -65,6 +68,9 @@ type CloudSecurityComplianceFramework interface {
 	Organization() *string
 	SetOrganization(val *string)
 	OrganizationInput() *string
+	Parent() *string
+	SetParent(val *string)
+	ParentInput() *string
 	// Experimental.
 	Provider() cdktf.TerraformProvider
 	// Experimental.
@@ -133,12 +139,15 @@ type CloudSecurityComplianceFramework interface {
 	PutCloudControlDetails(value interface{})
 	PutTimeouts(value *CloudSecurityComplianceFrameworkTimeouts)
 	ResetCloudControlDetails()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDisplayName()
 	ResetId()
+	ResetOrganization()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetParent()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -223,6 +232,26 @@ func (j *jsiiProxy_CloudSecurityComplianceFramework) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceFramework) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceFramework) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -428,6 +457,26 @@ func (j *jsiiProxy_CloudSecurityComplianceFramework) OrganizationInput() *string
 	return returns
 }
 
+func (j *jsiiProxy_CloudSecurityComplianceFramework) Parent() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"parent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceFramework) ParentInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"parentInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudSecurityComplianceFramework) Provider() cdktf.TerraformProvider {
 	var returns cdktf.TerraformProvider
 	_jsii_.Get(
@@ -549,7 +598,7 @@ func (j *jsiiProxy_CloudSecurityComplianceFramework) Type() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_security_compliance_framework google_cloud_security_compliance_framework} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_security_compliance_framework google_cloud_security_compliance_framework} Resource.
 func NewCloudSecurityComplianceFramework(scope constructs.Construct, id *string, config *CloudSecurityComplianceFrameworkConfig) CloudSecurityComplianceFramework {
 	_init_.Initialize()
 
@@ -567,7 +616,7 @@ func NewCloudSecurityComplianceFramework(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloud_security_compliance_framework google_cloud_security_compliance_framework} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_security_compliance_framework google_cloud_security_compliance_framework} Resource.
 func NewCloudSecurityComplianceFramework_Override(c CloudSecurityComplianceFramework, scope constructs.Construct, id *string, config *CloudSecurityComplianceFrameworkConfig) {
 	_init_.Initialize()
 
@@ -596,6 +645,17 @@ func (j *jsiiProxy_CloudSecurityComplianceFramework)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceFramework)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -689,6 +749,17 @@ func (j *jsiiProxy_CloudSecurityComplianceFramework)SetOrganization(val *string)
 	_jsii_.Set(
 		j,
 		"organization",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceFramework)SetParent(val *string) {
+	if err := j.validateSetParentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"parent",
 		val,
 	)
 }
@@ -1095,6 +1166,14 @@ func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetCloudControlDetails() 
 	)
 }
 
+func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1119,10 +1198,26 @@ func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetId() {
 	)
 }
 
+func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetOrganization() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetOrganization",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudSecurityComplianceFramework) ResetParent() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetParent",
 		nil, // no parameters
 	)
 }

@@ -1,0 +1,6 @@
+package datagoogleoracledatabasecloudvmclusters
+
+
+type DataGoogleOracleDatabaseCloudVmClustersCloudVmClustersIdentityConnector struct {
+}
+

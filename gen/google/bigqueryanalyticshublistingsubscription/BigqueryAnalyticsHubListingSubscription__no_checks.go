@@ -76,6 +76,10 @@ func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) validatePutDestinati
 	return nil
 }
 
+func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) validatePutDestinationPubsubSubscriptionParameters(value *BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) validatePutTimeoutsParameters(value *BigqueryAnalyticsHubListingSubscriptionTimeouts) error {
 	return nil
 }
@@ -105,6 +109,10 @@ func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) validateSetCountPara
 }
 
 func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) validateSetDataExchangeIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

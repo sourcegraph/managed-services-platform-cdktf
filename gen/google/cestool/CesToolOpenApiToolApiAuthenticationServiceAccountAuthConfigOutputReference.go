@@ -29,6 +29,7 @@ type CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference 
 	Fqn() *string
 	InternalValue() *CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig
 	SetInternalValue(val *CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig)
+	Scopes() *[]*string
 	ServiceAccount() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -122,6 +123,16 @@ func (j *jsiiProxy_CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigOu
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference) Scopes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"scopes",
 		&returns,
 	)
 	return returns

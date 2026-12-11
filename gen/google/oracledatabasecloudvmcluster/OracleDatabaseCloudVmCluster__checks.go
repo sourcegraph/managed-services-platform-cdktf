@@ -388,6 +388,14 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetCountParameters(val 
 	return nil
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetDeletionProtectionParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -417,6 +425,14 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetDisplayNameParameter
 }
 
 func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetExadataInfrastructureParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetExascaleDbStorageVaultParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
@@ -457,6 +473,14 @@ func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetLocationParameters(v
 }
 
 func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetNetworkParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmCluster) validateSetOdbDnsZoneParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

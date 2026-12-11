@@ -33,6 +33,7 @@ type CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference interface {
 	InputVariableMapping() cdktf.StringMap
 	InternalValue() *CesAppVersionSnapshotAgentsRemoteDialogflowAgent
 	SetInternalValue(val *CesAppVersionSnapshotAgentsRemoteDialogflowAgent)
+	LanguageCodeVariable() *string
 	OutputVariableMapping() cdktf.StringMap
 	// Experimental.
 	TerraformAttribute() *string
@@ -166,6 +167,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReferen
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference) LanguageCodeVariable() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"languageCodeVariable",
 		&returns,
 	)
 	return returns

@@ -1,0 +1,6 @@
+package backupdrautoprotectionpolicybinding
+
+
+type BackupDrAutoProtectionPolicyBindingBindingEvaluationSummary struct {
+}
+

@@ -124,6 +124,10 @@ func (j *jsiiProxy_Cloudbuildv2Connection) validateSetCountParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_Cloudbuildv2Connection) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_Cloudbuildv2Connection) validateSetDisabledParameters(val interface{}) error {
 	return nil
 }

@@ -35,6 +35,9 @@ type CesAgentAfterToolCallbacksOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	ProactiveExecutionEnabled() interface{}
+	SetProactiveExecutionEnabled(val interface{})
+	ProactiveExecutionEnabledInput() interface{}
 	PythonCode() *string
 	SetPythonCode(val *string)
 	PythonCodeInput() *string
@@ -72,6 +75,7 @@ type CesAgentAfterToolCallbacksOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetDescription()
 	ResetDisabled()
+	ResetProactiveExecutionEnabled()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -172,6 +176,26 @@ func (j *jsiiProxy_CesAgentAfterToolCallbacksOutputReference) InternalValue() in
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAgentAfterToolCallbacksOutputReference) ProactiveExecutionEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"proactiveExecutionEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAgentAfterToolCallbacksOutputReference) ProactiveExecutionEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"proactiveExecutionEnabledInput",
 		&returns,
 	)
 	return returns
@@ -296,6 +320,17 @@ func (j *jsiiProxy_CesAgentAfterToolCallbacksOutputReference)SetInternalValue(va
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesAgentAfterToolCallbacksOutputReference)SetProactiveExecutionEnabled(val interface{}) {
+	if err := j.validateSetProactiveExecutionEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"proactiveExecutionEnabled",
 		val,
 	)
 }
@@ -531,6 +566,14 @@ func (c *jsiiProxy_CesAgentAfterToolCallbacksOutputReference) ResetDisabled() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetDisabled",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesAgentAfterToolCallbacksOutputReference) ResetProactiveExecutionEnabled() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetProactiveExecutionEnabled",
 		nil, // no parameters
 	)
 }

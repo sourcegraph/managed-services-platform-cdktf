@@ -37,9 +37,14 @@ type ModelArmorTemplateTemplateMetadataOutputReference interface {
 	CustomPromptSafetyErrorMessage() *string
 	SetCustomPromptSafetyErrorMessage(val *string)
 	CustomPromptSafetyErrorMessageInput() *string
+	DataResidencyCompliant() interface{}
+	SetDataResidencyCompliant(val interface{})
+	DataResidencyCompliantInput() interface{}
 	EnforcementType() *string
 	SetEnforcementType(val *string)
 	EnforcementTypeInput() *string
+	FilterVersionSelector() ModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference
+	FilterVersionSelectorInput() *ModelArmorTemplateTemplateMetadataFilterVersionSelector
 	// Experimental.
 	Fqn() *string
 	IgnorePartialInvocationFailures() interface{}
@@ -53,6 +58,9 @@ type ModelArmorTemplateTemplateMetadataOutputReference interface {
 	LogTemplateOperations() interface{}
 	SetLogTemplateOperations(val interface{})
 	LogTemplateOperationsInput() interface{}
+	Modalities() *[]*string
+	SetModalities(val *[]*string)
+	ModalitiesInput() *[]*string
 	MultiLanguageDetection() ModelArmorTemplateTemplateMetadataMultiLanguageDetectionOutputReference
 	MultiLanguageDetectionInput() *ModelArmorTemplateTemplateMetadataMultiLanguageDetection
 	// Experimental.
@@ -87,15 +95,19 @@ type ModelArmorTemplateTemplateMetadataOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutFilterVersionSelector(value *ModelArmorTemplateTemplateMetadataFilterVersionSelector)
 	PutMultiLanguageDetection(value *ModelArmorTemplateTemplateMetadataMultiLanguageDetection)
 	ResetCustomLlmResponseSafetyErrorCode()
 	ResetCustomLlmResponseSafetyErrorMessage()
 	ResetCustomPromptSafetyErrorCode()
 	ResetCustomPromptSafetyErrorMessage()
+	ResetDataResidencyCompliant()
 	ResetEnforcementType()
+	ResetFilterVersionSelector()
 	ResetIgnorePartialInvocationFailures()
 	ResetLogSanitizeOperations()
 	ResetLogTemplateOperations()
+	ResetModalities()
 	ResetMultiLanguageDetection()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -222,6 +234,26 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) CustomProm
 	return returns
 }
 
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) DataResidencyCompliant() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"dataResidencyCompliant",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) DataResidencyCompliantInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"dataResidencyCompliantInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) EnforcementType() *string {
 	var returns *string
 	_jsii_.Get(
@@ -237,6 +269,26 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) Enforcemen
 	_jsii_.Get(
 		j,
 		"enforcementTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) FilterVersionSelector() ModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference {
+	var returns ModelArmorTemplateTemplateMetadataFilterVersionSelectorOutputReference
+	_jsii_.Get(
+		j,
+		"filterVersionSelector",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) FilterVersionSelectorInput() *ModelArmorTemplateTemplateMetadataFilterVersionSelector {
+	var returns *ModelArmorTemplateTemplateMetadataFilterVersionSelector
+	_jsii_.Get(
+		j,
+		"filterVersionSelectorInput",
 		&returns,
 	)
 	return returns
@@ -317,6 +369,26 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) LogTemplat
 	_jsii_.Get(
 		j,
 		"logTemplateOperationsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) Modalities() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"modalities",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ModalitiesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"modalitiesInput",
 		&returns,
 	)
 	return returns
@@ -456,6 +528,17 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference)SetCustomPr
 	)
 }
 
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference)SetDataResidencyCompliant(val interface{}) {
+	if err := j.validateSetDataResidencyCompliantParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dataResidencyCompliant",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference)SetEnforcementType(val *string) {
 	if err := j.validateSetEnforcementTypeParameters(val); err != nil {
 		panic(err)
@@ -507,6 +590,17 @@ func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference)SetLogTempl
 	_jsii_.Set(
 		j,
 		"logTemplateOperations",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference)SetModalities(val *[]*string) {
+	if err := j.validateSetModalitiesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"modalities",
 		val,
 	)
 }
@@ -719,6 +813,17 @@ func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) Interpolat
 	return returns
 }
 
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) PutFilterVersionSelector(value *ModelArmorTemplateTemplateMetadataFilterVersionSelector) {
+	if err := m.validatePutFilterVersionSelectorParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putFilterVersionSelector",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) PutMultiLanguageDetection(value *ModelArmorTemplateTemplateMetadataMultiLanguageDetection) {
 	if err := m.validatePutMultiLanguageDetectionParameters(value); err != nil {
 		panic(err)
@@ -762,10 +867,26 @@ func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetCusto
 	)
 }
 
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetDataResidencyCompliant() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetDataResidencyCompliant",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetEnforcementType() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetEnforcementType",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetFilterVersionSelector() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetFilterVersionSelector",
 		nil, // no parameters
 	)
 }
@@ -790,6 +911,14 @@ func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetLogTe
 	_jsii_.InvokeVoid(
 		m,
 		"resetLogTemplateOperations",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_ModelArmorTemplateTemplateMetadataOutputReference) ResetModalities() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetModalities",
 		nil, // no parameters
 	)
 }

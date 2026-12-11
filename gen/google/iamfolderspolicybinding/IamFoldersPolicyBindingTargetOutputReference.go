@@ -32,6 +32,9 @@ type IamFoldersPolicyBindingTargetOutputReference interface {
 	PrincipalSet() *string
 	SetPrincipalSet(val *string)
 	PrincipalSetInput() *string
+	Resource() *string
+	SetResource(val *string)
+	ResourceInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -65,6 +68,7 @@ type IamFoldersPolicyBindingTargetOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetPrincipalSet()
+	ResetResource()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -145,6 +149,26 @@ func (j *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference) PrincipalSetInp
 	_jsii_.Get(
 		j,
 		"principalSetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference) Resource() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"resource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference) ResourceInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"resourceInput",
 		&returns,
 	)
 	return returns
@@ -238,6 +262,17 @@ func (j *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference)SetPrincipalSet(
 	_jsii_.Set(
 		j,
 		"principalSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference)SetResource(val *string) {
+	if err := j.validateSetResourceParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"resource",
 		val,
 	)
 }
@@ -454,6 +489,14 @@ func (i *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference) ResetPrincipalS
 	_jsii_.InvokeVoid(
 		i,
 		"resetPrincipalSet",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamFoldersPolicyBindingTargetOutputReference) ResetResource() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetResource",
 		nil, // no parameters
 	)
 }

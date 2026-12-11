@@ -112,6 +112,10 @@ func (j *jsiiProxy_ComputeServiceAttachment) validateSetCountParameters(val inte
 	return nil
 }
 
+func (j *jsiiProxy_ComputeServiceAttachment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeServiceAttachment) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -133,6 +137,10 @@ func (j *jsiiProxy_ComputeServiceAttachment) validateSetLifecycleParameters(val 
 }
 
 func (j *jsiiProxy_ComputeServiceAttachment) validateSetNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeServiceAttachment) validateSetNatIpsPerEndpointParameters(val *float64) error {
 	return nil
 }
 

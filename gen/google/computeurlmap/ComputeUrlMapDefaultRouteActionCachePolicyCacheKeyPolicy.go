@@ -14,7 +14,7 @@ type ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy struct {
 	// includedQueryParameters to define which parameters should be part of
 	// the cache key.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#excluded_query_parameters ComputeUrlMap#excluded_query_parameters}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#excluded_query_parameters ComputeUrlMap#excluded_query_parameters}
 	ExcludedQueryParameters *[]*string `field:"optional" json:"excludedQueryParameters" yaml:"excludedQueryParameters"`
 	// Allows HTTP cookies (by name) to be used in the cache key.
 	//
@@ -26,11 +26,11 @@ type ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy struct {
 	// Buckets will result in a configuration error. Up to 5 cookie names can
 	// be specified.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#included_cookie_names ComputeUrlMap#included_cookie_names}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#included_cookie_names ComputeUrlMap#included_cookie_names}
 	IncludedCookieNames *[]*string `field:"optional" json:"includedCookieNames" yaml:"includedCookieNames"`
 	// Allows HTTP request headers (by name) to be used in the cache key.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#included_header_names ComputeUrlMap#included_header_names}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#included_header_names ComputeUrlMap#included_header_names}
 	IncludedHeaderNames *[]*string `field:"optional" json:"includedHeaderNames" yaml:"includedHeaderNames"`
 	// Names of query string parameters to include in cache keys.
 	//
@@ -39,7 +39,7 @@ type ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy struct {
 	// or excludedQueryParameters, not both. '&' and '=' will be percent
 	// encoded and not treated as delimiters.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#included_query_parameters ComputeUrlMap#included_query_parameters}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#included_query_parameters ComputeUrlMap#included_query_parameters}
 	IncludedQueryParameters *[]*string `field:"optional" json:"includedQueryParameters" yaml:"includedQueryParameters"`
 	// If true, requests to different hosts will be cached separately.
 	//
@@ -50,7 +50,7 @@ type ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy struct {
 	// a route that points exclusively to Backend Buckets will result in a
 	// configuration error.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#include_host ComputeUrlMap#include_host}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#include_host ComputeUrlMap#include_host}
 	IncludeHost interface{} `field:"optional" json:"includeHost" yaml:"includeHost"`
 	// If true, http and https requests will be cached separately.
 	//
@@ -61,7 +61,7 @@ type ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy struct {
 	// route that points exclusively to Backend Buckets will result in a
 	// configuration error.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#include_protocol ComputeUrlMap#include_protocol}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#include_protocol ComputeUrlMap#include_protocol}
 	IncludeProtocol interface{} `field:"optional" json:"includeProtocol" yaml:"includeProtocol"`
 	// If true, include query string parameters in the cache key according to includedQueryParameters and excludedQueryParameters.
 	//
@@ -74,7 +74,7 @@ type ComputeUrlMapDefaultRouteActionCachePolicyCacheKeyPolicy struct {
 	// includedQueryParameters to define which parameters should be part of
 	// the cache key.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_url_map#include_query_string ComputeUrlMap#include_query_string}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_url_map#include_query_string ComputeUrlMap#include_query_string}
 	IncludeQueryString interface{} `field:"optional" json:"includeQueryString" yaml:"includeQueryString"`
 }
 

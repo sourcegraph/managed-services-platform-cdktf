@@ -215,7 +215,40 @@ func (c *jsiiProxy_CesDeployment) validatePutChannelProfileParameters(value *Ces
 	return nil
 }
 
+func (c *jsiiProxy_CesDeployment) validatePutInstagramCredentialsParameters(value *CesDeploymentInstagramCredentials) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CesDeployment) validatePutModelSettingsParameters(value *CesDeploymentModelSettings) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_CesDeployment) validatePutTimeoutsParameters(value *CesDeploymentTimeouts) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CesDeployment) validatePutWhatsappCredentialsParameters(value *CesDeploymentWhatsappCredentials) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -372,6 +405,14 @@ func (j *jsiiProxy_CesDeployment) validateSetCountParameters(val interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_CesDeployment) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CesDeployment) validateSetDisplayNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -397,6 +438,14 @@ func (j *jsiiProxy_CesDeployment) validateSetLifecycleParameters(val *cdktf.Terr
 }
 
 func (j *jsiiProxy_CesDeployment) validateSetLocationParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CesDeployment) validateSetModalityParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

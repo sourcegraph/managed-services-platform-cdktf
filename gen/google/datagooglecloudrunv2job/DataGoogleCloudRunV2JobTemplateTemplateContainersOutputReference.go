@@ -37,6 +37,7 @@ type DataGoogleCloudRunV2JobTemplateTemplateContainersOutputReference interface 
 	Name() *string
 	Ports() DataGoogleCloudRunV2JobTemplateTemplateContainersPortsList
 	Resources() DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesList
+	SandboxLauncher() cdktf.IResolvable
 	StartupProbe() DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeList
 	// Experimental.
 	TerraformAttribute() *string
@@ -212,6 +213,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2JobTemplateTemplateContainersOutputRefere
 	_jsii_.Get(
 		j,
 		"resources",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2JobTemplateTemplateContainersOutputReference) SandboxLauncher() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"sandboxLauncher",
 		&returns,
 	)
 	return returns

@@ -1,0 +1,21 @@
+package datalosspreventioncontentpolicy
+
+
+type DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType struct {
+	// Name of the information type.
+	//
+	// Either a name of your choosing when creating a CustomInfoType, or one of the names listed
+	// at https://cloud.google.com/dlp/docs/infotypes-reference when specifying a built-in type.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/data_loss_prevention_content_policy#name DataLossPreventionContentPolicy#name}
+	Name *string `field:"required" json:"name" yaml:"name"`
+	// sensitivity_score block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/data_loss_prevention_content_policy#sensitivity_score DataLossPreventionContentPolicy#sensitivity_score}
+	SensitivityScore *DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore `field:"optional" json:"sensitivityScore" yaml:"sensitivityScore"`
+	// Version name for this InfoType.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/data_loss_prevention_content_policy#version DataLossPreventionContentPolicy#version}
+	Version *string `field:"optional" json:"version" yaml:"version"`
+}
+

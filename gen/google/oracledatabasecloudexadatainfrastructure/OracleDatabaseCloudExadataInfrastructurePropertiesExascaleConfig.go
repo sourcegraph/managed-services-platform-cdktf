@@ -1,0 +1,6 @@
+package oracledatabasecloudexadatainfrastructure
+
+
+type OracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfig struct {
+}
+
