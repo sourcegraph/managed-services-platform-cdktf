@@ -96,6 +96,10 @@ func (b *jsiiProxy_BigqueryConnection) validatePutConfigurationParameters(value 
 	return nil
 }
 
+func (b *jsiiProxy_BigqueryConnection) validatePutSalesforceDataCloudParameters(value *BigqueryConnectionSalesforceDataCloud) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryConnection) validatePutSparkParameters(value *BigqueryConnectionSpark) error {
 	return nil
 }
@@ -129,6 +133,10 @@ func (j *jsiiProxy_BigqueryConnection) validateSetConnectionIdParameters(val *st
 }
 
 func (j *jsiiProxy_BigqueryConnection) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryConnection) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

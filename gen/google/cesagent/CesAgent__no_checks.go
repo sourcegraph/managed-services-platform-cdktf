@@ -104,6 +104,10 @@ func (c *jsiiProxy_CesAgent) validatePutModelSettingsParameters(value *CesAgentM
 	return nil
 }
 
+func (c *jsiiProxy_CesAgent) validatePutRemoteA2AAgentParameters(value *CesAgentRemoteA2AAgent) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesAgent) validatePutRemoteDialogflowAgentParameters(value *CesAgentRemoteDialogflowAgent) error {
 	return nil
 }
@@ -113,6 +117,10 @@ func (c *jsiiProxy_CesAgent) validatePutTimeoutsParameters(value *CesAgentTimeou
 }
 
 func (c *jsiiProxy_CesAgent) validatePutToolsetsParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesAgent) validatePutTransferRulesParameters(value interface{}) error {
 	return nil
 }
 
@@ -149,6 +157,10 @@ func (j *jsiiProxy_CesAgent) validateSetConnectionParameters(val interface{}) er
 }
 
 func (j *jsiiProxy_CesAgent) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CesAgent) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

@@ -353,6 +353,14 @@ func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetCustomFeaturesParameters(v
 	return nil
 }
 
+func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -386,6 +394,14 @@ func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetMinTlsVersionParameters(va
 }
 
 func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetNameParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_ComputeRegionSslPolicy) validateSetPostQuantumKeyExchangeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

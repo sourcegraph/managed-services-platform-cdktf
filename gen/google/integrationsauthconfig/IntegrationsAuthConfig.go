@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/integrationsauthconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integrations_auth_config google_integrations_auth_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integrations_auth_config google_integrations_auth_config}.
 type IntegrationsAuthConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -32,6 +32,9 @@ type IntegrationsAuthConfig interface {
 	CredentialType() *string
 	DecryptedCredential() IntegrationsAuthConfigDecryptedCredentialOutputReference
 	DecryptedCredentialInput() *IntegrationsAuthConfigDecryptedCredential
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -147,6 +150,7 @@ type IntegrationsAuthConfig interface {
 	PutTimeouts(value *IntegrationsAuthConfigTimeouts)
 	ResetClientCertificate()
 	ResetDecryptedCredential()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetExpiryNotificationDuration()
 	ResetId()
@@ -290,6 +294,26 @@ func (j *jsiiProxy_IntegrationsAuthConfig) DecryptedCredentialInput() *Integrati
 	_jsii_.Get(
 		j,
 		"decryptedCredentialInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationsAuthConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationsAuthConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -666,7 +690,7 @@ func (j *jsiiProxy_IntegrationsAuthConfig) VisibilityInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integrations_auth_config google_integrations_auth_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integrations_auth_config google_integrations_auth_config} Resource.
 func NewIntegrationsAuthConfig(scope constructs.Construct, id *string, config *IntegrationsAuthConfigConfig) IntegrationsAuthConfig {
 	_init_.Initialize()
 
@@ -684,7 +708,7 @@ func NewIntegrationsAuthConfig(scope constructs.Construct, id *string, config *I
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integrations_auth_config google_integrations_auth_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integrations_auth_config google_integrations_auth_config} Resource.
 func NewIntegrationsAuthConfig_Override(i IntegrationsAuthConfig, scope constructs.Construct, id *string, config *IntegrationsAuthConfigConfig) {
 	_init_.Initialize()
 
@@ -713,6 +737,17 @@ func (j *jsiiProxy_IntegrationsAuthConfig)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationsAuthConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1249,6 +1284,14 @@ func (i *jsiiProxy_IntegrationsAuthConfig) ResetDecryptedCredential() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetDecryptedCredential",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationsAuthConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

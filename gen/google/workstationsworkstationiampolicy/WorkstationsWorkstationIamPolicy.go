@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/workstationsworkstationiampolicy/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workstations_workstation_iam_policy google_workstations_workstation_iam_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/workstations_workstation_iam_policy google_workstations_workstation_iam_policy}.
 type WorkstationsWorkstationIamPolicy interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -458,7 +458,7 @@ func (j *jsiiProxy_WorkstationsWorkstationIamPolicy) WorkstationIdInput() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workstations_workstation_iam_policy google_workstations_workstation_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/workstations_workstation_iam_policy google_workstations_workstation_iam_policy} Resource.
 func NewWorkstationsWorkstationIamPolicy(scope constructs.Construct, id *string, config *WorkstationsWorkstationIamPolicyConfig) WorkstationsWorkstationIamPolicy {
 	_init_.Initialize()
 
@@ -476,7 +476,7 @@ func NewWorkstationsWorkstationIamPolicy(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/workstations_workstation_iam_policy google_workstations_workstation_iam_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/workstations_workstation_iam_policy google_workstations_workstation_iam_policy} Resource.
 func NewWorkstationsWorkstationIamPolicy_Override(w WorkstationsWorkstationIamPolicy, scope constructs.Construct, id *string, config *WorkstationsWorkstationIamPolicyConfig) {
 	_init_.Initialize()
 

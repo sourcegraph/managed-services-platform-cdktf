@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/osloginsshpublickey/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/os_login_ssh_public_key google_os_login_ssh_public_key}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/os_login_ssh_public_key google_os_login_ssh_public_key}.
 type OsLoginSshPublicKey interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type OsLoginSshPublicKey interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -120,6 +123,7 @@ type OsLoginSshPublicKey interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *OsLoginSshPublicKeyTimeouts)
+	ResetDeletionPolicy()
 	ResetExpirationTimeUsec()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -180,6 +184,26 @@ func (j *jsiiProxy_OsLoginSshPublicKey) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OsLoginSshPublicKey) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OsLoginSshPublicKey) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -436,7 +460,7 @@ func (j *jsiiProxy_OsLoginSshPublicKey) UserInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/os_login_ssh_public_key google_os_login_ssh_public_key} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/os_login_ssh_public_key google_os_login_ssh_public_key} Resource.
 func NewOsLoginSshPublicKey(scope constructs.Construct, id *string, config *OsLoginSshPublicKeyConfig) OsLoginSshPublicKey {
 	_init_.Initialize()
 
@@ -454,7 +478,7 @@ func NewOsLoginSshPublicKey(scope constructs.Construct, id *string, config *OsLo
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/os_login_ssh_public_key google_os_login_ssh_public_key} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/os_login_ssh_public_key google_os_login_ssh_public_key} Resource.
 func NewOsLoginSshPublicKey_Override(o OsLoginSshPublicKey, scope constructs.Construct, id *string, config *OsLoginSshPublicKeyConfig) {
 	_init_.Initialize()
 
@@ -483,6 +507,17 @@ func (j *jsiiProxy_OsLoginSshPublicKey)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OsLoginSshPublicKey)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -949,6 +984,14 @@ func (o *jsiiProxy_OsLoginSshPublicKey) PutTimeouts(value *OsLoginSshPublicKeyTi
 		o,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_OsLoginSshPublicKey) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

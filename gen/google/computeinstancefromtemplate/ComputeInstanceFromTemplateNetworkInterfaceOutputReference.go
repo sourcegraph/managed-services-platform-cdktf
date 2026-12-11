@@ -29,6 +29,9 @@ type ComputeInstanceFromTemplateNetworkInterfaceOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EnableVpcScopedDns() interface{}
+	SetEnableVpcScopedDns(val interface{})
+	EnableVpcScopedDnsInput() interface{}
 	// Experimental.
 	Fqn() *string
 	IgmpQuery() *string
@@ -62,6 +65,9 @@ type ComputeInstanceFromTemplateNetworkInterfaceOutputReference interface {
 	QueueCount() *float64
 	SetQueueCount(val *float64)
 	QueueCountInput() *float64
+	ServiceClassId() *string
+	SetServiceClassId(val *string)
+	ServiceClassIdInput() *string
 	StackType() *string
 	SetStackType(val *string)
 	StackTypeInput() *string
@@ -111,6 +117,7 @@ type ComputeInstanceFromTemplateNetworkInterfaceOutputReference interface {
 	PutIpv6AccessConfig(value interface{})
 	ResetAccessConfig()
 	ResetAliasIpRange()
+	ResetEnableVpcScopedDns()
 	ResetIgmpQuery()
 	ResetInternalIpv6PrefixLength()
 	ResetIpv6AccessConfig()
@@ -120,6 +127,7 @@ type ComputeInstanceFromTemplateNetworkInterfaceOutputReference interface {
 	ResetNetworkIp()
 	ResetNicType()
 	ResetQueueCount()
+	ResetServiceClassId()
 	ResetStackType()
 	ResetSubnetwork()
 	ResetSubnetworkProject()
@@ -204,6 +212,26 @@ func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) C
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) EnableVpcScopedDns() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableVpcScopedDns",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) EnableVpcScopedDnsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableVpcScopedDnsInput",
 		&returns,
 	)
 	return returns
@@ -439,6 +467,26 @@ func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) Q
 	return returns
 }
 
+func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) ServiceClassId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceClassId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) ServiceClassIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceClassIdInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) StackType() *string {
 	var returns *string
 	_jsii_.Get(
@@ -589,6 +637,17 @@ func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference)Se
 	)
 }
 
+func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference)SetEnableVpcScopedDns(val interface{}) {
+	if err := j.validateSetEnableVpcScopedDnsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enableVpcScopedDns",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference)SetIgmpQuery(val *string) {
 	if err := j.validateSetIgmpQueryParameters(val); err != nil {
 		panic(err)
@@ -684,6 +743,17 @@ func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference)Se
 	_jsii_.Set(
 		j,
 		"queueCount",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference)SetServiceClassId(val *string) {
+	if err := j.validateSetServiceClassIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceClassId",
 		val,
 	)
 }
@@ -989,6 +1059,14 @@ func (c *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) R
 	)
 }
 
+func (c *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) ResetEnableVpcScopedDns() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetEnableVpcScopedDns",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) ResetIgmpQuery() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1057,6 +1135,14 @@ func (c *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) R
 	_jsii_.InvokeVoid(
 		c,
 		"resetQueueCount",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInstanceFromTemplateNetworkInterfaceOutputReference) ResetServiceClassId() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetServiceClassId",
 		nil, // no parameters
 	)
 }

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/geminigeminigcpenablementsetting/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting}.
 type GeminiGeminiGcpEnablementSetting interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type GeminiGeminiGcpEnablementSetting interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -44,9 +47,18 @@ type GeminiGeminiGcpEnablementSetting interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	GcsBucket() *string
+	SetGcsBucket(val *string)
+	GcsBucketInput() *string
+	GeminiEnterpriseProject() *string
+	SetGeminiEnterpriseProject(val *string)
+	GeminiEnterpriseProjectInput() *string
 	GeminiGcpEnablementSettingId() *string
 	SetGeminiGcpEnablementSettingId(val *string)
 	GeminiGcpEnablementSettingIdInput() *string
+	HasCustomInstructions() interface{}
+	SetHasCustomInstructions(val interface{})
+	HasCustomInstructionsInput() interface{}
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
@@ -60,6 +72,9 @@ type GeminiGeminiGcpEnablementSetting interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	MutationsEnabled() interface{}
+	SetMutationsEnabled(val interface{})
+	MutationsEnabledInput() interface{}
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
@@ -76,6 +91,9 @@ type GeminiGeminiGcpEnablementSetting interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	ReleaseChannel() *string
+	SetReleaseChannel(val *string)
+	ReleaseChannelInput() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	TerraformLabels() cdktf.StringMap
@@ -133,14 +151,20 @@ type GeminiGeminiGcpEnablementSetting interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *GeminiGeminiGcpEnablementSettingTimeouts)
+	ResetDeletionPolicy()
 	ResetDisableWebGrounding()
 	ResetEnableCustomerDataSharing()
+	ResetGcsBucket()
+	ResetGeminiEnterpriseProject()
+	ResetHasCustomInstructions()
 	ResetId()
 	ResetLabels()
+	ResetMutationsEnabled()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetReleaseChannel()
 	ResetTimeouts()
 	ResetWebGroundingType()
 	SynthesizeAttributes() *map[string]interface{}
@@ -206,6 +230,26 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -301,6 +345,46 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) FriendlyUniqueId() *string 
 	return returns
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GcsBucket() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gcsBucket",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GcsBucketInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gcsBucketInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GeminiEnterpriseProject() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"geminiEnterpriseProject",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GeminiEnterpriseProjectInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"geminiEnterpriseProjectInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GeminiGcpEnablementSettingId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -316,6 +400,26 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GeminiGcpEnablementSettingI
 	_jsii_.Get(
 		j,
 		"geminiGcpEnablementSettingIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) HasCustomInstructions() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hasCustomInstructions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) HasCustomInstructionsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hasCustomInstructionsInput",
 		&returns,
 	)
 	return returns
@@ -391,6 +495,26 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) LocationInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) MutationsEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"mutationsEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) MutationsEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"mutationsEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) Name() *string {
 	var returns *string
 	_jsii_.Get(
@@ -456,6 +580,26 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) RawOverrides() interface{} 
 	_jsii_.Get(
 		j,
 		"rawOverrides",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) ReleaseChannel() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"releaseChannel",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) ReleaseChannelInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"releaseChannelInput",
 		&returns,
 	)
 	return returns
@@ -552,7 +696,7 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) WebGroundingTypeInput() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
 func NewGeminiGeminiGcpEnablementSetting(scope constructs.Construct, id *string, config *GeminiGeminiGcpEnablementSettingConfig) GeminiGeminiGcpEnablementSetting {
 	_init_.Initialize()
 
@@ -570,7 +714,7 @@ func NewGeminiGeminiGcpEnablementSetting(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
 func NewGeminiGeminiGcpEnablementSetting_Override(g GeminiGeminiGcpEnablementSetting, scope constructs.Construct, id *string, config *GeminiGeminiGcpEnablementSettingConfig) {
 	_init_.Initialize()
 
@@ -599,6 +743,17 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -641,6 +796,28 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetForEach(val cdktf.ITerraf
 	)
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetGcsBucket(val *string) {
+	if err := j.validateSetGcsBucketParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"gcsBucket",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetGeminiEnterpriseProject(val *string) {
+	if err := j.validateSetGeminiEnterpriseProjectParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"geminiEnterpriseProject",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetGeminiGcpEnablementSettingId(val *string) {
 	if err := j.validateSetGeminiGcpEnablementSettingIdParameters(val); err != nil {
 		panic(err)
@@ -648,6 +825,17 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetGeminiGcpEnablementSettin
 	_jsii_.Set(
 		j,
 		"geminiGcpEnablementSettingId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetHasCustomInstructions(val interface{}) {
+	if err := j.validateSetHasCustomInstructionsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hasCustomInstructions",
 		val,
 	)
 }
@@ -696,6 +884,17 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetLocation(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetMutationsEnabled(val interface{}) {
+	if err := j.validateSetMutationsEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"mutationsEnabled",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetProject(val *string) {
 	if err := j.validateSetProjectParameters(val); err != nil {
 		panic(err)
@@ -722,6 +921,17 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetProvisioners(val *[]inter
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetReleaseChannel(val *string) {
+	if err := j.validateSetReleaseChannelParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"releaseChannel",
 		val,
 	)
 }
@@ -1101,6 +1311,14 @@ func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) PutTimeouts(value *GeminiGe
 	)
 }
 
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetDisableWebGrounding() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1113,6 +1331,30 @@ func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetEnableCustomerDataShar
 	_jsii_.InvokeVoid(
 		g,
 		"resetEnableCustomerDataSharing",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetGcsBucket() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGcsBucket",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetGeminiEnterpriseProject() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGeminiEnterpriseProject",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetHasCustomInstructions() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetHasCustomInstructions",
 		nil, // no parameters
 	)
 }
@@ -1133,6 +1375,14 @@ func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetLabels() {
 	)
 }
 
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetMutationsEnabled() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetMutationsEnabled",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		g,
@@ -1145,6 +1395,14 @@ func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetProject() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetReleaseChannel() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetReleaseChannel",
 		nil, // no parameters
 	)
 }

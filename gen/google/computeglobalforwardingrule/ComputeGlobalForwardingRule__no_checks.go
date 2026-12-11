@@ -100,11 +100,19 @@ func validateComputeGlobalForwardingRule_IsTerraformResourceParameters(x interfa
 	return nil
 }
 
+func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetBackendServiceParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
 
 func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 
@@ -125,6 +133,10 @@ func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetIdParameters(val *str
 }
 
 func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetIpAddressParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) validateSetIpAddressesParameters(val *[]*string) error {
 	return nil
 }
 

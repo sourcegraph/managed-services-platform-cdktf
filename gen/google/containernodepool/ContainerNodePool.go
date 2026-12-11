@@ -9,11 +9,13 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/containernodepool/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_node_pool google_container_node_pool}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_node_pool google_container_node_pool}.
 type ContainerNodePool interface {
 	cdktf.TerraformResource
 	Autoscaling() ContainerNodePoolAutoscalingOutputReference
 	AutoscalingInput() *ContainerNodePoolAutoscaling
+	BestEffortProvisioning() ContainerNodePoolBestEffortProvisioningOutputReference
+	BestEffortProvisioningInput() *ContainerNodePoolBestEffortProvisioning
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	Cluster() *string
@@ -29,6 +31,9 @@ type ContainerNodePool interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -44,6 +49,9 @@ type ContainerNodePool interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IgnoreNodeCountChanges() interface{}
+	SetIgnoreNodeCountChanges(val interface{})
+	IgnoreNodeCountChangesInput() interface{}
 	InitialNodeCount() *float64
 	SetInitialNodeCount(val *float64)
 	InitialNodeCountInput() *float64
@@ -55,6 +63,8 @@ type ContainerNodePool interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	MaintenancePolicy() ContainerNodePoolMaintenancePolicyList
+	MaintenancePolicyInput() interface{}
 	ManagedInstanceGroupUrls() *[]*string
 	Management() ContainerNodePoolManagementOutputReference
 	ManagementInput() *ContainerNodePoolManagement
@@ -156,6 +166,8 @@ type ContainerNodePool interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutAutoscaling(value *ContainerNodePoolAutoscaling)
+	PutBestEffortProvisioning(value *ContainerNodePoolBestEffortProvisioning)
+	PutMaintenancePolicy(value interface{})
 	PutManagement(value *ContainerNodePoolManagement)
 	PutNetworkConfig(value *ContainerNodePoolNetworkConfig)
 	PutNodeConfig(value *ContainerNodePoolNodeConfig)
@@ -165,9 +177,13 @@ type ContainerNodePool interface {
 	PutTimeouts(value *ContainerNodePoolTimeouts)
 	PutUpgradeSettings(value *ContainerNodePoolUpgradeSettings)
 	ResetAutoscaling()
+	ResetBestEffortProvisioning()
+	ResetDeletionPolicy()
 	ResetId()
+	ResetIgnoreNodeCountChanges()
 	ResetInitialNodeCount()
 	ResetLocation()
+	ResetMaintenancePolicy()
 	ResetManagement()
 	ResetMaxPodsPerNode()
 	ResetName()
@@ -219,6 +235,26 @@ func (j *jsiiProxy_ContainerNodePool) AutoscalingInput() *ContainerNodePoolAutos
 	_jsii_.Get(
 		j,
 		"autoscalingInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePool) BestEffortProvisioning() ContainerNodePoolBestEffortProvisioningOutputReference {
+	var returns ContainerNodePoolBestEffortProvisioningOutputReference
+	_jsii_.Get(
+		j,
+		"bestEffortProvisioning",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePool) BestEffortProvisioningInput() *ContainerNodePoolBestEffortProvisioning {
+	var returns *ContainerNodePoolBestEffortProvisioning
+	_jsii_.Get(
+		j,
+		"bestEffortProvisioningInput",
 		&returns,
 	)
 	return returns
@@ -284,6 +320,26 @@ func (j *jsiiProxy_ContainerNodePool) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_ContainerNodePool) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePool) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerNodePool) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -344,6 +400,26 @@ func (j *jsiiProxy_ContainerNodePool) IdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ContainerNodePool) IgnoreNodeCountChanges() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePool) IgnoreNodeCountChangesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChangesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerNodePool) InitialNodeCount() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -399,6 +475,26 @@ func (j *jsiiProxy_ContainerNodePool) LocationInput() *string {
 	_jsii_.Get(
 		j,
 		"locationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePool) MaintenancePolicy() ContainerNodePoolMaintenancePolicyList {
+	var returns ContainerNodePoolMaintenancePolicyList
+	_jsii_.Get(
+		j,
+		"maintenancePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerNodePool) MaintenancePolicyInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"maintenancePolicyInput",
 		&returns,
 	)
 	return returns
@@ -795,7 +891,7 @@ func (j *jsiiProxy_ContainerNodePool) VersionInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_node_pool google_container_node_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_node_pool google_container_node_pool} Resource.
 func NewContainerNodePool(scope constructs.Construct, id *string, config *ContainerNodePoolConfig) ContainerNodePool {
 	_init_.Initialize()
 
@@ -813,7 +909,7 @@ func NewContainerNodePool(scope constructs.Construct, id *string, config *Contai
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_node_pool google_container_node_pool} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_node_pool google_container_node_pool} Resource.
 func NewContainerNodePool_Override(c ContainerNodePool, scope constructs.Construct, id *string, config *ContainerNodePoolConfig) {
 	_init_.Initialize()
 
@@ -857,6 +953,17 @@ func (j *jsiiProxy_ContainerNodePool)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_ContainerNodePool)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ContainerNodePool)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -880,6 +987,17 @@ func (j *jsiiProxy_ContainerNodePool)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerNodePool)SetIgnoreNodeCountChanges(val interface{}) {
+	if err := j.validateSetIgnoreNodeCountChangesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNodeCountChanges",
 		val,
 	)
 }
@@ -1377,6 +1495,28 @@ func (c *jsiiProxy_ContainerNodePool) PutAutoscaling(value *ContainerNodePoolAut
 	)
 }
 
+func (c *jsiiProxy_ContainerNodePool) PutBestEffortProvisioning(value *ContainerNodePoolBestEffortProvisioning) {
+	if err := c.validatePutBestEffortProvisioningParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putBestEffortProvisioning",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePool) PutMaintenancePolicy(value interface{}) {
+	if err := c.validatePutMaintenancePolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putMaintenancePolicy",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerNodePool) PutManagement(value *ContainerNodePoolManagement) {
 	if err := c.validatePutManagementParameters(value); err != nil {
 		panic(err)
@@ -1473,10 +1613,34 @@ func (c *jsiiProxy_ContainerNodePool) ResetAutoscaling() {
 	)
 }
 
+func (c *jsiiProxy_ContainerNodePool) ResetBestEffortProvisioning() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetBestEffortProvisioning",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePool) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerNodePool) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePool) ResetIgnoreNodeCountChanges() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetIgnoreNodeCountChanges",
 		nil, // no parameters
 	)
 }
@@ -1493,6 +1657,14 @@ func (c *jsiiProxy_ContainerNodePool) ResetLocation() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetLocation",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerNodePool) ResetMaintenancePolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetMaintenancePolicy",
 		nil, // no parameters
 	)
 }

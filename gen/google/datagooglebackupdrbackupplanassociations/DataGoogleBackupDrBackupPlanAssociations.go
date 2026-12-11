@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglebackupdrbackupplanassociations/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_backup_plan_associations google_backup_dr_backup_plan_associations}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_backup_plan_associations google_backup_dr_backup_plan_associations}.
 type DataGoogleBackupDrBackupPlanAssociations interface {
 	cdktf.TerraformDataSource
 	Associations() DataGoogleBackupDrBackupPlanAssociationsAssociationsList
@@ -54,9 +54,6 @@ type DataGoogleBackupDrBackupPlanAssociations interface {
 	SetProvider(val cdktf.TerraformProvider)
 	// Experimental.
 	RawOverrides() interface{}
-	ResourceType() *string
-	SetResourceType(val *string)
-	ResourceTypeInput() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -93,7 +90,6 @@ type DataGoogleBackupDrBackupPlanAssociations interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
-	ResetResourceType()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Adds this resource to the terraform JSON output.
@@ -293,26 +289,6 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) RawOverrides() inte
 	return returns
 }
 
-func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) ResourceType() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"resourceType",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) ResourceTypeInput() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"resourceTypeInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -344,7 +320,7 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) TerraformResourceTy
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_backup_plan_associations google_backup_dr_backup_plan_associations} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_backup_plan_associations google_backup_dr_backup_plan_associations} Data Source.
 func NewDataGoogleBackupDrBackupPlanAssociations(scope constructs.Construct, id *string, config *DataGoogleBackupDrBackupPlanAssociationsConfig) DataGoogleBackupDrBackupPlanAssociations {
 	_init_.Initialize()
 
@@ -362,7 +338,7 @@ func NewDataGoogleBackupDrBackupPlanAssociations(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/backup_dr_backup_plan_associations google_backup_dr_backup_plan_associations} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/backup_dr_backup_plan_associations google_backup_dr_backup_plan_associations} Data Source.
 func NewDataGoogleBackupDrBackupPlanAssociations_Override(d DataGoogleBackupDrBackupPlanAssociations, scope constructs.Construct, id *string, config *DataGoogleBackupDrBackupPlanAssociationsConfig) {
 	_init_.Initialize()
 
@@ -448,17 +424,6 @@ func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations)SetProvider(val cdkt
 	_jsii_.Set(
 		j,
 		"provider",
-		val,
-	)
-}
-
-func (j *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations)SetResourceType(val *string) {
-	if err := j.validateSetResourceTypeParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"resourceType",
 		val,
 	)
 }
@@ -768,14 +733,6 @@ func (d *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) ResetProject() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetProject",
-		nil, // no parameters
-	)
-}
-
-func (d *jsiiProxy_DataGoogleBackupDrBackupPlanAssociations) ResetResourceType() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetResourceType",
 		nil, // no parameters
 	)
 }

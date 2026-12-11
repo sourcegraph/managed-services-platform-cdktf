@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/bigqueryreservationassignment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation_assignment google_bigquery_reservation_assignment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation_assignment google_bigquery_reservation_assignment}.
 type BigqueryReservationAssignment interface {
 	cdktf.TerraformResource
 	Assignee() *string
@@ -27,6 +27,9 @@ type BigqueryReservationAssignment interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -55,6 +58,9 @@ type BigqueryReservationAssignment interface {
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
+	Principal() *string
+	SetPrincipal(val *string)
+	PrincipalInput() *string
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -71,6 +77,8 @@ type BigqueryReservationAssignment interface {
 	Reservation() *string
 	SetReservation(val *string)
 	ReservationInput() *string
+	SchedulingPolicy() BigqueryReservationAssignmentSchedulingPolicyOutputReference
+	SchedulingPolicyInput() *BigqueryReservationAssignmentSchedulingPolicy
 	State() *string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -123,13 +131,18 @@ type BigqueryReservationAssignment interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutSchedulingPolicy(value *BigqueryReservationAssignmentSchedulingPolicy)
 	PutTimeouts(value *BigqueryReservationAssignmentTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
+	ResetJobType()
 	ResetLocation()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetPrincipal()
 	ResetProject()
+	ResetSchedulingPolicy()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -204,6 +217,26 @@ func (j *jsiiProxy_BigqueryReservationAssignment) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservationAssignment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservationAssignment) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -339,6 +372,26 @@ func (j *jsiiProxy_BigqueryReservationAssignment) Node() constructs.Node {
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryReservationAssignment) Principal() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"principal",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservationAssignment) PrincipalInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"principalInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryReservationAssignment) Project() *string {
 	var returns *string
 	_jsii_.Get(
@@ -409,6 +462,26 @@ func (j *jsiiProxy_BigqueryReservationAssignment) ReservationInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryReservationAssignment) SchedulingPolicy() BigqueryReservationAssignmentSchedulingPolicyOutputReference {
+	var returns BigqueryReservationAssignmentSchedulingPolicyOutputReference
+	_jsii_.Get(
+		j,
+		"schedulingPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryReservationAssignment) SchedulingPolicyInput() *BigqueryReservationAssignmentSchedulingPolicy {
+	var returns *BigqueryReservationAssignmentSchedulingPolicy
+	_jsii_.Get(
+		j,
+		"schedulingPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryReservationAssignment) State() *string {
 	var returns *string
 	_jsii_.Get(
@@ -470,7 +543,7 @@ func (j *jsiiProxy_BigqueryReservationAssignment) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
 func NewBigqueryReservationAssignment(scope constructs.Construct, id *string, config *BigqueryReservationAssignmentConfig) BigqueryReservationAssignment {
 	_init_.Initialize()
 
@@ -488,7 +561,7 @@ func NewBigqueryReservationAssignment(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation_assignment google_bigquery_reservation_assignment} Resource.
 func NewBigqueryReservationAssignment_Override(b BigqueryReservationAssignment, scope constructs.Construct, id *string, config *BigqueryReservationAssignmentConfig) {
 	_init_.Initialize()
 
@@ -528,6 +601,17 @@ func (j *jsiiProxy_BigqueryReservationAssignment)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryReservationAssignment)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -588,6 +672,17 @@ func (j *jsiiProxy_BigqueryReservationAssignment)SetLocation(val *string) {
 	_jsii_.Set(
 		j,
 		"location",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryReservationAssignment)SetPrincipal(val *string) {
+	if err := j.validateSetPrincipalParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"principal",
 		val,
 	)
 }
@@ -986,6 +1081,17 @@ func (b *jsiiProxy_BigqueryReservationAssignment) OverrideLogicalId(newLogicalId
 	)
 }
 
+func (b *jsiiProxy_BigqueryReservationAssignment) PutSchedulingPolicy(value *BigqueryReservationAssignmentSchedulingPolicy) {
+	if err := b.validatePutSchedulingPolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putSchedulingPolicy",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BigqueryReservationAssignment) PutTimeouts(value *BigqueryReservationAssignmentTimeouts) {
 	if err := b.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -997,10 +1103,26 @@ func (b *jsiiProxy_BigqueryReservationAssignment) PutTimeouts(value *BigqueryRes
 	)
 }
 
+func (b *jsiiProxy_BigqueryReservationAssignment) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (b *jsiiProxy_BigqueryReservationAssignment) ResetId() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryReservationAssignment) ResetJobType() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetJobType",
 		nil, // no parameters
 	)
 }
@@ -1021,10 +1143,26 @@ func (b *jsiiProxy_BigqueryReservationAssignment) ResetOverrideLogicalId() {
 	)
 }
 
+func (b *jsiiProxy_BigqueryReservationAssignment) ResetPrincipal() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetPrincipal",
+		nil, // no parameters
+	)
+}
+
 func (b *jsiiProxy_BigqueryReservationAssignment) ResetProject() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryReservationAssignment) ResetSchedulingPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetSchedulingPolicy",
 		nil, // no parameters
 	)
 }

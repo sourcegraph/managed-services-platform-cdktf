@@ -116,6 +116,10 @@ func (j *jsiiProxy_CloudbuildTriggerBuildOptionsOutputReference) validateSetWork
 	return nil
 }
 
+func (j *jsiiProxy_CloudbuildTriggerBuildOptionsOutputReference) validateSetWorkerReleaseParameters(val *string) error {
+	return nil
+}
+
 func validateNewCloudbuildTriggerBuildOptionsOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

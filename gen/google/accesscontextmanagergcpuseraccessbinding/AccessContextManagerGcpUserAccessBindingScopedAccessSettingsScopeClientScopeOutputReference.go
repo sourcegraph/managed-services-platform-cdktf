@@ -31,6 +31,8 @@ type AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScop
 	SetInternalValue(val *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScope)
 	RestrictedClientApplication() AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedClientApplicationOutputReference
 	RestrictedClientApplicationInput() *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedClientApplication
+	RestrictedProject() AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProjectOutputReference
+	RestrictedProjectInput() *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProject
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -64,7 +66,9 @@ type AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScop
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutRestrictedClientApplication(value *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedClientApplication)
+	PutRestrictedProject(value *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProject)
 	ResetRestrictedClientApplication()
+	ResetRestrictedProject()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -145,6 +149,26 @@ func (j *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsS
 	_jsii_.Get(
 		j,
 		"restrictedClientApplicationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeOutputReference) RestrictedProject() AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProjectOutputReference {
+	var returns AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProjectOutputReference
+	_jsii_.Get(
+		j,
+		"restrictedProject",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeOutputReference) RestrictedProjectInput() *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProject {
+	var returns *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProject
+	_jsii_.Get(
+		j,
+		"restrictedProjectInput",
 		&returns,
 	)
 	return returns
@@ -450,10 +474,29 @@ func (a *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsS
 	)
 }
 
+func (a *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeOutputReference) PutRestrictedProject(value *AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeRestrictedProject) {
+	if err := a.validatePutRestrictedProjectParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putRestrictedProject",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeOutputReference) ResetRestrictedClientApplication() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetRestrictedClientApplication",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AccessContextManagerGcpUserAccessBindingScopedAccessSettingsScopeClientScopeOutputReference) ResetRestrictedProject() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetRestrictedProject",
 		nil, // no parameters
 	)
 }

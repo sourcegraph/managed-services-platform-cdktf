@@ -136,6 +136,10 @@ func (j *jsiiProxy_ComputeInterconnectAttachment) validateSetCountParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_ComputeInterconnectAttachment) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeInterconnectAttachment) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

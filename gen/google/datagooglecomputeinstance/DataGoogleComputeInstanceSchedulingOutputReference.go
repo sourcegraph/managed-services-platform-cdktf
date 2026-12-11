@@ -29,6 +29,7 @@ type DataGoogleComputeInstanceSchedulingOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	HostErrorTimeoutSeconds() *float64
 	InstanceTerminationAction() *string
 	InternalValue() *DataGoogleComputeInstanceScheduling
 	SetInternalValue(val *DataGoogleComputeInstanceScheduling)
@@ -39,6 +40,7 @@ type DataGoogleComputeInstanceSchedulingOutputReference interface {
 	OnHostMaintenance() *string
 	OnInstanceStopAction() DataGoogleComputeInstanceSchedulingOnInstanceStopActionList
 	Preemptible() cdktf.IResolvable
+	PreemptionNoticeDuration() DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationList
 	ProvisioningModel() *string
 	TerminationTime() *string
 	// Experimental.
@@ -148,6 +150,16 @@ func (j *jsiiProxy_DataGoogleComputeInstanceSchedulingOutputReference) Fqn() *st
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleComputeInstanceSchedulingOutputReference) HostErrorTimeoutSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"hostErrorTimeoutSeconds",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleComputeInstanceSchedulingOutputReference) InstanceTerminationAction() *string {
 	var returns *string
 	_jsii_.Get(
@@ -233,6 +245,16 @@ func (j *jsiiProxy_DataGoogleComputeInstanceSchedulingOutputReference) Preemptib
 	_jsii_.Get(
 		j,
 		"preemptible",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeInstanceSchedulingOutputReference) PreemptionNoticeDuration() DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationList {
+	var returns DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationList
+	_jsii_.Get(
+		j,
+		"preemptionNoticeDuration",
 		&returns,
 	)
 	return returns

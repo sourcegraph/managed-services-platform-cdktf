@@ -72,6 +72,10 @@ func (s *jsiiProxy_SqlDatabaseInstance) validateOverrideLogicalIdParameters(newL
 	return nil
 }
 
+func (s *jsiiProxy_SqlDatabaseInstance) validatePutBlueGreenDeploymentParameters(value *SqlDatabaseInstanceBlueGreenDeployment) error {
+	return nil
+}
+
 func (s *jsiiProxy_SqlDatabaseInstance) validatePutCloneParameters(value *SqlDatabaseInstanceClone) error {
 	return nil
 }
@@ -128,7 +132,15 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetDatabaseCenterIntegrationParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetDatabaseVersionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 
@@ -136,7 +148,15 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetDeletionProtectionParameters(
 	return nil
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetEncryptionConfidentialModeParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetEncryptionKeyNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetEnforceNewSqlNetworkArchitectureParameters(val interface{}) error {
 	return nil
 }
 
@@ -145,6 +165,10 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetFinalBackupDescriptionParamet
 }
 
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetIncludeReplicasForMajorVersionUpgradeParameters(val interface{}) error {
 	return nil
 }
 
@@ -197,6 +221,10 @@ func (j *jsiiProxy_SqlDatabaseInstance) validateSetRootPasswordWoParameters(val 
 }
 
 func (j *jsiiProxy_SqlDatabaseInstance) validateSetRootPasswordWoVersionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) validateSetSwitchTransactionLogsToCloudStorageEnabledParameters(val interface{}) error {
 	return nil
 }
 

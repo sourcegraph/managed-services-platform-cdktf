@@ -21,30 +21,42 @@ type BigqueryReservationConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The name of the reservation. This field must only contain alphanumeric characters or dash.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#name BigqueryReservation#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#name BigqueryReservation#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Minimum slots available to this reservation.
 	//
 	// A slot is a unit of computational power in BigQuery, and serves as the
 	// unit of parallelism. Queries using this reservation might use more slots during runtime if ignoreIdleSlots is set to false.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#slot_capacity BigqueryReservation#slot_capacity}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#slot_capacity BigqueryReservation#slot_capacity}
 	SlotCapacity *float64 `field:"required" json:"slotCapacity" yaml:"slotCapacity"`
 	// autoscale block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#autoscale BigqueryReservation#autoscale}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#autoscale BigqueryReservation#autoscale}
 	Autoscale *BigqueryReservationAutoscale `field:"optional" json:"autoscale" yaml:"autoscale"`
 	// Maximum number of queries that are allowed to run concurrently in this reservation.
 	//
 	// This is a soft limit due to asynchronous nature of the system and various optimizations for small queries. Default value is 0 which means that concurrency will be automatically set based on the reservation size.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#concurrency BigqueryReservation#concurrency}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#concurrency BigqueryReservation#concurrency}
 	Concurrency *float64 `field:"optional" json:"concurrency" yaml:"concurrency"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#deletion_policy BigqueryReservation#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// The edition type. Valid values are STANDARD, ENTERPRISE, ENTERPRISE_PLUS.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#edition BigqueryReservation#edition}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#edition BigqueryReservation#edition}
 	Edition *string `field:"optional" json:"edition" yaml:"edition"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#id BigqueryReservation#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#id BigqueryReservation#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -54,18 +66,29 @@ type BigqueryReservationConfig struct {
 	// If true, a query using this reservation will execute with the slot
 	// capacity specified above at most.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#ignore_idle_slots BigqueryReservation#ignore_idle_slots}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#ignore_idle_slots BigqueryReservation#ignore_idle_slots}
 	IgnoreIdleSlots interface{} `field:"optional" json:"ignoreIdleSlots" yaml:"ignoreIdleSlots"`
+	// The labels associated with this reservation. You can use these to organize and group your reservations.
+	//
+	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
+	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#labels BigqueryReservation#labels}
+	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
 	// The geographic location where the transfer config should reside. Examples: US, EU, asia-northeast1. The default value is US.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#location BigqueryReservation#location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#location BigqueryReservation#location}
 	Location *string `field:"optional" json:"location" yaml:"location"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#project BigqueryReservation#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#project BigqueryReservation#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// The reservation group that this reservation belongs to.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#reservation_group BigqueryReservation#reservation_group}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#reservation_group BigqueryReservation#reservation_group}
 	ReservationGroup *string `field:"optional" json:"reservationGroup" yaml:"reservationGroup"`
+	// scheduling_policy block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#scheduling_policy BigqueryReservation#scheduling_policy}
+	SchedulingPolicy *BigqueryReservationSchedulingPolicy `field:"optional" json:"schedulingPolicy" yaml:"schedulingPolicy"`
 	// The current location of the reservation's secondary replica.
 	//
 	// This field is only set for
@@ -73,11 +96,11 @@ type BigqueryReservationConfig struct {
 	// reservation calls to create a failover reservation or in update reservation calls to convert
 	// a non-failover reservation to a failover reservation(or vice versa).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#secondary_location BigqueryReservation#secondary_location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#secondary_location BigqueryReservation#secondary_location}
 	SecondaryLocation *string `field:"optional" json:"secondaryLocation" yaml:"secondaryLocation"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_reservation#timeouts BigqueryReservation#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_reservation#timeouts BigqueryReservation#timeouts}
 	Timeouts *BigqueryReservationTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

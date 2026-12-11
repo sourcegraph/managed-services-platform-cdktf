@@ -38,6 +38,8 @@ type ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference inte
 	PathTemplateRewrite() *string
 	SetPathTemplateRewrite(val *string)
 	PathTemplateRewriteInput() *string
+	RegexRewrite() ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewriteOutputReference
+	RegexRewriteInput() *ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -70,9 +72,11 @@ type ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference inte
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutRegexRewrite(value *ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite)
 	ResetHostRewrite()
 	ResetPathPrefixRewrite()
 	ResetPathTemplateRewrite()
+	ResetRegexRewrite()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -193,6 +197,26 @@ func (j *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutput
 	_jsii_.Get(
 		j,
 		"pathTemplateRewriteInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) RegexRewrite() ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewriteOutputReference {
+	var returns ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewriteOutputReference
+	_jsii_.Get(
+		j,
+		"regexRewrite",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) RegexRewriteInput() *ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite {
+	var returns *ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite
+	_jsii_.Get(
+		j,
+		"regexRewriteInput",
 		&returns,
 	)
 	return returns
@@ -520,6 +544,17 @@ func (c *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutput
 	return returns
 }
 
+func (c *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) PutRegexRewrite(value *ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite) {
+	if err := c.validatePutRegexRewriteParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putRegexRewrite",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) ResetHostRewrite() {
 	_jsii_.InvokeVoid(
 		c,
@@ -540,6 +575,14 @@ func (c *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutput
 	_jsii_.InvokeVoid(
 		c,
 		"resetPathTemplateRewrite",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) ResetRegexRewrite() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetRegexRewrite",
 		nil, // no parameters
 	)
 }

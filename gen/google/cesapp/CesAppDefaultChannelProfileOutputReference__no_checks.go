@@ -52,6 +52,10 @@ func (c *jsiiProxy_CesAppDefaultChannelProfileOutputReference) validatePutWebWid
 	return nil
 }
 
+func (c *jsiiProxy_CesAppDefaultChannelProfileOutputReference) validatePutWhatsappConfigParameters(value *CesAppDefaultChannelProfileWhatsappConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesAppDefaultChannelProfileOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

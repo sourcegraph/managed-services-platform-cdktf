@@ -356,6 +356,14 @@ func (j *jsiiProxy_GkeHubFleet) validateSetCountParameters(val interface{}) erro
 	return nil
 }
 
+func (j *jsiiProxy_GkeHubFleet) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_GkeHubFleet) validateSetDisplayNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -365,6 +373,14 @@ func (j *jsiiProxy_GkeHubFleet) validateSetDisplayNameParameters(val *string) er
 }
 
 func (j *jsiiProxy_GkeHubFleet) validateSetIdParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_GkeHubFleet) validateSetLabelsParameters(val *map[string]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

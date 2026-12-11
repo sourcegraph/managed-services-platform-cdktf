@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/discoveryenginelicenseconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config}.
 type DiscoveryEngineLicenseConfig interface {
 	cdktf.TerraformResource
 	AutoRenew() interface{}
@@ -47,6 +47,9 @@ type DiscoveryEngineLicenseConfig interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	LastUserUpdateTime() *string
+	SetLastUserUpdateTime(val *string)
+	LastUserUpdateTimeInput() *string
 	LicenseConfigId() *string
 	SetLicenseConfigId(val *string)
 	LicenseConfigIdInput() *string
@@ -142,6 +145,7 @@ type DiscoveryEngineLicenseConfig interface {
 	ResetEndDate()
 	ResetFreeTrial()
 	ResetId()
+	ResetLastUserUpdateTime()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -320,6 +324,26 @@ func (j *jsiiProxy_DiscoveryEngineLicenseConfig) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineLicenseConfig) LastUserUpdateTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastUserUpdateTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineLicenseConfig) LastUserUpdateTimeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastUserUpdateTimeInput",
 		&returns,
 	)
 	return returns
@@ -576,7 +600,7 @@ func (j *jsiiProxy_DiscoveryEngineLicenseConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
 func NewDiscoveryEngineLicenseConfig(scope constructs.Construct, id *string, config *DiscoveryEngineLicenseConfigConfig) DiscoveryEngineLicenseConfig {
 	_init_.Initialize()
 
@@ -594,7 +618,7 @@ func NewDiscoveryEngineLicenseConfig(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_license_config google_discovery_engine_license_config} Resource.
 func NewDiscoveryEngineLicenseConfig_Override(d DiscoveryEngineLicenseConfig, scope constructs.Construct, id *string, config *DiscoveryEngineLicenseConfigConfig) {
 	_init_.Initialize()
 
@@ -672,6 +696,17 @@ func (j *jsiiProxy_DiscoveryEngineLicenseConfig)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DiscoveryEngineLicenseConfig)SetLastUserUpdateTime(val *string) {
+	if err := j.validateSetLastUserUpdateTimeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"lastUserUpdateTime",
 		val,
 	)
 }
@@ -1186,6 +1221,14 @@ func (d *jsiiProxy_DiscoveryEngineLicenseConfig) ResetId() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DiscoveryEngineLicenseConfig) ResetLastUserUpdateTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLastUserUpdateTime",
 		nil, // no parameters
 	)
 }

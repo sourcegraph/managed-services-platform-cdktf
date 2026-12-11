@@ -29,6 +29,8 @@ type BigtableAppProfileStandardIsolationOutputReference interface {
 	Fqn() *string
 	InternalValue() *BigtableAppProfileStandardIsolation
 	SetInternalValue(val *BigtableAppProfileStandardIsolation)
+	MemoryConfig() BigtableAppProfileStandardIsolationMemoryConfigOutputReference
+	MemoryConfigInput() *BigtableAppProfileStandardIsolationMemoryConfig
 	Priority() *string
 	SetPriority(val *string)
 	PriorityInput() *string
@@ -64,6 +66,8 @@ type BigtableAppProfileStandardIsolationOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutMemoryConfig(value *BigtableAppProfileStandardIsolationMemoryConfig)
+	ResetMemoryConfig()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -124,6 +128,26 @@ func (j *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) InternalV
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) MemoryConfig() BigtableAppProfileStandardIsolationMemoryConfigOutputReference {
+	var returns BigtableAppProfileStandardIsolationMemoryConfigOutputReference
+	_jsii_.Get(
+		j,
+		"memoryConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) MemoryConfigInput() *BigtableAppProfileStandardIsolationMemoryConfig {
+	var returns *BigtableAppProfileStandardIsolationMemoryConfig
+	_jsii_.Get(
+		j,
+		"memoryConfigInput",
 		&returns,
 	)
 	return returns
@@ -447,6 +471,25 @@ func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) Interpola
 	)
 
 	return returns
+}
+
+func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) PutMemoryConfig(value *BigtableAppProfileStandardIsolationMemoryConfig) {
+	if err := b.validatePutMemoryConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putMemoryConfig",
+		[]interface{}{value},
+	)
+}
+
+func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) ResetMemoryConfig() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetMemoryConfig",
+		nil, // no parameters
+	)
 }
 
 func (b *jsiiProxy_BigtableAppProfileStandardIsolationOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

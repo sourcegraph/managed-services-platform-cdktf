@@ -14,6 +14,9 @@ type PrivatecaCaPoolIssuancePolicyOutputReference interface {
 	AllowedIssuanceModesInput() *PrivatecaCaPoolIssuancePolicyAllowedIssuanceModes
 	AllowedKeyTypes() PrivatecaCaPoolIssuancePolicyAllowedKeyTypesList
 	AllowedKeyTypesInput() interface{}
+	AllowRequesterSpecifiedNotBeforeTime() interface{}
+	SetAllowRequesterSpecifiedNotBeforeTime(val interface{})
+	AllowRequesterSpecifiedNotBeforeTimeInput() interface{}
 	BackdateDuration() *string
 	SetBackdateDuration(val *string)
 	BackdateDurationInput() *string
@@ -43,6 +46,8 @@ type PrivatecaCaPoolIssuancePolicyOutputReference interface {
 	MaximumLifetime() *string
 	SetMaximumLifetime(val *string)
 	MaximumLifetimeInput() *string
+	PassthroughExtensions() PrivatecaCaPoolIssuancePolicyPassthroughExtensionsOutputReference
+	PassthroughExtensionsInput() *PrivatecaCaPoolIssuancePolicyPassthroughExtensions
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -79,12 +84,15 @@ type PrivatecaCaPoolIssuancePolicyOutputReference interface {
 	PutAllowedKeyTypes(value interface{})
 	PutBaselineValues(value *PrivatecaCaPoolIssuancePolicyBaselineValues)
 	PutIdentityConstraints(value *PrivatecaCaPoolIssuancePolicyIdentityConstraints)
+	PutPassthroughExtensions(value *PrivatecaCaPoolIssuancePolicyPassthroughExtensions)
 	ResetAllowedIssuanceModes()
 	ResetAllowedKeyTypes()
+	ResetAllowRequesterSpecifiedNotBeforeTime()
 	ResetBackdateDuration()
 	ResetBaselineValues()
 	ResetIdentityConstraints()
 	ResetMaximumLifetime()
+	ResetPassthroughExtensions()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -135,6 +143,26 @@ func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) AllowedKeyTypes
 	_jsii_.Get(
 		j,
 		"allowedKeyTypesInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) AllowRequesterSpecifiedNotBeforeTime() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"allowRequesterSpecifiedNotBeforeTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) AllowRequesterSpecifiedNotBeforeTimeInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"allowRequesterSpecifiedNotBeforeTimeInput",
 		&returns,
 	)
 	return returns
@@ -270,6 +298,26 @@ func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) MaximumLifetime
 	return returns
 }
 
+func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) PassthroughExtensions() PrivatecaCaPoolIssuancePolicyPassthroughExtensionsOutputReference {
+	var returns PrivatecaCaPoolIssuancePolicyPassthroughExtensionsOutputReference
+	_jsii_.Get(
+		j,
+		"passthroughExtensions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) PassthroughExtensionsInput() *PrivatecaCaPoolIssuancePolicyPassthroughExtensions {
+	var returns *PrivatecaCaPoolIssuancePolicyPassthroughExtensions
+	_jsii_.Get(
+		j,
+		"passthroughExtensionsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -315,6 +363,17 @@ func NewPrivatecaCaPoolIssuancePolicyOutputReference_Override(p PrivatecaCaPoolI
 		"@cdktf/provider-google.privatecaCaPool.PrivatecaCaPoolIssuancePolicyOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		p,
+	)
+}
+
+func (j *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference)SetAllowRequesterSpecifiedNotBeforeTime(val interface{}) {
+	if err := j.validateSetAllowRequesterSpecifiedNotBeforeTimeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"allowRequesterSpecifiedNotBeforeTime",
+		val,
 	)
 }
 
@@ -625,6 +684,17 @@ func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) PutIdentityCons
 	)
 }
 
+func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) PutPassthroughExtensions(value *PrivatecaCaPoolIssuancePolicyPassthroughExtensions) {
+	if err := p.validatePutPassthroughExtensionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putPassthroughExtensions",
+		[]interface{}{value},
+	)
+}
+
 func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) ResetAllowedIssuanceModes() {
 	_jsii_.InvokeVoid(
 		p,
@@ -637,6 +707,14 @@ func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) ResetAllowedKey
 	_jsii_.InvokeVoid(
 		p,
 		"resetAllowedKeyTypes",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) ResetAllowRequesterSpecifiedNotBeforeTime() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetAllowRequesterSpecifiedNotBeforeTime",
 		nil, // no parameters
 	)
 }
@@ -669,6 +747,14 @@ func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) ResetMaximumLif
 	_jsii_.InvokeVoid(
 		p,
 		"resetMaximumLifetime",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PrivatecaCaPoolIssuancePolicyOutputReference) ResetPassthroughExtensions() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetPassthroughExtensions",
 		nil, // no parameters
 	)
 }

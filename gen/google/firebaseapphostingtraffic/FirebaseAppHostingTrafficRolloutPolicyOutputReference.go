@@ -34,8 +34,12 @@ type FirebaseAppHostingTrafficRolloutPolicyOutputReference interface {
 	DisabledTime() *string
 	// Experimental.
 	Fqn() *string
+	IgnoredPaths() FirebaseAppHostingTrafficRolloutPolicyIgnoredPathsList
+	IgnoredPathsInput() interface{}
 	InternalValue() *FirebaseAppHostingTrafficRolloutPolicy
 	SetInternalValue(val *FirebaseAppHostingTrafficRolloutPolicy)
+	RequiredPaths() FirebaseAppHostingTrafficRolloutPolicyRequiredPathsList
+	RequiredPathsInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -68,8 +72,12 @@ type FirebaseAppHostingTrafficRolloutPolicyOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutIgnoredPaths(value interface{})
+	PutRequiredPaths(value interface{})
 	ResetCodebaseBranch()
 	ResetDisabled()
+	ResetIgnoredPaths()
+	ResetRequiredPaths()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -175,11 +183,51 @@ func (j *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) Fqn() 
 	return returns
 }
 
+func (j *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) IgnoredPaths() FirebaseAppHostingTrafficRolloutPolicyIgnoredPathsList {
+	var returns FirebaseAppHostingTrafficRolloutPolicyIgnoredPathsList
+	_jsii_.Get(
+		j,
+		"ignoredPaths",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) IgnoredPathsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoredPathsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) InternalValue() *FirebaseAppHostingTrafficRolloutPolicy {
 	var returns *FirebaseAppHostingTrafficRolloutPolicy
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) RequiredPaths() FirebaseAppHostingTrafficRolloutPolicyRequiredPathsList {
+	var returns FirebaseAppHostingTrafficRolloutPolicyRequiredPathsList
+	_jsii_.Get(
+		j,
+		"requiredPaths",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) RequiredPathsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requiredPathsInput",
 		&returns,
 	)
 	return returns
@@ -496,6 +544,28 @@ func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) Interp
 	return returns
 }
 
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) PutIgnoredPaths(value interface{}) {
+	if err := f.validatePutIgnoredPathsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putIgnoredPaths",
+		[]interface{}{value},
+	)
+}
+
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) PutRequiredPaths(value interface{}) {
+	if err := f.validatePutRequiredPathsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putRequiredPaths",
+		[]interface{}{value},
+	)
+}
+
 func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) ResetCodebaseBranch() {
 	_jsii_.InvokeVoid(
 		f,
@@ -508,6 +578,22 @@ func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) ResetD
 	_jsii_.InvokeVoid(
 		f,
 		"resetDisabled",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) ResetIgnoredPaths() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetIgnoredPaths",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) ResetRequiredPaths() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetRequiredPaths",
 		nil, // no parameters
 	)
 }

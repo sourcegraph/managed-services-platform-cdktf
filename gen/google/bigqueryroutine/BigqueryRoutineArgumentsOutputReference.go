@@ -41,6 +41,8 @@ type BigqueryRoutineArgumentsOutputReference interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	TableType() BigqueryRoutineArgumentsTableTypeOutputReference
+	TableTypeInput() *BigqueryRoutineArgumentsTableType
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -73,10 +75,12 @@ type BigqueryRoutineArgumentsOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutTableType(value *BigqueryRoutineArgumentsTableType)
 	ResetArgumentKind()
 	ResetDataType()
 	ResetMode()
 	ResetName()
+	ResetTableType()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -217,6 +221,26 @@ func (j *jsiiProxy_BigqueryRoutineArgumentsOutputReference) NameInput() *string 
 	_jsii_.Get(
 		j,
 		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryRoutineArgumentsOutputReference) TableType() BigqueryRoutineArgumentsTableTypeOutputReference {
+	var returns BigqueryRoutineArgumentsTableTypeOutputReference
+	_jsii_.Get(
+		j,
+		"tableType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryRoutineArgumentsOutputReference) TableTypeInput() *BigqueryRoutineArgumentsTableType {
+	var returns *BigqueryRoutineArgumentsTableType
+	_jsii_.Get(
+		j,
+		"tableTypeInput",
 		&returns,
 	)
 	return returns
@@ -555,6 +579,17 @@ func (b *jsiiProxy_BigqueryRoutineArgumentsOutputReference) InterpolationForAttr
 	return returns
 }
 
+func (b *jsiiProxy_BigqueryRoutineArgumentsOutputReference) PutTableType(value *BigqueryRoutineArgumentsTableType) {
+	if err := b.validatePutTableTypeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putTableType",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BigqueryRoutineArgumentsOutputReference) ResetArgumentKind() {
 	_jsii_.InvokeVoid(
 		b,
@@ -583,6 +618,14 @@ func (b *jsiiProxy_BigqueryRoutineArgumentsOutputReference) ResetName() {
 	_jsii_.InvokeVoid(
 		b,
 		"resetName",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryRoutineArgumentsOutputReference) ResetTableType() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetTableType",
 		nil, // no parameters
 	)
 }

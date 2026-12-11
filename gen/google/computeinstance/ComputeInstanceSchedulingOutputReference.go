@@ -33,6 +33,9 @@ type ComputeInstanceSchedulingOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	HostErrorTimeoutSeconds() *float64
+	SetHostErrorTimeoutSeconds(val *float64)
+	HostErrorTimeoutSecondsInput() *float64
 	InstanceTerminationAction() *string
 	SetInstanceTerminationAction(val *string)
 	InstanceTerminationActionInput() *string
@@ -55,6 +58,8 @@ type ComputeInstanceSchedulingOutputReference interface {
 	Preemptible() interface{}
 	SetPreemptible(val interface{})
 	PreemptibleInput() interface{}
+	PreemptionNoticeDuration() ComputeInstanceSchedulingPreemptionNoticeDurationOutputReference
+	PreemptionNoticeDurationInput() *ComputeInstanceSchedulingPreemptionNoticeDuration
 	ProvisioningModel() *string
 	SetProvisioningModel(val *string)
 	ProvisioningModelInput() *string
@@ -97,8 +102,10 @@ type ComputeInstanceSchedulingOutputReference interface {
 	PutMaxRunDuration(value *ComputeInstanceSchedulingMaxRunDuration)
 	PutNodeAffinities(value interface{})
 	PutOnInstanceStopAction(value *ComputeInstanceSchedulingOnInstanceStopAction)
+	PutPreemptionNoticeDuration(value *ComputeInstanceSchedulingPreemptionNoticeDuration)
 	ResetAutomaticRestart()
 	ResetAvailabilityDomain()
+	ResetHostErrorTimeoutSeconds()
 	ResetInstanceTerminationAction()
 	ResetLocalSsdRecoveryTimeout()
 	ResetMaxRunDuration()
@@ -107,6 +114,7 @@ type ComputeInstanceSchedulingOutputReference interface {
 	ResetOnHostMaintenance()
 	ResetOnInstanceStopAction()
 	ResetPreemptible()
+	ResetPreemptionNoticeDuration()
 	ResetProvisioningModel()
 	ResetTerminationTime()
 	// Produce the Token's value at resolution time.
@@ -199,6 +207,26 @@ func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) Fqn() *string {
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) HostErrorTimeoutSeconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"hostErrorTimeoutSeconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) HostErrorTimeoutSecondsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"hostErrorTimeoutSecondsInput",
 		&returns,
 	)
 	return returns
@@ -374,6 +402,26 @@ func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) PreemptibleInput() 
 	return returns
 }
 
+func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) PreemptionNoticeDuration() ComputeInstanceSchedulingPreemptionNoticeDurationOutputReference {
+	var returns ComputeInstanceSchedulingPreemptionNoticeDurationOutputReference
+	_jsii_.Get(
+		j,
+		"preemptionNoticeDuration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) PreemptionNoticeDurationInput() *ComputeInstanceSchedulingPreemptionNoticeDuration {
+	var returns *ComputeInstanceSchedulingPreemptionNoticeDuration
+	_jsii_.Get(
+		j,
+		"preemptionNoticeDurationInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference) ProvisioningModel() *string {
 	var returns *string
 	_jsii_.Get(
@@ -502,6 +550,17 @@ func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference)SetComplexObjectIsFr
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeInstanceSchedulingOutputReference)SetHostErrorTimeoutSeconds(val *float64) {
+	if err := j.validateSetHostErrorTimeoutSecondsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hostErrorTimeoutSeconds",
 		val,
 	)
 }
@@ -835,6 +894,17 @@ func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) PutOnInstanceStopAc
 	)
 }
 
+func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) PutPreemptionNoticeDuration(value *ComputeInstanceSchedulingPreemptionNoticeDuration) {
+	if err := c.validatePutPreemptionNoticeDurationParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putPreemptionNoticeDuration",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) ResetAutomaticRestart() {
 	_jsii_.InvokeVoid(
 		c,
@@ -847,6 +917,14 @@ func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) ResetAvailabilityDo
 	_jsii_.InvokeVoid(
 		c,
 		"resetAvailabilityDomain",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) ResetHostErrorTimeoutSeconds() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetHostErrorTimeoutSeconds",
 		nil, // no parameters
 	)
 }
@@ -911,6 +989,14 @@ func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) ResetPreemptible() 
 	_jsii_.InvokeVoid(
 		c,
 		"resetPreemptible",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeInstanceSchedulingOutputReference) ResetPreemptionNoticeDuration() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetPreemptionNoticeDuration",
 		nil, // no parameters
 	)
 }

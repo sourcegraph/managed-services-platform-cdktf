@@ -108,6 +108,10 @@ func (j *jsiiProxy_ComputeGlobalAddress) validateSetCountParameters(val interfac
 	return nil
 }
 
+func (j *jsiiProxy_ComputeGlobalAddress) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeGlobalAddress) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

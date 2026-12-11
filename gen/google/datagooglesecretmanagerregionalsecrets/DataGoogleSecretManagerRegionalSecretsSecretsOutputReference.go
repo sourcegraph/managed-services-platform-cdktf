@@ -28,6 +28,7 @@ type DataGoogleSecretManagerRegionalSecretsSecretsOutputReference interface {
 	// Experimental.
 	CreationStack() *[]*string
 	CustomerManagedEncryption() DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionList
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	EffectiveAnnotations() cdktf.StringMap
 	EffectiveLabels() cdktf.StringMap
@@ -39,9 +40,11 @@ type DataGoogleSecretManagerRegionalSecretsSecretsOutputReference interface {
 	Labels() cdktf.StringMap
 	Location() *string
 	Name() *string
+	PolicyMember() DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberList
 	Project() *string
 	Rotation() DataGoogleSecretManagerRegionalSecretsSecretsRotationList
 	SecretId() *string
+	SecretType() *string
 	Tags() cdktf.StringMap
 	// Experimental.
 	TerraformAttribute() *string
@@ -155,6 +158,16 @@ func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference) DeletionProtection() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 	_jsii_.Get(
@@ -245,6 +258,16 @@ func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference) PolicyMember() DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberList {
+	var returns DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberList
+	_jsii_.Get(
+		j,
+		"policyMember",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference) Project() *string {
 	var returns *string
 	_jsii_.Get(
@@ -270,6 +293,16 @@ func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference)
 	_jsii_.Get(
 		j,
 		"secretId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSecretManagerRegionalSecretsSecretsOutputReference) SecretType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"secretType",
 		&returns,
 	)
 	return returns

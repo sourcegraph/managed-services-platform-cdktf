@@ -1,0 +1,6 @@
+package datagooglesecretmanagerregionalsecrets
+
+
+type DataGoogleSecretManagerRegionalSecretsSecretsPolicyMember struct {
+}
+

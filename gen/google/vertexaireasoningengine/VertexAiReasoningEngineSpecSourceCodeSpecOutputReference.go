@@ -10,6 +10,8 @@ import (
 
 type VertexAiReasoningEngineSpecSourceCodeSpecOutputReference interface {
 	cdktf.ComplexObject
+	AgentConfigSource() VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceOutputReference
+	AgentConfigSourceInput() *VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -69,10 +71,12 @@ type VertexAiReasoningEngineSpecSourceCodeSpecOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutAgentConfigSource(value *VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource)
 	PutDeveloperConnectSource(value *VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSource)
 	PutImageSpec(value *VertexAiReasoningEngineSpecSourceCodeSpecImageSpec)
 	PutInlineSource(value *VertexAiReasoningEngineSpecSourceCodeSpecInlineSource)
 	PutPythonSpec(value *VertexAiReasoningEngineSpecSourceCodeSpecPythonSpec)
+	ResetAgentConfigSource()
 	ResetDeveloperConnectSource()
 	ResetImageSpec()
 	ResetInlineSource()
@@ -90,6 +94,26 @@ type VertexAiReasoningEngineSpecSourceCodeSpecOutputReference interface {
 // The jsii proxy struct for VertexAiReasoningEngineSpecSourceCodeSpecOutputReference
 type jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) AgentConfigSource() VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceOutputReference {
+	var returns VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceOutputReference
+	_jsii_.Get(
+		j,
+		"agentConfigSource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) AgentConfigSourceInput() *VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource {
+	var returns *VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource
+	_jsii_.Get(
+		j,
+		"agentConfigSourceInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) ComplexObjectIndex() interface{} {
@@ -511,6 +535,17 @@ func (v *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) Int
 	return returns
 }
 
+func (v *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) PutAgentConfigSource(value *VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource) {
+	if err := v.validatePutAgentConfigSourceParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		v,
+		"putAgentConfigSource",
+		[]interface{}{value},
+	)
+}
+
 func (v *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) PutDeveloperConnectSource(value *VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSource) {
 	if err := v.validatePutDeveloperConnectSourceParameters(value); err != nil {
 		panic(err)
@@ -552,6 +587,14 @@ func (v *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) Put
 		v,
 		"putPythonSpec",
 		[]interface{}{value},
+	)
+}
+
+func (v *jsiiProxy_VertexAiReasoningEngineSpecSourceCodeSpecOutputReference) ResetAgentConfigSource() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetAgentConfigSource",
+		nil, // no parameters
 	)
 }
 

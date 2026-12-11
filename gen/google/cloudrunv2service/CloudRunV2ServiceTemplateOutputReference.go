@@ -57,6 +57,8 @@ type CloudRunV2ServiceTemplateOutputReference interface {
 	Revision() *string
 	SetRevision(val *string)
 	RevisionInput() *string
+	Sandboxes() CloudRunV2ServiceTemplateSandboxesOutputReference
+	SandboxesInput() *CloudRunV2ServiceTemplateSandboxes
 	Scaling() CloudRunV2ServiceTemplateScalingOutputReference
 	ScalingInput() *CloudRunV2ServiceTemplateScaling
 	ServiceAccount() *string
@@ -80,6 +82,8 @@ type CloudRunV2ServiceTemplateOutputReference interface {
 	VolumesInput() interface{}
 	VpcAccess() CloudRunV2ServiceTemplateVpcAccessOutputReference
 	VpcAccessInput() *CloudRunV2ServiceTemplateVpcAccess
+	WorkloadIdentityConfig() CloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference
+	WorkloadIdentityConfigInput() *CloudRunV2ServiceTemplateWorkloadIdentityConfig
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -106,9 +110,11 @@ type CloudRunV2ServiceTemplateOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutContainers(value interface{})
 	PutNodeSelector(value *CloudRunV2ServiceTemplateNodeSelector)
+	PutSandboxes(value *CloudRunV2ServiceTemplateSandboxes)
 	PutScaling(value *CloudRunV2ServiceTemplateScaling)
 	PutVolumes(value interface{})
 	PutVpcAccess(value *CloudRunV2ServiceTemplateVpcAccess)
+	PutWorkloadIdentityConfig(value *CloudRunV2ServiceTemplateWorkloadIdentityConfig)
 	ResetAnnotations()
 	ResetContainers()
 	ResetEncryptionKey()
@@ -119,12 +125,14 @@ type CloudRunV2ServiceTemplateOutputReference interface {
 	ResetMaxInstanceRequestConcurrency()
 	ResetNodeSelector()
 	ResetRevision()
+	ResetSandboxes()
 	ResetScaling()
 	ResetServiceAccount()
 	ResetSessionAffinity()
 	ResetTimeout()
 	ResetVolumes()
 	ResetVpcAccess()
+	ResetWorkloadIdentityConfig()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -390,6 +398,26 @@ func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) RevisionInput() *st
 	return returns
 }
 
+func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) Sandboxes() CloudRunV2ServiceTemplateSandboxesOutputReference {
+	var returns CloudRunV2ServiceTemplateSandboxesOutputReference
+	_jsii_.Get(
+		j,
+		"sandboxes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) SandboxesInput() *CloudRunV2ServiceTemplateSandboxes {
+	var returns *CloudRunV2ServiceTemplateSandboxes
+	_jsii_.Get(
+		j,
+		"sandboxesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) Scaling() CloudRunV2ServiceTemplateScalingOutputReference {
 	var returns CloudRunV2ServiceTemplateScalingOutputReference
 	_jsii_.Get(
@@ -525,6 +553,26 @@ func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) VpcAccessInput() *C
 	_jsii_.Get(
 		j,
 		"vpcAccessInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) WorkloadIdentityConfig() CloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference {
+	var returns CloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) WorkloadIdentityConfigInput() *CloudRunV2ServiceTemplateWorkloadIdentityConfig {
+	var returns *CloudRunV2ServiceTemplateWorkloadIdentityConfig
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfigInput",
 		&returns,
 	)
 	return returns
@@ -942,6 +990,17 @@ func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) PutNodeSelector(val
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) PutSandboxes(value *CloudRunV2ServiceTemplateSandboxes) {
+	if err := c.validatePutSandboxesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSandboxes",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) PutScaling(value *CloudRunV2ServiceTemplateScaling) {
 	if err := c.validatePutScalingParameters(value); err != nil {
 		panic(err)
@@ -971,6 +1030,17 @@ func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) PutVpcAccess(value 
 	_jsii_.InvokeVoid(
 		c,
 		"putVpcAccess",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) PutWorkloadIdentityConfig(value *CloudRunV2ServiceTemplateWorkloadIdentityConfig) {
+	if err := c.validatePutWorkloadIdentityConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putWorkloadIdentityConfig",
 		[]interface{}{value},
 	)
 }
@@ -1055,6 +1125,14 @@ func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) ResetRevision() {
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) ResetSandboxes() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSandboxes",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) ResetScaling() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1099,6 +1177,14 @@ func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) ResetVpcAccess() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetVpcAccess",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) ResetWorkloadIdentityConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetWorkloadIdentityConfig",
 		nil, // no parameters
 	)
 }

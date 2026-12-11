@@ -80,10 +80,6 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutGvnicP
 	return nil
 }
 
-func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutHostMaintenancePolicyParameters(value *ContainerNodePoolNodeConfigHostMaintenancePolicy) error {
-	return nil
-}
-
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutKubeletConfigParameters(value *ContainerNodePoolNodeConfigKubeletConfig) error {
 	return nil
 }
@@ -93,6 +89,10 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutLinuxN
 }
 
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutLocalNvmeSsdBlockConfigParameters(value *ContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutNodeImageConfigParameters(value interface{}) error {
 	return nil
 }
 
@@ -117,6 +117,10 @@ func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutSoleTe
 }
 
 func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutTaintParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validatePutTaintConfigParameters(value *ContainerNodePoolNodeConfigTaintConfig) error {
 	return nil
 }
 
@@ -157,6 +161,10 @@ func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validateSetEnable
 }
 
 func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validateSetFlexStartParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ContainerNodePoolNodeConfigOutputReference) validateSetGpudirectStrategyParameters(val *string) error {
 	return nil
 }
 

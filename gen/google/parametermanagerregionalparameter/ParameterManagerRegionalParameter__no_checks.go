@@ -100,6 +100,10 @@ func (j *jsiiProxy_ParameterManagerRegionalParameter) validateSetCountParameters
 	return nil
 }
 
+func (j *jsiiProxy_ParameterManagerRegionalParameter) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ParameterManagerRegionalParameter) validateSetFormatParameters(val *string) error {
 	return nil
 }
@@ -133,6 +137,10 @@ func (j *jsiiProxy_ParameterManagerRegionalParameter) validateSetProjectParamete
 }
 
 func (j *jsiiProxy_ParameterManagerRegionalParameter) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameter) validateSetTagsParameters(val *map[string]*string) error {
 	return nil
 }
 

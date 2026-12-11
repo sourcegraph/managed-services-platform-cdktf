@@ -116,6 +116,10 @@ func (j *jsiiProxy_VertexAiFeatureOnlineStore) validateSetCountParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_VertexAiFeatureOnlineStore) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_VertexAiFeatureOnlineStore) validateSetForceDestroyParameters(val interface{}) error {
 	return nil
 }

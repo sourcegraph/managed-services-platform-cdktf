@@ -9,13 +9,15 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/sqldatabaseinstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/sql_database_instance google_sql_database_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance google_sql_database_instance}.
 type SqlDatabaseInstance interface {
 	cdktf.TerraformResource
 	AvailableMaintenanceVersions() *[]*string
 	BackupdrBackup() *string
 	SetBackupdrBackup(val *string)
 	BackupdrBackupInput() *string
+	BlueGreenDeployment() SqlDatabaseInstanceBlueGreenDeploymentOutputReference
+	BlueGreenDeploymentInput() *SqlDatabaseInstanceBlueGreenDeployment
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	Clone() SqlDatabaseInstanceCloneOutputReference
@@ -31,9 +33,15 @@ type SqlDatabaseInstance interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DatabaseCenterIntegration() *string
+	SetDatabaseCenterIntegration(val *string)
+	DatabaseCenterIntegrationInput() *string
 	DatabaseVersion() *string
 	SetDatabaseVersion(val *string)
 	DatabaseVersionInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -43,9 +51,15 @@ type SqlDatabaseInstance interface {
 	SetDependsOn(val *[]*string)
 	DnsName() *string
 	DnsNames() SqlDatabaseInstanceDnsNamesList
+	EncryptionConfidentialMode() interface{}
+	SetEncryptionConfidentialMode(val interface{})
+	EncryptionConfidentialModeInput() interface{}
 	EncryptionKeyName() *string
 	SetEncryptionKeyName(val *string)
 	EncryptionKeyNameInput() *string
+	EnforceNewSqlNetworkArchitecture() interface{}
+	SetEnforceNewSqlNetworkArchitecture(val interface{})
+	EnforceNewSqlNetworkArchitectureInput() interface{}
 	FinalBackupDescription() *string
 	SetFinalBackupDescription(val *string)
 	FinalBackupDescriptionInput() *string
@@ -61,6 +75,9 @@ type SqlDatabaseInstance interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IncludeReplicasForMajorVersionUpgrade() interface{}
+	SetIncludeReplicasForMajorVersionUpgrade(val interface{})
+	IncludeReplicasForMajorVersionUpgradeInput() interface{}
 	InstanceType() *string
 	SetInstanceType(val *string)
 	InstanceTypeInput() *string
@@ -127,6 +144,9 @@ type SqlDatabaseInstance interface {
 	ServiceAccountEmailAddress() *string
 	Settings() SqlDatabaseInstanceSettingsOutputReference
 	SettingsInput() *SqlDatabaseInstanceSettings
+	SwitchTransactionLogsToCloudStorageEnabled() interface{}
+	SetSwitchTransactionLogsToCloudStorageEnabled(val interface{})
+	SwitchTransactionLogsToCloudStorageEnabledInput() interface{}
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -178,6 +198,7 @@ type SqlDatabaseInstance interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutBlueGreenDeployment(value *SqlDatabaseInstanceBlueGreenDeployment)
 	PutClone(value *SqlDatabaseInstanceClone)
 	PutPointInTimeRestoreContext(value *SqlDatabaseInstancePointInTimeRestoreContext)
 	PutReplicaConfiguration(value *SqlDatabaseInstanceReplicaConfiguration)
@@ -186,11 +207,17 @@ type SqlDatabaseInstance interface {
 	PutSettings(value *SqlDatabaseInstanceSettings)
 	PutTimeouts(value *SqlDatabaseInstanceTimeouts)
 	ResetBackupdrBackup()
+	ResetBlueGreenDeployment()
 	ResetClone()
+	ResetDatabaseCenterIntegration()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
+	ResetEncryptionConfidentialMode()
 	ResetEncryptionKeyName()
+	ResetEnforceNewSqlNetworkArchitecture()
 	ResetFinalBackupDescription()
 	ResetId()
+	ResetIncludeReplicasForMajorVersionUpgrade()
 	ResetInstanceType()
 	ResetMaintenanceVersion()
 	ResetMasterInstanceName()
@@ -210,6 +237,7 @@ type SqlDatabaseInstance interface {
 	ResetRootPasswordWo()
 	ResetRootPasswordWoVersion()
 	ResetSettings()
+	ResetSwitchTransactionLogsToCloudStorageEnabled()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -254,6 +282,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) BackupdrBackupInput() *string {
 	_jsii_.Get(
 		j,
 		"backupdrBackupInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) BlueGreenDeployment() SqlDatabaseInstanceBlueGreenDeploymentOutputReference {
+	var returns SqlDatabaseInstanceBlueGreenDeploymentOutputReference
+	_jsii_.Get(
+		j,
+		"blueGreenDeployment",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) BlueGreenDeploymentInput() *SqlDatabaseInstanceBlueGreenDeployment {
+	var returns *SqlDatabaseInstanceBlueGreenDeployment
+	_jsii_.Get(
+		j,
+		"blueGreenDeploymentInput",
 		&returns,
 	)
 	return returns
@@ -329,6 +377,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) DatabaseCenterIntegration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"databaseCenterIntegration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) DatabaseCenterIntegrationInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"databaseCenterIntegrationInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) DatabaseVersion() *string {
 	var returns *string
 	_jsii_.Get(
@@ -344,6 +412,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) DatabaseVersionInput() *string {
 	_jsii_.Get(
 		j,
 		"databaseVersionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -399,6 +487,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) DnsNames() SqlDatabaseInstanceDnsNamesLi
 	return returns
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) EncryptionConfidentialMode() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"encryptionConfidentialMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) EncryptionConfidentialModeInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"encryptionConfidentialModeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) EncryptionKeyName() *string {
 	var returns *string
 	_jsii_.Get(
@@ -414,6 +522,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) EncryptionKeyNameInput() *string {
 	_jsii_.Get(
 		j,
 		"encryptionKeyNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) EnforceNewSqlNetworkArchitecture() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enforceNewSqlNetworkArchitecture",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) EnforceNewSqlNetworkArchitectureInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enforceNewSqlNetworkArchitectureInput",
 		&returns,
 	)
 	return returns
@@ -494,6 +622,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) IncludeReplicasForMajorVersionUpgrade() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeReplicasForMajorVersionUpgrade",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) IncludeReplicasForMajorVersionUpgradeInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeReplicasForMajorVersionUpgradeInput",
 		&returns,
 	)
 	return returns
@@ -939,6 +1087,26 @@ func (j *jsiiProxy_SqlDatabaseInstance) SettingsInput() *SqlDatabaseInstanceSett
 	return returns
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance) SwitchTransactionLogsToCloudStorageEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"switchTransactionLogsToCloudStorageEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance) SwitchTransactionLogsToCloudStorageEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"switchTransactionLogsToCloudStorageEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -990,7 +1158,7 @@ func (j *jsiiProxy_SqlDatabaseInstance) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/sql_database_instance google_sql_database_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance google_sql_database_instance} Resource.
 func NewSqlDatabaseInstance(scope constructs.Construct, id *string, config *SqlDatabaseInstanceConfig) SqlDatabaseInstance {
 	_init_.Initialize()
 
@@ -1008,7 +1176,7 @@ func NewSqlDatabaseInstance(scope constructs.Construct, id *string, config *SqlD
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/sql_database_instance google_sql_database_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance google_sql_database_instance} Resource.
 func NewSqlDatabaseInstance_Override(s SqlDatabaseInstance, scope constructs.Construct, id *string, config *SqlDatabaseInstanceConfig) {
 	_init_.Initialize()
 
@@ -1052,6 +1220,17 @@ func (j *jsiiProxy_SqlDatabaseInstance)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance)SetDatabaseCenterIntegration(val *string) {
+	if err := j.validateSetDatabaseCenterIntegrationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"databaseCenterIntegration",
+		val,
+	)
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance)SetDatabaseVersion(val *string) {
 	if err := j.validateSetDatabaseVersionParameters(val); err != nil {
 		panic(err)
@@ -1059,6 +1238,17 @@ func (j *jsiiProxy_SqlDatabaseInstance)SetDatabaseVersion(val *string) {
 	_jsii_.Set(
 		j,
 		"databaseVersion",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1082,6 +1272,17 @@ func (j *jsiiProxy_SqlDatabaseInstance)SetDependsOn(val *[]*string) {
 	)
 }
 
+func (j *jsiiProxy_SqlDatabaseInstance)SetEncryptionConfidentialMode(val interface{}) {
+	if err := j.validateSetEncryptionConfidentialModeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"encryptionConfidentialMode",
+		val,
+	)
+}
+
 func (j *jsiiProxy_SqlDatabaseInstance)SetEncryptionKeyName(val *string) {
 	if err := j.validateSetEncryptionKeyNameParameters(val); err != nil {
 		panic(err)
@@ -1089,6 +1290,17 @@ func (j *jsiiProxy_SqlDatabaseInstance)SetEncryptionKeyName(val *string) {
 	_jsii_.Set(
 		j,
 		"encryptionKeyName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance)SetEnforceNewSqlNetworkArchitecture(val interface{}) {
+	if err := j.validateSetEnforceNewSqlNetworkArchitectureParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enforceNewSqlNetworkArchitecture",
 		val,
 	)
 }
@@ -1119,6 +1331,17 @@ func (j *jsiiProxy_SqlDatabaseInstance)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance)SetIncludeReplicasForMajorVersionUpgrade(val interface{}) {
+	if err := j.validateSetIncludeReplicasForMajorVersionUpgradeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"includeReplicasForMajorVersionUpgrade",
 		val,
 	)
 }
@@ -1270,6 +1493,17 @@ func (j *jsiiProxy_SqlDatabaseInstance)SetRootPasswordWoVersion(val *string) {
 	_jsii_.Set(
 		j,
 		"rootPasswordWoVersion",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstance)SetSwitchTransactionLogsToCloudStorageEnabled(val interface{}) {
+	if err := j.validateSetSwitchTransactionLogsToCloudStorageEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"switchTransactionLogsToCloudStorageEnabled",
 		val,
 	)
 }
@@ -1627,6 +1861,17 @@ func (s *jsiiProxy_SqlDatabaseInstance) OverrideLogicalId(newLogicalId *string) 
 	)
 }
 
+func (s *jsiiProxy_SqlDatabaseInstance) PutBlueGreenDeployment(value *SqlDatabaseInstanceBlueGreenDeployment) {
+	if err := s.validatePutBlueGreenDeploymentParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putBlueGreenDeployment",
+		[]interface{}{value},
+	)
+}
+
 func (s *jsiiProxy_SqlDatabaseInstance) PutClone(value *SqlDatabaseInstanceClone) {
 	if err := s.validatePutCloneParameters(value); err != nil {
 		panic(err)
@@ -1712,10 +1957,34 @@ func (s *jsiiProxy_SqlDatabaseInstance) ResetBackupdrBackup() {
 	)
 }
 
+func (s *jsiiProxy_SqlDatabaseInstance) ResetBlueGreenDeployment() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetBlueGreenDeployment",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_SqlDatabaseInstance) ResetClone() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetClone",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstance) ResetDatabaseCenterIntegration() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDatabaseCenterIntegration",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstance) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1728,10 +1997,26 @@ func (s *jsiiProxy_SqlDatabaseInstance) ResetDeletionProtection() {
 	)
 }
 
+func (s *jsiiProxy_SqlDatabaseInstance) ResetEncryptionConfidentialMode() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetEncryptionConfidentialMode",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_SqlDatabaseInstance) ResetEncryptionKeyName() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetEncryptionKeyName",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstance) ResetEnforceNewSqlNetworkArchitecture() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetEnforceNewSqlNetworkArchitecture",
 		nil, // no parameters
 	)
 }
@@ -1748,6 +2033,14 @@ func (s *jsiiProxy_SqlDatabaseInstance) ResetId() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstance) ResetIncludeReplicasForMajorVersionUpgrade() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetIncludeReplicasForMajorVersionUpgrade",
 		nil, // no parameters
 	)
 }
@@ -1884,6 +2177,14 @@ func (s *jsiiProxy_SqlDatabaseInstance) ResetSettings() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetSettings",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstance) ResetSwitchTransactionLogsToCloudStorageEnabled() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetSwitchTransactionLogsToCloudStorageEnabled",
 		nil, // no parameters
 	)
 }

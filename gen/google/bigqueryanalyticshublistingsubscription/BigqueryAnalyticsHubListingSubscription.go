@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/bigqueryanalyticshublistingsubscription/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_analytics_hub_listing_subscription google_bigquery_analytics_hub_listing_subscription}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_analytics_hub_listing_subscription google_bigquery_analytics_hub_listing_subscription}.
 type BigqueryAnalyticsHubListingSubscription interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -29,12 +29,17 @@ type BigqueryAnalyticsHubListingSubscription interface {
 	DataExchangeId() *string
 	SetDataExchangeId(val *string)
 	DataExchangeIdInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
 	DestinationDataset() BigqueryAnalyticsHubListingSubscriptionDestinationDatasetOutputReference
 	DestinationDatasetInput() *BigqueryAnalyticsHubListingSubscriptionDestinationDataset
+	DestinationPubsubSubscription() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionOutputReference
+	DestinationPubsubSubscriptionInput() *BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -134,7 +139,11 @@ type BigqueryAnalyticsHubListingSubscription interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutDestinationDataset(value *BigqueryAnalyticsHubListingSubscriptionDestinationDataset)
+	PutDestinationPubsubSubscription(value *BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription)
 	PutTimeouts(value *BigqueryAnalyticsHubListingSubscriptionTimeouts)
+	ResetDeletionPolicy()
+	ResetDestinationDataset()
+	ResetDestinationPubsubSubscription()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -239,6 +248,26 @@ func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DataExchangeIdInput(
 	return returns
 }
 
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -264,6 +293,26 @@ func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DestinationDatasetIn
 	_jsii_.Get(
 		j,
 		"destinationDatasetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DestinationPubsubSubscription() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionOutputReference {
+	var returns BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionOutputReference
+	_jsii_.Get(
+		j,
+		"destinationPubsubSubscription",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) DestinationPubsubSubscriptionInput() *BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription {
+	var returns *BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription
+	_jsii_.Get(
+		j,
+		"destinationPubsubSubscriptionInput",
 		&returns,
 	)
 	return returns
@@ -590,7 +639,7 @@ func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription) TimeoutsInput() inte
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_analytics_hub_listing_subscription google_bigquery_analytics_hub_listing_subscription} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_analytics_hub_listing_subscription google_bigquery_analytics_hub_listing_subscription} Resource.
 func NewBigqueryAnalyticsHubListingSubscription(scope constructs.Construct, id *string, config *BigqueryAnalyticsHubListingSubscriptionConfig) BigqueryAnalyticsHubListingSubscription {
 	_init_.Initialize()
 
@@ -608,7 +657,7 @@ func NewBigqueryAnalyticsHubListingSubscription(scope constructs.Construct, id *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_analytics_hub_listing_subscription google_bigquery_analytics_hub_listing_subscription} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_analytics_hub_listing_subscription google_bigquery_analytics_hub_listing_subscription} Resource.
 func NewBigqueryAnalyticsHubListingSubscription_Override(b BigqueryAnalyticsHubListingSubscription, scope constructs.Construct, id *string, config *BigqueryAnalyticsHubListingSubscriptionConfig) {
 	_init_.Initialize()
 
@@ -648,6 +697,17 @@ func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription)SetDataExchangeId(val
 	_jsii_.Set(
 		j,
 		"dataExchangeId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_BigqueryAnalyticsHubListingSubscription)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1106,6 +1166,17 @@ func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) PutDestinationDatase
 	)
 }
 
+func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) PutDestinationPubsubSubscription(value *BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription) {
+	if err := b.validatePutDestinationPubsubSubscriptionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		b,
+		"putDestinationPubsubSubscription",
+		[]interface{}{value},
+	)
+}
+
 func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) PutTimeouts(value *BigqueryAnalyticsHubListingSubscriptionTimeouts) {
 	if err := b.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1114,6 +1185,30 @@ func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) PutTimeouts(value *B
 		b,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) ResetDestinationDataset() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDestinationDataset",
+		nil, // no parameters
+	)
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubListingSubscription) ResetDestinationPubsubSubscription() {
+	_jsii_.InvokeVoid(
+		b,
+		"resetDestinationPubsubSubscription",
+		nil, // no parameters
 	)
 }
 

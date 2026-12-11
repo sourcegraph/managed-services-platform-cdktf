@@ -44,6 +44,10 @@ func (d *jsiiProxy_DialogflowConversationProfileSttConfigOutputReference) valida
 	return nil
 }
 
+func (d *jsiiProxy_DialogflowConversationProfileSttConfigOutputReference) validatePutGeminiAsrConfigParameters(value *DialogflowConversationProfileSttConfigGeminiAsrConfig) error {
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowConversationProfileSttConfigOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }
@@ -89,6 +93,10 @@ func (j *jsiiProxy_DialogflowConversationProfileSttConfigOutputReference) valida
 }
 
 func (j *jsiiProxy_DialogflowConversationProfileSttConfigOutputReference) validateSetTerraformResourceParameters(val cdktf.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_DialogflowConversationProfileSttConfigOutputReference) validateSetUseGeminiAsrParameters(val interface{}) error {
 	return nil
 }
 

@@ -1,0 +1,6 @@
+package datagooglestoragecontrolprojectintelligencefindingrevisions
+
+
+type DataGoogleStorageControlProjectIntelligenceFindingRevisionsRevisionsSnapshotObservationPeriod struct {
+}
+

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/biglakeicebergtableiambinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_table_iam_binding google_biglake_iceberg_table_iam_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_table_iam_binding google_biglake_iceberg_table_iam_binding}.
 type BiglakeIcebergTableIamBinding interface {
 	cdktf.TerraformResource
 	Catalog() *string
@@ -481,7 +481,7 @@ func (j *jsiiProxy_BiglakeIcebergTableIamBinding) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_table_iam_binding google_biglake_iceberg_table_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_table_iam_binding google_biglake_iceberg_table_iam_binding} Resource.
 func NewBiglakeIcebergTableIamBinding(scope constructs.Construct, id *string, config *BiglakeIcebergTableIamBindingConfig) BiglakeIcebergTableIamBinding {
 	_init_.Initialize()
 
@@ -499,7 +499,7 @@ func NewBiglakeIcebergTableIamBinding(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/biglake_iceberg_table_iam_binding google_biglake_iceberg_table_iam_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_table_iam_binding google_biglake_iceberg_table_iam_binding} Resource.
 func NewBiglakeIcebergTableIamBinding_Override(b BiglakeIcebergTableIamBinding, scope constructs.Construct, id *string, config *BiglakeIcebergTableIamBindingConfig) {
 	_init_.Initialize()
 

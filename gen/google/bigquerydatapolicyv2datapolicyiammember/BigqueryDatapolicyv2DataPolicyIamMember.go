@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/bigquerydatapolicyv2datapolicyiammember/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member}.
 type BigqueryDatapolicyv2DataPolicyIamMember interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -459,7 +459,7 @@ func (j *jsiiProxy_BigqueryDatapolicyv2DataPolicyIamMember) TerraformResourceTyp
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member} Resource.
 func NewBigqueryDatapolicyv2DataPolicyIamMember(scope constructs.Construct, id *string, config *BigqueryDatapolicyv2DataPolicyIamMemberConfig) BigqueryDatapolicyv2DataPolicyIamMember {
 	_init_.Initialize()
 
@@ -477,7 +477,7 @@ func NewBigqueryDatapolicyv2DataPolicyIamMember(scope constructs.Construct, id *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member} Resource.
 func NewBigqueryDatapolicyv2DataPolicyIamMember_Override(b BigqueryDatapolicyv2DataPolicyIamMember, scope constructs.Construct, id *string, config *BigqueryDatapolicyv2DataPolicyIamMemberConfig) {
 	_init_.Initialize()
 

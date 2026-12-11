@@ -76,6 +76,14 @@ func (e *jsiiProxy_EventarcGoogleApiSource) validatePutLoggingConfigParameters(v
 	return nil
 }
 
+func (e *jsiiProxy_EventarcGoogleApiSource) validatePutOrganizationSubscriptionParameters(value *EventarcGoogleApiSourceOrganizationSubscription) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventarcGoogleApiSource) validatePutProjectSubscriptionsParameters(value *EventarcGoogleApiSourceProjectSubscriptions) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventarcGoogleApiSource) validatePutTimeoutsParameters(value *EventarcGoogleApiSourceTimeouts) error {
 	return nil
 }
@@ -109,6 +117,10 @@ func (j *jsiiProxy_EventarcGoogleApiSource) validateSetCountParameters(val inter
 }
 
 func (j *jsiiProxy_EventarcGoogleApiSource) validateSetCryptoKeyNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

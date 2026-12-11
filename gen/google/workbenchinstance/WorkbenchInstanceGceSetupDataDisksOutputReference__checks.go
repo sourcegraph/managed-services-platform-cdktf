@@ -203,6 +203,14 @@ func (j *jsiiProxy_WorkbenchInstanceGceSetupDataDisksOutputReference) validateSe
 	return nil
 }
 
+func (j *jsiiProxy_WorkbenchInstanceGceSetupDataDisksOutputReference) validateSetResourcePoliciesParameters(val *[]*string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_WorkbenchInstanceGceSetupDataDisksOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

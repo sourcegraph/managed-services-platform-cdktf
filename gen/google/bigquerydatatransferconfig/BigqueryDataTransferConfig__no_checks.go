@@ -84,6 +84,10 @@ func (b *jsiiProxy_BigqueryDataTransferConfig) validatePutScheduleOptionsParamet
 	return nil
 }
 
+func (b *jsiiProxy_BigqueryDataTransferConfig) validatePutScheduleOptionsV2Parameters(value *BigqueryDataTransferConfigScheduleOptionsV2) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryDataTransferConfig) validatePutSensitiveParamsParameters(value *BigqueryDataTransferConfigSensitiveParams) error {
 	return nil
 }
@@ -121,6 +125,10 @@ func (j *jsiiProxy_BigqueryDataTransferConfig) validateSetDataRefreshWindowDaysP
 }
 
 func (j *jsiiProxy_BigqueryDataTransferConfig) validateSetDataSourceIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryDataTransferConfig) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

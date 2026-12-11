@@ -100,6 +100,10 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetCountParameters(
 	return nil
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetDisableWebGroundingParameters(val interface{}) error {
 	return nil
 }
@@ -108,7 +112,19 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetEnableCustomerDa
 	return nil
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetGcsBucketParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetGeminiEnterpriseProjectParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetGeminiGcpEnablementSettingIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetHasCustomInstructionsParameters(val interface{}) error {
 	return nil
 }
 
@@ -128,11 +144,19 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetLocationParamete
 	return nil
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetMutationsEnabledParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetProjectParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetReleaseChannelParameters(val *string) error {
 	return nil
 }
 

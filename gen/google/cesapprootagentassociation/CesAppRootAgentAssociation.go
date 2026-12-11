@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cesapprootagentassociation/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_app_root_agent_association google_ces_app_root_agent_association}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_root_agent_association google_ces_app_root_agent_association}.
 type CesAppRootAgentAssociation interface {
 	cdktf.TerraformResource
 	AgentId() *string
@@ -30,6 +30,9 @@ type CesAppRootAgentAssociation interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -119,6 +122,7 @@ type CesAppRootAgentAssociation interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *CesAppRootAgentAssociationTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -218,6 +222,26 @@ func (j *jsiiProxy_CesAppRootAgentAssociation) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppRootAgentAssociation) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppRootAgentAssociation) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -424,7 +448,7 @@ func (j *jsiiProxy_CesAppRootAgentAssociation) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_app_root_agent_association google_ces_app_root_agent_association} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_root_agent_association google_ces_app_root_agent_association} Resource.
 func NewCesAppRootAgentAssociation(scope constructs.Construct, id *string, config *CesAppRootAgentAssociationConfig) CesAppRootAgentAssociation {
 	_init_.Initialize()
 
@@ -442,7 +466,7 @@ func NewCesAppRootAgentAssociation(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_app_root_agent_association google_ces_app_root_agent_association} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_root_agent_association google_ces_app_root_agent_association} Resource.
 func NewCesAppRootAgentAssociation_Override(c CesAppRootAgentAssociation, scope constructs.Construct, id *string, config *CesAppRootAgentAssociationConfig) {
 	_init_.Initialize()
 
@@ -493,6 +517,17 @@ func (j *jsiiProxy_CesAppRootAgentAssociation)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesAppRootAgentAssociation)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -937,6 +972,14 @@ func (c *jsiiProxy_CesAppRootAgentAssociation) PutTimeouts(value *CesAppRootAgen
 		c,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CesAppRootAgentAssociation) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/pubsubsubscription/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_subscription google_pubsub_subscription}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_subscription google_pubsub_subscription}.
 type PubsubSubscription interface {
 	cdktf.TerraformResource
 	AckDeadlineSeconds() *float64
@@ -17,6 +17,8 @@ type PubsubSubscription interface {
 	AckDeadlineSecondsInput() *float64
 	BigqueryConfig() PubsubSubscriptionBigqueryConfigOutputReference
 	BigqueryConfigInput() *PubsubSubscriptionBigqueryConfig
+	BigtableConfig() PubsubSubscriptionBigtableConfigOutputReference
+	BigtableConfigInput() *PubsubSubscriptionBigtableConfig
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	CloudStorageConfig() PubsubSubscriptionCloudStorageConfigOutputReference
@@ -33,6 +35,9 @@ type PubsubSubscription interface {
 	SetCount(val interface{})
 	DeadLetterPolicy() PubsubSubscriptionDeadLetterPolicyOutputReference
 	DeadLetterPolicyInput() *PubsubSubscriptionDeadLetterPolicy
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -156,6 +161,7 @@ type PubsubSubscription interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutBigqueryConfig(value *PubsubSubscriptionBigqueryConfig)
+	PutBigtableConfig(value *PubsubSubscriptionBigtableConfig)
 	PutCloudStorageConfig(value *PubsubSubscriptionCloudStorageConfig)
 	PutDeadLetterPolicy(value *PubsubSubscriptionDeadLetterPolicy)
 	PutExpirationPolicy(value *PubsubSubscriptionExpirationPolicy)
@@ -165,8 +171,10 @@ type PubsubSubscription interface {
 	PutTimeouts(value *PubsubSubscriptionTimeouts)
 	ResetAckDeadlineSeconds()
 	ResetBigqueryConfig()
+	ResetBigtableConfig()
 	ResetCloudStorageConfig()
 	ResetDeadLetterPolicy()
+	ResetDeletionPolicy()
 	ResetEnableExactlyOnceDelivery()
 	ResetEnableMessageOrdering()
 	ResetExpirationPolicy()
@@ -237,6 +245,26 @@ func (j *jsiiProxy_PubsubSubscription) BigqueryConfigInput() *PubsubSubscription
 	_jsii_.Get(
 		j,
 		"bigqueryConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PubsubSubscription) BigtableConfig() PubsubSubscriptionBigtableConfigOutputReference {
+	var returns PubsubSubscriptionBigtableConfigOutputReference
+	_jsii_.Get(
+		j,
+		"bigtableConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PubsubSubscription) BigtableConfigInput() *PubsubSubscriptionBigtableConfig {
+	var returns *PubsubSubscriptionBigtableConfig
+	_jsii_.Get(
+		j,
+		"bigtableConfigInput",
 		&returns,
 	)
 	return returns
@@ -317,6 +345,26 @@ func (j *jsiiProxy_PubsubSubscription) DeadLetterPolicyInput() *PubsubSubscripti
 	_jsii_.Get(
 		j,
 		"deadLetterPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PubsubSubscription) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PubsubSubscription) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -783,7 +831,7 @@ func (j *jsiiProxy_PubsubSubscription) TopicInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_subscription google_pubsub_subscription} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_subscription google_pubsub_subscription} Resource.
 func NewPubsubSubscription(scope constructs.Construct, id *string, config *PubsubSubscriptionConfig) PubsubSubscription {
 	_init_.Initialize()
 
@@ -801,7 +849,7 @@ func NewPubsubSubscription(scope constructs.Construct, id *string, config *Pubsu
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_subscription google_pubsub_subscription} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_subscription google_pubsub_subscription} Resource.
 func NewPubsubSubscription_Override(p PubsubSubscription, scope constructs.Construct, id *string, config *PubsubSubscriptionConfig) {
 	_init_.Initialize()
 
@@ -841,6 +889,17 @@ func (j *jsiiProxy_PubsubSubscription)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PubsubSubscription)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1376,6 +1435,17 @@ func (p *jsiiProxy_PubsubSubscription) PutBigqueryConfig(value *PubsubSubscripti
 	)
 }
 
+func (p *jsiiProxy_PubsubSubscription) PutBigtableConfig(value *PubsubSubscriptionBigtableConfig) {
+	if err := p.validatePutBigtableConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putBigtableConfig",
+		[]interface{}{value},
+	)
+}
+
 func (p *jsiiProxy_PubsubSubscription) PutCloudStorageConfig(value *PubsubSubscriptionCloudStorageConfig) {
 	if err := p.validatePutCloudStorageConfigParameters(value); err != nil {
 		panic(err)
@@ -1469,6 +1539,14 @@ func (p *jsiiProxy_PubsubSubscription) ResetBigqueryConfig() {
 	)
 }
 
+func (p *jsiiProxy_PubsubSubscription) ResetBigtableConfig() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetBigtableConfig",
+		nil, // no parameters
+	)
+}
+
 func (p *jsiiProxy_PubsubSubscription) ResetCloudStorageConfig() {
 	_jsii_.InvokeVoid(
 		p,
@@ -1481,6 +1559,14 @@ func (p *jsiiProxy_PubsubSubscription) ResetDeadLetterPolicy() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetDeadLetterPolicy",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PubsubSubscription) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

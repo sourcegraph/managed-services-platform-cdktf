@@ -1,0 +1,6 @@
+package datagoogleoracledatabasegoldengatedeploymenttypes
+
+
+type DataGoogleOracleDatabaseGoldengateDeploymentTypesGoldengateDeploymentTypes struct {
+}
+

@@ -27,6 +27,7 @@ type DataGoogleComputeInstanceNetworkInterfaceOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EnableVpcScopedDns() cdktf.IResolvable
 	// Experimental.
 	Fqn() *string
 	IgmpQuery() *string
@@ -43,6 +44,7 @@ type DataGoogleComputeInstanceNetworkInterfaceOutputReference interface {
 	NicType() *string
 	ParentNicName() *string
 	QueueCount() *float64
+	ServiceClassId() *string
 	StackType() *string
 	Subnetwork() *string
 	SubnetworkProject() *string
@@ -139,6 +141,16 @@ func (j *jsiiProxy_DataGoogleComputeInstanceNetworkInterfaceOutputReference) Cre
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeInstanceNetworkInterfaceOutputReference) EnableVpcScopedDns() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"enableVpcScopedDns",
 		&returns,
 	)
 	return returns
@@ -279,6 +291,16 @@ func (j *jsiiProxy_DataGoogleComputeInstanceNetworkInterfaceOutputReference) Que
 	_jsii_.Get(
 		j,
 		"queueCount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeInstanceNetworkInterfaceOutputReference) ServiceClassId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceClassId",
 		&returns,
 	)
 	return returns

@@ -43,6 +43,9 @@ type CesAppModelSettingsOutputReference interface {
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	ThinkingLevel() *string
+	SetThinkingLevel(val *string)
+	ThinkingLevelInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -69,6 +72,7 @@ type CesAppModelSettingsOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetModel()
 	ResetTemperature()
+	ResetThinkingLevel()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -194,6 +198,26 @@ func (j *jsiiProxy_CesAppModelSettingsOutputReference) TerraformResource() cdktf
 	return returns
 }
 
+func (j *jsiiProxy_CesAppModelSettingsOutputReference) ThinkingLevel() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"thinkingLevel",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppModelSettingsOutputReference) ThinkingLevelInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"thinkingLevelInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewCesAppModelSettingsOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) CesAppModelSettingsOutputReference {
 	_init_.Initialize()
@@ -295,6 +319,17 @@ func (j *jsiiProxy_CesAppModelSettingsOutputReference)SetTerraformResource(val c
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesAppModelSettingsOutputReference)SetThinkingLevel(val *string) {
+	if err := j.validateSetThinkingLevelParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"thinkingLevel",
 		val,
 	)
 }
@@ -497,6 +532,14 @@ func (c *jsiiProxy_CesAppModelSettingsOutputReference) ResetTemperature() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTemperature",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesAppModelSettingsOutputReference) ResetThinkingLevel() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetThinkingLevel",
 		nil, // no parameters
 	)
 }

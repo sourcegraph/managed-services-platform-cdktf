@@ -419,6 +419,14 @@ func (j *jsiiProxy_RedisInstance) validateSetCustomerManagedKeyParameters(val *s
 	return nil
 }
 
+func (j *jsiiProxy_RedisInstance) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_RedisInstance) validateSetDeletionProtectionParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

@@ -120,6 +120,14 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) valida
 	return nil
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) validateSetScanListenerPortTcpParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) validateSetScanListenerPortTcpSslParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) validateSetSparseDiskgroupEnabledParameters(val interface{}) error {
 	return nil
 }
@@ -133,6 +141,14 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) valida
 }
 
 func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) validateSetTerraformResourceParameters(val cdktf.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) validateSetVmBackupStorageTypeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) validateSetVmFileSystemStorageTypeParameters(val *string) error {
 	return nil
 }
 

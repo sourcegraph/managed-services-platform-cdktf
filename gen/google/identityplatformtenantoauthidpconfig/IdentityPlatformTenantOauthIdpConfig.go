@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/identityplatformtenantoauthidpconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config}.
 type IdentityPlatformTenantOauthIdpConfig interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -30,6 +30,9 @@ type IdentityPlatformTenantOauthIdpConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -76,6 +79,8 @@ type IdentityPlatformTenantOauthIdpConfig interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	ResponseType() IdentityPlatformTenantOauthIdpConfigResponseTypeOutputReference
+	ResponseTypeInput() *IdentityPlatformTenantOauthIdpConfigResponseType
 	Tenant() *string
 	SetTenant(val *string)
 	TenantInput() *string
@@ -130,14 +135,17 @@ type IdentityPlatformTenantOauthIdpConfig interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutResponseType(value *IdentityPlatformTenantOauthIdpConfigResponseType)
 	PutTimeouts(value *IdentityPlatformTenantOauthIdpConfigTimeouts)
 	ResetClientSecret()
+	ResetDeletionPolicy()
 	ResetEnabled()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetResponseType()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -232,6 +240,26 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -447,6 +475,26 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) RawOverrides() interfac
 	return returns
 }
 
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResponseType() IdentityPlatformTenantOauthIdpConfigResponseTypeOutputReference {
+	var returns IdentityPlatformTenantOauthIdpConfigResponseTypeOutputReference
+	_jsii_.Get(
+		j,
+		"responseType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResponseTypeInput() *IdentityPlatformTenantOauthIdpConfigResponseType {
+	var returns *IdentityPlatformTenantOauthIdpConfigResponseType
+	_jsii_.Get(
+		j,
+		"responseTypeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) Tenant() *string {
 	var returns *string
 	_jsii_.Get(
@@ -518,7 +566,7 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) TimeoutsInput() interfa
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
 func NewIdentityPlatformTenantOauthIdpConfig(scope constructs.Construct, id *string, config *IdentityPlatformTenantOauthIdpConfigConfig) IdentityPlatformTenantOauthIdpConfig {
 	_init_.Initialize()
 
@@ -536,7 +584,7 @@ func NewIdentityPlatformTenantOauthIdpConfig(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
 func NewIdentityPlatformTenantOauthIdpConfig_Override(i IdentityPlatformTenantOauthIdpConfig, scope constructs.Construct, id *string, config *IdentityPlatformTenantOauthIdpConfigConfig) {
 	_init_.Initialize()
 
@@ -587,6 +635,17 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig)SetCount(val interface{}
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1067,6 +1126,17 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) OverrideLogicalId(newLo
 	)
 }
 
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) PutResponseType(value *IdentityPlatformTenantOauthIdpConfigResponseType) {
+	if err := i.validatePutResponseTypeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"putResponseType",
+		[]interface{}{value},
+	)
+}
+
 func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) PutTimeouts(value *IdentityPlatformTenantOauthIdpConfigTimeouts) {
 	if err := i.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1082,6 +1152,14 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResetClientSecret() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetClientSecret",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1114,6 +1192,14 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResetProject() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResetResponseType() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetResponseType",
 		nil, // no parameters
 	)
 }

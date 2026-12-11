@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/tagstagbinding/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/tags_tag_binding google_tags_tag_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/tags_tag_binding google_tags_tag_binding}.
 type TagsTagBinding interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type TagsTagBinding interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -114,6 +117,7 @@ type TagsTagBinding interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *TagsTagBindingTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -172,6 +176,26 @@ func (j *jsiiProxy_TagsTagBinding) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_TagsTagBinding) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_TagsTagBinding) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -388,7 +412,7 @@ func (j *jsiiProxy_TagsTagBinding) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/tags_tag_binding google_tags_tag_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/tags_tag_binding google_tags_tag_binding} Resource.
 func NewTagsTagBinding(scope constructs.Construct, id *string, config *TagsTagBindingConfig) TagsTagBinding {
 	_init_.Initialize()
 
@@ -406,7 +430,7 @@ func NewTagsTagBinding(scope constructs.Construct, id *string, config *TagsTagBi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/tags_tag_binding google_tags_tag_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/tags_tag_binding google_tags_tag_binding} Resource.
 func NewTagsTagBinding_Override(t TagsTagBinding, scope constructs.Construct, id *string, config *TagsTagBindingConfig) {
 	_init_.Initialize()
 
@@ -435,6 +459,17 @@ func (j *jsiiProxy_TagsTagBinding)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_TagsTagBinding)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -879,6 +914,14 @@ func (t *jsiiProxy_TagsTagBinding) PutTimeouts(value *TagsTagBindingTimeouts) {
 		t,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (t *jsiiProxy_TagsTagBinding) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

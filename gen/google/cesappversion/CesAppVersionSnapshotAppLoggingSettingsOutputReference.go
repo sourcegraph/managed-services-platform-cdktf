@@ -33,6 +33,7 @@ type CesAppVersionSnapshotAppLoggingSettingsOutputReference interface {
 	Fqn() *string
 	InternalValue() *CesAppVersionSnapshotAppLoggingSettings
 	SetInternalValue(val *CesAppVersionSnapshotAppLoggingSettings)
+	MetricAnalysisSettings() CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList
 	RedactionConfig() CesAppVersionSnapshotAppLoggingSettingsRedactionConfigList
 	// Experimental.
 	TerraformAttribute() *string
@@ -166,6 +167,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppLoggingSettingsOutputReference) Inter
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppLoggingSettingsOutputReference) MetricAnalysisSettings() CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList {
+	var returns CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList
+	_jsii_.Get(
+		j,
+		"metricAnalysisSettings",
 		&returns,
 	)
 	return returns

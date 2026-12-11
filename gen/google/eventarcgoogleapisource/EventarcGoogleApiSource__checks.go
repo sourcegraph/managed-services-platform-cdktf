@@ -215,6 +215,28 @@ func (e *jsiiProxy_EventarcGoogleApiSource) validatePutLoggingConfigParameters(v
 	return nil
 }
 
+func (e *jsiiProxy_EventarcGoogleApiSource) validatePutOrganizationSubscriptionParameters(value *EventarcGoogleApiSourceOrganizationSubscription) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (e *jsiiProxy_EventarcGoogleApiSource) validatePutProjectSubscriptionsParameters(value *EventarcGoogleApiSourceProjectSubscriptions) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (e *jsiiProxy_EventarcGoogleApiSource) validatePutTimeoutsParameters(value *EventarcGoogleApiSourceTimeouts) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -365,6 +387,14 @@ func (j *jsiiProxy_EventarcGoogleApiSource) validateSetCountParameters(val inter
 }
 
 func (j *jsiiProxy_EventarcGoogleApiSource) validateSetCryptoKeyNameParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) validateSetDeletionPolicyParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

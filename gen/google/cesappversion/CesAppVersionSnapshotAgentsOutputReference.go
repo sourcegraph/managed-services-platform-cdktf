@@ -57,6 +57,7 @@ type CesAppVersionSnapshotAgentsOutputReference interface {
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	Tools() *[]*string
 	Toolsets() CesAppVersionSnapshotAgentsToolsetsList
+	TransferRules() CesAppVersionSnapshotAgentsTransferRulesList
 	UpdateTime() *string
 	// Experimental.
 	ComputeFqn() *string
@@ -362,6 +363,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAgentsOutputReference) Toolsets() CesApp
 	_jsii_.Get(
 		j,
 		"toolsets",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAgentsOutputReference) TransferRules() CesAppVersionSnapshotAgentsTransferRulesList {
+	var returns CesAppVersionSnapshotAgentsTransferRulesList
+	_jsii_.Get(
+		j,
+		"transferRules",
 		&returns,
 	)
 	return returns

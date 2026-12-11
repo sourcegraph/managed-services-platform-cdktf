@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computefirewall/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_firewall google_compute_firewall}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_firewall google_compute_firewall}.
 type ComputeFirewall interface {
 	cdktf.TerraformResource
 	Allow() ComputeFirewallAllowList
@@ -27,6 +27,9 @@ type ComputeFirewall interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreationTimestamp() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	Deny() ComputeFirewallDenyList
 	DenyInput() interface{}
 	// Experimental.
@@ -48,6 +51,7 @@ type ComputeFirewall interface {
 	EnableLogging() interface{}
 	SetEnableLogging(val interface{})
 	EnableLoggingInput() interface{}
+	FirewallId() *float64
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -164,6 +168,7 @@ type ComputeFirewall interface {
 	PutParams(value *ComputeFirewallParams)
 	PutTimeouts(value *ComputeFirewallTimeouts)
 	ResetAllow()
+	ResetDeletionPolicy()
 	ResetDeny()
 	ResetDescription()
 	ResetDestinationRanges()
@@ -267,6 +272,26 @@ func (j *jsiiProxy_ComputeFirewall) CreationTimestamp() *string {
 	_jsii_.Get(
 		j,
 		"creationTimestamp",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeFirewall) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeFirewall) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -397,6 +422,16 @@ func (j *jsiiProxy_ComputeFirewall) EnableLoggingInput() interface{} {
 	_jsii_.Get(
 		j,
 		"enableLoggingInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeFirewall) FirewallId() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"firewallId",
 		&returns,
 	)
 	return returns
@@ -783,7 +818,7 @@ func (j *jsiiProxy_ComputeFirewall) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_firewall google_compute_firewall} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_firewall google_compute_firewall} Resource.
 func NewComputeFirewall(scope constructs.Construct, id *string, config *ComputeFirewallConfig) ComputeFirewall {
 	_init_.Initialize()
 
@@ -801,7 +836,7 @@ func NewComputeFirewall(scope constructs.Construct, id *string, config *ComputeF
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_firewall google_compute_firewall} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_firewall google_compute_firewall} Resource.
 func NewComputeFirewall_Override(c ComputeFirewall, scope constructs.Construct, id *string, config *ComputeFirewallConfig) {
 	_init_.Initialize()
 
@@ -830,6 +865,17 @@ func (j *jsiiProxy_ComputeFirewall)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeFirewall)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1457,6 +1503,14 @@ func (c *jsiiProxy_ComputeFirewall) ResetAllow() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetAllow",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeFirewall) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

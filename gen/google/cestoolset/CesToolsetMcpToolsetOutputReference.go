@@ -49,6 +49,8 @@ type CesToolsetMcpToolsetOutputReference interface {
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	TlsConfig() CesToolsetMcpToolsetTlsConfigOutputReference
 	TlsConfigInput() *CesToolsetMcpToolsetTlsConfig
+	ToolOverrides() CesToolsetMcpToolsetToolOverridesList
+	ToolOverridesInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -76,10 +78,12 @@ type CesToolsetMcpToolsetOutputReference interface {
 	PutApiAuthentication(value *CesToolsetMcpToolsetApiAuthentication)
 	PutServiceDirectoryConfig(value *CesToolsetMcpToolsetServiceDirectoryConfig)
 	PutTlsConfig(value *CesToolsetMcpToolsetTlsConfig)
+	PutToolOverrides(value interface{})
 	ResetApiAuthentication()
 	ResetCustomHeaders()
 	ResetServiceDirectoryConfig()
 	ResetTlsConfig()
+	ResetToolOverrides()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -260,6 +264,26 @@ func (j *jsiiProxy_CesToolsetMcpToolsetOutputReference) TlsConfigInput() *CesToo
 	_jsii_.Get(
 		j,
 		"tlsConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesToolsetMcpToolsetOutputReference) ToolOverrides() CesToolsetMcpToolsetToolOverridesList {
+	var returns CesToolsetMcpToolsetToolOverridesList
+	_jsii_.Get(
+		j,
+		"toolOverrides",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesToolsetMcpToolsetOutputReference) ToolOverridesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"toolOverridesInput",
 		&returns,
 	)
 	return returns
@@ -589,6 +613,17 @@ func (c *jsiiProxy_CesToolsetMcpToolsetOutputReference) PutTlsConfig(value *CesT
 	)
 }
 
+func (c *jsiiProxy_CesToolsetMcpToolsetOutputReference) PutToolOverrides(value interface{}) {
+	if err := c.validatePutToolOverridesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putToolOverrides",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesToolsetMcpToolsetOutputReference) ResetApiAuthentication() {
 	_jsii_.InvokeVoid(
 		c,
@@ -617,6 +652,14 @@ func (c *jsiiProxy_CesToolsetMcpToolsetOutputReference) ResetTlsConfig() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTlsConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesToolsetMcpToolsetOutputReference) ResetToolOverrides() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetToolOverrides",
 		nil, // no parameters
 	)
 }

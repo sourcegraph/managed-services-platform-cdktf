@@ -44,6 +44,10 @@ func (c *jsiiProxy_ComputeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewrite
 	return nil
 }
 
+func (c *jsiiProxy_ComputeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) validatePutRegexRewriteParameters(value *ComputeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

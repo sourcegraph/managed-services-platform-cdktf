@@ -104,11 +104,19 @@ func (j *jsiiProxy_BigtableInstance) validateSetCountParameters(val interface{})
 	return nil
 }
 
+func (j *jsiiProxy_BigtableInstance) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_BigtableInstance) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
 
 func (j *jsiiProxy_BigtableInstance) validateSetDisplayNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigtableInstance) validateSetEditionParameters(val *string) error {
 	return nil
 }
 

@@ -361,6 +361,14 @@ func (j *jsiiProxy_NetworkSecuritySecurityProfileGroup) validateSetCustomMirrori
 	return nil
 }
 
+func (j *jsiiProxy_NetworkSecuritySecurityProfileGroup) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_NetworkSecuritySecurityProfileGroup) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -472,6 +480,14 @@ func (j *jsiiProxy_NetworkSecuritySecurityProfileGroup) validateSetThreatPrevent
 }
 
 func (j *jsiiProxy_NetworkSecuritySecurityProfileGroup) validateSetUrlFilteringProfileParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_NetworkSecuritySecurityProfileGroup) validateSetWildfireAnalysisProfileParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/privatecacertificate/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/privateca_certificate google_privateca_certificate}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_certificate google_privateca_certificate}.
 type PrivatecaCertificate interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -34,6 +34,9 @@ type PrivatecaCertificate interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -90,6 +93,9 @@ type PrivatecaCertificate interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	RequestedNotBeforeTime() *string
+	SetRequestedNotBeforeTime(val *string)
+	RequestedNotBeforeTimeInput() *string
 	RevocationDetails() PrivatecaCertificateRevocationDetailsList
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -149,6 +155,7 @@ type PrivatecaCertificate interface {
 	ResetCertificateAuthority()
 	ResetCertificateTemplate()
 	ResetConfig()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetLabels()
 	ResetLifetime()
@@ -157,6 +164,7 @@ type PrivatecaCertificate interface {
 	ResetOverrideLogicalId()
 	ResetPemCsr()
 	ResetProject()
+	ResetRequestedNotBeforeTime()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -291,6 +299,26 @@ func (j *jsiiProxy_PrivatecaCertificate) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PrivatecaCertificate) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PrivatecaCertificate) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -586,6 +614,26 @@ func (j *jsiiProxy_PrivatecaCertificate) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_PrivatecaCertificate) RequestedNotBeforeTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"requestedNotBeforeTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PrivatecaCertificate) RequestedNotBeforeTimeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"requestedNotBeforeTimeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_PrivatecaCertificate) RevocationDetails() PrivatecaCertificateRevocationDetailsList {
 	var returns PrivatecaCertificateRevocationDetailsList
 	_jsii_.Get(
@@ -667,7 +715,7 @@ func (j *jsiiProxy_PrivatecaCertificate) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/privateca_certificate google_privateca_certificate} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_certificate google_privateca_certificate} Resource.
 func NewPrivatecaCertificate(scope constructs.Construct, id *string, config *PrivatecaCertificateConfig) PrivatecaCertificate {
 	_init_.Initialize()
 
@@ -685,7 +733,7 @@ func NewPrivatecaCertificate(scope constructs.Construct, id *string, config *Pri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/privateca_certificate google_privateca_certificate} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_certificate google_privateca_certificate} Resource.
 func NewPrivatecaCertificate_Override(p PrivatecaCertificate, scope constructs.Construct, id *string, config *PrivatecaCertificateConfig) {
 	_init_.Initialize()
 
@@ -736,6 +784,17 @@ func (j *jsiiProxy_PrivatecaCertificate)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PrivatecaCertificate)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -870,6 +929,17 @@ func (j *jsiiProxy_PrivatecaCertificate)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PrivatecaCertificate)SetRequestedNotBeforeTime(val *string) {
+	if err := j.validateSetRequestedNotBeforeTimeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"requestedNotBeforeTime",
 		val,
 	)
 }
@@ -1273,6 +1343,14 @@ func (p *jsiiProxy_PrivatecaCertificate) ResetConfig() {
 	)
 }
 
+func (p *jsiiProxy_PrivatecaCertificate) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (p *jsiiProxy_PrivatecaCertificate) ResetId() {
 	_jsii_.InvokeVoid(
 		p,
@@ -1317,6 +1395,14 @@ func (p *jsiiProxy_PrivatecaCertificate) ResetProject() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PrivatecaCertificate) ResetRequestedNotBeforeTime() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetRequestedNotBeforeTime",
 		nil, // no parameters
 	)
 }

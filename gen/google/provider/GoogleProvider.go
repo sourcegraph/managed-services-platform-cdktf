@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/provider/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs google}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs google}.
 type GoogleProvider interface {
 	cdktf.TerraformProvider
 	AccessApprovalCustomEndpoint() *string
@@ -27,6 +27,15 @@ type GoogleProvider interface {
 	AddTerraformAttributionLabel() interface{}
 	SetAddTerraformAttributionLabel(val interface{})
 	AddTerraformAttributionLabelInput() interface{}
+	AgenticApplicationsCustomEndpoint() *string
+	SetAgenticApplicationsCustomEndpoint(val *string)
+	AgenticApplicationsCustomEndpointInput() *string
+	AgentIdentityCustomEndpoint() *string
+	SetAgentIdentityCustomEndpoint(val *string)
+	AgentIdentityCustomEndpointInput() *string
+	AgentRegistryCustomEndpoint() *string
+	SetAgentRegistryCustomEndpoint(val *string)
+	AgentRegistryCustomEndpointInput() *string
 	Alias() *string
 	SetAlias(val *string)
 	AliasInput() *string
@@ -66,6 +75,9 @@ type GoogleProvider interface {
 	BiglakeCustomEndpoint() *string
 	SetBiglakeCustomEndpoint(val *string)
 	BiglakeCustomEndpointInput() *string
+	BiglakeHiveCustomEndpoint() *string
+	SetBiglakeHiveCustomEndpoint(val *string)
+	BiglakeHiveCustomEndpointInput() *string
 	BiglakeIcebergCustomEndpoint() *string
 	SetBiglakeIcebergCustomEndpoint(val *string)
 	BiglakeIcebergCustomEndpointInput() *string
@@ -167,6 +179,9 @@ type GoogleProvider interface {
 	CloudSecurityComplianceCustomEndpoint() *string
 	SetCloudSecurityComplianceCustomEndpoint(val *string)
 	CloudSecurityComplianceCustomEndpointInput() *string
+	CloudSupportCustomEndpoint() *string
+	SetCloudSupportCustomEndpoint(val *string)
+	CloudSupportCustomEndpointInput() *string
 	CloudTasksCustomEndpoint() *string
 	SetCloudTasksCustomEndpoint(val *string)
 	CloudTasksCustomEndpointInput() *string
@@ -179,6 +194,9 @@ type GoogleProvider interface {
 	ComputeCustomEndpoint() *string
 	SetComputeCustomEndpoint(val *string)
 	ComputeCustomEndpointInput() *string
+	ConfigCustomEndpoint() *string
+	SetConfigCustomEndpoint(val *string)
+	ConfigCustomEndpointInput() *string
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
 	ContactCenterInsightsCustomEndpoint() *string
@@ -247,9 +265,15 @@ type GoogleProvider interface {
 	DefaultLabels() *map[string]*string
 	SetDefaultLabels(val *map[string]*string)
 	DefaultLabelsInput() *map[string]*string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeploymentManagerCustomEndpoint() *string
 	SetDeploymentManagerCustomEndpoint(val *string)
 	DeploymentManagerCustomEndpointInput() *string
+	DesignCenterCustomEndpoint() *string
+	SetDesignCenterCustomEndpoint(val *string)
+	DesignCenterCustomEndpointInput() *string
 	DeveloperConnectCustomEndpoint() *string
 	SetDeveloperConnectCustomEndpoint(val *string)
 	DeveloperConnectCustomEndpointInput() *string
@@ -314,6 +338,9 @@ type GoogleProvider interface {
 	GeminiCustomEndpoint() *string
 	SetGeminiCustomEndpoint(val *string)
 	GeminiCustomEndpointInput() *string
+	GeminiDataAnalyticsCustomEndpoint() *string
+	SetGeminiDataAnalyticsCustomEndpoint(val *string)
+	GeminiDataAnalyticsCustomEndpointInput() *string
 	GkeBackupCustomEndpoint() *string
 	SetGkeBackupCustomEndpoint(val *string)
 	GkeBackupCustomEndpointInput() *string
@@ -371,6 +398,9 @@ type GoogleProvider interface {
 	KmsCustomEndpoint() *string
 	SetKmsCustomEndpoint(val *string)
 	KmsCustomEndpointInput() *string
+	LicenseManagerCustomEndpoint() *string
+	SetLicenseManagerCustomEndpoint(val *string)
+	LicenseManagerCustomEndpointInput() *string
 	LoggingCustomEndpoint() *string
 	SetLoggingCustomEndpoint(val *string)
 	LoggingCustomEndpointInput() *string
@@ -394,9 +424,6 @@ type GoogleProvider interface {
 	MigrationCenterCustomEndpoint() *string
 	SetMigrationCenterCustomEndpoint(val *string)
 	MigrationCenterCustomEndpointInput() *string
-	MlEngineCustomEndpoint() *string
-	SetMlEngineCustomEndpoint(val *string)
-	MlEngineCustomEndpointInput() *string
 	ModelArmorCustomEndpoint() *string
 	SetModelArmorCustomEndpoint(val *string)
 	ModelArmorCustomEndpointInput() *string
@@ -418,6 +445,9 @@ type GoogleProvider interface {
 	NetworkManagementCustomEndpoint() *string
 	SetNetworkManagementCustomEndpoint(val *string)
 	NetworkManagementCustomEndpointInput() *string
+	NetworkManagementv1CustomEndpoint() *string
+	SetNetworkManagementv1CustomEndpoint(val *string)
+	NetworkManagementv1CustomEndpointInput() *string
 	NetworkSecurityCustomEndpoint() *string
 	SetNetworkSecurityCustomEndpoint(val *string)
 	NetworkSecurityCustomEndpointInput() *string
@@ -426,9 +456,6 @@ type GoogleProvider interface {
 	NetworkServicesCustomEndpointInput() *string
 	// The tree node.
 	Node() constructs.Node
-	NotebooksCustomEndpoint() *string
-	SetNotebooksCustomEndpoint(val *string)
-	NotebooksCustomEndpointInput() *string
 	ObservabilityCustomEndpoint() *string
 	SetObservabilityCustomEndpoint(val *string)
 	ObservabilityCustomEndpointInput() *string
@@ -509,6 +536,9 @@ type GoogleProvider interface {
 	ResourceManagerV3CustomEndpoint() *string
 	SetResourceManagerV3CustomEndpoint(val *string)
 	ResourceManagerV3CustomEndpointInput() *string
+	SaasRuntimeCustomEndpoint() *string
+	SetSaasRuntimeCustomEndpoint(val *string)
+	SaasRuntimeCustomEndpointInput() *string
 	Scopes() *[]*string
 	SetScopes(val *[]*string)
 	ScopesInput() *[]*string
@@ -566,6 +596,9 @@ type GoogleProvider interface {
 	StorageCustomEndpoint() *string
 	SetStorageCustomEndpoint(val *string)
 	StorageCustomEndpointInput() *string
+	StorageFtpCustomEndpoint() *string
+	SetStorageFtpCustomEndpoint(val *string)
+	StorageFtpCustomEndpointInput() *string
 	StorageInsightsCustomEndpoint() *string
 	SetStorageInsightsCustomEndpoint(val *string)
 	StorageInsightsCustomEndpointInput() *string
@@ -633,6 +666,9 @@ type GoogleProvider interface {
 	ResetAccessToken()
 	ResetActiveDirectoryCustomEndpoint()
 	ResetAddTerraformAttributionLabel()
+	ResetAgenticApplicationsCustomEndpoint()
+	ResetAgentIdentityCustomEndpoint()
+	ResetAgentRegistryCustomEndpoint()
 	ResetAlias()
 	ResetAlloydbCustomEndpoint()
 	ResetApigeeCustomEndpoint()
@@ -646,6 +682,7 @@ type GoogleProvider interface {
 	ResetBatching()
 	ResetBeyondcorpCustomEndpoint()
 	ResetBiglakeCustomEndpoint()
+	ResetBiglakeHiveCustomEndpoint()
 	ResetBiglakeIcebergCustomEndpoint()
 	ResetBigqueryAnalyticsHubCustomEndpoint()
 	ResetBigqueryConnectionCustomEndpoint()
@@ -679,10 +716,12 @@ type GoogleProvider interface {
 	ResetCloudRunV2CustomEndpoint()
 	ResetCloudSchedulerCustomEndpoint()
 	ResetCloudSecurityComplianceCustomEndpoint()
+	ResetCloudSupportCustomEndpoint()
 	ResetCloudTasksCustomEndpoint()
 	ResetColabCustomEndpoint()
 	ResetComposerCustomEndpoint()
 	ResetComputeCustomEndpoint()
+	ResetConfigCustomEndpoint()
 	ResetContactCenterInsightsCustomEndpoint()
 	ResetContainerAnalysisCustomEndpoint()
 	ResetContainerAttachedCustomEndpoint()
@@ -705,7 +744,9 @@ type GoogleProvider interface {
 	ResetDataprocMetastoreCustomEndpoint()
 	ResetDatastreamCustomEndpoint()
 	ResetDefaultLabels()
+	ResetDeletionPolicy()
 	ResetDeploymentManagerCustomEndpoint()
+	ResetDesignCenterCustomEndpoint()
 	ResetDeveloperConnectCustomEndpoint()
 	ResetDialogflowCustomEndpoint()
 	ResetDialogflowCxCustomEndpoint()
@@ -726,6 +767,7 @@ type GoogleProvider interface {
 	ResetFirebaserulesCustomEndpoint()
 	ResetFirestoreCustomEndpoint()
 	ResetGeminiCustomEndpoint()
+	ResetGeminiDataAnalyticsCustomEndpoint()
 	ResetGkeBackupCustomEndpoint()
 	ResetGkeHub2CustomEndpoint()
 	ResetGkeHubCustomEndpoint()
@@ -745,6 +787,7 @@ type GoogleProvider interface {
 	ResetIntegrationConnectorsCustomEndpoint()
 	ResetIntegrationsCustomEndpoint()
 	ResetKmsCustomEndpoint()
+	ResetLicenseManagerCustomEndpoint()
 	ResetLoggingCustomEndpoint()
 	ResetLookerCustomEndpoint()
 	ResetLustreCustomEndpoint()
@@ -752,7 +795,6 @@ type GoogleProvider interface {
 	ResetMemcacheCustomEndpoint()
 	ResetMemorystoreCustomEndpoint()
 	ResetMigrationCenterCustomEndpoint()
-	ResetMlEngineCustomEndpoint()
 	ResetModelArmorCustomEndpoint()
 	ResetModelArmorGlobalCustomEndpoint()
 	ResetMonitoringCustomEndpoint()
@@ -760,9 +802,9 @@ type GoogleProvider interface {
 	ResetNetworkConnectivityCustomEndpoint()
 	ResetNetworkConnectivityv1CustomEndpoint()
 	ResetNetworkManagementCustomEndpoint()
+	ResetNetworkManagementv1CustomEndpoint()
 	ResetNetworkSecurityCustomEndpoint()
 	ResetNetworkServicesCustomEndpoint()
-	ResetNotebooksCustomEndpoint()
 	ResetObservabilityCustomEndpoint()
 	ResetOracleDatabaseCustomEndpoint()
 	ResetOrgPolicyCustomEndpoint()
@@ -792,6 +834,7 @@ type GoogleProvider interface {
 	ResetResourceManager3CustomEndpoint()
 	ResetResourceManagerCustomEndpoint()
 	ResetResourceManagerV3CustomEndpoint()
+	ResetSaasRuntimeCustomEndpoint()
 	ResetScopes()
 	ResetSecretManagerCustomEndpoint()
 	ResetSecretManagerRegionalCustomEndpoint()
@@ -811,6 +854,7 @@ type GoogleProvider interface {
 	ResetStorageBatchOperationsCustomEndpoint()
 	ResetStorageControlCustomEndpoint()
 	ResetStorageCustomEndpoint()
+	ResetStorageFtpCustomEndpoint()
 	ResetStorageInsightsCustomEndpoint()
 	ResetStorageTransferCustomEndpoint()
 	ResetTagsCustomEndpoint()
@@ -941,6 +985,66 @@ func (j *jsiiProxy_GoogleProvider) AddTerraformAttributionLabelInput() interface
 	_jsii_.Get(
 		j,
 		"addTerraformAttributionLabelInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) AgenticApplicationsCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agenticApplicationsCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) AgenticApplicationsCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agenticApplicationsCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) AgentIdentityCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentIdentityCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) AgentIdentityCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentIdentityCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) AgentRegistryCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentRegistryCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) AgentRegistryCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"agentRegistryCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -1201,6 +1305,26 @@ func (j *jsiiProxy_GoogleProvider) BiglakeCustomEndpointInput() *string {
 	_jsii_.Get(
 		j,
 		"biglakeCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) BiglakeHiveCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"biglakeHiveCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) BiglakeHiveCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"biglakeHiveCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -1876,6 +2000,26 @@ func (j *jsiiProxy_GoogleProvider) CloudSecurityComplianceCustomEndpointInput() 
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) CloudSupportCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cloudSupportCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) CloudSupportCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cloudSupportCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) CloudTasksCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1951,6 +2095,26 @@ func (j *jsiiProxy_GoogleProvider) ComputeCustomEndpointInput() *string {
 	_jsii_.Get(
 		j,
 		"computeCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) ConfigCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"configCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) ConfigCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"configCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -2406,6 +2570,26 @@ func (j *jsiiProxy_GoogleProvider) DefaultLabelsInput() *map[string]*string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) DeploymentManagerCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -2421,6 +2605,26 @@ func (j *jsiiProxy_GoogleProvider) DeploymentManagerCustomEndpointInput() *strin
 	_jsii_.Get(
 		j,
 		"deploymentManagerCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) DesignCenterCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"designCenterCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) DesignCenterCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"designCenterCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -2846,6 +3050,26 @@ func (j *jsiiProxy_GoogleProvider) GeminiCustomEndpointInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) GeminiDataAnalyticsCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"geminiDataAnalyticsCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) GeminiDataAnalyticsCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"geminiDataAnalyticsCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) GkeBackupCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -3226,6 +3450,26 @@ func (j *jsiiProxy_GoogleProvider) KmsCustomEndpointInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) LicenseManagerCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"licenseManagerCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) LicenseManagerCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"licenseManagerCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) LoggingCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -3376,26 +3620,6 @@ func (j *jsiiProxy_GoogleProvider) MigrationCenterCustomEndpointInput() *string 
 	return returns
 }
 
-func (j *jsiiProxy_GoogleProvider) MlEngineCustomEndpoint() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"mlEngineCustomEndpoint",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_GoogleProvider) MlEngineCustomEndpointInput() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"mlEngineCustomEndpointInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_GoogleProvider) ModelArmorCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -3536,6 +3760,26 @@ func (j *jsiiProxy_GoogleProvider) NetworkManagementCustomEndpointInput() *strin
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) NetworkManagementv1CustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"networkManagementv1CustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) NetworkManagementv1CustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"networkManagementv1CustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) NetworkSecurityCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -3581,26 +3825,6 @@ func (j *jsiiProxy_GoogleProvider) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_GoogleProvider) NotebooksCustomEndpoint() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"notebooksCustomEndpoint",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_GoogleProvider) NotebooksCustomEndpointInput() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"notebooksCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -4136,6 +4360,26 @@ func (j *jsiiProxy_GoogleProvider) ResourceManagerV3CustomEndpointInput() *strin
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) SaasRuntimeCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"saasRuntimeCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) SaasRuntimeCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"saasRuntimeCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) Scopes() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -4516,6 +4760,26 @@ func (j *jsiiProxy_GoogleProvider) StorageCustomEndpointInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) StorageFtpCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"storageFtpCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) StorageFtpCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"storageFtpCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) StorageInsightsCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -4887,7 +5151,7 @@ func (j *jsiiProxy_GoogleProvider) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs google} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs google} Resource.
 func NewGoogleProvider(scope constructs.Construct, id *string, config *GoogleProviderConfig) GoogleProvider {
 	_init_.Initialize()
 
@@ -4905,7 +5169,7 @@ func NewGoogleProvider(scope constructs.Construct, id *string, config *GooglePro
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs google} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs google} Resource.
 func NewGoogleProvider_Override(g GoogleProvider, scope constructs.Construct, id *string, config *GoogleProviderConfig) {
 	_init_.Initialize()
 
@@ -4955,6 +5219,30 @@ func (j *jsiiProxy_GoogleProvider)SetAddTerraformAttributionLabel(val interface{
 	_jsii_.Set(
 		j,
 		"addTerraformAttributionLabel",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetAgenticApplicationsCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"agenticApplicationsCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetAgentIdentityCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"agentIdentityCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetAgentRegistryCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"agentRegistryCustomEndpoint",
 		val,
 	)
 }
@@ -5062,6 +5350,14 @@ func (j *jsiiProxy_GoogleProvider)SetBiglakeCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"biglakeCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetBiglakeHiveCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"biglakeHiveCustomEndpoint",
 		val,
 	)
 }
@@ -5330,6 +5626,14 @@ func (j *jsiiProxy_GoogleProvider)SetCloudSecurityComplianceCustomEndpoint(val *
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetCloudSupportCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"cloudSupportCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetCloudTasksCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -5358,6 +5662,14 @@ func (j *jsiiProxy_GoogleProvider)SetComputeCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"computeCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetConfigCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"configCustomEndpoint",
 		val,
 	)
 }
@@ -5538,10 +5850,26 @@ func (j *jsiiProxy_GoogleProvider)SetDefaultLabels(val *map[string]*string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetDeletionPolicy(val *string) {
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetDeploymentManagerCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"deploymentManagerCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetDesignCenterCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"designCenterCustomEndpoint",
 		val,
 	)
 }
@@ -5709,6 +6037,14 @@ func (j *jsiiProxy_GoogleProvider)SetGeminiCustomEndpoint(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetGeminiDataAnalyticsCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"geminiDataAnalyticsCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetGkeBackupCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -5861,6 +6197,14 @@ func (j *jsiiProxy_GoogleProvider)SetKmsCustomEndpoint(val *string) {
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetLicenseManagerCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"licenseManagerCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetLoggingCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -5913,14 +6257,6 @@ func (j *jsiiProxy_GoogleProvider)SetMigrationCenterCustomEndpoint(val *string) 
 	_jsii_.Set(
 		j,
 		"migrationCenterCustomEndpoint",
-		val,
-	)
-}
-
-func (j *jsiiProxy_GoogleProvider)SetMlEngineCustomEndpoint(val *string) {
-	_jsii_.Set(
-		j,
-		"mlEngineCustomEndpoint",
 		val,
 	)
 }
@@ -5981,6 +6317,14 @@ func (j *jsiiProxy_GoogleProvider)SetNetworkManagementCustomEndpoint(val *string
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetNetworkManagementv1CustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"networkManagementv1CustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetNetworkSecurityCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -5993,14 +6337,6 @@ func (j *jsiiProxy_GoogleProvider)SetNetworkServicesCustomEndpoint(val *string) 
 	_jsii_.Set(
 		j,
 		"networkServicesCustomEndpoint",
-		val,
-	)
-}
-
-func (j *jsiiProxy_GoogleProvider)SetNotebooksCustomEndpoint(val *string) {
-	_jsii_.Set(
-		j,
-		"notebooksCustomEndpoint",
 		val,
 	)
 }
@@ -6219,6 +6555,14 @@ func (j *jsiiProxy_GoogleProvider)SetResourceManagerV3CustomEndpoint(val *string
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetSaasRuntimeCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"saasRuntimeCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetScopes(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -6367,6 +6711,14 @@ func (j *jsiiProxy_GoogleProvider)SetStorageCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"storageCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetStorageFtpCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"storageFtpCustomEndpoint",
 		val,
 	)
 }
@@ -6675,6 +7027,30 @@ func (g *jsiiProxy_GoogleProvider) ResetAddTerraformAttributionLabel() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetAgenticApplicationsCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAgenticApplicationsCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetAgentIdentityCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAgentIdentityCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetAgentRegistryCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetAgentRegistryCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetAlias() {
 	_jsii_.InvokeVoid(
 		g,
@@ -6775,6 +7151,14 @@ func (g *jsiiProxy_GoogleProvider) ResetBiglakeCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetBiglakeCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetBiglakeHiveCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetBiglakeHiveCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7043,6 +7427,14 @@ func (g *jsiiProxy_GoogleProvider) ResetCloudSecurityComplianceCustomEndpoint() 
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetCloudSupportCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetCloudSupportCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetCloudTasksCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
@@ -7071,6 +7463,14 @@ func (g *jsiiProxy_GoogleProvider) ResetComputeCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetComputeCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetConfigCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetConfigCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7251,10 +7651,26 @@ func (g *jsiiProxy_GoogleProvider) ResetDefaultLabels() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetDeploymentManagerCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetDeploymentManagerCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetDesignCenterCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDesignCenterCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7419,6 +7835,14 @@ func (g *jsiiProxy_GoogleProvider) ResetGeminiCustomEndpoint() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetGeminiDataAnalyticsCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGeminiDataAnalyticsCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetGkeBackupCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
@@ -7571,6 +7995,14 @@ func (g *jsiiProxy_GoogleProvider) ResetKmsCustomEndpoint() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetLicenseManagerCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetLicenseManagerCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetLoggingCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
@@ -7623,14 +8055,6 @@ func (g *jsiiProxy_GoogleProvider) ResetMigrationCenterCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetMigrationCenterCustomEndpoint",
-		nil, // no parameters
-	)
-}
-
-func (g *jsiiProxy_GoogleProvider) ResetMlEngineCustomEndpoint() {
-	_jsii_.InvokeVoid(
-		g,
-		"resetMlEngineCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7691,6 +8115,14 @@ func (g *jsiiProxy_GoogleProvider) ResetNetworkManagementCustomEndpoint() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetNetworkManagementv1CustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetNetworkManagementv1CustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetNetworkSecurityCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
@@ -7703,14 +8135,6 @@ func (g *jsiiProxy_GoogleProvider) ResetNetworkServicesCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetNetworkServicesCustomEndpoint",
-		nil, // no parameters
-	)
-}
-
-func (g *jsiiProxy_GoogleProvider) ResetNotebooksCustomEndpoint() {
-	_jsii_.InvokeVoid(
-		g,
-		"resetNotebooksCustomEndpoint",
 		nil, // no parameters
 	)
 }
@@ -7931,6 +8355,14 @@ func (g *jsiiProxy_GoogleProvider) ResetResourceManagerV3CustomEndpoint() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetSaasRuntimeCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetSaasRuntimeCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetScopes() {
 	_jsii_.InvokeVoid(
 		g,
@@ -8079,6 +8511,14 @@ func (g *jsiiProxy_GoogleProvider) ResetStorageCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetStorageCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetStorageFtpCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetStorageFtpCustomEndpoint",
 		nil, // no parameters
 	)
 }

@@ -43,6 +43,9 @@ type CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputRe
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	ThinkingLevel() *string
+	SetThinkingLevel(val *string)
+	ThinkingLevelInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -69,6 +72,7 @@ type CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputRe
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetModel()
 	ResetTemperature()
+	ResetThinkingLevel()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -194,6 +198,26 @@ func (j *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSe
 	return returns
 }
 
+func (j *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference) ThinkingLevel() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"thinkingLevel",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference) ThinkingLevelInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"thinkingLevelInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewCesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference {
 	_init_.Initialize()
@@ -295,6 +319,17 @@ func (j *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSe
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference)SetThinkingLevel(val *string) {
+	if err := j.validateSetThinkingLevelParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"thinkingLevel",
 		val,
 	)
 }
@@ -497,6 +532,14 @@ func (c *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSe
 	_jsii_.InvokeVoid(
 		c,
 		"resetTemperature",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference) ResetThinkingLevel() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetThinkingLevel",
 		nil, // no parameters
 	)
 }

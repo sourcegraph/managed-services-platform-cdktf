@@ -13,6 +13,12 @@ type CloudRunV2WorkerPoolTemplateOutputReference interface {
 	Annotations() *map[string]*string
 	SetAnnotations(val *map[string]*string)
 	AnnotationsInput() *map[string]*string
+	Client() *string
+	SetClient(val *string)
+	ClientInput() *string
+	ClientVersion() *string
+	SetClientVersion(val *string)
+	ClientVersionInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -54,6 +60,8 @@ type CloudRunV2WorkerPoolTemplateOutputReference interface {
 	Revision() *string
 	SetRevision(val *string)
 	RevisionInput() *string
+	Sandboxes() CloudRunV2WorkerPoolTemplateSandboxesOutputReference
+	SandboxesInput() *CloudRunV2WorkerPoolTemplateSandboxes
 	ServiceAccount() *string
 	SetServiceAccount(val *string)
 	ServiceAccountInput() *string
@@ -95,9 +103,12 @@ type CloudRunV2WorkerPoolTemplateOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutContainers(value interface{})
 	PutNodeSelector(value *CloudRunV2WorkerPoolTemplateNodeSelector)
+	PutSandboxes(value *CloudRunV2WorkerPoolTemplateSandboxes)
 	PutVolumes(value interface{})
 	PutVpcAccess(value *CloudRunV2WorkerPoolTemplateVpcAccess)
 	ResetAnnotations()
+	ResetClient()
+	ResetClientVersion()
 	ResetContainers()
 	ResetEncryptionKey()
 	ResetEncryptionKeyRevocationAction()
@@ -106,6 +117,7 @@ type CloudRunV2WorkerPoolTemplateOutputReference interface {
 	ResetLabels()
 	ResetNodeSelector()
 	ResetRevision()
+	ResetSandboxes()
 	ResetServiceAccount()
 	ResetVolumes()
 	ResetVpcAccess()
@@ -139,6 +151,46 @@ func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) AnnotationsInput
 	_jsii_.Get(
 		j,
 		"annotationsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) Client() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"client",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ClientInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"clientInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ClientVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"clientVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ClientVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"clientVersionInput",
 		&returns,
 	)
 	return returns
@@ -354,6 +406,26 @@ func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) RevisionInput() 
 	return returns
 }
 
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) Sandboxes() CloudRunV2WorkerPoolTemplateSandboxesOutputReference {
+	var returns CloudRunV2WorkerPoolTemplateSandboxesOutputReference
+	_jsii_.Get(
+		j,
+		"sandboxes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) SandboxesInput() *CloudRunV2WorkerPoolTemplateSandboxes {
+	var returns *CloudRunV2WorkerPoolTemplateSandboxes
+	_jsii_.Get(
+		j,
+		"sandboxesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ServiceAccount() *string {
 	var returns *string
 	_jsii_.Get(
@@ -469,6 +541,28 @@ func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference)SetAnnotations(va
 	_jsii_.Set(
 		j,
 		"annotations",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference)SetClient(val *string) {
+	if err := j.validateSetClientParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"client",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference)SetClientVersion(val *string) {
+	if err := j.validateSetClientVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"clientVersion",
 		val,
 	)
 }
@@ -813,6 +907,17 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) PutNodeSelector(
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) PutSandboxes(value *CloudRunV2WorkerPoolTemplateSandboxes) {
+	if err := c.validatePutSandboxesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSandboxes",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) PutVolumes(value interface{}) {
 	if err := c.validatePutVolumesParameters(value); err != nil {
 		panic(err)
@@ -839,6 +944,22 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ResetAnnotations
 	_jsii_.InvokeVoid(
 		c,
 		"resetAnnotations",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ResetClient() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetClient",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ResetClientVersion() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetClientVersion",
 		nil, // no parameters
 	)
 }
@@ -903,6 +1024,14 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ResetRevision() 
 	_jsii_.InvokeVoid(
 		c,
 		"resetRevision",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) ResetSandboxes() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSandboxes",
 		nil, // no parameters
 	)
 }

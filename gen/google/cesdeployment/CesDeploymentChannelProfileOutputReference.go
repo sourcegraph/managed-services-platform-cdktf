@@ -53,6 +53,8 @@ type CesDeploymentChannelProfileOutputReference interface {
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	WebWidgetConfig() CesDeploymentChannelProfileWebWidgetConfigOutputReference
 	WebWidgetConfigInput() *CesDeploymentChannelProfileWebWidgetConfig
+	WhatsappConfig() CesDeploymentChannelProfileWhatsappConfigOutputReference
+	WhatsappConfigInput() *CesDeploymentChannelProfileWhatsappConfig
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -79,12 +81,14 @@ type CesDeploymentChannelProfileOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutPersonaProperty(value *CesDeploymentChannelProfilePersonaProperty)
 	PutWebWidgetConfig(value *CesDeploymentChannelProfileWebWidgetConfig)
+	PutWhatsappConfig(value *CesDeploymentChannelProfileWhatsappConfig)
 	ResetChannelType()
 	ResetDisableBargeInControl()
 	ResetDisableDtmf()
 	ResetPersonaProperty()
 	ResetProfileId()
 	ResetWebWidgetConfig()
+	ResetWhatsappConfig()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -285,6 +289,26 @@ func (j *jsiiProxy_CesDeploymentChannelProfileOutputReference) WebWidgetConfigIn
 	_jsii_.Get(
 		j,
 		"webWidgetConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeploymentChannelProfileOutputReference) WhatsappConfig() CesDeploymentChannelProfileWhatsappConfigOutputReference {
+	var returns CesDeploymentChannelProfileWhatsappConfigOutputReference
+	_jsii_.Get(
+		j,
+		"whatsappConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeploymentChannelProfileOutputReference) WhatsappConfigInput() *CesDeploymentChannelProfileWhatsappConfig {
+	var returns *CesDeploymentChannelProfileWhatsappConfig
+	_jsii_.Get(
+		j,
+		"whatsappConfigInput",
 		&returns,
 	)
 	return returns
@@ -625,6 +649,17 @@ func (c *jsiiProxy_CesDeploymentChannelProfileOutputReference) PutWebWidgetConfi
 	)
 }
 
+func (c *jsiiProxy_CesDeploymentChannelProfileOutputReference) PutWhatsappConfig(value *CesDeploymentChannelProfileWhatsappConfig) {
+	if err := c.validatePutWhatsappConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putWhatsappConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesDeploymentChannelProfileOutputReference) ResetChannelType() {
 	_jsii_.InvokeVoid(
 		c,
@@ -669,6 +704,14 @@ func (c *jsiiProxy_CesDeploymentChannelProfileOutputReference) ResetWebWidgetCon
 	_jsii_.InvokeVoid(
 		c,
 		"resetWebWidgetConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesDeploymentChannelProfileOutputReference) ResetWhatsappConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetWhatsappConfig",
 		nil, // no parameters
 	)
 }

@@ -1,0 +1,6 @@
+package datagooglecomputeserviceattachments
+
+
+type DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptLists struct {
+}
+

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/apigeeapi/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_api google_apigee_api}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_api google_apigee_api}.
 type ApigeeApi interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type ApigeeApi interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -34,6 +37,7 @@ type ApigeeApi interface {
 	DetectMd5Hash() *string
 	SetDetectMd5Hash(val *string)
 	DetectMd5HashInput() *string
+	EffectiveLabels() cdktf.StringMap
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -45,6 +49,9 @@ type ApigeeApi interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	LatestRevisionId() *string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
@@ -73,6 +80,7 @@ type ApigeeApi interface {
 	Revision() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
+	TerraformLabels() cdktf.StringMap
 	// Experimental.
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
@@ -123,8 +131,10 @@ type ApigeeApi interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ApigeeApiTimeouts)
+	ResetDeletionPolicy()
 	ResetDetectMd5Hash()
 	ResetId()
+	ResetLabels()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -207,6 +217,26 @@ func (j *jsiiProxy_ApigeeApi) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_ApigeeApi) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeApi) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ApigeeApi) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -232,6 +262,16 @@ func (j *jsiiProxy_ApigeeApi) DetectMd5HashInput() *string {
 	_jsii_.Get(
 		j,
 		"detectMd5HashInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeApi) EffectiveLabels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"effectiveLabels",
 		&returns,
 	)
 	return returns
@@ -282,6 +322,26 @@ func (j *jsiiProxy_ApigeeApi) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeApi) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeApi) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
 		&returns,
 	)
 	return returns
@@ -427,6 +487,16 @@ func (j *jsiiProxy_ApigeeApi) TerraformGeneratorMetadata() *cdktf.TerraformProvi
 	return returns
 }
 
+func (j *jsiiProxy_ApigeeApi) TerraformLabels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"terraformLabels",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ApigeeApi) TerraformMetaArguments() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -468,7 +538,7 @@ func (j *jsiiProxy_ApigeeApi) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_api google_apigee_api} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_api google_apigee_api} Resource.
 func NewApigeeApi(scope constructs.Construct, id *string, config *ApigeeApiConfig) ApigeeApi {
 	_init_.Initialize()
 
@@ -486,7 +556,7 @@ func NewApigeeApi(scope constructs.Construct, id *string, config *ApigeeApiConfi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_api google_apigee_api} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_api google_apigee_api} Resource.
 func NewApigeeApi_Override(a ApigeeApi, scope constructs.Construct, id *string, config *ApigeeApiConfig) {
 	_init_.Initialize()
 
@@ -530,6 +600,17 @@ func (j *jsiiProxy_ApigeeApi)SetCount(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_ApigeeApi)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ApigeeApi)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
@@ -564,6 +645,17 @@ func (j *jsiiProxy_ApigeeApi)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApigeeApi)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -984,6 +1076,14 @@ func (a *jsiiProxy_ApigeeApi) PutTimeouts(value *ApigeeApiTimeouts) {
 	)
 }
 
+func (a *jsiiProxy_ApigeeApi) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ApigeeApi) ResetDetectMd5Hash() {
 	_jsii_.InvokeVoid(
 		a,
@@ -996,6 +1096,14 @@ func (a *jsiiProxy_ApigeeApi) ResetId() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ApigeeApi) ResetLabels() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetLabels",
 		nil, // no parameters
 	)
 }

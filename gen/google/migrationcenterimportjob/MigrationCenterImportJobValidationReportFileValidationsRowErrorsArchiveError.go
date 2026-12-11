@@ -1,0 +1,6 @@
+package migrationcenterimportjob
+
+
+type MigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveError struct {
+}
+

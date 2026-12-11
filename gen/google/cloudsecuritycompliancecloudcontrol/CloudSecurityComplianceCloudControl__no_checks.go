@@ -116,6 +116,10 @@ func (j *jsiiProxy_CloudSecurityComplianceCloudControl) validateSetCountParamete
 	return nil
 }
 
+func (j *jsiiProxy_CloudSecurityComplianceCloudControl) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_CloudSecurityComplianceCloudControl) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -141,6 +145,10 @@ func (j *jsiiProxy_CloudSecurityComplianceCloudControl) validateSetLocationParam
 }
 
 func (j *jsiiProxy_CloudSecurityComplianceCloudControl) validateSetOrganizationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSecurityComplianceCloudControl) validateSetParentParameters(val *string) error {
 	return nil
 }
 

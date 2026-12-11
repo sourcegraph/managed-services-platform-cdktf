@@ -380,6 +380,14 @@ func (j *jsiiProxy_ManagedKafkaConnector) validateSetCountParameters(val interfa
 	return nil
 }
 
+func (j *jsiiProxy_ManagedKafkaConnector) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ManagedKafkaConnector) validateSetIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

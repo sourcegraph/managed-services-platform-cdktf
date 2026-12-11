@@ -9,11 +9,17 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/integrationconnectorsconnection/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integration_connectors_connection google_integration_connectors_connection}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integration_connectors_connection google_integration_connectors_connection}.
 type IntegrationConnectorsConnection interface {
 	cdktf.TerraformResource
+	AsyncOperationsEnabled() interface{}
+	SetAsyncOperationsEnabled(val interface{})
+	AsyncOperationsEnabledInput() interface{}
 	AuthConfig() IntegrationConnectorsConnectionAuthConfigOutputReference
 	AuthConfigInput() *IntegrationConnectorsConnectionAuthConfig
+	AuthOverrideEnabled() interface{}
+	SetAuthOverrideEnabled(val interface{})
+	AuthOverrideEnabledInput() interface{}
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	ConfigVariable() IntegrationConnectorsConnectionConfigVariableList
@@ -35,6 +41,9 @@ type IntegrationConnectorsConnection interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -116,6 +125,8 @@ type IntegrationConnectorsConnection interface {
 	TerraformResourceType() *string
 	Timeouts() IntegrationConnectorsConnectionTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	TrafficShapingConfigs() IntegrationConnectorsConnectionTrafficShapingConfigsList
+	TrafficShapingConfigsInput() interface{}
 	UpdateTime() *string
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
@@ -169,8 +180,12 @@ type IntegrationConnectorsConnection interface {
 	PutNodeConfig(value *IntegrationConnectorsConnectionNodeConfig)
 	PutSslConfig(value *IntegrationConnectorsConnectionSslConfig)
 	PutTimeouts(value *IntegrationConnectorsConnectionTimeouts)
+	PutTrafficShapingConfigs(value interface{})
+	ResetAsyncOperationsEnabled()
 	ResetAuthConfig()
+	ResetAuthOverrideEnabled()
 	ResetConfigVariable()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetDestinationConfig()
 	ResetEventingConfig()
@@ -188,6 +203,7 @@ type IntegrationConnectorsConnection interface {
 	ResetSslConfig()
 	ResetSuspended()
 	ResetTimeouts()
+	ResetTrafficShapingConfigs()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -206,6 +222,26 @@ type jsiiProxy_IntegrationConnectorsConnection struct {
 	internal.Type__cdktfTerraformResource
 }
 
+func (j *jsiiProxy_IntegrationConnectorsConnection) AsyncOperationsEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"asyncOperationsEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) AsyncOperationsEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"asyncOperationsEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IntegrationConnectorsConnection) AuthConfig() IntegrationConnectorsConnectionAuthConfigOutputReference {
 	var returns IntegrationConnectorsConnectionAuthConfigOutputReference
 	_jsii_.Get(
@@ -221,6 +257,26 @@ func (j *jsiiProxy_IntegrationConnectorsConnection) AuthConfigInput() *Integrati
 	_jsii_.Get(
 		j,
 		"authConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) AuthOverrideEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"authOverrideEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) AuthOverrideEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"authOverrideEnabledInput",
 		&returns,
 	)
 	return returns
@@ -341,6 +397,26 @@ func (j *jsiiProxy_IntegrationConnectorsConnection) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -846,6 +922,26 @@ func (j *jsiiProxy_IntegrationConnectorsConnection) TimeoutsInput() interface{} 
 	return returns
 }
 
+func (j *jsiiProxy_IntegrationConnectorsConnection) TrafficShapingConfigs() IntegrationConnectorsConnectionTrafficShapingConfigsList {
+	var returns IntegrationConnectorsConnectionTrafficShapingConfigsList
+	_jsii_.Get(
+		j,
+		"trafficShapingConfigs",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection) TrafficShapingConfigsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"trafficShapingConfigsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IntegrationConnectorsConnection) UpdateTime() *string {
 	var returns *string
 	_jsii_.Get(
@@ -857,7 +953,7 @@ func (j *jsiiProxy_IntegrationConnectorsConnection) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integration_connectors_connection google_integration_connectors_connection} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integration_connectors_connection google_integration_connectors_connection} Resource.
 func NewIntegrationConnectorsConnection(scope constructs.Construct, id *string, config *IntegrationConnectorsConnectionConfig) IntegrationConnectorsConnection {
 	_init_.Initialize()
 
@@ -875,7 +971,7 @@ func NewIntegrationConnectorsConnection(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/integration_connectors_connection google_integration_connectors_connection} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/integration_connectors_connection google_integration_connectors_connection} Resource.
 func NewIntegrationConnectorsConnection_Override(i IntegrationConnectorsConnection, scope constructs.Construct, id *string, config *IntegrationConnectorsConnectionConfig) {
 	_init_.Initialize()
 
@@ -883,6 +979,28 @@ func NewIntegrationConnectorsConnection_Override(i IntegrationConnectorsConnecti
 		"@cdktf/provider-google.integrationConnectorsConnection.IntegrationConnectorsConnection",
 		[]interface{}{scope, id, config},
 		i,
+	)
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection)SetAsyncOperationsEnabled(val interface{}) {
+	if err := j.validateSetAsyncOperationsEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"asyncOperationsEnabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection)SetAuthOverrideEnabled(val interface{}) {
+	if err := j.validateSetAuthOverrideEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"authOverrideEnabled",
+		val,
 	)
 }
 
@@ -915,6 +1033,17 @@ func (j *jsiiProxy_IntegrationConnectorsConnection)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationConnectorsConnection)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1516,6 +1645,25 @@ func (i *jsiiProxy_IntegrationConnectorsConnection) PutTimeouts(value *Integrati
 	)
 }
 
+func (i *jsiiProxy_IntegrationConnectorsConnection) PutTrafficShapingConfigs(value interface{}) {
+	if err := i.validatePutTrafficShapingConfigsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"putTrafficShapingConfigs",
+		[]interface{}{value},
+	)
+}
+
+func (i *jsiiProxy_IntegrationConnectorsConnection) ResetAsyncOperationsEnabled() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetAsyncOperationsEnabled",
+		nil, // no parameters
+	)
+}
+
 func (i *jsiiProxy_IntegrationConnectorsConnection) ResetAuthConfig() {
 	_jsii_.InvokeVoid(
 		i,
@@ -1524,10 +1672,26 @@ func (i *jsiiProxy_IntegrationConnectorsConnection) ResetAuthConfig() {
 	)
 }
 
+func (i *jsiiProxy_IntegrationConnectorsConnection) ResetAuthOverrideEnabled() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetAuthOverrideEnabled",
+		nil, // no parameters
+	)
+}
+
 func (i *jsiiProxy_IntegrationConnectorsConnection) ResetConfigVariable() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetConfigVariable",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationConnectorsConnection) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1648,6 +1812,14 @@ func (i *jsiiProxy_IntegrationConnectorsConnection) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationConnectorsConnection) ResetTrafficShapingConfigs() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetTrafficShapingConfigs",
 		nil, // no parameters
 	)
 }

@@ -39,6 +39,8 @@ type DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	ToolCallInfo() DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfoList
+	ToolCallInfoInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -64,7 +66,9 @@ type DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutSummarySuggestion(value *DialogflowGeneratorSummarizationContextFewShotExamplesOutputSummarySuggestion)
+	PutToolCallInfo(value interface{})
 	ResetSummarySuggestion()
+	ResetToolCallInfo()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -165,6 +169,26 @@ func (j *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputO
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) ToolCallInfo() DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfoList {
+	var returns DialogflowGeneratorSummarizationContextFewShotExamplesOutputToolCallInfoList
+	_jsii_.Get(
+		j,
+		"toolCallInfo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) ToolCallInfoInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"toolCallInfoInput",
 		&returns,
 	)
 	return returns
@@ -450,10 +474,29 @@ func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputO
 	)
 }
 
+func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) PutToolCallInfo(value interface{}) {
+	if err := d.validatePutToolCallInfoParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putToolCallInfo",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) ResetSummarySuggestion() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetSummarySuggestion",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DialogflowGeneratorSummarizationContextFewShotExamplesOutputOutputReference) ResetToolCallInfo() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetToolCallInfo",
 		nil, // no parameters
 	)
 }

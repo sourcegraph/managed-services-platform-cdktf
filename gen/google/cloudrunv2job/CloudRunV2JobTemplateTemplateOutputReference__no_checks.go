@@ -52,6 +52,10 @@ func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) validatePutNode
 	return nil
 }
 
+func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) validatePutSandboxesParameters(value *CloudRunV2JobTemplateTemplateSandboxes) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) validatePutVolumesParameters(value interface{}) error {
 	return nil
 }

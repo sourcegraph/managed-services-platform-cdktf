@@ -30,16 +30,25 @@ type SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference interfac
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
-	InternalValue() interface{}
-	SetInternalValue(val interface{})
+	InternalValue() *SqlDatabaseInstanceSettingsIpConfigurationPscConfig
+	SetInternalValue(val *SqlDatabaseInstanceSettingsIpConfigurationPscConfig)
 	NetworkAttachmentUri() *string
 	SetNetworkAttachmentUri(val *string)
 	NetworkAttachmentUriInput() *string
+	PscAutoConnectionPolicyEnabled() interface{}
+	SetPscAutoConnectionPolicyEnabled(val interface{})
+	PscAutoConnectionPolicyEnabledInput() interface{}
 	PscAutoConnections() SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList
 	PscAutoConnectionsInput() interface{}
+	PscAutoDnsEnabled() interface{}
+	SetPscAutoDnsEnabled(val interface{})
+	PscAutoDnsEnabledInput() interface{}
 	PscEnabled() interface{}
 	SetPscEnabled(val interface{})
 	PscEnabledInput() interface{}
+	PscWriteEndpointDnsEnabled() interface{}
+	SetPscWriteEndpointDnsEnabled(val interface{})
+	PscWriteEndpointDnsEnabledInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -75,8 +84,11 @@ type SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference interfac
 	PutPscAutoConnections(value interface{})
 	ResetAllowedConsumerProjects()
 	ResetNetworkAttachmentUri()
+	ResetPscAutoConnectionPolicyEnabled()
 	ResetPscAutoConnections()
+	ResetPscAutoDnsEnabled()
 	ResetPscEnabled()
+	ResetPscWriteEndpointDnsEnabled()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -152,8 +164,8 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) InternalValue() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) InternalValue() *SqlDatabaseInstanceSettingsIpConfigurationPscConfig {
+	var returns *SqlDatabaseInstanceSettingsIpConfigurationPscConfig
 	_jsii_.Get(
 		j,
 		"internalValue",
@@ -182,6 +194,26 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	return returns
 }
 
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscAutoConnectionPolicyEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"pscAutoConnectionPolicyEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscAutoConnectionPolicyEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"pscAutoConnectionPolicyEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscAutoConnections() SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList {
 	var returns SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList
 	_jsii_.Get(
@@ -202,6 +234,26 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	return returns
 }
 
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscAutoDnsEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"pscAutoDnsEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscAutoDnsEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"pscAutoDnsEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscEnabled() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -217,6 +269,26 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	_jsii_.Get(
 		j,
 		"pscEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscWriteEndpointDnsEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"pscWriteEndpointDnsEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) PscWriteEndpointDnsEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"pscWriteEndpointDnsEnabledInput",
 		&returns,
 	)
 	return returns
@@ -243,29 +315,29 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 }
 
 
-func NewSqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference {
+func NewSqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewSqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
+	if err := validateNewSqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference{}
 
 	_jsii_.Create(
 		"@cdktf/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		&j,
 	)
 
 	return &j
 }
 
-func NewSqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference_Override(s SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference, terraformResource cdktf.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
+func NewSqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference_Override(s SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference, terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktf/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		s,
 	)
 }
@@ -303,7 +375,7 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	)
 }
 
-func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference)SetInternalValue(val interface{}) {
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference)SetInternalValue(val *SqlDatabaseInstanceSettingsIpConfigurationPscConfig) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}
@@ -325,6 +397,28 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	)
 }
 
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference)SetPscAutoConnectionPolicyEnabled(val interface{}) {
+	if err := j.validateSetPscAutoConnectionPolicyEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"pscAutoConnectionPolicyEnabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference)SetPscAutoDnsEnabled(val interface{}) {
+	if err := j.validateSetPscAutoDnsEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"pscAutoDnsEnabled",
+		val,
+	)
+}
+
 func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference)SetPscEnabled(val interface{}) {
 	if err := j.validateSetPscEnabledParameters(val); err != nil {
 		panic(err)
@@ -332,6 +426,17 @@ func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	_jsii_.Set(
 		j,
 		"pscEnabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference)SetPscWriteEndpointDnsEnabled(val interface{}) {
+	if err := j.validateSetPscWriteEndpointDnsEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"pscWriteEndpointDnsEnabled",
 		val,
 	)
 }
@@ -571,6 +676,14 @@ func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	)
 }
 
+func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) ResetPscAutoConnectionPolicyEnabled() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetPscAutoConnectionPolicyEnabled",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) ResetPscAutoConnections() {
 	_jsii_.InvokeVoid(
 		s,
@@ -579,10 +692,26 @@ func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputRefe
 	)
 }
 
+func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) ResetPscAutoDnsEnabled() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetPscAutoDnsEnabled",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) ResetPscEnabled() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetPscEnabled",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference) ResetPscWriteEndpointDnsEnabled() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetPscWriteEndpointDnsEnabled",
 		nil, // no parameters
 	)
 }

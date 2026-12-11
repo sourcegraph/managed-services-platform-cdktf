@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/parametermanagerregionalparameterversion/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/parameter_manager_regional_parameter_version google_parameter_manager_regional_parameter_version}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/parameter_manager_regional_parameter_version google_parameter_manager_regional_parameter_version}.
 type ParameterManagerRegionalParameterVersion interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,12 @@ type ParameterManagerRegionalParameterVersion interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DataCrc32C() *string
+	SetDataCrc32C(val *string)
+	DataCrc32CInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -124,6 +130,8 @@ type ParameterManagerRegionalParameterVersion interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ParameterManagerRegionalParameterVersionTimeouts)
+	ResetDataCrc32C()
+	ResetDeletionPolicy()
 	ResetDisabled()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -193,6 +201,46 @@ func (j *jsiiProxy_ParameterManagerRegionalParameterVersion) CreateTime() *strin
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameterVersion) DataCrc32C() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataCrc32C",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameterVersion) DataCrc32CInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataCrc32CInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameterVersion) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameterVersion) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -479,7 +527,7 @@ func (j *jsiiProxy_ParameterManagerRegionalParameterVersion) UpdateTime() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/parameter_manager_regional_parameter_version google_parameter_manager_regional_parameter_version} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/parameter_manager_regional_parameter_version google_parameter_manager_regional_parameter_version} Resource.
 func NewParameterManagerRegionalParameterVersion(scope constructs.Construct, id *string, config *ParameterManagerRegionalParameterVersionConfig) ParameterManagerRegionalParameterVersion {
 	_init_.Initialize()
 
@@ -497,7 +545,7 @@ func NewParameterManagerRegionalParameterVersion(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/parameter_manager_regional_parameter_version google_parameter_manager_regional_parameter_version} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/parameter_manager_regional_parameter_version google_parameter_manager_regional_parameter_version} Resource.
 func NewParameterManagerRegionalParameterVersion_Override(p ParameterManagerRegionalParameterVersion, scope constructs.Construct, id *string, config *ParameterManagerRegionalParameterVersionConfig) {
 	_init_.Initialize()
 
@@ -526,6 +574,28 @@ func (j *jsiiProxy_ParameterManagerRegionalParameterVersion)SetCount(val interfa
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameterVersion)SetDataCrc32C(val *string) {
+	if err := j.validateSetDataCrc32CParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dataCrc32C",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ParameterManagerRegionalParameterVersion)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -992,6 +1062,22 @@ func (p *jsiiProxy_ParameterManagerRegionalParameterVersion) PutTimeouts(value *
 		p,
 		"putTimeouts",
 		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_ParameterManagerRegionalParameterVersion) ResetDataCrc32C() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDataCrc32C",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_ParameterManagerRegionalParameterVersion) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDeletionPolicy",
+		nil, // no parameters
 	)
 }
 

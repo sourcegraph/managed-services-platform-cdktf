@@ -100,6 +100,10 @@ func validateDiscoveryEngineDataStore_IsTerraformResourceParameters(x interface{
 	return nil
 }
 
+func (j *jsiiProxy_DiscoveryEngineDataStore) validateSetAclEnabledParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DiscoveryEngineDataStore) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_DiscoveryEngineDataStore) validateSetCreateAdvancedSiteSearch
 }
 
 func (j *jsiiProxy_DiscoveryEngineDataStore) validateSetDataStoreIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DiscoveryEngineDataStore) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

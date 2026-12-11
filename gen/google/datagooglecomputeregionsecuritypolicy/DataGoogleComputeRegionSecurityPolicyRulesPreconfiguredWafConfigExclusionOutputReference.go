@@ -29,6 +29,7 @@ type DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOu
 	Fqn() *string
 	InternalValue() *DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusion
 	SetInternalValue(val *DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusion)
+	RequestBody() DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList
 	RequestCookie() DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieList
 	RequestHeader() DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderList
 	RequestQueryParam() DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamList
@@ -127,6 +128,16 @@ func (j *jsiiProxy_DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafCon
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutputReference) RequestBody() DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList {
+	var returns DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList
+	_jsii_.Get(
+		j,
+		"requestBody",
 		&returns,
 	)
 	return returns

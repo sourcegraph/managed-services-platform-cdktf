@@ -10,6 +10,7 @@ import (
 
 type DataGoogleContainerClusterAddonsConfigOutputReference interface {
 	cdktf.ComplexObject
+	AgentSandboxConfig() DataGoogleContainerClusterAddonsConfigAgentSandboxConfigList
 	CloudrunConfig() DataGoogleContainerClusterAddonsConfigCloudrunConfigList
 	// the index of the complex object in a list.
 	// Experimental.
@@ -34,15 +35,19 @@ type DataGoogleContainerClusterAddonsConfigOutputReference interface {
 	GcpFilestoreCsiDriverConfig() DataGoogleContainerClusterAddonsConfigGcpFilestoreCsiDriverConfigList
 	GcsFuseCsiDriverConfig() DataGoogleContainerClusterAddonsConfigGcsFuseCsiDriverConfigList
 	GkeBackupAgentConfig() DataGoogleContainerClusterAddonsConfigGkeBackupAgentConfigList
+	HighScaleCheckpointingConfig() DataGoogleContainerClusterAddonsConfigHighScaleCheckpointingConfigList
 	HorizontalPodAutoscaling() DataGoogleContainerClusterAddonsConfigHorizontalPodAutoscalingList
 	HttpLoadBalancing() DataGoogleContainerClusterAddonsConfigHttpLoadBalancingList
 	InternalValue() *DataGoogleContainerClusterAddonsConfig
 	SetInternalValue(val *DataGoogleContainerClusterAddonsConfig)
 	LustreCsiDriverConfig() DataGoogleContainerClusterAddonsConfigLustreCsiDriverConfigList
 	NetworkPolicyConfig() DataGoogleContainerClusterAddonsConfigNetworkPolicyConfigList
+	NodeReadinessConfig() DataGoogleContainerClusterAddonsConfigNodeReadinessConfigList
 	ParallelstoreCsiDriverConfig() DataGoogleContainerClusterAddonsConfigParallelstoreCsiDriverConfigList
+	PodSnapshotConfig() DataGoogleContainerClusterAddonsConfigPodSnapshotConfigList
 	RayOperatorConfig() DataGoogleContainerClusterAddonsConfigRayOperatorConfigList
 	SliceControllerConfig() DataGoogleContainerClusterAddonsConfigSliceControllerConfigList
+	SlurmOperatorConfig() DataGoogleContainerClusterAddonsConfigSlurmOperatorConfigList
 	StatefulHaConfig() DataGoogleContainerClusterAddonsConfigStatefulHaConfigList
 	// Experimental.
 	TerraformAttribute() *string
@@ -89,6 +94,16 @@ type DataGoogleContainerClusterAddonsConfigOutputReference interface {
 // The jsii proxy struct for DataGoogleContainerClusterAddonsConfigOutputReference
 type jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) AgentSandboxConfig() DataGoogleContainerClusterAddonsConfigAgentSandboxConfigList {
+	var returns DataGoogleContainerClusterAddonsConfigAgentSandboxConfigList
+	_jsii_.Get(
+		j,
+		"agentSandboxConfig",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) CloudrunConfig() DataGoogleContainerClusterAddonsConfigCloudrunConfigList {
@@ -201,6 +216,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) GkeBac
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) HighScaleCheckpointingConfig() DataGoogleContainerClusterAddonsConfigHighScaleCheckpointingConfigList {
+	var returns DataGoogleContainerClusterAddonsConfigHighScaleCheckpointingConfigList
+	_jsii_.Get(
+		j,
+		"highScaleCheckpointingConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) HorizontalPodAutoscaling() DataGoogleContainerClusterAddonsConfigHorizontalPodAutoscalingList {
 	var returns DataGoogleContainerClusterAddonsConfigHorizontalPodAutoscalingList
 	_jsii_.Get(
@@ -251,11 +276,31 @@ func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) Networ
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) NodeReadinessConfig() DataGoogleContainerClusterAddonsConfigNodeReadinessConfigList {
+	var returns DataGoogleContainerClusterAddonsConfigNodeReadinessConfigList
+	_jsii_.Get(
+		j,
+		"nodeReadinessConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) ParallelstoreCsiDriverConfig() DataGoogleContainerClusterAddonsConfigParallelstoreCsiDriverConfigList {
 	var returns DataGoogleContainerClusterAddonsConfigParallelstoreCsiDriverConfigList
 	_jsii_.Get(
 		j,
 		"parallelstoreCsiDriverConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) PodSnapshotConfig() DataGoogleContainerClusterAddonsConfigPodSnapshotConfigList {
+	var returns DataGoogleContainerClusterAddonsConfigPodSnapshotConfigList
+	_jsii_.Get(
+		j,
+		"podSnapshotConfig",
 		&returns,
 	)
 	return returns
@@ -276,6 +321,16 @@ func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) SliceC
 	_jsii_.Get(
 		j,
 		"sliceControllerConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleContainerClusterAddonsConfigOutputReference) SlurmOperatorConfig() DataGoogleContainerClusterAddonsConfigSlurmOperatorConfigList {
+	var returns DataGoogleContainerClusterAddonsConfigSlurmOperatorConfigList
+	_jsii_.Get(
+		j,
+		"slurmOperatorConfig",
 		&returns,
 	)
 	return returns

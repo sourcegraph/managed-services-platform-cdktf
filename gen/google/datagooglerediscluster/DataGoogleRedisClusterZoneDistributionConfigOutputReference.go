@@ -10,6 +10,7 @@ import (
 
 type DataGoogleRedisClusterZoneDistributionConfigOutputReference interface {
 	cdktf.ComplexObject
+	ActiveZones() *[]*string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -39,6 +40,7 @@ type DataGoogleRedisClusterZoneDistributionConfigOutputReference interface {
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	Zone() *string
+	Zones() *[]*string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -76,6 +78,16 @@ type DataGoogleRedisClusterZoneDistributionConfigOutputReference interface {
 // The jsii proxy struct for DataGoogleRedisClusterZoneDistributionConfigOutputReference
 type jsiiProxy_DataGoogleRedisClusterZoneDistributionConfigOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_DataGoogleRedisClusterZoneDistributionConfigOutputReference) ActiveZones() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"activeZones",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DataGoogleRedisClusterZoneDistributionConfigOutputReference) ComplexObjectIndex() interface{} {
@@ -163,6 +175,16 @@ func (j *jsiiProxy_DataGoogleRedisClusterZoneDistributionConfigOutputReference) 
 	_jsii_.Get(
 		j,
 		"zone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleRedisClusterZoneDistributionConfigOutputReference) Zones() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"zones",
 		&returns,
 	)
 	return returns

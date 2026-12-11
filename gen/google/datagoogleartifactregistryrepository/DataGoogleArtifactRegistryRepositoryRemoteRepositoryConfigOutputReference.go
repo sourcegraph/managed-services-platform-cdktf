@@ -35,6 +35,7 @@ type DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference i
 	InternalValue() *DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfig
 	SetInternalValue(val *DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfig)
 	MavenRepository() DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryList
+	NoCache() DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigNoCacheList
 	NpmRepository() DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryList
 	PythonRepository() DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryList
 	// Experimental.
@@ -191,6 +192,16 @@ func (j *jsiiProxy_DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigOut
 	_jsii_.Get(
 		j,
 		"mavenRepository",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference) NoCache() DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigNoCacheList {
+	var returns DataGoogleArtifactRegistryRepositoryRemoteRepositoryConfigNoCacheList
+	_jsii_.Get(
+		j,
+		"noCache",
 		&returns,
 	)
 	return returns

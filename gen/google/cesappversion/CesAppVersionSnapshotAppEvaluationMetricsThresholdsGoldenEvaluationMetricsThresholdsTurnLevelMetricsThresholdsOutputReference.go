@@ -30,6 +30,7 @@ type CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsT
 	InternalValue() *CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholds
 	SetInternalValue(val *CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholds)
 	OverallToolInvocationCorrectnessThreshold() *float64
+	SemanticSimilarityChannel() *string
 	SemanticSimilaritySuccessThreshold() *float64
 	// Experimental.
 	TerraformAttribute() *string
@@ -133,6 +134,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEval
 	_jsii_.Get(
 		j,
 		"overallToolInvocationCorrectnessThreshold",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference) SemanticSimilarityChannel() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"semanticSimilarityChannel",
 		&returns,
 	)
 	return returns

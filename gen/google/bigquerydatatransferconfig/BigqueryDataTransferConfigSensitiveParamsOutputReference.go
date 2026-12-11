@@ -35,9 +35,9 @@ type BigqueryDataTransferConfigSensitiveParamsOutputReference interface {
 	SecretAccessKeyWo() *string
 	SetSecretAccessKeyWo(val *string)
 	SecretAccessKeyWoInput() *string
-	SecretAccessKeyWoVersion() *float64
-	SetSecretAccessKeyWoVersion(val *float64)
-	SecretAccessKeyWoVersionInput() *float64
+	SecretAccessKeyWoVersion() *string
+	SetSecretAccessKeyWoVersion(val *string)
+	SecretAccessKeyWoVersionInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -178,8 +178,8 @@ func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference) Sec
 	return returns
 }
 
-func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference) SecretAccessKeyWoVersion() *float64 {
-	var returns *float64
+func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference) SecretAccessKeyWoVersion() *string {
+	var returns *string
 	_jsii_.Get(
 		j,
 		"secretAccessKeyWoVersion",
@@ -188,8 +188,8 @@ func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference) Sec
 	return returns
 }
 
-func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference) SecretAccessKeyWoVersionInput() *float64 {
-	var returns *float64
+func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference) SecretAccessKeyWoVersionInput() *string {
+	var returns *string
 	_jsii_.Get(
 		j,
 		"secretAccessKeyWoVersionInput",
@@ -301,7 +301,7 @@ func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference)SetS
 	)
 }
 
-func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference)SetSecretAccessKeyWoVersion(val *float64) {
+func (j *jsiiProxy_BigqueryDataTransferConfigSensitiveParamsOutputReference)SetSecretAccessKeyWoVersion(val *string) {
 	if err := j.validateSetSecretAccessKeyWoVersionParameters(val); err != nil {
 		panic(err)
 	}

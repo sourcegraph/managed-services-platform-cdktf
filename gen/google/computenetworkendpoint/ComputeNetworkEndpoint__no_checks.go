@@ -100,6 +100,10 @@ func (j *jsiiProxy_ComputeNetworkEndpoint) validateSetCountParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_ComputeNetworkEndpoint) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ComputeNetworkEndpoint) validateSetIdParameters(val *string) error {
 	return nil
 }
@@ -109,6 +113,10 @@ func (j *jsiiProxy_ComputeNetworkEndpoint) validateSetInstanceParameters(val *st
 }
 
 func (j *jsiiProxy_ComputeNetworkEndpoint) validateSetIpAddressParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint) validateSetIpv6AddressParameters(val *string) error {
 	return nil
 }
 

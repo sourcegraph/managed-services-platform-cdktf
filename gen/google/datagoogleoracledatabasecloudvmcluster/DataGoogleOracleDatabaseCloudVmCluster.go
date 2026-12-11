@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagoogleoracledatabasecloudvmcluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster}.
 type DataGoogleOracleDatabaseCloudVmCluster interface {
 	cdktf.TerraformDataSource
 	BackupOdbSubnet() *string
@@ -27,6 +27,7 @@ type DataGoogleOracleDatabaseCloudVmCluster interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -35,6 +36,7 @@ type DataGoogleOracleDatabaseCloudVmCluster interface {
 	DisplayName() *string
 	EffectiveLabels() cdktf.StringMap
 	ExadataInfrastructure() *string
+	ExascaleDbStorageVault() *string
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -46,6 +48,7 @@ type DataGoogleOracleDatabaseCloudVmCluster interface {
 	GcpOracleZone() *string
 	Id() *string
 	SetId(val *string)
+	IdentityConnector() DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorList
 	IdInput() *string
 	Labels() cdktf.StringMap
 	// Experimental.
@@ -59,6 +62,7 @@ type DataGoogleOracleDatabaseCloudVmCluster interface {
 	Network() *string
 	// The tree node.
 	Node() constructs.Node
+	OdbDnsZone() *string
 	OdbNetwork() *string
 	OdbSubnet() *string
 	Project() *string
@@ -217,6 +221,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) CreateTime() *string 
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) DeletionProtection() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 	_jsii_.Get(
@@ -267,6 +281,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) ExadataInfrastructure
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) ExascaleDbStorageVault() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"exascaleDbStorageVault",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) ForEach() cdktf.ITerraformIterator {
 	var returns cdktf.ITerraformIterator
 	_jsii_.Get(
@@ -312,6 +336,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) Id() *string {
 	_jsii_.Get(
 		j,
 		"id",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) IdentityConnector() DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorList {
+	var returns DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorList
+	_jsii_.Get(
+		j,
+		"identityConnector",
 		&returns,
 	)
 	return returns
@@ -392,6 +426,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) Node() constructs.Nod
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) OdbDnsZone() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"odbDnsZone",
 		&returns,
 	)
 	return returns
@@ -508,7 +552,7 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Data Source.
 func NewDataGoogleOracleDatabaseCloudVmCluster(scope constructs.Construct, id *string, config *DataGoogleOracleDatabaseCloudVmClusterConfig) DataGoogleOracleDatabaseCloudVmCluster {
 	_init_.Initialize()
 
@@ -526,7 +570,7 @@ func NewDataGoogleOracleDatabaseCloudVmCluster(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/oracle_database_cloud_vm_cluster google_oracle_database_cloud_vm_cluster} Data Source.
 func NewDataGoogleOracleDatabaseCloudVmCluster_Override(d DataGoogleOracleDatabaseCloudVmCluster, scope constructs.Construct, id *string, config *DataGoogleOracleDatabaseCloudVmClusterConfig) {
 	_init_.Initialize()
 

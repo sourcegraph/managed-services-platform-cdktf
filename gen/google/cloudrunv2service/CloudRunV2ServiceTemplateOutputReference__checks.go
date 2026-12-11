@@ -132,6 +132,17 @@ func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) validatePutNodeSele
 	return nil
 }
 
+func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) validatePutSandboxesParameters(value *CloudRunV2ServiceTemplateSandboxes) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) validatePutScalingParameters(value *CloudRunV2ServiceTemplateScaling) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -175,6 +186,17 @@ func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) validatePutVolumesP
 }
 
 func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) validatePutVpcAccessParameters(value *CloudRunV2ServiceTemplateVpcAccess) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateOutputReference) validatePutWorkloadIdentityConfigParameters(value *CloudRunV2ServiceTemplateWorkloadIdentityConfig) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}

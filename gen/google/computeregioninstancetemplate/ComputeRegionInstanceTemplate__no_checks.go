@@ -116,6 +116,10 @@ func (c *jsiiProxy_ComputeRegionInstanceTemplate) validatePutTimeoutsParameters(
 	return nil
 }
 
+func (c *jsiiProxy_ComputeRegionInstanceTemplate) validatePutWorkloadIdentityConfigParameters(value *ComputeRegionInstanceTemplateWorkloadIdentityConfig) error {
+	return nil
+}
+
 func validateComputeRegionInstanceTemplate_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -141,6 +145,10 @@ func (j *jsiiProxy_ComputeRegionInstanceTemplate) validateSetConnectionParameter
 }
 
 func (j *jsiiProxy_ComputeRegionInstanceTemplate) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeRegionInstanceTemplate) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

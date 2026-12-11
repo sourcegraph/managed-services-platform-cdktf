@@ -92,6 +92,10 @@ func (c *jsiiProxy_ColabNotebookExecution) validatePutTimeoutsParameters(value *
 	return nil
 }
 
+func (c *jsiiProxy_ColabNotebookExecution) validatePutWorkbenchRuntimeParameters(value *ColabNotebookExecutionWorkbenchRuntime) error {
+	return nil
+}
+
 func validateColabNotebookExecution_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -116,6 +120,10 @@ func (j *jsiiProxy_ColabNotebookExecution) validateSetCountParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_ColabNotebookExecution) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ColabNotebookExecution) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }
@@ -133,6 +141,10 @@ func (j *jsiiProxy_ColabNotebookExecution) validateSetGcsOutputUriParameters(val
 }
 
 func (j *jsiiProxy_ColabNotebookExecution) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ColabNotebookExecution) validateSetKernelNameParameters(val *string) error {
 	return nil
 }
 

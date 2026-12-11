@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/recaptchaenterprisekey/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key}.
 type RecaptchaEnterpriseKey interface {
 	cdktf.TerraformResource
 	AndroidSettings() RecaptchaEnterpriseKeyAndroidSettingsOutputReference
@@ -27,6 +27,9 @@ type RecaptchaEnterpriseKey interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -35,6 +38,8 @@ type RecaptchaEnterpriseKey interface {
 	SetDisplayName(val *string)
 	DisplayNameInput() *string
 	EffectiveLabels() cdktf.StringMap
+	ExpressSettings() RecaptchaEnterpriseKeyExpressSettingsOutputReference
+	ExpressSettingsInput() *RecaptchaEnterpriseKeyExpressSettings
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
 	// Experimental.
@@ -82,6 +87,8 @@ type RecaptchaEnterpriseKey interface {
 	TestingOptionsInput() *RecaptchaEnterpriseKeyTestingOptions
 	Timeouts() RecaptchaEnterpriseKeyTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	UniversalSettings() RecaptchaEnterpriseKeyUniversalSettingsOutputReference
+	UniversalSettingsInput() *RecaptchaEnterpriseKeyUniversalSettings
 	WafSettings() RecaptchaEnterpriseKeyWafSettingsOutputReference
 	WafSettingsInput() *RecaptchaEnterpriseKeyWafSettings
 	WebSettings() RecaptchaEnterpriseKeyWebSettingsOutputReference
@@ -130,12 +137,16 @@ type RecaptchaEnterpriseKey interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutAndroidSettings(value *RecaptchaEnterpriseKeyAndroidSettings)
+	PutExpressSettings(value *RecaptchaEnterpriseKeyExpressSettings)
 	PutIosSettings(value *RecaptchaEnterpriseKeyIosSettings)
 	PutTestingOptions(value *RecaptchaEnterpriseKeyTestingOptions)
 	PutTimeouts(value *RecaptchaEnterpriseKeyTimeouts)
+	PutUniversalSettings(value *RecaptchaEnterpriseKeyUniversalSettings)
 	PutWafSettings(value *RecaptchaEnterpriseKeyWafSettings)
 	PutWebSettings(value *RecaptchaEnterpriseKeyWebSettings)
 	ResetAndroidSettings()
+	ResetDeletionPolicy()
+	ResetExpressSettings()
 	ResetId()
 	ResetIosSettings()
 	ResetLabels()
@@ -145,6 +156,7 @@ type RecaptchaEnterpriseKey interface {
 	ResetProject()
 	ResetTestingOptions()
 	ResetTimeouts()
+	ResetUniversalSettings()
 	ResetWafSettings()
 	ResetWebSettings()
 	SynthesizeAttributes() *map[string]interface{}
@@ -235,6 +247,26 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_RecaptchaEnterpriseKey) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_RecaptchaEnterpriseKey) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -270,6 +302,26 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) ExpressSettings() RecaptchaEnterpriseKeyExpressSettingsOutputReference {
+	var returns RecaptchaEnterpriseKeyExpressSettingsOutputReference
+	_jsii_.Get(
+		j,
+		"expressSettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) ExpressSettingsInput() *RecaptchaEnterpriseKeyExpressSettings {
+	var returns *RecaptchaEnterpriseKeyExpressSettings
+	_jsii_.Get(
+		j,
+		"expressSettingsInput",
 		&returns,
 	)
 	return returns
@@ -525,6 +577,26 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) TimeoutsInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_RecaptchaEnterpriseKey) UniversalSettings() RecaptchaEnterpriseKeyUniversalSettingsOutputReference {
+	var returns RecaptchaEnterpriseKeyUniversalSettingsOutputReference
+	_jsii_.Get(
+		j,
+		"universalSettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey) UniversalSettingsInput() *RecaptchaEnterpriseKeyUniversalSettings {
+	var returns *RecaptchaEnterpriseKeyUniversalSettings
+	_jsii_.Get(
+		j,
+		"universalSettingsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_RecaptchaEnterpriseKey) WafSettings() RecaptchaEnterpriseKeyWafSettingsOutputReference {
 	var returns RecaptchaEnterpriseKeyWafSettingsOutputReference
 	_jsii_.Get(
@@ -566,7 +638,7 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey) WebSettingsInput() *RecaptchaEnterpri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
 func NewRecaptchaEnterpriseKey(scope constructs.Construct, id *string, config *RecaptchaEnterpriseKeyConfig) RecaptchaEnterpriseKey {
 	_init_.Initialize()
 
@@ -584,7 +656,7 @@ func NewRecaptchaEnterpriseKey(scope constructs.Construct, id *string, config *R
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/recaptcha_enterprise_key google_recaptcha_enterprise_key} Resource.
 func NewRecaptchaEnterpriseKey_Override(r RecaptchaEnterpriseKey, scope constructs.Construct, id *string, config *RecaptchaEnterpriseKeyConfig) {
 	_init_.Initialize()
 
@@ -613,6 +685,17 @@ func (j *jsiiProxy_RecaptchaEnterpriseKey)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_RecaptchaEnterpriseKey)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1071,6 +1154,17 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) PutAndroidSettings(value *RecaptchaEn
 	)
 }
 
+func (r *jsiiProxy_RecaptchaEnterpriseKey) PutExpressSettings(value *RecaptchaEnterpriseKeyExpressSettings) {
+	if err := r.validatePutExpressSettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"putExpressSettings",
+		[]interface{}{value},
+	)
+}
+
 func (r *jsiiProxy_RecaptchaEnterpriseKey) PutIosSettings(value *RecaptchaEnterpriseKeyIosSettings) {
 	if err := r.validatePutIosSettingsParameters(value); err != nil {
 		panic(err)
@@ -1104,6 +1198,17 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) PutTimeouts(value *RecaptchaEnterpris
 	)
 }
 
+func (r *jsiiProxy_RecaptchaEnterpriseKey) PutUniversalSettings(value *RecaptchaEnterpriseKeyUniversalSettings) {
+	if err := r.validatePutUniversalSettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"putUniversalSettings",
+		[]interface{}{value},
+	)
+}
+
 func (r *jsiiProxy_RecaptchaEnterpriseKey) PutWafSettings(value *RecaptchaEnterpriseKeyWafSettings) {
 	if err := r.validatePutWafSettingsParameters(value); err != nil {
 		panic(err)
@@ -1130,6 +1235,22 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetAndroidSettings() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetAndroidSettings",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetExpressSettings() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetExpressSettings",
 		nil, // no parameters
 	)
 }
@@ -1186,6 +1307,14 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_RecaptchaEnterpriseKey) ResetUniversalSettings() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetUniversalSettings",
 		nil, // no parameters
 	)
 }

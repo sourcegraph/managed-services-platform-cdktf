@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/securesourcemanagerhook/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_hook google_secure_source_manager_hook}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secure_source_manager_hook google_secure_source_manager_hook}.
 type SecureSourceManagerHook interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -25,6 +25,9 @@ type SecureSourceManagerHook interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -80,6 +83,9 @@ type SecureSourceManagerHook interface {
 	SensitiveQueryString() *string
 	SetSensitiveQueryString(val *string)
 	SensitiveQueryStringInput() *string
+	ServiceAccountAuth() interface{}
+	SetServiceAccountAuth(val interface{})
+	ServiceAccountAuthInput() interface{}
 	TargetUri() *string
 	SetTargetUri(val *string)
 	TargetUriInput() *string
@@ -138,6 +144,7 @@ type SecureSourceManagerHook interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutPushOption(value *SecureSourceManagerHookPushOption)
 	PutTimeouts(value *SecureSourceManagerHookTimeouts)
+	ResetDeletionPolicy()
 	ResetDisabled()
 	ResetEvents()
 	ResetId()
@@ -147,6 +154,7 @@ type SecureSourceManagerHook interface {
 	ResetProject()
 	ResetPushOption()
 	ResetSensitiveQueryString()
+	ResetServiceAccountAuth()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -211,6 +219,26 @@ func (j *jsiiProxy_SecureSourceManagerHook) CreateTime() *string {
 	_jsii_.Get(
 		j,
 		"createTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SecureSourceManagerHook) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SecureSourceManagerHook) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -496,6 +524,26 @@ func (j *jsiiProxy_SecureSourceManagerHook) SensitiveQueryStringInput() *string 
 	return returns
 }
 
+func (j *jsiiProxy_SecureSourceManagerHook) ServiceAccountAuth() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"serviceAccountAuth",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SecureSourceManagerHook) ServiceAccountAuthInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"serviceAccountAuthInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SecureSourceManagerHook) TargetUri() *string {
 	var returns *string
 	_jsii_.Get(
@@ -587,7 +635,7 @@ func (j *jsiiProxy_SecureSourceManagerHook) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_hook google_secure_source_manager_hook} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secure_source_manager_hook google_secure_source_manager_hook} Resource.
 func NewSecureSourceManagerHook(scope constructs.Construct, id *string, config *SecureSourceManagerHookConfig) SecureSourceManagerHook {
 	_init_.Initialize()
 
@@ -605,7 +653,7 @@ func NewSecureSourceManagerHook(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/secure_source_manager_hook google_secure_source_manager_hook} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secure_source_manager_hook google_secure_source_manager_hook} Resource.
 func NewSecureSourceManagerHook_Override(s SecureSourceManagerHook, scope constructs.Construct, id *string, config *SecureSourceManagerHookConfig) {
 	_init_.Initialize()
 
@@ -634,6 +682,17 @@ func (j *jsiiProxy_SecureSourceManagerHook)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SecureSourceManagerHook)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -768,6 +827,17 @@ func (j *jsiiProxy_SecureSourceManagerHook)SetSensitiveQueryString(val *string) 
 	_jsii_.Set(
 		j,
 		"sensitiveQueryString",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SecureSourceManagerHook)SetServiceAccountAuth(val interface{}) {
+	if err := j.validateSetServiceAccountAuthParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceAccountAuth",
 		val,
 	)
 }
@@ -1158,6 +1228,14 @@ func (s *jsiiProxy_SecureSourceManagerHook) PutTimeouts(value *SecureSourceManag
 	)
 }
 
+func (s *jsiiProxy_SecureSourceManagerHook) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_SecureSourceManagerHook) ResetDisabled() {
 	_jsii_.InvokeVoid(
 		s,
@@ -1210,6 +1288,14 @@ func (s *jsiiProxy_SecureSourceManagerHook) ResetSensitiveQueryString() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetSensitiveQueryString",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SecureSourceManagerHook) ResetServiceAccountAuth() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetServiceAccountAuth",
 		nil, // no parameters
 	)
 }

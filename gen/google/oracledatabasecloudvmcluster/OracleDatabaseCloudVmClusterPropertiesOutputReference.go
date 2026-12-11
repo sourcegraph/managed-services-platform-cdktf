@@ -80,7 +80,11 @@ type OracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	ScanDnsRecordId() *string
 	ScanIpIds() *[]*string
 	ScanListenerPortTcp() *float64
+	SetScanListenerPortTcp(val *float64)
+	ScanListenerPortTcpInput() *float64
 	ScanListenerPortTcpSsl() *float64
+	SetScanListenerPortTcpSsl(val *float64)
+	ScanListenerPortTcpSslInput() *float64
 	Shape() *string
 	SparseDiskgroupEnabled() interface{}
 	SetSparseDiskgroupEnabled(val interface{})
@@ -89,6 +93,7 @@ type OracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	SetSshPublicKeys(val *[]*string)
 	SshPublicKeysInput() *[]*string
 	State() *string
+	StorageManagementType() *string
 	StorageSizeGb() *float64
 	SystemVersion() *string
 	// Experimental.
@@ -101,6 +106,12 @@ type OracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	TimeZone() OracleDatabaseCloudVmClusterPropertiesTimeZoneOutputReference
 	TimeZoneInput() *OracleDatabaseCloudVmClusterPropertiesTimeZone
+	VmBackupStorageType() *string
+	SetVmBackupStorageType(val *string)
+	VmBackupStorageTypeInput() *string
+	VmFileSystemStorageType() *string
+	SetVmFileSystemStorageType(val *string)
+	VmFileSystemStorageTypeInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -139,9 +150,13 @@ type OracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	ResetMemorySizeGb()
 	ResetNodeCount()
 	ResetOcpuCount()
+	ResetScanListenerPortTcp()
+	ResetScanListenerPortTcpSsl()
 	ResetSparseDiskgroupEnabled()
 	ResetSshPublicKeys()
 	ResetTimeZone()
+	ResetVmBackupStorageType()
+	ResetVmFileSystemStorageType()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -587,11 +602,31 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ScanLi
 	return returns
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ScanListenerPortTcpInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"scanListenerPortTcpInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ScanListenerPortTcpSsl() *float64 {
 	var returns *float64
 	_jsii_.Get(
 		j,
 		"scanListenerPortTcpSsl",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ScanListenerPortTcpSslInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"scanListenerPortTcpSslInput",
 		&returns,
 	)
 	return returns
@@ -657,6 +692,16 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) State(
 	return returns
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) StorageManagementType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"storageManagementType",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) StorageSizeGb() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -712,6 +757,46 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) TimeZo
 	_jsii_.Get(
 		j,
 		"timeZoneInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) VmBackupStorageType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vmBackupStorageType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) VmBackupStorageTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vmBackupStorageTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) VmFileSystemStorageType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vmFileSystemStorageType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) VmFileSystemStorageTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vmFileSystemStorageTypeInput",
 		&returns,
 	)
 	return returns
@@ -921,6 +1006,28 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetOcpu
 	)
 }
 
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetScanListenerPortTcp(val *float64) {
+	if err := j.validateSetScanListenerPortTcpParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"scanListenerPortTcp",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetScanListenerPortTcpSsl(val *float64) {
+	if err := j.validateSetScanListenerPortTcpSslParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"scanListenerPortTcpSsl",
+		val,
+	)
+}
+
 func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetSparseDiskgroupEnabled(val interface{}) {
 	if err := j.validateSetSparseDiskgroupEnabledParameters(val); err != nil {
 		panic(err)
@@ -961,6 +1068,28 @@ func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetTerr
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetVmBackupStorageType(val *string) {
+	if err := j.validateSetVmBackupStorageTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"vmBackupStorageType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference)SetVmFileSystemStorageType(val *string) {
+	if err := j.validateSetVmFileSystemStorageTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"vmFileSystemStorageType",
 		val,
 	)
 }
@@ -1269,6 +1398,22 @@ func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetO
 	)
 }
 
+func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetScanListenerPortTcp() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetScanListenerPortTcp",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetScanListenerPortTcpSsl() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetScanListenerPortTcpSsl",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetSparseDiskgroupEnabled() {
 	_jsii_.InvokeVoid(
 		o,
@@ -1289,6 +1434,22 @@ func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetT
 	_jsii_.InvokeVoid(
 		o,
 		"resetTimeZone",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetVmBackupStorageType() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetVmBackupStorageType",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudVmClusterPropertiesOutputReference) ResetVmFileSystemStorageType() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetVmFileSystemStorageType",
 		nil, // no parameters
 	)
 }

@@ -128,6 +128,10 @@ func (j *jsiiProxy_MonitoringUptimeCheckConfig) validateSetCountParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_MonitoringUptimeCheckConfig) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_MonitoringUptimeCheckConfig) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }

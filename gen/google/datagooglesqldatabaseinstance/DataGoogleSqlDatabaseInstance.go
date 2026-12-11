@@ -9,11 +9,12 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglesqldatabaseinstance/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/sql_database_instance google_sql_database_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/sql_database_instance google_sql_database_instance}.
 type DataGoogleSqlDatabaseInstance interface {
 	cdktf.TerraformDataSource
 	AvailableMaintenanceVersions() *[]*string
 	BackupdrBackup() *string
+	BlueGreenDeployment() DataGoogleSqlDatabaseInstanceBlueGreenDeploymentList
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
 	Clone() DataGoogleSqlDatabaseInstanceCloneList
@@ -24,7 +25,9 @@ type DataGoogleSqlDatabaseInstance interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DatabaseCenterIntegration() *string
 	DatabaseVersion() *string
+	DeletionPolicy() *string
 	DeletionProtection() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -32,7 +35,9 @@ type DataGoogleSqlDatabaseInstance interface {
 	SetDependsOn(val *[]*string)
 	DnsName() *string
 	DnsNames() DataGoogleSqlDatabaseInstanceDnsNamesList
+	EncryptionConfidentialMode() cdktf.IResolvable
 	EncryptionKeyName() *string
+	EnforceNewSqlNetworkArchitecture() cdktf.IResolvable
 	FinalBackupDescription() *string
 	FirstIpAddress() *string
 	// Experimental.
@@ -46,6 +51,7 @@ type DataGoogleSqlDatabaseInstance interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IncludeReplicasForMajorVersionUpgrade() cdktf.IResolvable
 	InstanceType() *string
 	IpAddress() DataGoogleSqlDatabaseInstanceIpAddressList
 	// Experimental.
@@ -85,6 +91,7 @@ type DataGoogleSqlDatabaseInstance interface {
 	ServerCaCert() DataGoogleSqlDatabaseInstanceServerCaCertList
 	ServiceAccountEmailAddress() *string
 	Settings() DataGoogleSqlDatabaseInstanceSettingsList
+	SwitchTransactionLogsToCloudStorageEnabled() cdktf.IResolvable
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -160,6 +167,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) BackupdrBackup() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) BlueGreenDeployment() DataGoogleSqlDatabaseInstanceBlueGreenDeploymentList {
+	var returns DataGoogleSqlDatabaseInstanceBlueGreenDeploymentList
+	_jsii_.Get(
+		j,
+		"blueGreenDeployment",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) CdktfStack() cdktf.TerraformStack {
 	var returns cdktf.TerraformStack
 	_jsii_.Get(
@@ -210,11 +227,31 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) DatabaseCenterIntegration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"databaseCenterIntegration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) DatabaseVersion() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"databaseVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -260,11 +297,31 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) DnsNames() DataGoogleSqlDataba
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) EncryptionConfidentialMode() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"encryptionConfidentialMode",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) EncryptionKeyName() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"encryptionKeyName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) EnforceNewSqlNetworkArchitecture() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"enforceNewSqlNetworkArchitecture",
 		&returns,
 	)
 	return returns
@@ -335,6 +392,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) IncludeReplicasForMajorVersionUpgrade() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"includeReplicasForMajorVersionUpgrade",
 		&returns,
 	)
 	return returns
@@ -630,6 +697,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) Settings() DataGoogleSqlDataba
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) SwitchTransactionLogsToCloudStorageEnabled() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"switchTransactionLogsToCloudStorageEnabled",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata {
 	var returns *cdktf.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -661,7 +738,7 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstance) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/sql_database_instance google_sql_database_instance} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/sql_database_instance google_sql_database_instance} Data Source.
 func NewDataGoogleSqlDatabaseInstance(scope constructs.Construct, id *string, config *DataGoogleSqlDatabaseInstanceConfig) DataGoogleSqlDatabaseInstance {
 	_init_.Initialize()
 
@@ -679,7 +756,7 @@ func NewDataGoogleSqlDatabaseInstance(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/sql_database_instance google_sql_database_instance} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/sql_database_instance google_sql_database_instance} Data Source.
 func NewDataGoogleSqlDatabaseInstance_Override(d DataGoogleSqlDatabaseInstance, scope constructs.Construct, id *string, config *DataGoogleSqlDatabaseInstanceConfig) {
 	_init_.Initialize()
 

@@ -1,0 +1,6 @@
+package datagooglepubsubsubscription
+
+
+type DataGooglePubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchema struct {
+}
+

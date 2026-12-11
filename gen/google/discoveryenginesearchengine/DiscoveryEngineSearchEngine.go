@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/discoveryenginesearchengine/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_search_engine google_discovery_engine_search_engine}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine google_discovery_engine_search_engine}.
 type DiscoveryEngineSearchEngine interface {
 	cdktf.TerraformResource
 	AppType() *string
@@ -36,6 +36,9 @@ type DiscoveryEngineSearchEngine interface {
 	DataStoreIds() *[]*string
 	SetDataStoreIds(val *[]*string)
 	DataStoreIdsInput() *[]*string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -78,9 +81,15 @@ type DiscoveryEngineSearchEngine interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	ModelConfigs() *map[string]*string
+	SetModelConfigs(val *map[string]*string)
+	ModelConfigsInput() *map[string]*string
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
+	ProcurementContactEmails() *[]*string
+	SetProcurementContactEmails(val *[]*string)
+	ProcurementContactEmailsInput() *[]*string
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
@@ -154,15 +163,18 @@ type DiscoveryEngineSearchEngine interface {
 	PutTimeouts(value *DiscoveryEngineSearchEngineTimeouts)
 	ResetAppType()
 	ResetCommonConfig()
+	ResetDeletionPolicy()
 	ResetDisableAnalytics()
 	ResetFeatures()
 	ResetId()
 	ResetIndustryVertical()
 	ResetKmsKeyName()
 	ResetKnowledgeGraphConfig()
+	ResetModelConfigs()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetProcurementContactEmails()
 	ResetProject()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
@@ -308,6 +320,26 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine) DataStoreIdsInput() *[]*string {
 	_jsii_.Get(
 		j,
 		"dataStoreIdsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -543,6 +575,26 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine) LocationInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) ModelConfigs() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"modelConfigs",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) ModelConfigsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"modelConfigsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DiscoveryEngineSearchEngine) Name() *string {
 	var returns *string
 	_jsii_.Get(
@@ -558,6 +610,26 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) ProcurementContactEmails() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"procurementContactEmails",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) ProcurementContactEmailsInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"procurementContactEmailsInput",
 		&returns,
 	)
 	return returns
@@ -694,7 +766,7 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_search_engine google_discovery_engine_search_engine} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine google_discovery_engine_search_engine} Resource.
 func NewDiscoveryEngineSearchEngine(scope constructs.Construct, id *string, config *DiscoveryEngineSearchEngineConfig) DiscoveryEngineSearchEngine {
 	_init_.Initialize()
 
@@ -712,7 +784,7 @@ func NewDiscoveryEngineSearchEngine(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/discovery_engine_search_engine google_discovery_engine_search_engine} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine google_discovery_engine_search_engine} Resource.
 func NewDiscoveryEngineSearchEngine_Override(d DiscoveryEngineSearchEngine, scope constructs.Construct, id *string, config *DiscoveryEngineSearchEngineConfig) {
 	_init_.Initialize()
 
@@ -774,6 +846,17 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine)SetDataStoreIds(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dataStoreIds",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -889,6 +972,28 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine)SetLocation(val *string) {
 	_jsii_.Set(
 		j,
 		"location",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine)SetModelConfigs(val *map[string]*string) {
+	if err := j.validateSetModelConfigsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"modelConfigs",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine)SetProcurementContactEmails(val *[]*string) {
+	if err := j.validateSetProcurementContactEmailsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"procurementContactEmails",
 		val,
 	)
 }
@@ -1336,6 +1441,14 @@ func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetCommonConfig() {
 	)
 }
 
+func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetDisableAnalytics() {
 	_jsii_.InvokeVoid(
 		d,
@@ -1384,10 +1497,26 @@ func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetKnowledgeGraphConfig() {
 	)
 }
 
+func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetModelConfigs() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetModelConfigs",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DiscoveryEngineSearchEngine) ResetProcurementContactEmails() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetProcurementContactEmails",
 		nil, // no parameters
 	)
 }

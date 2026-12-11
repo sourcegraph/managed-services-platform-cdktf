@@ -42,6 +42,7 @@ type DataGoogleStorageBucketObjectsBucketObjectsOutputReference interface {
 	TerraformResource() cdktf.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
+	Updated() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -196,6 +197,16 @@ func (j *jsiiProxy_DataGoogleStorageBucketObjectsBucketObjectsOutputReference) T
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleStorageBucketObjectsBucketObjectsOutputReference) Updated() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updated",
 		&returns,
 	)
 	return returns

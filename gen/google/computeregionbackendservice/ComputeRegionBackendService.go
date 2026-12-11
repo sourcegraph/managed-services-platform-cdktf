@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computeregionbackendservice/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_region_backend_service google_compute_region_backend_service}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_region_backend_service google_compute_region_backend_service}.
 type ComputeRegionBackendService interface {
 	cdktf.TerraformResource
 	AffinityCookieTtlSec() *float64
@@ -30,6 +30,8 @@ type ComputeRegionBackendService interface {
 	ConnectionDrainingTimeoutSec() *float64
 	SetConnectionDrainingTimeoutSec(val *float64)
 	ConnectionDrainingTimeoutSecInput() *float64
+	ConnectionTrackingPolicy() ComputeRegionBackendServiceConnectionTrackingPolicyOutputReference
+	ConnectionTrackingPolicyInput() *ComputeRegionBackendServiceConnectionTrackingPolicy
 	ConsistentHash() ComputeRegionBackendServiceConsistentHashOutputReference
 	ConsistentHashInput() *ComputeRegionBackendServiceConsistentHash
 	// Experimental.
@@ -41,6 +43,9 @@ type ComputeRegionBackendService interface {
 	CreationTimestamp() *string
 	CustomMetrics() ComputeRegionBackendServiceCustomMetricsList
 	CustomMetricsInput() interface{}
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -128,6 +133,9 @@ type ComputeRegionBackendService interface {
 	SetSecurityPolicy(val *string)
 	SecurityPolicyInput() *string
 	SelfLink() *string
+	ServiceLbPolicy() *string
+	SetServiceLbPolicy(val *string)
+	ServiceLbPolicyInput() *string
 	SessionAffinity() *string
 	SetSessionAffinity(val *string)
 	SessionAffinityInput() *string
@@ -192,6 +200,7 @@ type ComputeRegionBackendService interface {
 	PutBackend(value interface{})
 	PutCdnPolicy(value *ComputeRegionBackendServiceCdnPolicy)
 	PutCircuitBreakers(value *ComputeRegionBackendServiceCircuitBreakers)
+	PutConnectionTrackingPolicy(value *ComputeRegionBackendServiceConnectionTrackingPolicy)
 	PutConsistentHash(value *ComputeRegionBackendServiceConsistentHash)
 	PutCustomMetrics(value interface{})
 	PutFailoverPolicy(value *ComputeRegionBackendServiceFailoverPolicy)
@@ -209,8 +218,10 @@ type ComputeRegionBackendService interface {
 	ResetCdnPolicy()
 	ResetCircuitBreakers()
 	ResetConnectionDrainingTimeoutSec()
+	ResetConnectionTrackingPolicy()
 	ResetConsistentHash()
 	ResetCustomMetrics()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetEnableCdn()
 	ResetFailoverPolicy()
@@ -234,6 +245,7 @@ type ComputeRegionBackendService interface {
 	ResetProtocol()
 	ResetRegion()
 	ResetSecurityPolicy()
+	ResetServiceLbPolicy()
 	ResetSessionAffinity()
 	ResetStrongSessionAffinityCookie()
 	ResetTimeouts()
@@ -377,6 +389,26 @@ func (j *jsiiProxy_ComputeRegionBackendService) ConnectionDrainingTimeoutSecInpu
 	return returns
 }
 
+func (j *jsiiProxy_ComputeRegionBackendService) ConnectionTrackingPolicy() ComputeRegionBackendServiceConnectionTrackingPolicyOutputReference {
+	var returns ComputeRegionBackendServiceConnectionTrackingPolicyOutputReference
+	_jsii_.Get(
+		j,
+		"connectionTrackingPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService) ConnectionTrackingPolicyInput() *ComputeRegionBackendServiceConnectionTrackingPolicy {
+	var returns *ComputeRegionBackendServiceConnectionTrackingPolicy
+	_jsii_.Get(
+		j,
+		"connectionTrackingPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeRegionBackendService) ConsistentHash() ComputeRegionBackendServiceConsistentHashOutputReference {
 	var returns ComputeRegionBackendServiceConsistentHashOutputReference
 	_jsii_.Get(
@@ -442,6 +474,26 @@ func (j *jsiiProxy_ComputeRegionBackendService) CustomMetricsInput() interface{}
 	_jsii_.Get(
 		j,
 		"customMetricsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -987,6 +1039,26 @@ func (j *jsiiProxy_ComputeRegionBackendService) SelfLink() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ComputeRegionBackendService) ServiceLbPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceLbPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService) ServiceLbPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceLbPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ComputeRegionBackendService) SessionAffinity() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1118,7 +1190,7 @@ func (j *jsiiProxy_ComputeRegionBackendService) TlsSettingsInput() *ComputeRegio
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_region_backend_service google_compute_region_backend_service} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_region_backend_service google_compute_region_backend_service} Resource.
 func NewComputeRegionBackendService(scope constructs.Construct, id *string, config *ComputeRegionBackendServiceConfig) ComputeRegionBackendService {
 	_init_.Initialize()
 
@@ -1136,7 +1208,7 @@ func NewComputeRegionBackendService(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_region_backend_service google_compute_region_backend_service} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_region_backend_service google_compute_region_backend_service} Resource.
 func NewComputeRegionBackendService_Override(c ComputeRegionBackendService, scope constructs.Construct, id *string, config *ComputeRegionBackendServiceConfig) {
 	_init_.Initialize()
 
@@ -1187,6 +1259,17 @@ func (j *jsiiProxy_ComputeRegionBackendService)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1387,6 +1470,17 @@ func (j *jsiiProxy_ComputeRegionBackendService)SetSecurityPolicy(val *string) {
 	_jsii_.Set(
 		j,
 		"securityPolicy",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeRegionBackendService)SetServiceLbPolicy(val *string) {
+	if err := j.validateSetServiceLbPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceLbPolicy",
 		val,
 	)
 }
@@ -1799,6 +1893,17 @@ func (c *jsiiProxy_ComputeRegionBackendService) PutCircuitBreakers(value *Comput
 	)
 }
 
+func (c *jsiiProxy_ComputeRegionBackendService) PutConnectionTrackingPolicy(value *ComputeRegionBackendServiceConnectionTrackingPolicy) {
+	if err := c.validatePutConnectionTrackingPolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putConnectionTrackingPolicy",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ComputeRegionBackendService) PutConsistentHash(value *ComputeRegionBackendServiceConsistentHash) {
 	if err := c.validatePutConsistentHashParameters(value); err != nil {
 		panic(err)
@@ -1971,6 +2076,14 @@ func (c *jsiiProxy_ComputeRegionBackendService) ResetConnectionDrainingTimeoutSe
 	)
 }
 
+func (c *jsiiProxy_ComputeRegionBackendService) ResetConnectionTrackingPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetConnectionTrackingPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeRegionBackendService) ResetConsistentHash() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1983,6 +2096,14 @@ func (c *jsiiProxy_ComputeRegionBackendService) ResetCustomMetrics() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetCustomMetrics",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeRegionBackendService) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -2151,6 +2272,14 @@ func (c *jsiiProxy_ComputeRegionBackendService) ResetSecurityPolicy() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetSecurityPolicy",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeRegionBackendService) ResetServiceLbPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetServiceLbPolicy",
 		nil, // no parameters
 	)
 }

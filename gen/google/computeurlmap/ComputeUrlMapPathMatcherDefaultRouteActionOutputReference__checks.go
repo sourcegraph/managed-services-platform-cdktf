@@ -123,6 +123,17 @@ func (c *jsiiProxy_ComputeUrlMapPathMatcherDefaultRouteActionOutputReference) va
 	return nil
 }
 
+func (c *jsiiProxy_ComputeUrlMapPathMatcherDefaultRouteActionOutputReference) validatePutImageOptimizationPolicyParameters(value *ComputeUrlMapPathMatcherDefaultRouteActionImageOptimizationPolicy) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_ComputeUrlMapPathMatcherDefaultRouteActionOutputReference) validatePutMaxStreamDurationParameters(value *ComputeUrlMapPathMatcherDefaultRouteActionMaxStreamDuration) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

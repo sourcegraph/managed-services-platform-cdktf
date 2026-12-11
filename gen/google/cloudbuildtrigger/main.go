@@ -24,6 +24,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "constructNodeMetadata", GoGetter: "ConstructNodeMetadata"},
 			_jsii_.MemberProperty{JsiiProperty: "count", GoGetter: "Count"},
 			_jsii_.MemberProperty{JsiiProperty: "createTime", GoGetter: "CreateTime"},
+			_jsii_.MemberProperty{JsiiProperty: "deletionPolicy", GoGetter: "DeletionPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "deletionPolicyInput", GoGetter: "DeletionPolicyInput"},
 			_jsii_.MemberProperty{JsiiProperty: "dependsOn", GoGetter: "DependsOn"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
 			_jsii_.MemberProperty{JsiiProperty: "descriptionInput", GoGetter: "DescriptionInput"},
@@ -96,6 +98,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetApprovalConfig", GoMethod: "ResetApprovalConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "resetBitbucketServerTriggerConfig", GoMethod: "ResetBitbucketServerTriggerConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "resetBuildAttribute", GoMethod: "ResetBuildAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "resetDeletionPolicy", GoMethod: "ResetDeletionPolicy"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDescription", GoMethod: "ResetDescription"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDeveloperConnectEventConfig", GoMethod: "ResetDeveloperConnectEventConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "resetDisabled", GoMethod: "ResetDisabled"},
@@ -844,6 +847,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetSubstitutionOption", GoMethod: "ResetSubstitutionOption"},
 			_jsii_.MemberMethod{JsiiMethod: "resetVolumes", GoMethod: "ResetVolumes"},
 			_jsii_.MemberMethod{JsiiMethod: "resetWorkerPool", GoMethod: "ResetWorkerPool"},
+			_jsii_.MemberMethod{JsiiMethod: "resetWorkerRelease", GoMethod: "ResetWorkerRelease"},
 			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
 			_jsii_.MemberProperty{JsiiProperty: "secretEnv", GoGetter: "SecretEnv"},
 			_jsii_.MemberProperty{JsiiProperty: "secretEnvInput", GoGetter: "SecretEnvInput"},
@@ -858,6 +862,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "volumesInput", GoGetter: "VolumesInput"},
 			_jsii_.MemberProperty{JsiiProperty: "workerPool", GoGetter: "WorkerPool"},
 			_jsii_.MemberProperty{JsiiProperty: "workerPoolInput", GoGetter: "WorkerPoolInput"},
+			_jsii_.MemberProperty{JsiiProperty: "workerRelease", GoGetter: "WorkerRelease"},
+			_jsii_.MemberProperty{JsiiProperty: "workerReleaseInput", GoGetter: "WorkerReleaseInput"},
 		},
 		func() interface{} {
 			j := jsiiProxy_CloudbuildTriggerBuildOptionsOutputReference{}

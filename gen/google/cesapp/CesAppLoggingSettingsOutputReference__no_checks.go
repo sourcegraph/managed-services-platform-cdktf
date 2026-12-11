@@ -60,6 +60,10 @@ func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) validatePutConversation
 	return nil
 }
 
+func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) validatePutMetricAnalysisSettingsParameters(value *CesAppLoggingSettingsMetricAnalysisSettings) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) validatePutRedactionConfigParameters(value *CesAppLoggingSettingsRedactionConfig) error {
 	return nil
 }
@@ -77,6 +81,10 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) validateSetComplexObjec
 }
 
 func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) validateSetInternalValueParameters(val *CesAppLoggingSettings) error {
+	return nil
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) validateSetRequiredRecordingConsentParameters(val interface{}) error {
 	return nil
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/containercluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_cluster google_container_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster google_container_cluster}.
 type ContainerCluster interface {
 	cdktf.TerraformResource
 	AddonsConfig() ContainerClusterAddonsConfigOutputReference
@@ -56,11 +56,17 @@ type ContainerCluster interface {
 	DatapathProvider() *string
 	SetDatapathProvider(val *string)
 	DatapathProviderInput() *string
+	DataplaneOptimizationMode() *string
+	SetDataplaneOptimizationMode(val *string)
+	DataplaneOptimizationModeInput() *string
 	DefaultMaxPodsPerNode() *float64
 	SetDefaultMaxPodsPerNode(val *float64)
 	DefaultMaxPodsPerNodeInput() *float64
 	DefaultSnatStatus() ContainerClusterDefaultSnatStatusOutputReference
 	DefaultSnatStatusInput() *ContainerClusterDefaultSnatStatus
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	DeletionProtection() interface{}
 	SetDeletionProtection(val interface{})
 	DeletionProtectionInput() interface{}
@@ -71,12 +77,16 @@ type ContainerCluster interface {
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
+	DesiredEmulatedVersion() *string
+	SetDesiredEmulatedVersion(val *string)
+	DesiredEmulatedVersionInput() *string
 	DisableL4LbFirewallReconciliation() interface{}
 	SetDisableL4LbFirewallReconciliation(val interface{})
 	DisableL4LbFirewallReconciliationInput() interface{}
 	DnsConfig() ContainerClusterDnsConfigOutputReference
 	DnsConfigInput() *ContainerClusterDnsConfig
 	EffectiveLabels() cdktf.StringMap
+	EmulatedVersion() *string
 	EnableAutopilot() interface{}
 	SetEnableAutopilot(val interface{})
 	EnableAutopilotInput() interface{}
@@ -131,6 +141,9 @@ type ContainerCluster interface {
 	IdentityServiceConfig() ContainerClusterIdentityServiceConfigOutputReference
 	IdentityServiceConfigInput() *ContainerClusterIdentityServiceConfig
 	IdInput() *string
+	IgnoreNodeCountChanges() interface{}
+	SetIgnoreNodeCountChanges(val interface{})
+	IgnoreNodeCountChangesInput() interface{}
 	InitialNodeCount() *float64
 	SetInitialNodeCount(val *float64)
 	InitialNodeCountInput() *float64
@@ -154,6 +167,8 @@ type ContainerCluster interface {
 	LoggingServiceInput() *string
 	MaintenancePolicy() ContainerClusterMaintenancePolicyOutputReference
 	MaintenancePolicyInput() *ContainerClusterMaintenancePolicy
+	ManagedOpentelemetryConfig() ContainerClusterManagedOpentelemetryConfigOutputReference
+	ManagedOpentelemetryConfigInput() *ContainerClusterManagedOpentelemetryConfig
 	MasterAuth() ContainerClusterMasterAuthOutputReference
 	MasterAuthInput() *ContainerClusterMasterAuth
 	MasterAuthorizedNetworksConfig() ContainerClusterMasterAuthorizedNetworksConfigOutputReference
@@ -186,6 +201,8 @@ type ContainerCluster interface {
 	Node() constructs.Node
 	NodeConfig() ContainerClusterNodeConfigOutputReference
 	NodeConfigInput() *ContainerClusterNodeConfig
+	NodeCreationConfig() ContainerClusterNodeCreationConfigOutputReference
+	NodeCreationConfigInput() *ContainerClusterNodeCreationConfig
 	NodeLocations() *[]*string
 	SetNodeLocations(val *[]*string)
 	NodeLocationsInput() *[]*string
@@ -233,14 +250,23 @@ type ContainerCluster interface {
 	ResourceLabelsInput() *map[string]*string
 	ResourceUsageExportConfig() ContainerClusterResourceUsageExportConfigOutputReference
 	ResourceUsageExportConfigInput() *ContainerClusterResourceUsageExportConfig
+	RollbackSafeUpgrade() ContainerClusterRollbackSafeUpgradeOutputReference
+	RollbackSafeUpgradeInput() *ContainerClusterRollbackSafeUpgrade
+	ScheduleUpgradeConfig() ContainerClusterScheduleUpgradeConfigOutputReference
+	ScheduleUpgradeConfigInput() *ContainerClusterScheduleUpgradeConfig
 	SecretManagerConfig() ContainerClusterSecretManagerConfigOutputReference
 	SecretManagerConfigInput() *ContainerClusterSecretManagerConfig
+	SecretSyncConfig() ContainerClusterSecretSyncConfigOutputReference
+	SecretSyncConfigInput() *ContainerClusterSecretSyncConfig
 	SecurityPostureConfig() ContainerClusterSecurityPostureConfigOutputReference
 	SecurityPostureConfigInput() *ContainerClusterSecurityPostureConfig
 	SelfLink() *string
 	ServiceExternalIpsConfig() ContainerClusterServiceExternalIpsConfigOutputReference
 	ServiceExternalIpsConfigInput() *ContainerClusterServiceExternalIpsConfig
 	ServicesIpv4Cidr() *string
+	SkipNodePoolRefresh() interface{}
+	SetSkipNodePoolRefresh(val interface{})
+	SkipNodePoolRefreshInput() interface{}
 	Subnetwork() *string
 	SetSubnetwork(val *string)
 	SubnetworkInput() *string
@@ -324,6 +350,7 @@ type ContainerCluster interface {
 	PutIpAllocationPolicy(value *ContainerClusterIpAllocationPolicy)
 	PutLoggingConfig(value *ContainerClusterLoggingConfig)
 	PutMaintenancePolicy(value *ContainerClusterMaintenancePolicy)
+	PutManagedOpentelemetryConfig(value *ContainerClusterManagedOpentelemetryConfig)
 	PutMasterAuth(value *ContainerClusterMasterAuth)
 	PutMasterAuthorizedNetworksConfig(value *ContainerClusterMasterAuthorizedNetworksConfig)
 	PutMeshCertificates(value *ContainerClusterMeshCertificates)
@@ -331,6 +358,7 @@ type ContainerCluster interface {
 	PutNetworkPerformanceConfig(value *ContainerClusterNetworkPerformanceConfig)
 	PutNetworkPolicy(value *ContainerClusterNetworkPolicy)
 	PutNodeConfig(value *ContainerClusterNodeConfig)
+	PutNodeCreationConfig(value *ContainerClusterNodeCreationConfig)
 	PutNodePool(value interface{})
 	PutNodePoolAutoConfig(value *ContainerClusterNodePoolAutoConfig)
 	PutNodePoolDefaults(value *ContainerClusterNodePoolDefaults)
@@ -340,7 +368,10 @@ type ContainerCluster interface {
 	PutRbacBindingConfig(value *ContainerClusterRbacBindingConfig)
 	PutReleaseChannel(value *ContainerClusterReleaseChannel)
 	PutResourceUsageExportConfig(value *ContainerClusterResourceUsageExportConfig)
+	PutRollbackSafeUpgrade(value *ContainerClusterRollbackSafeUpgrade)
+	PutScheduleUpgradeConfig(value *ContainerClusterScheduleUpgradeConfig)
 	PutSecretManagerConfig(value *ContainerClusterSecretManagerConfig)
+	PutSecretSyncConfig(value *ContainerClusterSecretSyncConfig)
 	PutSecurityPostureConfig(value *ContainerClusterSecurityPostureConfig)
 	PutServiceExternalIpsConfig(value *ContainerClusterServiceExternalIpsConfig)
 	PutTimeouts(value *ContainerClusterTimeouts)
@@ -361,10 +392,13 @@ type ContainerCluster interface {
 	ResetCostManagementConfig()
 	ResetDatabaseEncryption()
 	ResetDatapathProvider()
+	ResetDataplaneOptimizationMode()
 	ResetDefaultMaxPodsPerNode()
 	ResetDefaultSnatStatus()
+	ResetDeletionPolicy()
 	ResetDeletionProtection()
 	ResetDescription()
+	ResetDesiredEmulatedVersion()
 	ResetDisableL4LbFirewallReconciliation()
 	ResetDnsConfig()
 	ResetEnableAutopilot()
@@ -384,6 +418,7 @@ type ContainerCluster interface {
 	ResetGkeAutoUpgradeConfig()
 	ResetId()
 	ResetIdentityServiceConfig()
+	ResetIgnoreNodeCountChanges()
 	ResetInitialNodeCount()
 	ResetInTransitEncryptionConfig()
 	ResetIpAllocationPolicy()
@@ -391,6 +426,7 @@ type ContainerCluster interface {
 	ResetLoggingConfig()
 	ResetLoggingService()
 	ResetMaintenancePolicy()
+	ResetManagedOpentelemetryConfig()
 	ResetMasterAuth()
 	ResetMasterAuthorizedNetworksConfig()
 	ResetMeshCertificates()
@@ -402,6 +438,7 @@ type ContainerCluster interface {
 	ResetNetworkPerformanceConfig()
 	ResetNetworkPolicy()
 	ResetNodeConfig()
+	ResetNodeCreationConfig()
 	ResetNodeLocations()
 	ResetNodePool()
 	ResetNodePoolAutoConfig()
@@ -420,9 +457,13 @@ type ContainerCluster interface {
 	ResetRemoveDefaultNodePool()
 	ResetResourceLabels()
 	ResetResourceUsageExportConfig()
+	ResetRollbackSafeUpgrade()
+	ResetScheduleUpgradeConfig()
 	ResetSecretManagerConfig()
+	ResetSecretSyncConfig()
 	ResetSecurityPostureConfig()
 	ResetServiceExternalIpsConfig()
+	ResetSkipNodePoolRefresh()
 	ResetSubnetwork()
 	ResetTimeouts()
 	ResetUserManagedKeysConfig()
@@ -766,6 +807,26 @@ func (j *jsiiProxy_ContainerCluster) DatapathProviderInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ContainerCluster) DataplaneOptimizationMode() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataplaneOptimizationMode",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) DataplaneOptimizationModeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataplaneOptimizationModeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerCluster) DefaultMaxPodsPerNode() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -801,6 +862,26 @@ func (j *jsiiProxy_ContainerCluster) DefaultSnatStatusInput() *ContainerClusterD
 	_jsii_.Get(
 		j,
 		"defaultSnatStatusInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -856,6 +937,26 @@ func (j *jsiiProxy_ContainerCluster) DescriptionInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ContainerCluster) DesiredEmulatedVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"desiredEmulatedVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) DesiredEmulatedVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"desiredEmulatedVersionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerCluster) DisableL4LbFirewallReconciliation() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -901,6 +1002,16 @@ func (j *jsiiProxy_ContainerCluster) EffectiveLabels() cdktf.StringMap {
 	_jsii_.Get(
 		j,
 		"effectiveLabels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) EmulatedVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"emulatedVersion",
 		&returns,
 	)
 	return returns
@@ -1286,6 +1397,26 @@ func (j *jsiiProxy_ContainerCluster) IdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_ContainerCluster) IgnoreNodeCountChanges() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChanges",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) IgnoreNodeCountChangesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNodeCountChangesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerCluster) InitialNodeCount() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -1441,6 +1572,26 @@ func (j *jsiiProxy_ContainerCluster) MaintenancePolicyInput() *ContainerClusterM
 	_jsii_.Get(
 		j,
 		"maintenancePolicyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) ManagedOpentelemetryConfig() ContainerClusterManagedOpentelemetryConfigOutputReference {
+	var returns ContainerClusterManagedOpentelemetryConfigOutputReference
+	_jsii_.Get(
+		j,
+		"managedOpentelemetryConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) ManagedOpentelemetryConfigInput() *ContainerClusterManagedOpentelemetryConfig {
+	var returns *ContainerClusterManagedOpentelemetryConfig
+	_jsii_.Get(
+		j,
+		"managedOpentelemetryConfigInput",
 		&returns,
 	)
 	return returns
@@ -1701,6 +1852,26 @@ func (j *jsiiProxy_ContainerCluster) NodeConfigInput() *ContainerClusterNodeConf
 	_jsii_.Get(
 		j,
 		"nodeConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) NodeCreationConfig() ContainerClusterNodeCreationConfigOutputReference {
+	var returns ContainerClusterNodeCreationConfigOutputReference
+	_jsii_.Get(
+		j,
+		"nodeCreationConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) NodeCreationConfigInput() *ContainerClusterNodeCreationConfig {
+	var returns *ContainerClusterNodeCreationConfig
+	_jsii_.Get(
+		j,
+		"nodeCreationConfigInput",
 		&returns,
 	)
 	return returns
@@ -2046,6 +2217,46 @@ func (j *jsiiProxy_ContainerCluster) ResourceUsageExportConfigInput() *Container
 	return returns
 }
 
+func (j *jsiiProxy_ContainerCluster) RollbackSafeUpgrade() ContainerClusterRollbackSafeUpgradeOutputReference {
+	var returns ContainerClusterRollbackSafeUpgradeOutputReference
+	_jsii_.Get(
+		j,
+		"rollbackSafeUpgrade",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) RollbackSafeUpgradeInput() *ContainerClusterRollbackSafeUpgrade {
+	var returns *ContainerClusterRollbackSafeUpgrade
+	_jsii_.Get(
+		j,
+		"rollbackSafeUpgradeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) ScheduleUpgradeConfig() ContainerClusterScheduleUpgradeConfigOutputReference {
+	var returns ContainerClusterScheduleUpgradeConfigOutputReference
+	_jsii_.Get(
+		j,
+		"scheduleUpgradeConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) ScheduleUpgradeConfigInput() *ContainerClusterScheduleUpgradeConfig {
+	var returns *ContainerClusterScheduleUpgradeConfig
+	_jsii_.Get(
+		j,
+		"scheduleUpgradeConfigInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ContainerCluster) SecretManagerConfig() ContainerClusterSecretManagerConfigOutputReference {
 	var returns ContainerClusterSecretManagerConfigOutputReference
 	_jsii_.Get(
@@ -2061,6 +2272,26 @@ func (j *jsiiProxy_ContainerCluster) SecretManagerConfigInput() *ContainerCluste
 	_jsii_.Get(
 		j,
 		"secretManagerConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) SecretSyncConfig() ContainerClusterSecretSyncConfigOutputReference {
+	var returns ContainerClusterSecretSyncConfigOutputReference
+	_jsii_.Get(
+		j,
+		"secretSyncConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) SecretSyncConfigInput() *ContainerClusterSecretSyncConfig {
+	var returns *ContainerClusterSecretSyncConfig
+	_jsii_.Get(
+		j,
+		"secretSyncConfigInput",
 		&returns,
 	)
 	return returns
@@ -2121,6 +2352,26 @@ func (j *jsiiProxy_ContainerCluster) ServicesIpv4Cidr() *string {
 	_jsii_.Get(
 		j,
 		"servicesIpv4Cidr",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) SkipNodePoolRefresh() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"skipNodePoolRefresh",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ContainerCluster) SkipNodePoolRefreshInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"skipNodePoolRefreshInput",
 		&returns,
 	)
 	return returns
@@ -2277,7 +2528,7 @@ func (j *jsiiProxy_ContainerCluster) WorkloadIdentityConfigInput() *ContainerClu
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_cluster google_container_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster google_container_cluster} Resource.
 func NewContainerCluster(scope constructs.Construct, id *string, config *ContainerClusterConfig) ContainerCluster {
 	_init_.Initialize()
 
@@ -2295,7 +2546,7 @@ func NewContainerCluster(scope constructs.Construct, id *string, config *Contain
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/container_cluster google_container_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster google_container_cluster} Resource.
 func NewContainerCluster_Override(c ContainerCluster, scope constructs.Construct, id *string, config *ContainerClusterConfig) {
 	_init_.Initialize()
 
@@ -2372,6 +2623,17 @@ func (j *jsiiProxy_ContainerCluster)SetDatapathProvider(val *string) {
 	)
 }
 
+func (j *jsiiProxy_ContainerCluster)SetDataplaneOptimizationMode(val *string) {
+	if err := j.validateSetDataplaneOptimizationModeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dataplaneOptimizationMode",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ContainerCluster)SetDefaultMaxPodsPerNode(val *float64) {
 	if err := j.validateSetDefaultMaxPodsPerNodeParameters(val); err != nil {
 		panic(err)
@@ -2379,6 +2641,17 @@ func (j *jsiiProxy_ContainerCluster)SetDefaultMaxPodsPerNode(val *float64) {
 	_jsii_.Set(
 		j,
 		"defaultMaxPodsPerNode",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerCluster)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -2409,6 +2682,17 @@ func (j *jsiiProxy_ContainerCluster)SetDescription(val *string) {
 	_jsii_.Set(
 		j,
 		"description",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerCluster)SetDesiredEmulatedVersion(val *string) {
+	if err := j.validateSetDesiredEmulatedVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"desiredEmulatedVersion",
 		val,
 	)
 }
@@ -2549,6 +2833,17 @@ func (j *jsiiProxy_ContainerCluster)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerCluster)SetIgnoreNodeCountChanges(val interface{}) {
+	if err := j.validateSetIgnoreNodeCountChangesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNodeCountChanges",
 		val,
 	)
 }
@@ -2744,6 +3039,17 @@ func (j *jsiiProxy_ContainerCluster)SetResourceLabels(val *map[string]*string) {
 	_jsii_.Set(
 		j,
 		"resourceLabels",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ContainerCluster)SetSkipNodePoolRefresh(val interface{}) {
+	if err := j.validateSetSkipNodePoolRefreshParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"skipNodePoolRefresh",
 		val,
 	)
 }
@@ -3343,6 +3649,17 @@ func (c *jsiiProxy_ContainerCluster) PutMaintenancePolicy(value *ContainerCluste
 	)
 }
 
+func (c *jsiiProxy_ContainerCluster) PutManagedOpentelemetryConfig(value *ContainerClusterManagedOpentelemetryConfig) {
+	if err := c.validatePutManagedOpentelemetryConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putManagedOpentelemetryConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerCluster) PutMasterAuth(value *ContainerClusterMasterAuth) {
 	if err := c.validatePutMasterAuthParameters(value); err != nil {
 		panic(err)
@@ -3416,6 +3733,17 @@ func (c *jsiiProxy_ContainerCluster) PutNodeConfig(value *ContainerClusterNodeCo
 	_jsii_.InvokeVoid(
 		c,
 		"putNodeConfig",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) PutNodeCreationConfig(value *ContainerClusterNodeCreationConfig) {
+	if err := c.validatePutNodeCreationConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putNodeCreationConfig",
 		[]interface{}{value},
 	)
 }
@@ -3519,6 +3847,28 @@ func (c *jsiiProxy_ContainerCluster) PutResourceUsageExportConfig(value *Contain
 	)
 }
 
+func (c *jsiiProxy_ContainerCluster) PutRollbackSafeUpgrade(value *ContainerClusterRollbackSafeUpgrade) {
+	if err := c.validatePutRollbackSafeUpgradeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putRollbackSafeUpgrade",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) PutScheduleUpgradeConfig(value *ContainerClusterScheduleUpgradeConfig) {
+	if err := c.validatePutScheduleUpgradeConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putScheduleUpgradeConfig",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_ContainerCluster) PutSecretManagerConfig(value *ContainerClusterSecretManagerConfig) {
 	if err := c.validatePutSecretManagerConfigParameters(value); err != nil {
 		panic(err)
@@ -3526,6 +3876,17 @@ func (c *jsiiProxy_ContainerCluster) PutSecretManagerConfig(value *ContainerClus
 	_jsii_.InvokeVoid(
 		c,
 		"putSecretManagerConfig",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) PutSecretSyncConfig(value *ContainerClusterSecretSyncConfig) {
+	if err := c.validatePutSecretSyncConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSecretSyncConfig",
 		[]interface{}{value},
 	)
 }
@@ -3708,6 +4069,14 @@ func (c *jsiiProxy_ContainerCluster) ResetDatapathProvider() {
 	)
 }
 
+func (c *jsiiProxy_ContainerCluster) ResetDataplaneOptimizationMode() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDataplaneOptimizationMode",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerCluster) ResetDefaultMaxPodsPerNode() {
 	_jsii_.InvokeVoid(
 		c,
@@ -3724,6 +4093,14 @@ func (c *jsiiProxy_ContainerCluster) ResetDefaultSnatStatus() {
 	)
 }
 
+func (c *jsiiProxy_ContainerCluster) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerCluster) ResetDeletionProtection() {
 	_jsii_.InvokeVoid(
 		c,
@@ -3736,6 +4113,14 @@ func (c *jsiiProxy_ContainerCluster) ResetDescription() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) ResetDesiredEmulatedVersion() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDesiredEmulatedVersion",
 		nil, // no parameters
 	)
 }
@@ -3892,6 +4277,14 @@ func (c *jsiiProxy_ContainerCluster) ResetIdentityServiceConfig() {
 	)
 }
 
+func (c *jsiiProxy_ContainerCluster) ResetIgnoreNodeCountChanges() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetIgnoreNodeCountChanges",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerCluster) ResetInitialNodeCount() {
 	_jsii_.InvokeVoid(
 		c,
@@ -3944,6 +4337,14 @@ func (c *jsiiProxy_ContainerCluster) ResetMaintenancePolicy() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetMaintenancePolicy",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) ResetManagedOpentelemetryConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetManagedOpentelemetryConfig",
 		nil, // no parameters
 	)
 }
@@ -4032,6 +4433,14 @@ func (c *jsiiProxy_ContainerCluster) ResetNodeConfig() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetNodeConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) ResetNodeCreationConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetNodeCreationConfig",
 		nil, // no parameters
 	)
 }
@@ -4164,10 +4573,34 @@ func (c *jsiiProxy_ContainerCluster) ResetResourceUsageExportConfig() {
 	)
 }
 
+func (c *jsiiProxy_ContainerCluster) ResetRollbackSafeUpgrade() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetRollbackSafeUpgrade",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) ResetScheduleUpgradeConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetScheduleUpgradeConfig",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ContainerCluster) ResetSecretManagerConfig() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetSecretManagerConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) ResetSecretSyncConfig() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSecretSyncConfig",
 		nil, // no parameters
 	)
 }
@@ -4184,6 +4617,14 @@ func (c *jsiiProxy_ContainerCluster) ResetServiceExternalIpsConfig() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetServiceExternalIpsConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ContainerCluster) ResetSkipNodePoolRefresh() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSkipNodePoolRefresh",
 		nil, // no parameters
 	)
 }

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datastreamstream/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/datastream_stream google_datastream_stream}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/datastream_stream google_datastream_stream}.
 type DatastreamStream interface {
 	cdktf.TerraformResource
 	BackfillAll() DatastreamStreamBackfillAllOutputReference
@@ -34,6 +34,9 @@ type DatastreamStream interface {
 	CustomerManagedEncryptionKey() *string
 	SetCustomerManagedEncryptionKey(val *string)
 	CustomerManagedEncryptionKeyInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -154,6 +157,7 @@ type DatastreamStream interface {
 	ResetBackfillNone()
 	ResetCreateWithoutValidation()
 	ResetCustomerManagedEncryptionKey()
+	ResetDeletionPolicy()
 	ResetDesiredState()
 	ResetId()
 	ResetLabels()
@@ -296,6 +300,26 @@ func (j *jsiiProxy_DatastreamStream) CustomerManagedEncryptionKeyInput() *string
 	_jsii_.Get(
 		j,
 		"customerManagedEncryptionKeyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DatastreamStream) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DatastreamStream) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -682,7 +706,7 @@ func (j *jsiiProxy_DatastreamStream) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/datastream_stream google_datastream_stream} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/datastream_stream google_datastream_stream} Resource.
 func NewDatastreamStream(scope constructs.Construct, id *string, config *DatastreamStreamConfig) DatastreamStream {
 	_init_.Initialize()
 
@@ -700,7 +724,7 @@ func NewDatastreamStream(scope constructs.Construct, id *string, config *Datastr
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/datastream_stream google_datastream_stream} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/datastream_stream google_datastream_stream} Resource.
 func NewDatastreamStream_Override(d DatastreamStream, scope constructs.Construct, id *string, config *DatastreamStreamConfig) {
 	_init_.Initialize()
 
@@ -751,6 +775,17 @@ func (j *jsiiProxy_DatastreamStream)SetCustomerManagedEncryptionKey(val *string)
 	_jsii_.Set(
 		j,
 		"customerManagedEncryptionKey",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DatastreamStream)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1325,6 +1360,14 @@ func (d *jsiiProxy_DatastreamStream) ResetCustomerManagedEncryptionKey() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetCustomerManagedEncryptionKey",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DatastreamStream) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

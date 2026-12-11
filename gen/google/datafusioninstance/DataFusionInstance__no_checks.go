@@ -84,6 +84,10 @@ func (d *jsiiProxy_DataFusionInstance) validatePutEventPublishConfigParameters(v
 	return nil
 }
 
+func (d *jsiiProxy_DataFusionInstance) validatePutMaintenancePolicyParameters(value *DataFusionInstanceMaintenancePolicy) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFusionInstance) validatePutNetworkConfigParameters(value *DataFusionInstanceNetworkConfig) error {
 	return nil
 }
@@ -117,6 +121,10 @@ func (j *jsiiProxy_DataFusionInstance) validateSetCountParameters(val interface{
 }
 
 func (j *jsiiProxy_DataFusionInstance) validateSetDataprocServiceAccountParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataFusionInstance) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

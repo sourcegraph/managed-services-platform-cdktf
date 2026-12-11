@@ -128,11 +128,19 @@ func (j *jsiiProxy_BigqueryDataset) validateSetDefaultPartitionExpirationMsParam
 	return nil
 }
 
+func (j *jsiiProxy_BigqueryDataset) validateSetDefaultRoundingModeParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_BigqueryDataset) validateSetDefaultTableExpirationMsParameters(val *float64) error {
 	return nil
 }
 
 func (j *jsiiProxy_BigqueryDataset) validateSetDeleteContentsOnDestroyParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_BigqueryDataset) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

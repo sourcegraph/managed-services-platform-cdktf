@@ -116,6 +116,10 @@ func (j *jsiiProxy_SecretManagerSecret) validateSetCountParameters(val interface
 	return nil
 }
 
+func (j *jsiiProxy_SecretManagerSecret) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SecretManagerSecret) validateSetDeletionProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -145,6 +149,10 @@ func (j *jsiiProxy_SecretManagerSecret) validateSetProvisionersParameters(val *[
 }
 
 func (j *jsiiProxy_SecretManagerSecret) validateSetSecretIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SecretManagerSecret) validateSetSecretTypeParameters(val *string) error {
 	return nil
 }
 

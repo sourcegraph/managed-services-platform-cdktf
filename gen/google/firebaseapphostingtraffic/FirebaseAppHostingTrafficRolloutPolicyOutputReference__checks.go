@@ -90,6 +90,68 @@ func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) valida
 	return nil
 }
 
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) validatePutIgnoredPathsParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*FirebaseAppHostingTrafficRolloutPolicyIgnoredPaths:
+		value := value.(*[]*FirebaseAppHostingTrafficRolloutPolicyIgnoredPaths)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*FirebaseAppHostingTrafficRolloutPolicyIgnoredPaths:
+		value_ := value.([]*FirebaseAppHostingTrafficRolloutPolicyIgnoredPaths)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*FirebaseAppHostingTrafficRolloutPolicyIgnoredPaths; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) validatePutRequiredPathsParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktf.IResolvable:
+		// ok
+	case *[]*FirebaseAppHostingTrafficRolloutPolicyRequiredPaths:
+		value := value.(*[]*FirebaseAppHostingTrafficRolloutPolicyRequiredPaths)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*FirebaseAppHostingTrafficRolloutPolicyRequiredPaths:
+		value_ := value.([]*FirebaseAppHostingTrafficRolloutPolicyRequiredPaths)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktf.IResolvable, *[]*FirebaseAppHostingTrafficRolloutPolicyRequiredPaths; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	if _context == nil {
 		return fmt.Errorf("parameter _context is required, but nil was provided")

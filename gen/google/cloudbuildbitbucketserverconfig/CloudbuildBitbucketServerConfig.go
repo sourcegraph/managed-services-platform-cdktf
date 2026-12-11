@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cloudbuildbitbucketserverconfig/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloudbuild_bitbucket_server_config google_cloudbuild_bitbucket_server_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloudbuild_bitbucket_server_config google_cloudbuild_bitbucket_server_config}.
 type CloudbuildBitbucketServerConfig interface {
 	cdktf.TerraformResource
 	ApiKey() *string
@@ -32,6 +32,9 @@ type CloudbuildBitbucketServerConfig interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -140,6 +143,7 @@ type CloudbuildBitbucketServerConfig interface {
 	PutSecrets(value *CloudbuildBitbucketServerConfigSecrets)
 	PutTimeouts(value *CloudbuildBitbucketServerConfigTimeouts)
 	ResetConnectedRepositories()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -261,6 +265,26 @@ func (j *jsiiProxy_CloudbuildBitbucketServerConfig) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudbuildBitbucketServerConfig) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudbuildBitbucketServerConfig) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -587,7 +611,7 @@ func (j *jsiiProxy_CloudbuildBitbucketServerConfig) WebhookKey() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloudbuild_bitbucket_server_config google_cloudbuild_bitbucket_server_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloudbuild_bitbucket_server_config google_cloudbuild_bitbucket_server_config} Resource.
 func NewCloudbuildBitbucketServerConfig(scope constructs.Construct, id *string, config *CloudbuildBitbucketServerConfigConfig) CloudbuildBitbucketServerConfig {
 	_init_.Initialize()
 
@@ -605,7 +629,7 @@ func NewCloudbuildBitbucketServerConfig(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/cloudbuild_bitbucket_server_config google_cloudbuild_bitbucket_server_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloudbuild_bitbucket_server_config google_cloudbuild_bitbucket_server_config} Resource.
 func NewCloudbuildBitbucketServerConfig_Override(c CloudbuildBitbucketServerConfig, scope constructs.Construct, id *string, config *CloudbuildBitbucketServerConfigConfig) {
 	_init_.Initialize()
 
@@ -656,6 +680,17 @@ func (j *jsiiProxy_CloudbuildBitbucketServerConfig)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CloudbuildBitbucketServerConfig)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1173,6 +1208,14 @@ func (c *jsiiProxy_CloudbuildBitbucketServerConfig) ResetConnectedRepositories()
 	_jsii_.InvokeVoid(
 		c,
 		"resetConnectedRepositories",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudbuildBitbucketServerConfig) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

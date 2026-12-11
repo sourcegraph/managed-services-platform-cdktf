@@ -1,0 +1,6 @@
+package datagooglestoragecontrolprojectintelligencefindings
+
+
+type DataGoogleStorageControlProjectIntelligenceFindingsFindingsColdlineAndArchivalStorageOperationsSpikeTopBucketsError struct {
+}
+

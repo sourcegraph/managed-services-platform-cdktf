@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/contactcenterinsightsqascorecardrevision/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/contact_center_insights_qa_scorecard_revision google_contact_center_insights_qa_scorecard_revision}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/contact_center_insights_qa_scorecard_revision google_contact_center_insights_qa_scorecard_revision}.
 type ContactCenterInsightsQaScorecardRevision interface {
 	cdktf.TerraformResource
 	AlternateIds() *[]*string
@@ -480,7 +480,7 @@ func (j *jsiiProxy_ContactCenterInsightsQaScorecardRevision) TimeoutsInput() int
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/contact_center_insights_qa_scorecard_revision google_contact_center_insights_qa_scorecard_revision} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/contact_center_insights_qa_scorecard_revision google_contact_center_insights_qa_scorecard_revision} Resource.
 func NewContactCenterInsightsQaScorecardRevision(scope constructs.Construct, id *string, config *ContactCenterInsightsQaScorecardRevisionConfig) ContactCenterInsightsQaScorecardRevision {
 	_init_.Initialize()
 
@@ -498,7 +498,7 @@ func NewContactCenterInsightsQaScorecardRevision(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/contact_center_insights_qa_scorecard_revision google_contact_center_insights_qa_scorecard_revision} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/contact_center_insights_qa_scorecard_revision google_contact_center_insights_qa_scorecard_revision} Resource.
 func NewContactCenterInsightsQaScorecardRevision_Override(c ContactCenterInsightsQaScorecardRevision, scope constructs.Construct, id *string, config *ContactCenterInsightsQaScorecardRevisionConfig) {
 	_init_.Initialize()
 

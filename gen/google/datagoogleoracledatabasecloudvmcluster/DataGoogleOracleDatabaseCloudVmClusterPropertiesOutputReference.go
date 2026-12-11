@@ -58,6 +58,7 @@ type DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	SparseDiskgroupEnabled() cdktf.IResolvable
 	SshPublicKeys() *[]*string
 	State() *string
+	StorageManagementType() *string
 	StorageSizeGb() *float64
 	SystemVersion() *string
 	// Experimental.
@@ -69,6 +70,8 @@ type DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference interface {
 	// Experimental.
 	SetTerraformResource(val cdktf.IInterpolatingParent)
 	TimeZone() DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneList
+	VmBackupStorageType() *string
+	VmFileSystemStorageType() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -448,6 +451,16 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReferen
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference) StorageManagementType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"storageManagementType",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference) StorageSizeGb() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -493,6 +506,26 @@ func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReferen
 	_jsii_.Get(
 		j,
 		"timeZone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference) VmBackupStorageType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vmBackupStorageType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference) VmFileSystemStorageType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vmFileSystemStorageType",
 		&returns,
 	)
 	return returns

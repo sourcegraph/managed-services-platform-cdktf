@@ -104,6 +104,10 @@ func (j *jsiiProxy_SccManagementProjectSecurityHealthAnalyticsCustomModule) vali
 	return nil
 }
 
+func (j *jsiiProxy_SccManagementProjectSecurityHealthAnalyticsCustomModule) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SccManagementProjectSecurityHealthAnalyticsCustomModule) validateSetDisplayNameParameters(val *string) error {
 	return nil
 }

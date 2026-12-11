@@ -52,6 +52,10 @@ func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) validatePutBargeI
 	return nil
 }
 
+func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) validatePutCustomVoiceSamplesParameters(value interface{}) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesAppAudioProcessingConfigOutputReference) validatePutSynthesizeSpeechConfigsParameters(value interface{}) error {
 	return nil
 }

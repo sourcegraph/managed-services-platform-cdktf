@@ -28,33 +28,46 @@ type ComputeAddressConfig struct {
 	// following characters must be a dash, lowercase letter, or digit,
 	// except the last character, which cannot be a dash.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#name ComputeAddress#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#name ComputeAddress#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// The static external IP address represented by this resource.
 	//
 	// The IP address must be inside the specified subnetwork,
 	// if any. Set by the API if undefined.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#address ComputeAddress#address}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#address ComputeAddress#address}
 	Address *string `field:"optional" json:"address" yaml:"address"`
 	// The type of address to reserve.
 	//
 	// Note: if you set this argument's value as 'INTERNAL' you need to leave the 'network_tier' argument unset in that resource block. Default value: "EXTERNAL" Possible values: ["INTERNAL", "EXTERNAL"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#address_type ComputeAddress#address_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#address_type ComputeAddress#address_type}
 	AddressType *string `field:"optional" json:"addressType" yaml:"addressType"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#deletion_policy ComputeAddress#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// An optional description of this resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#description ComputeAddress#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#description ComputeAddress#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#id ComputeAddress#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#id ComputeAddress#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Reference to the source of external IPv4 addresses, like a PublicDelegatedPrefix(PDP) for BYOIP.
+	// Reference to the source of external IPv4/IPv6 addresses, like a PublicDelegatedPrefix(PDP) for BYOIP.
 	//
-	// The PDP must support enhanced IPv4 allocations.
+	// If an IPv4 PDP is used, the PDP must support enhanced IPv4 allocations.
+	// If an IPv6 PDP is used, the PDP must be in EXTERNAL_IPV6_FORWARDING_RULE_CREATION mode.
 	// Use one of the following formats to specify a PDP when reserving an external IPv4 address using BYOIP.
 	// Full resource URL, as in:
 	//   * 'https://www.googleapis.com/compute/v1/projects/{{projectId}}/regions/{{region}}/publicDelegatedPrefixes/{{pdp-name}}'
@@ -62,7 +75,7 @@ type ComputeAddressConfig struct {
 	//   * 'projects/{{projectId}}/regions/region/publicDelegatedPrefixes/{{pdp-name}}'
 	//   * 'regions/{{region}}/publicDelegatedPrefixes/{{pdp-name}}'
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#ip_collection ComputeAddress#ip_collection}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#ip_collection ComputeAddress#ip_collection}
 	IpCollection *string `field:"optional" json:"ipCollection" yaml:"ipCollection"`
 	// The endpoint type of this address, which should be VM or NETLB.
 	//
@@ -70,18 +83,18 @@ type ComputeAddressConfig struct {
 	// used for deciding which type of endpoint this address can be used after
 	// the external IPv6 address reservation. Possible values: ["VM", "NETLB"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#ipv6_endpoint_type ComputeAddress#ipv6_endpoint_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#ipv6_endpoint_type ComputeAddress#ipv6_endpoint_type}
 	Ipv6EndpointType *string `field:"optional" json:"ipv6EndpointType" yaml:"ipv6EndpointType"`
 	// The IP Version that will be used by this address. The default value is 'IPV4'. Possible values: ["IPV4", "IPV6"].
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#ip_version ComputeAddress#ip_version}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#ip_version ComputeAddress#ip_version}
 	IpVersion *string `field:"optional" json:"ipVersion" yaml:"ipVersion"`
 	// Labels to apply to this address.  A list of key->value pairs.
 	//
 	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#labels ComputeAddress#labels}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#labels ComputeAddress#labels}
 	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
 	// The URL of the network in which to reserve the address.
 	//
@@ -89,7 +102,7 @@ type ComputeAddressConfig struct {
 	// can only be used with INTERNAL type with the VPC_PEERING and
 	// IPSEC_INTERCONNECT purposes.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#network ComputeAddress#network}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#network ComputeAddress#network}
 	Network *string `field:"optional" json:"network" yaml:"network"`
 	// The networking tier used for configuring this address.
 	//
@@ -97,13 +110,13 @@ type ComputeAddressConfig struct {
 	// specified, it is assumed to be PREMIUM.
 	// This argument should not be used when configuring Internal addresses, because [network tier cannot be set for internal traffic; it's always Premium](https://cloud.google.com/network-tiers/docs/overview). Possible values: ["PREMIUM", "STANDARD"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#network_tier ComputeAddress#network_tier}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#network_tier ComputeAddress#network_tier}
 	NetworkTier *string `field:"optional" json:"networkTier" yaml:"networkTier"`
 	// The prefix length if the resource represents an IP range.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#prefix_length ComputeAddress#prefix_length}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#prefix_length ComputeAddress#prefix_length}
 	PrefixLength *float64 `field:"optional" json:"prefixLength" yaml:"prefixLength"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#project ComputeAddress#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#project ComputeAddress#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// The purpose of this resource, which can be one of the following values.
 	//
@@ -123,26 +136,31 @@ type ComputeAddressConfig struct {
 	// configure Private Service Connect. Only global internal addresses can use
 	// this purpose.
 	//
+	// * SYSTEM_MANAGED for regional internal IP address that is reserved and
+	// managed internally. It can not be assigned to compute resources such as
+	// VM and internal load balancer.
+	//
 	// This should only be set when using an Internal address.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#purpose ComputeAddress#purpose}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#purpose ComputeAddress#purpose}
 	Purpose *string `field:"optional" json:"purpose" yaml:"purpose"`
 	// The Region in which the created address should reside. If it is not provided, the provider region is used.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#region ComputeAddress#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#region ComputeAddress#region}
 	Region *string `field:"optional" json:"region" yaml:"region"`
 	// The URL of the subnetwork in which to reserve the address.
 	//
 	// If an IP
 	// address is specified, it must be within the subnetwork's IP range.
 	// This field can only be used with INTERNAL type with
-	// GCE_ENDPOINT/DNS_RESOLVER purposes.
+	// GCE_ENDPOINT/DNS_RESOLVER purposes, or with EXTERNAL type IPv6 addresses
+	// when 'ipv6_endpoint_type' is 'VM' or 'NETLB'.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#subnetwork ComputeAddress#subnetwork}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#subnetwork ComputeAddress#subnetwork}
 	Subnetwork *string `field:"optional" json:"subnetwork" yaml:"subnetwork"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_address#timeouts ComputeAddress#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_address#timeouts ComputeAddress#timeouts}
 	Timeouts *ComputeAddressTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

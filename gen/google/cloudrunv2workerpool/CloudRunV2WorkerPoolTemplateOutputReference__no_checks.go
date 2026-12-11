@@ -52,6 +52,10 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validatePutNodeS
 	return nil
 }
 
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validatePutSandboxesParameters(value *CloudRunV2WorkerPoolTemplateSandboxes) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validatePutVolumesParameters(value interface{}) error {
 	return nil
 }
@@ -65,6 +69,14 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateResolveP
 }
 
 func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetAnnotationsParameters(val *map[string]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetClientParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validateSetClientVersionParameters(val *string) error {
 	return nil
 }
 

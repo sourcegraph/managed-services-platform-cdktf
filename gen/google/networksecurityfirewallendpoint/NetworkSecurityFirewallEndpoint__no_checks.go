@@ -80,6 +80,10 @@ func (n *jsiiProxy_NetworkSecurityFirewallEndpoint) validatePutTimeoutsParameter
 	return nil
 }
 
+func (n *jsiiProxy_NetworkSecurityFirewallEndpoint) validatePutWildfireSettingsParameters(value *NetworkSecurityFirewallEndpointWildfireSettings) error {
+	return nil
+}
+
 func validateNetworkSecurityFirewallEndpoint_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
 	return nil
 }
@@ -105,6 +109,10 @@ func (j *jsiiProxy_NetworkSecurityFirewallEndpoint) validateSetConnectionParamet
 }
 
 func (j *jsiiProxy_NetworkSecurityFirewallEndpoint) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NetworkSecurityFirewallEndpoint) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

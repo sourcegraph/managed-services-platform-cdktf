@@ -409,6 +409,14 @@ func (j *jsiiProxy_BeyondcorpSecurityGateway) validateSetCountParameters(val int
 	return nil
 }
 
+func (j *jsiiProxy_BeyondcorpSecurityGateway) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_BeyondcorpSecurityGateway) validateSetDisplayNameParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

@@ -48,6 +48,10 @@ func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) 
 	return nil
 }
 
+func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) validatePutMultiZoneConfigParameters(value *DataprocClusterClusterConfigGceClusterConfigMultiZoneConfig) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) validatePutNodeGroupAffinityParameters(value *DataprocClusterClusterConfigGceClusterConfigNodeGroupAffinity) error {
 	return nil
 }

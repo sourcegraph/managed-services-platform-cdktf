@@ -26,6 +26,7 @@ type DataGoogleCloudRunV2JobTemplateOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DelayExecution() cdktf.IResolvable
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DataGoogleCloudRunV2JobTemplate
@@ -116,6 +117,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2JobTemplateOutputReference) CreationStack
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2JobTemplateOutputReference) DelayExecution() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"delayExecution",
 		&returns,
 	)
 	return returns

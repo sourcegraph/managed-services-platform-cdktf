@@ -44,6 +44,14 @@ func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) valida
 	return nil
 }
 
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) validatePutIgnoredPathsParameters(value interface{}) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) validatePutRequiredPathsParameters(value interface{}) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseAppHostingTrafficRolloutPolicyOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }

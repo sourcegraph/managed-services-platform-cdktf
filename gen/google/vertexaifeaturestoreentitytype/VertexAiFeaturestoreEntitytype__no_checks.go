@@ -104,6 +104,10 @@ func (j *jsiiProxy_VertexAiFeaturestoreEntitytype) validateSetCountParameters(va
 	return nil
 }
 
+func (j *jsiiProxy_VertexAiFeaturestoreEntitytype) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_VertexAiFeaturestoreEntitytype) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

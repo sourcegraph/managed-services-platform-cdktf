@@ -100,6 +100,10 @@ func (j *jsiiProxy_IamOauthClientCredential) validateSetCountParameters(val inte
 	return nil
 }
 
+func (j *jsiiProxy_IamOauthClientCredential) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_IamOauthClientCredential) validateSetDisabledParameters(val interface{}) error {
 	return nil
 }

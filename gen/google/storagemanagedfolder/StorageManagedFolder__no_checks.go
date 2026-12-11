@@ -72,6 +72,10 @@ func (s *jsiiProxy_StorageManagedFolder) validateOverrideLogicalIdParameters(new
 	return nil
 }
 
+func (s *jsiiProxy_StorageManagedFolder) validatePutRapidCacheConfigParameters(value *StorageManagedFolderRapidCacheConfig) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageManagedFolder) validatePutTimeoutsParameters(value *StorageManagedFolderTimeouts) error {
 	return nil
 }
@@ -101,6 +105,10 @@ func (j *jsiiProxy_StorageManagedFolder) validateSetConnectionParameters(val int
 }
 
 func (j *jsiiProxy_StorageManagedFolder) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_StorageManagedFolder) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

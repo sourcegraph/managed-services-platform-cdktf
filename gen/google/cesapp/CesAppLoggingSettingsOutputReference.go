@@ -37,8 +37,13 @@ type CesAppLoggingSettingsOutputReference interface {
 	Fqn() *string
 	InternalValue() *CesAppLoggingSettings
 	SetInternalValue(val *CesAppLoggingSettings)
+	MetricAnalysisSettings() CesAppLoggingSettingsMetricAnalysisSettingsOutputReference
+	MetricAnalysisSettingsInput() *CesAppLoggingSettingsMetricAnalysisSettings
 	RedactionConfig() CesAppLoggingSettingsRedactionConfigOutputReference
 	RedactionConfigInput() *CesAppLoggingSettingsRedactionConfig
+	RequiredRecordingConsent() interface{}
+	SetRequiredRecordingConsent(val interface{})
+	RequiredRecordingConsentInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -75,12 +80,15 @@ type CesAppLoggingSettingsOutputReference interface {
 	PutBigqueryExportSettings(value *CesAppLoggingSettingsBigqueryExportSettings)
 	PutCloudLoggingSettings(value *CesAppLoggingSettingsCloudLoggingSettings)
 	PutConversationLoggingSettings(value *CesAppLoggingSettingsConversationLoggingSettings)
+	PutMetricAnalysisSettings(value *CesAppLoggingSettingsMetricAnalysisSettings)
 	PutRedactionConfig(value *CesAppLoggingSettingsRedactionConfig)
 	ResetAudioRecordingConfig()
 	ResetBigqueryExportSettings()
 	ResetCloudLoggingSettings()
 	ResetConversationLoggingSettings()
+	ResetMetricAnalysisSettings()
 	ResetRedactionConfig()
+	ResetRequiredRecordingConsent()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -226,6 +234,26 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) InternalValue() *CesApp
 	return returns
 }
 
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) MetricAnalysisSettings() CesAppLoggingSettingsMetricAnalysisSettingsOutputReference {
+	var returns CesAppLoggingSettingsMetricAnalysisSettingsOutputReference
+	_jsii_.Get(
+		j,
+		"metricAnalysisSettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) MetricAnalysisSettingsInput() *CesAppLoggingSettingsMetricAnalysisSettings {
+	var returns *CesAppLoggingSettingsMetricAnalysisSettings
+	_jsii_.Get(
+		j,
+		"metricAnalysisSettingsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RedactionConfig() CesAppLoggingSettingsRedactionConfigOutputReference {
 	var returns CesAppLoggingSettingsRedactionConfigOutputReference
 	_jsii_.Get(
@@ -241,6 +269,26 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RedactionConfigInput() 
 	_jsii_.Get(
 		j,
 		"redactionConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RequiredRecordingConsent() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requiredRecordingConsent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RequiredRecordingConsentInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requiredRecordingConsentInput",
 		&returns,
 	)
 	return returns
@@ -323,6 +371,17 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference)SetInternalValue(val *Ce
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference)SetRequiredRecordingConsent(val interface{}) {
+	if err := j.validateSetRequiredRecordingConsentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"requiredRecordingConsent",
 		val,
 	)
 }
@@ -579,6 +638,17 @@ func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) PutConversationLoggingS
 	)
 }
 
+func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) PutMetricAnalysisSettings(value *CesAppLoggingSettingsMetricAnalysisSettings) {
+	if err := c.validatePutMetricAnalysisSettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putMetricAnalysisSettings",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) PutRedactionConfig(value *CesAppLoggingSettingsRedactionConfig) {
 	if err := c.validatePutRedactionConfigParameters(value); err != nil {
 		panic(err)
@@ -622,10 +692,26 @@ func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) ResetConversationLoggin
 	)
 }
 
+func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) ResetMetricAnalysisSettings() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetMetricAnalysisSettings",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) ResetRedactionConfig() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetRedactionConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) ResetRequiredRecordingConsent() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetRequiredRecordingConsent",
 		nil, // no parameters
 	)
 }

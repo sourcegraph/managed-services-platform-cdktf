@@ -21,38 +21,50 @@ type PubsubLiteTopicConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Name of the topic.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#name PubsubLiteTopic#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#name PubsubLiteTopic#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#id PubsubLiteTopic#id}.
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#deletion_policy PubsubLiteTopic#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#id PubsubLiteTopic#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
 	// partition_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#partition_config PubsubLiteTopic#partition_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#partition_config PubsubLiteTopic#partition_config}
 	PartitionConfig *PubsubLiteTopicPartitionConfig `field:"optional" json:"partitionConfig" yaml:"partitionConfig"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#project PubsubLiteTopic#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#project PubsubLiteTopic#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// The region of the pubsub lite topic.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#region PubsubLiteTopic#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#region PubsubLiteTopic#region}
 	Region *string `field:"optional" json:"region" yaml:"region"`
 	// reservation_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#reservation_config PubsubLiteTopic#reservation_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#reservation_config PubsubLiteTopic#reservation_config}
 	ReservationConfig *PubsubLiteTopicReservationConfig `field:"optional" json:"reservationConfig" yaml:"reservationConfig"`
 	// retention_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#retention_config PubsubLiteTopic#retention_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#retention_config PubsubLiteTopic#retention_config}
 	RetentionConfig *PubsubLiteTopicRetentionConfig `field:"optional" json:"retentionConfig" yaml:"retentionConfig"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#timeouts PubsubLiteTopic#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#timeouts PubsubLiteTopic#timeouts}
 	Timeouts *PubsubLiteTopicTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 	// The zone of the pubsub lite topic.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_lite_topic#zone PubsubLiteTopic#zone}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_lite_topic#zone PubsubLiteTopic#zone}
 	Zone *string `field:"optional" json:"zone" yaml:"zone"`
 }
 

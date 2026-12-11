@@ -30,6 +30,7 @@ type CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputRef
 	Fqn() *string
 	InternalValue() *CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettings
 	SetInternalValue(val *CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettings)
+	RetentionWindow() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -132,6 +133,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSet
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference) RetentionWindow() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"retentionWindow",
 		&returns,
 	)
 	return returns

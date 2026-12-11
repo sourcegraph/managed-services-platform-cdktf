@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglecomputenetworkattachment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_network_attachment google_compute_network_attachment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_network_attachment google_compute_network_attachment}.
 type DataGoogleComputeNetworkAttachment interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -23,6 +23,7 @@ type DataGoogleComputeNetworkAttachment interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreationTimestamp() *string
+	DeletionPolicy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -175,6 +176,16 @@ func (j *jsiiProxy_DataGoogleComputeNetworkAttachment) CreationTimestamp() *stri
 	_jsii_.Get(
 		j,
 		"creationTimestamp",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleComputeNetworkAttachment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -451,7 +462,7 @@ func (j *jsiiProxy_DataGoogleComputeNetworkAttachment) TerraformResourceType() *
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_network_attachment google_compute_network_attachment} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_network_attachment google_compute_network_attachment} Data Source.
 func NewDataGoogleComputeNetworkAttachment(scope constructs.Construct, id *string, config *DataGoogleComputeNetworkAttachmentConfig) DataGoogleComputeNetworkAttachment {
 	_init_.Initialize()
 
@@ -469,7 +480,7 @@ func NewDataGoogleComputeNetworkAttachment(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/compute_network_attachment google_compute_network_attachment} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_network_attachment google_compute_network_attachment} Data Source.
 func NewDataGoogleComputeNetworkAttachment_Override(d DataGoogleComputeNetworkAttachment, scope constructs.Construct, id *string, config *DataGoogleComputeNetworkAttachmentConfig) {
 	_init_.Initialize()
 

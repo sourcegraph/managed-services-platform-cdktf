@@ -32,6 +32,9 @@ type IamProjectsPolicyBindingTargetOutputReference interface {
 	PrincipalSet() *string
 	SetPrincipalSet(val *string)
 	PrincipalSetInput() *string
+	Resource() *string
+	SetResource(val *string)
+	ResourceInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -65,6 +68,7 @@ type IamProjectsPolicyBindingTargetOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetPrincipalSet()
+	ResetResource()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -145,6 +149,26 @@ func (j *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference) PrincipalSetIn
 	_jsii_.Get(
 		j,
 		"principalSetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference) Resource() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"resource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference) ResourceInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"resourceInput",
 		&returns,
 	)
 	return returns
@@ -238,6 +262,17 @@ func (j *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference)SetPrincipalSet
 	_jsii_.Set(
 		j,
 		"principalSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference)SetResource(val *string) {
+	if err := j.validateSetResourceParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"resource",
 		val,
 	)
 }
@@ -454,6 +489,14 @@ func (i *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference) ResetPrincipal
 	_jsii_.InvokeVoid(
 		i,
 		"resetPrincipalSet",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamProjectsPolicyBindingTargetOutputReference) ResetResource() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetResource",
 		nil, // no parameters
 	)
 }

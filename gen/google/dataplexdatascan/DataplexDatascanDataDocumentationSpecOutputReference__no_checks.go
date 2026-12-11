@@ -48,6 +48,10 @@ func (d *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validat
 	return nil
 }
 
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validateSetCatalogPublishingEnabledParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
 	return nil
 }
@@ -56,7 +60,15 @@ func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validat
 	return nil
 }
 
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validateSetGenerationScopesParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validateSetInternalValueParameters(val *DataplexDatascanDataDocumentationSpec) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataplexDatascanDataDocumentationSpecOutputReference) validateSetSqlDialectParameters(val *string) error {
 	return nil
 }
 

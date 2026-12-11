@@ -48,6 +48,14 @@ func (c *jsiiProxy_ContainerClusterNodePoolOutputReference) validatePutAutoscali
 	return nil
 }
 
+func (c *jsiiProxy_ContainerClusterNodePoolOutputReference) validatePutBestEffortProvisioningParameters(value *ContainerClusterNodePoolBestEffortProvisioning) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerClusterNodePoolOutputReference) validatePutMaintenancePolicyParameters(value interface{}) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerClusterNodePoolOutputReference) validatePutManagementParameters(value *ContainerClusterNodePoolManagement) error {
 	return nil
 }
@@ -85,6 +93,10 @@ func (j *jsiiProxy_ContainerClusterNodePoolOutputReference) validateSetComplexOb
 }
 
 func (j *jsiiProxy_ContainerClusterNodePoolOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_ContainerClusterNodePoolOutputReference) validateSetIgnoreNodeCountChangesParameters(val interface{}) error {
 	return nil
 }
 

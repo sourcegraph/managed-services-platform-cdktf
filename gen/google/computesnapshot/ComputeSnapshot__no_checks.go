@@ -72,6 +72,10 @@ func (c *jsiiProxy_ComputeSnapshot) validateOverrideLogicalIdParameters(newLogic
 	return nil
 }
 
+func (c *jsiiProxy_ComputeSnapshot) validatePutParamsParameters(value *ComputeSnapshotParams) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeSnapshot) validatePutSnapshotEncryptionKeyParameters(value *ComputeSnapshotSnapshotEncryptionKey) error {
 	return nil
 }
@@ -109,6 +113,10 @@ func (j *jsiiProxy_ComputeSnapshot) validateSetConnectionParameters(val interfac
 }
 
 func (j *jsiiProxy_ComputeSnapshot) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeSnapshot) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

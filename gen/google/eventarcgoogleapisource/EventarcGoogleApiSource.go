@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/eventarcgoogleapisource/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/eventarc_google_api_source google_eventarc_google_api_source}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_google_api_source google_eventarc_google_api_source}.
 type EventarcGoogleApiSource interface {
 	cdktf.TerraformResource
 	Annotations() *map[string]*string
@@ -31,6 +31,9 @@ type EventarcGoogleApiSource interface {
 	CryptoKeyName() *string
 	SetCryptoKeyName(val *string)
 	CryptoKeyNameInput() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -73,9 +76,13 @@ type EventarcGoogleApiSource interface {
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
+	OrganizationSubscription() EventarcGoogleApiSourceOrganizationSubscriptionOutputReference
+	OrganizationSubscriptionInput() *EventarcGoogleApiSourceOrganizationSubscription
 	Project() *string
 	SetProject(val *string)
 	ProjectInput() *string
+	ProjectSubscriptions() EventarcGoogleApiSourceProjectSubscriptionsOutputReference
+	ProjectSubscriptionsInput() *EventarcGoogleApiSourceProjectSubscriptions
 	// Experimental.
 	Provider() cdktf.TerraformProvider
 	// Experimental.
@@ -141,17 +148,22 @@ type EventarcGoogleApiSource interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutLoggingConfig(value *EventarcGoogleApiSourceLoggingConfig)
+	PutOrganizationSubscription(value *EventarcGoogleApiSourceOrganizationSubscription)
+	PutProjectSubscriptions(value *EventarcGoogleApiSourceProjectSubscriptions)
 	PutTimeouts(value *EventarcGoogleApiSourceTimeouts)
 	ResetAnnotations()
 	ResetCryptoKeyName()
+	ResetDeletionPolicy()
 	ResetDisplayName()
 	ResetId()
 	ResetLabels()
 	ResetLoggingConfig()
+	ResetOrganizationSubscription()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetProjectSubscriptions()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -256,6 +268,26 @@ func (j *jsiiProxy_EventarcGoogleApiSource) CryptoKeyNameInput() *string {
 	_jsii_.Get(
 		j,
 		"cryptoKeyNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -501,6 +533,26 @@ func (j *jsiiProxy_EventarcGoogleApiSource) Node() constructs.Node {
 	return returns
 }
 
+func (j *jsiiProxy_EventarcGoogleApiSource) OrganizationSubscription() EventarcGoogleApiSourceOrganizationSubscriptionOutputReference {
+	var returns EventarcGoogleApiSourceOrganizationSubscriptionOutputReference
+	_jsii_.Get(
+		j,
+		"organizationSubscription",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) OrganizationSubscriptionInput() *EventarcGoogleApiSourceOrganizationSubscription {
+	var returns *EventarcGoogleApiSourceOrganizationSubscription
+	_jsii_.Get(
+		j,
+		"organizationSubscriptionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_EventarcGoogleApiSource) Project() *string {
 	var returns *string
 	_jsii_.Get(
@@ -516,6 +568,26 @@ func (j *jsiiProxy_EventarcGoogleApiSource) ProjectInput() *string {
 	_jsii_.Get(
 		j,
 		"projectInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) ProjectSubscriptions() EventarcGoogleApiSourceProjectSubscriptionsOutputReference {
+	var returns EventarcGoogleApiSourceProjectSubscriptionsOutputReference
+	_jsii_.Get(
+		j,
+		"projectSubscriptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource) ProjectSubscriptionsInput() *EventarcGoogleApiSourceProjectSubscriptions {
+	var returns *EventarcGoogleApiSourceProjectSubscriptions
+	_jsii_.Get(
+		j,
+		"projectSubscriptionsInput",
 		&returns,
 	)
 	return returns
@@ -632,7 +704,7 @@ func (j *jsiiProxy_EventarcGoogleApiSource) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/eventarc_google_api_source google_eventarc_google_api_source} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_google_api_source google_eventarc_google_api_source} Resource.
 func NewEventarcGoogleApiSource(scope constructs.Construct, id *string, config *EventarcGoogleApiSourceConfig) EventarcGoogleApiSource {
 	_init_.Initialize()
 
@@ -650,7 +722,7 @@ func NewEventarcGoogleApiSource(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/eventarc_google_api_source google_eventarc_google_api_source} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_google_api_source google_eventarc_google_api_source} Resource.
 func NewEventarcGoogleApiSource_Override(e EventarcGoogleApiSource, scope constructs.Construct, id *string, config *EventarcGoogleApiSourceConfig) {
 	_init_.Initialize()
 
@@ -701,6 +773,17 @@ func (j *jsiiProxy_EventarcGoogleApiSource)SetCryptoKeyName(val *string) {
 	_jsii_.Set(
 		j,
 		"cryptoKeyName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_EventarcGoogleApiSource)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1192,6 +1275,28 @@ func (e *jsiiProxy_EventarcGoogleApiSource) PutLoggingConfig(value *EventarcGoog
 	)
 }
 
+func (e *jsiiProxy_EventarcGoogleApiSource) PutOrganizationSubscription(value *EventarcGoogleApiSourceOrganizationSubscription) {
+	if err := e.validatePutOrganizationSubscriptionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		e,
+		"putOrganizationSubscription",
+		[]interface{}{value},
+	)
+}
+
+func (e *jsiiProxy_EventarcGoogleApiSource) PutProjectSubscriptions(value *EventarcGoogleApiSourceProjectSubscriptions) {
+	if err := e.validatePutProjectSubscriptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		e,
+		"putProjectSubscriptions",
+		[]interface{}{value},
+	)
+}
+
 func (e *jsiiProxy_EventarcGoogleApiSource) PutTimeouts(value *EventarcGoogleApiSourceTimeouts) {
 	if err := e.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1215,6 +1320,14 @@ func (e *jsiiProxy_EventarcGoogleApiSource) ResetCryptoKeyName() {
 	_jsii_.InvokeVoid(
 		e,
 		"resetCryptoKeyName",
+		nil, // no parameters
+	)
+}
+
+func (e *jsiiProxy_EventarcGoogleApiSource) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		e,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1251,6 +1364,14 @@ func (e *jsiiProxy_EventarcGoogleApiSource) ResetLoggingConfig() {
 	)
 }
 
+func (e *jsiiProxy_EventarcGoogleApiSource) ResetOrganizationSubscription() {
+	_jsii_.InvokeVoid(
+		e,
+		"resetOrganizationSubscription",
+		nil, // no parameters
+	)
+}
+
 func (e *jsiiProxy_EventarcGoogleApiSource) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		e,
@@ -1263,6 +1384,14 @@ func (e *jsiiProxy_EventarcGoogleApiSource) ResetProject() {
 	_jsii_.InvokeVoid(
 		e,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (e *jsiiProxy_EventarcGoogleApiSource) ResetProjectSubscriptions() {
+	_jsii_.InvokeVoid(
+		e,
+		"resetProjectSubscriptions",
 		nil, // no parameters
 	)
 }

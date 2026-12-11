@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/apigeedeveloperapp/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_developer_app google_apigee_developer_app}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_developer_app google_apigee_developer_app}.
 type ApigeeDeveloperApp interface {
 	cdktf.TerraformResource
 	ApiProducts() *[]*string
@@ -32,12 +32,21 @@ type ApigeeDeveloperApp interface {
 	SetConnection(val interface{})
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
+	ConsumerKey() *string
+	SetConsumerKey(val *string)
+	ConsumerKeyInput() *string
+	ConsumerSecret() *string
+	SetConsumerSecret(val *string)
+	ConsumerSecretInput() *string
 	// Experimental.
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
 	CreatedAt() *string
 	Credentials() ApigeeDeveloperAppCredentialsList
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -145,6 +154,9 @@ type ApigeeDeveloperApp interface {
 	ResetApiProducts()
 	ResetAppFamily()
 	ResetAttributes()
+	ResetConsumerKey()
+	ResetConsumerSecret()
+	ResetDeletionPolicy()
 	ResetId()
 	ResetKeyExpiresIn()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -291,6 +303,46 @@ func (j *jsiiProxy_ApigeeDeveloperApp) ConstructNodeMetadata() *map[string]inter
 	return returns
 }
 
+func (j *jsiiProxy_ApigeeDeveloperApp) ConsumerKey() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"consumerKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp) ConsumerKeyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"consumerKeyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp) ConsumerSecret() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"consumerSecret",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp) ConsumerSecretInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"consumerSecretInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ApigeeDeveloperApp) Count() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -316,6 +368,26 @@ func (j *jsiiProxy_ApigeeDeveloperApp) Credentials() ApigeeDeveloperAppCredentia
 	_jsii_.Get(
 		j,
 		"credentials",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -622,7 +694,7 @@ func (j *jsiiProxy_ApigeeDeveloperApp) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_developer_app google_apigee_developer_app} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_developer_app google_apigee_developer_app} Resource.
 func NewApigeeDeveloperApp(scope constructs.Construct, id *string, config *ApigeeDeveloperAppConfig) ApigeeDeveloperApp {
 	_init_.Initialize()
 
@@ -640,7 +712,7 @@ func NewApigeeDeveloperApp(scope constructs.Construct, id *string, config *Apige
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/apigee_developer_app google_apigee_developer_app} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_developer_app google_apigee_developer_app} Resource.
 func NewApigeeDeveloperApp_Override(a ApigeeDeveloperApp, scope constructs.Construct, id *string, config *ApigeeDeveloperAppConfig) {
 	_init_.Initialize()
 
@@ -695,6 +767,28 @@ func (j *jsiiProxy_ApigeeDeveloperApp)SetConnection(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_ApigeeDeveloperApp)SetConsumerKey(val *string) {
+	if err := j.validateSetConsumerKeyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"consumerKey",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp)SetConsumerSecret(val *string) {
+	if err := j.validateSetConsumerSecretParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"consumerSecret",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ApigeeDeveloperApp)SetCount(val interface{}) {
 	if err := j.validateSetCountParameters(val); err != nil {
 		panic(err)
@@ -702,6 +796,17 @@ func (j *jsiiProxy_ApigeeDeveloperApp)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ApigeeDeveloperApp)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1224,6 +1329,30 @@ func (a *jsiiProxy_ApigeeDeveloperApp) ResetAttributes() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetAttributes",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ApigeeDeveloperApp) ResetConsumerKey() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetConsumerKey",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ApigeeDeveloperApp) ResetConsumerSecret() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetConsumerSecret",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ApigeeDeveloperApp) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

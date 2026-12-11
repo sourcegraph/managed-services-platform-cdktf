@@ -37,6 +37,7 @@ type OracleDatabaseCloudExadataInfrastructurePropertiesOutputReference interface
 	DataStorageSizeTb() *float64
 	DbNodeStorageSizeGb() *float64
 	DbServerVersion() *string
+	ExascaleConfig() OracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfigList
 	// Experimental.
 	Fqn() *string
 	InternalValue() *OracleDatabaseCloudExadataInfrastructureProperties
@@ -255,6 +256,16 @@ func (j *jsiiProxy_OracleDatabaseCloudExadataInfrastructurePropertiesOutputRefer
 	_jsii_.Get(
 		j,
 		"dbServerVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OracleDatabaseCloudExadataInfrastructurePropertiesOutputReference) ExascaleConfig() OracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfigList {
+	var returns OracleDatabaseCloudExadataInfrastructurePropertiesExascaleConfigList
+	_jsii_.Get(
+		j,
+		"exascaleConfig",
 		&returns,
 	)
 	return returns

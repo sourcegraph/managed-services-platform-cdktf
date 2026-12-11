@@ -1,0 +1,6 @@
+package secretmanagerregionalsecretmanagedrotation
+
+
+type SecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusError struct {
+}
+

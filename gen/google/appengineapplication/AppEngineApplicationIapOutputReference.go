@@ -39,6 +39,12 @@ type AppEngineApplicationIapOutputReference interface {
 	SetOauth2ClientSecret(val *string)
 	Oauth2ClientSecretInput() *string
 	Oauth2ClientSecretSha256() *string
+	Oauth2ClientSecretWo() *string
+	SetOauth2ClientSecretWo(val *string)
+	Oauth2ClientSecretWoInput() *string
+	Oauth2ClientSecretWoVersion() *string
+	SetOauth2ClientSecretWoVersion(val *string)
+	Oauth2ClientSecretWoVersionInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -72,6 +78,9 @@ type AppEngineApplicationIapOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetEnabled()
+	ResetOauth2ClientSecret()
+	ResetOauth2ClientSecretWo()
+	ResetOauth2ClientSecretWoVersion()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -207,6 +216,46 @@ func (j *jsiiProxy_AppEngineApplicationIapOutputReference) Oauth2ClientSecretSha
 	return returns
 }
 
+func (j *jsiiProxy_AppEngineApplicationIapOutputReference) Oauth2ClientSecretWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"oauth2ClientSecretWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineApplicationIapOutputReference) Oauth2ClientSecretWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"oauth2ClientSecretWoInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineApplicationIapOutputReference) Oauth2ClientSecretWoVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"oauth2ClientSecretWoVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AppEngineApplicationIapOutputReference) Oauth2ClientSecretWoVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"oauth2ClientSecretWoVersionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_AppEngineApplicationIapOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -317,6 +366,28 @@ func (j *jsiiProxy_AppEngineApplicationIapOutputReference)SetOauth2ClientSecret(
 	_jsii_.Set(
 		j,
 		"oauth2ClientSecret",
+		val,
+	)
+}
+
+func (j *jsiiProxy_AppEngineApplicationIapOutputReference)SetOauth2ClientSecretWo(val *string) {
+	if err := j.validateSetOauth2ClientSecretWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"oauth2ClientSecretWo",
+		val,
+	)
+}
+
+func (j *jsiiProxy_AppEngineApplicationIapOutputReference)SetOauth2ClientSecretWoVersion(val *string) {
+	if err := j.validateSetOauth2ClientSecretWoVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"oauth2ClientSecretWoVersion",
 		val,
 	)
 }
@@ -533,6 +604,30 @@ func (a *jsiiProxy_AppEngineApplicationIapOutputReference) ResetEnabled() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetEnabled",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AppEngineApplicationIapOutputReference) ResetOauth2ClientSecret() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetOauth2ClientSecret",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AppEngineApplicationIapOutputReference) ResetOauth2ClientSecretWo() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetOauth2ClientSecretWo",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AppEngineApplicationIapOutputReference) ResetOauth2ClientSecretWoVersion() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetOauth2ClientSecretWoVersion",
 		nil, // no parameters
 	)
 }

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/cesdeployment/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_deployment google_ces_deployment}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_deployment google_ces_deployment}.
 type CesDeployment interface {
 	cdktf.TerraformResource
 	App() *string
@@ -33,6 +33,9 @@ type CesDeployment interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreateTime() *string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -52,6 +55,8 @@ type CesDeployment interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	InstagramCredentials() CesDeploymentInstagramCredentialsOutputReference
+	InstagramCredentialsInput() *CesDeploymentInstagramCredentials
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -59,6 +64,11 @@ type CesDeployment interface {
 	Location() *string
 	SetLocation(val *string)
 	LocationInput() *string
+	Modality() *string
+	SetModality(val *string)
+	ModalityInput() *string
+	ModelSettings() CesDeploymentModelSettingsOutputReference
+	ModelSettingsInput() *CesDeploymentModelSettings
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
@@ -84,6 +94,8 @@ type CesDeployment interface {
 	Timeouts() CesDeploymentTimeoutsOutputReference
 	TimeoutsInput() interface{}
 	UpdateTime() *string
+	WhatsappCredentials() CesDeploymentWhatsappCredentialsOutputReference
+	WhatsappCredentialsInput() *CesDeploymentWhatsappCredentials
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -128,13 +140,21 @@ type CesDeployment interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutChannelProfile(value *CesDeploymentChannelProfile)
+	PutInstagramCredentials(value *CesDeploymentInstagramCredentials)
+	PutModelSettings(value *CesDeploymentModelSettings)
 	PutTimeouts(value *CesDeploymentTimeouts)
+	PutWhatsappCredentials(value *CesDeploymentWhatsappCredentials)
+	ResetDeletionPolicy()
 	ResetId()
+	ResetInstagramCredentials()
+	ResetModality()
+	ResetModelSettings()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
 	ResetTimeouts()
+	ResetWhatsappCredentials()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -263,6 +283,26 @@ func (j *jsiiProxy_CesDeployment) CreateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CesDeployment) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeployment) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesDeployment) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -353,6 +393,26 @@ func (j *jsiiProxy_CesDeployment) IdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CesDeployment) InstagramCredentials() CesDeploymentInstagramCredentialsOutputReference {
+	var returns CesDeploymentInstagramCredentialsOutputReference
+	_jsii_.Get(
+		j,
+		"instagramCredentials",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeployment) InstagramCredentialsInput() *CesDeploymentInstagramCredentials {
+	var returns *CesDeploymentInstagramCredentials
+	_jsii_.Get(
+		j,
+		"instagramCredentialsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesDeployment) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -378,6 +438,46 @@ func (j *jsiiProxy_CesDeployment) LocationInput() *string {
 	_jsii_.Get(
 		j,
 		"locationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeployment) Modality() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"modality",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeployment) ModalityInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"modalityInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeployment) ModelSettings() CesDeploymentModelSettingsOutputReference {
+	var returns CesDeploymentModelSettingsOutputReference
+	_jsii_.Get(
+		j,
+		"modelSettings",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesDeployment) ModelSettingsInput() *CesDeploymentModelSettings {
+	var returns *CesDeploymentModelSettings
+	_jsii_.Get(
+		j,
+		"modelSettingsInput",
 		&returns,
 	)
 	return returns
@@ -513,8 +613,28 @@ func (j *jsiiProxy_CesDeployment) UpdateTime() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CesDeployment) WhatsappCredentials() CesDeploymentWhatsappCredentialsOutputReference {
+	var returns CesDeploymentWhatsappCredentialsOutputReference
+	_jsii_.Get(
+		j,
+		"whatsappCredentials",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_deployment google_ces_deployment} Resource.
+func (j *jsiiProxy_CesDeployment) WhatsappCredentialsInput() *CesDeploymentWhatsappCredentials {
+	var returns *CesDeploymentWhatsappCredentials
+	_jsii_.Get(
+		j,
+		"whatsappCredentialsInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_deployment google_ces_deployment} Resource.
 func NewCesDeployment(scope constructs.Construct, id *string, config *CesDeploymentConfig) CesDeployment {
 	_init_.Initialize()
 
@@ -532,7 +652,7 @@ func NewCesDeployment(scope constructs.Construct, id *string, config *CesDeploym
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/ces_deployment google_ces_deployment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_deployment google_ces_deployment} Resource.
 func NewCesDeployment_Override(c CesDeployment, scope constructs.Construct, id *string, config *CesDeploymentConfig) {
 	_init_.Initialize()
 
@@ -583,6 +703,17 @@ func (j *jsiiProxy_CesDeployment)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesDeployment)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -643,6 +774,17 @@ func (j *jsiiProxy_CesDeployment)SetLocation(val *string) {
 	_jsii_.Set(
 		j,
 		"location",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesDeployment)SetModality(val *string) {
+	if err := j.validateSetModalityParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"modality",
 		val,
 	)
 }
@@ -1041,6 +1183,28 @@ func (c *jsiiProxy_CesDeployment) PutChannelProfile(value *CesDeploymentChannelP
 	)
 }
 
+func (c *jsiiProxy_CesDeployment) PutInstagramCredentials(value *CesDeploymentInstagramCredentials) {
+	if err := c.validatePutInstagramCredentialsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putInstagramCredentials",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CesDeployment) PutModelSettings(value *CesDeploymentModelSettings) {
+	if err := c.validatePutModelSettingsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putModelSettings",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CesDeployment) PutTimeouts(value *CesDeploymentTimeouts) {
 	if err := c.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1052,10 +1216,53 @@ func (c *jsiiProxy_CesDeployment) PutTimeouts(value *CesDeploymentTimeouts) {
 	)
 }
 
+func (c *jsiiProxy_CesDeployment) PutWhatsappCredentials(value *CesDeploymentWhatsappCredentials) {
+	if err := c.validatePutWhatsappCredentialsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putWhatsappCredentials",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CesDeployment) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_CesDeployment) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesDeployment) ResetInstagramCredentials() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetInstagramCredentials",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesDeployment) ResetModality() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetModality",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesDeployment) ResetModelSettings() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetModelSettings",
 		nil, // no parameters
 	)
 }
@@ -1080,6 +1287,14 @@ func (c *jsiiProxy_CesDeployment) ResetTimeouts() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetTimeouts",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesDeployment) ResetWhatsappCredentials() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetWhatsappCredentials",
 		nil, // no parameters
 	)
 }

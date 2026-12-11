@@ -31,6 +31,8 @@ type ManagedKafkaClusterGcpConfigAccessConfigOutputReference interface {
 	SetInternalValue(val *ManagedKafkaClusterGcpConfigAccessConfig)
 	NetworkConfigs() ManagedKafkaClusterGcpConfigAccessConfigNetworkConfigsList
 	NetworkConfigsInput() interface{}
+	PublicClusterConfig() ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfigOutputReference
+	PublicClusterConfigInput() *ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfig
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -64,6 +66,8 @@ type ManagedKafkaClusterGcpConfigAccessConfigOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutNetworkConfigs(value interface{})
+	PutPublicClusterConfig(value *ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfig)
+	ResetPublicClusterConfig()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -144,6 +148,26 @@ func (j *jsiiProxy_ManagedKafkaClusterGcpConfigAccessConfigOutputReference) Netw
 	_jsii_.Get(
 		j,
 		"networkConfigsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ManagedKafkaClusterGcpConfigAccessConfigOutputReference) PublicClusterConfig() ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfigOutputReference {
+	var returns ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfigOutputReference
+	_jsii_.Get(
+		j,
+		"publicClusterConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ManagedKafkaClusterGcpConfigAccessConfigOutputReference) PublicClusterConfigInput() *ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfig {
+	var returns *ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfig
+	_jsii_.Get(
+		j,
+		"publicClusterConfigInput",
 		&returns,
 	)
 	return returns
@@ -446,6 +470,25 @@ func (m *jsiiProxy_ManagedKafkaClusterGcpConfigAccessConfigOutputReference) PutN
 		m,
 		"putNetworkConfigs",
 		[]interface{}{value},
+	)
+}
+
+func (m *jsiiProxy_ManagedKafkaClusterGcpConfigAccessConfigOutputReference) PutPublicClusterConfig(value *ManagedKafkaClusterGcpConfigAccessConfigPublicClusterConfig) {
+	if err := m.validatePutPublicClusterConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putPublicClusterConfig",
+		[]interface{}{value},
+	)
+}
+
+func (m *jsiiProxy_ManagedKafkaClusterGcpConfigAccessConfigOutputReference) ResetPublicClusterConfig() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetPublicClusterConfig",
+		nil, // no parameters
 	)
 }
 

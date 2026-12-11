@@ -33,6 +33,7 @@ type CesAppVersionSnapshotAppOutputReference interface {
 	DeploymentCount() *float64
 	Description() *string
 	DisplayName() *string
+	ErrorHandlingSettings() CesAppVersionSnapshotAppErrorHandlingSettingsList
 	Etag() *string
 	EvaluationMetricsThresholds() CesAppVersionSnapshotAppEvaluationMetricsThresholdsList
 	// Experimental.
@@ -58,6 +59,7 @@ type CesAppVersionSnapshotAppOutputReference interface {
 	TimeZoneSettings() CesAppVersionSnapshotAppTimeZoneSettingsList
 	UpdateTime() *string
 	VariableDeclarations() CesAppVersionSnapshotAppVariableDeclarationsList
+	VpcScSettings() CesAppVersionSnapshotAppVpcScSettingsList
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -202,6 +204,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppOutputReference) DisplayName() *strin
 	_jsii_.Get(
 		j,
 		"displayName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppOutputReference) ErrorHandlingSettings() CesAppVersionSnapshotAppErrorHandlingSettingsList {
+	var returns CesAppVersionSnapshotAppErrorHandlingSettingsList
+	_jsii_.Get(
+		j,
+		"errorHandlingSettings",
 		&returns,
 	)
 	return returns
@@ -372,6 +384,16 @@ func (j *jsiiProxy_CesAppVersionSnapshotAppOutputReference) VariableDeclarations
 	_jsii_.Get(
 		j,
 		"variableDeclarations",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppVersionSnapshotAppOutputReference) VpcScSettings() CesAppVersionSnapshotAppVpcScSettingsList {
+	var returns CesAppVersionSnapshotAppVpcScSettingsList
+	_jsii_.Get(
+		j,
+		"vpcScSettings",
 		&returns,
 	)
 	return returns

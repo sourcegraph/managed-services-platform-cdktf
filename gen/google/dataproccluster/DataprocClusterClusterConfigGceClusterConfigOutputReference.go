@@ -37,6 +37,8 @@ type DataprocClusterClusterConfigGceClusterConfigOutputReference interface {
 	Metadata() *map[string]*string
 	SetMetadata(val *map[string]*string)
 	MetadataInput() *map[string]*string
+	MultiZoneConfig() DataprocClusterClusterConfigGceClusterConfigMultiZoneConfigOutputReference
+	MultiZoneConfigInput() *DataprocClusterClusterConfigGceClusterConfigMultiZoneConfig
 	Network() *string
 	SetNetwork(val *string)
 	NetworkInput() *string
@@ -97,12 +99,14 @@ type DataprocClusterClusterConfigGceClusterConfigOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutConfidentialInstanceConfig(value *DataprocClusterClusterConfigGceClusterConfigConfidentialInstanceConfig)
+	PutMultiZoneConfig(value *DataprocClusterClusterConfigGceClusterConfigMultiZoneConfig)
 	PutNodeGroupAffinity(value *DataprocClusterClusterConfigGceClusterConfigNodeGroupAffinity)
 	PutReservationAffinity(value *DataprocClusterClusterConfigGceClusterConfigReservationAffinity)
 	PutShieldedInstanceConfig(value *DataprocClusterClusterConfigGceClusterConfigShieldedInstanceConfig)
 	ResetConfidentialInstanceConfig()
 	ResetInternalIpOnly()
 	ResetMetadata()
+	ResetMultiZoneConfig()
 	ResetNetwork()
 	ResetNodeGroupAffinity()
 	ResetReservationAffinity()
@@ -233,6 +237,26 @@ func (j *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) 
 	_jsii_.Get(
 		j,
 		"metadataInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) MultiZoneConfig() DataprocClusterClusterConfigGceClusterConfigMultiZoneConfigOutputReference {
+	var returns DataprocClusterClusterConfigGceClusterConfigMultiZoneConfigOutputReference
+	_jsii_.Get(
+		j,
+		"multiZoneConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) MultiZoneConfigInput() *DataprocClusterClusterConfigGceClusterConfigMultiZoneConfig {
+	var returns *DataprocClusterClusterConfigGceClusterConfigMultiZoneConfig
+	_jsii_.Get(
+		j,
+		"multiZoneConfigInput",
 		&returns,
 	)
 	return returns
@@ -837,6 +861,17 @@ func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) 
 	)
 }
 
+func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) PutMultiZoneConfig(value *DataprocClusterClusterConfigGceClusterConfigMultiZoneConfig) {
+	if err := d.validatePutMultiZoneConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putMultiZoneConfig",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) PutNodeGroupAffinity(value *DataprocClusterClusterConfigGceClusterConfigNodeGroupAffinity) {
 	if err := d.validatePutNodeGroupAffinityParameters(value); err != nil {
 		panic(err)
@@ -890,6 +925,14 @@ func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) 
 	_jsii_.InvokeVoid(
 		d,
 		"resetMetadata",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataprocClusterClusterConfigGceClusterConfigOutputReference) ResetMultiZoneConfig() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetMultiZoneConfig",
 		nil, // no parameters
 	)
 }

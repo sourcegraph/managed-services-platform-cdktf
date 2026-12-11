@@ -72,6 +72,10 @@ func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) validateOverrideLogicalIdP
 	return nil
 }
 
+func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) validatePutAdvancedOptionsConfigParameters(value *ComputeOrganizationSecurityPolicyAdvancedOptionsConfig) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeOrganizationSecurityPolicy) validatePutTimeoutsParameters(value *ComputeOrganizationSecurityPolicyTimeouts) error {
 	return nil
 }
@@ -97,6 +101,10 @@ func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) validateSetConnectionParam
 }
 
 func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeOrganizationSecurityPolicy) validateSetDeletionPolicyParameters(val *string) error {
 	return nil
 }
 

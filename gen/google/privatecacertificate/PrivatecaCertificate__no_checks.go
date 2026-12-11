@@ -112,6 +112,10 @@ func (j *jsiiProxy_PrivatecaCertificate) validateSetCountParameters(val interfac
 	return nil
 }
 
+func (j *jsiiProxy_PrivatecaCertificate) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_PrivatecaCertificate) validateSetIdParameters(val *string) error {
 	return nil
 }
@@ -149,6 +153,10 @@ func (j *jsiiProxy_PrivatecaCertificate) validateSetProjectParameters(val *strin
 }
 
 func (j *jsiiProxy_PrivatecaCertificate) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_PrivatecaCertificate) validateSetRequestedNotBeforeTimeParameters(val *string) error {
 	return nil
 }
 

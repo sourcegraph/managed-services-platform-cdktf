@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/composeruserworkloadsconfigmap/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/composer_user_workloads_config_map google_composer_user_workloads_config_map}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/composer_user_workloads_config_map google_composer_user_workloads_config_map}.
 type ComposerUserWorkloadsConfigMap interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -27,6 +27,9 @@ type ComposerUserWorkloadsConfigMap interface {
 	Data() *map[string]*string
 	SetData(val *map[string]*string)
 	DataInput() *map[string]*string
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -123,6 +126,7 @@ type ComposerUserWorkloadsConfigMap interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ComposerUserWorkloadsConfigMapTimeouts)
 	ResetData()
+	ResetDeletionPolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -203,6 +207,26 @@ func (j *jsiiProxy_ComposerUserWorkloadsConfigMap) DataInput() *map[string]*stri
 	_jsii_.Get(
 		j,
 		"dataInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComposerUserWorkloadsConfigMap) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComposerUserWorkloadsConfigMap) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -449,7 +473,7 @@ func (j *jsiiProxy_ComposerUserWorkloadsConfigMap) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/composer_user_workloads_config_map google_composer_user_workloads_config_map} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/composer_user_workloads_config_map google_composer_user_workloads_config_map} Resource.
 func NewComposerUserWorkloadsConfigMap(scope constructs.Construct, id *string, config *ComposerUserWorkloadsConfigMapConfig) ComposerUserWorkloadsConfigMap {
 	_init_.Initialize()
 
@@ -467,7 +491,7 @@ func NewComposerUserWorkloadsConfigMap(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/composer_user_workloads_config_map google_composer_user_workloads_config_map} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/composer_user_workloads_config_map google_composer_user_workloads_config_map} Resource.
 func NewComposerUserWorkloadsConfigMap_Override(c ComposerUserWorkloadsConfigMap, scope constructs.Construct, id *string, config *ComposerUserWorkloadsConfigMapConfig) {
 	_init_.Initialize()
 
@@ -507,6 +531,17 @@ func (j *jsiiProxy_ComposerUserWorkloadsConfigMap)SetData(val *map[string]*strin
 	_jsii_.Set(
 		j,
 		"data",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComposerUserWorkloadsConfigMap)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -980,6 +1015,14 @@ func (c *jsiiProxy_ComposerUserWorkloadsConfigMap) ResetData() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetData",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComposerUserWorkloadsConfigMap) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }

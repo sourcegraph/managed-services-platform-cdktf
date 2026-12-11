@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/networksecuritysecurityprofile/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_security_profile google_network_security_security_profile}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_security_security_profile google_network_security_security_profile}.
 type NetworkSecuritySecurityProfile interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -29,6 +29,9 @@ type NetworkSecuritySecurityProfile interface {
 	CustomInterceptProfileInput() *NetworkSecuritySecurityProfileCustomInterceptProfile
 	CustomMirroringProfile() NetworkSecuritySecurityProfileCustomMirroringProfileOutputReference
 	CustomMirroringProfileInput() *NetworkSecuritySecurityProfileCustomMirroringProfile
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -95,6 +98,8 @@ type NetworkSecuritySecurityProfile interface {
 	UpdateTime() *string
 	UrlFilteringProfile() NetworkSecuritySecurityProfileUrlFilteringProfileOutputReference
 	UrlFilteringProfileInput() *NetworkSecuritySecurityProfileUrlFilteringProfile
+	WildfireAnalysisProfile() NetworkSecuritySecurityProfileWildfireAnalysisProfileOutputReference
+	WildfireAnalysisProfileInput() *NetworkSecuritySecurityProfileWildfireAnalysisProfile
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -143,8 +148,10 @@ type NetworkSecuritySecurityProfile interface {
 	PutThreatPreventionProfile(value *NetworkSecuritySecurityProfileThreatPreventionProfile)
 	PutTimeouts(value *NetworkSecuritySecurityProfileTimeouts)
 	PutUrlFilteringProfile(value *NetworkSecuritySecurityProfileUrlFilteringProfile)
+	PutWildfireAnalysisProfile(value *NetworkSecuritySecurityProfileWildfireAnalysisProfile)
 	ResetCustomInterceptProfile()
 	ResetCustomMirroringProfile()
+	ResetDeletionPolicy()
 	ResetDescription()
 	ResetId()
 	ResetLabels()
@@ -156,6 +163,7 @@ type NetworkSecuritySecurityProfile interface {
 	ResetThreatPreventionProfile()
 	ResetTimeouts()
 	ResetUrlFilteringProfile()
+	ResetWildfireAnalysisProfile()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -259,6 +267,26 @@ func (j *jsiiProxy_NetworkSecuritySecurityProfile) CustomMirroringProfileInput()
 	_jsii_.Get(
 		j,
 		"customMirroringProfileInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecuritySecurityProfile) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NetworkSecuritySecurityProfile) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -634,8 +662,28 @@ func (j *jsiiProxy_NetworkSecuritySecurityProfile) UrlFilteringProfileInput() *N
 	return returns
 }
 
+func (j *jsiiProxy_NetworkSecuritySecurityProfile) WildfireAnalysisProfile() NetworkSecuritySecurityProfileWildfireAnalysisProfileOutputReference {
+	var returns NetworkSecuritySecurityProfileWildfireAnalysisProfileOutputReference
+	_jsii_.Get(
+		j,
+		"wildfireAnalysisProfile",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_security_profile google_network_security_security_profile} Resource.
+func (j *jsiiProxy_NetworkSecuritySecurityProfile) WildfireAnalysisProfileInput() *NetworkSecuritySecurityProfileWildfireAnalysisProfile {
+	var returns *NetworkSecuritySecurityProfileWildfireAnalysisProfile
+	_jsii_.Get(
+		j,
+		"wildfireAnalysisProfileInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_security_security_profile google_network_security_security_profile} Resource.
 func NewNetworkSecuritySecurityProfile(scope constructs.Construct, id *string, config *NetworkSecuritySecurityProfileConfig) NetworkSecuritySecurityProfile {
 	_init_.Initialize()
 
@@ -653,7 +701,7 @@ func NewNetworkSecuritySecurityProfile(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/network_security_security_profile google_network_security_security_profile} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_security_security_profile google_network_security_security_profile} Resource.
 func NewNetworkSecuritySecurityProfile_Override(n NetworkSecuritySecurityProfile, scope constructs.Construct, id *string, config *NetworkSecuritySecurityProfileConfig) {
 	_init_.Initialize()
 
@@ -682,6 +730,17 @@ func (j *jsiiProxy_NetworkSecuritySecurityProfile)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NetworkSecuritySecurityProfile)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -1217,6 +1276,17 @@ func (n *jsiiProxy_NetworkSecuritySecurityProfile) PutUrlFilteringProfile(value 
 	)
 }
 
+func (n *jsiiProxy_NetworkSecuritySecurityProfile) PutWildfireAnalysisProfile(value *NetworkSecuritySecurityProfileWildfireAnalysisProfile) {
+	if err := n.validatePutWildfireAnalysisProfileParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"putWildfireAnalysisProfile",
+		[]interface{}{value},
+	)
+}
+
 func (n *jsiiProxy_NetworkSecuritySecurityProfile) ResetCustomInterceptProfile() {
 	_jsii_.InvokeVoid(
 		n,
@@ -1229,6 +1299,14 @@ func (n *jsiiProxy_NetworkSecuritySecurityProfile) ResetCustomMirroringProfile()
 	_jsii_.InvokeVoid(
 		n,
 		"resetCustomMirroringProfile",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkSecuritySecurityProfile) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetDeletionPolicy",
 		nil, // no parameters
 	)
 }
@@ -1301,6 +1379,14 @@ func (n *jsiiProxy_NetworkSecuritySecurityProfile) ResetUrlFilteringProfile() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetUrlFilteringProfile",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NetworkSecuritySecurityProfile) ResetWildfireAnalysisProfile() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetWildfireAnalysisProfile",
 		nil, // no parameters
 	)
 }

@@ -21,6 +21,7 @@ type DataGooglePubsubSubscriptionMessageTransformsOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	Compression() DataGooglePubsubSubscriptionMessageTransformsCompressionList
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -104,6 +105,16 @@ func (j *jsiiProxy_DataGooglePubsubSubscriptionMessageTransformsOutputReference)
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGooglePubsubSubscriptionMessageTransformsOutputReference) Compression() DataGooglePubsubSubscriptionMessageTransformsCompressionList {
+	var returns DataGooglePubsubSubscriptionMessageTransformsCompressionList
+	_jsii_.Get(
+		j,
+		"compression",
 		&returns,
 	)
 	return returns

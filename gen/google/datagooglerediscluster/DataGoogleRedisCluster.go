@@ -9,9 +9,10 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/datagooglerediscluster/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/redis_cluster google_redis_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/redis_cluster google_redis_cluster}.
 type DataGoogleRedisCluster interface {
 	cdktf.TerraformDataSource
+	AclPolicy() *string
 	AuthorizationMode() *string
 	AutomatedBackupConfig() DataGoogleRedisClusterAutomatedBackupConfigList
 	AvailableMaintenanceVersions() *[]*string
@@ -26,6 +27,7 @@ type DataGoogleRedisCluster interface {
 	SetCount(val interface{})
 	CreateTime() *string
 	CrossClusterReplicationConfig() DataGoogleRedisClusterCrossClusterReplicationConfigList
+	DeletionPolicy() *string
 	DeletionProtectionEnabled() cdktf.IResolvable
 	// Experimental.
 	DependsOn() *[]*string
@@ -46,6 +48,7 @@ type DataGoogleRedisCluster interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IsAclPolicyInSync() cdktf.IResolvable
 	KmsKey() *string
 	Labels() cdktf.StringMap
 	// Experimental.
@@ -148,6 +151,16 @@ type jsiiProxy_DataGoogleRedisCluster struct {
 	internal.Type__cdktfTerraformDataSource
 }
 
+func (j *jsiiProxy_DataGoogleRedisCluster) AclPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"aclPolicy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleRedisCluster) AuthorizationMode() *string {
 	var returns *string
 	_jsii_.Get(
@@ -233,6 +246,16 @@ func (j *jsiiProxy_DataGoogleRedisCluster) CrossClusterReplicationConfig() DataG
 	_jsii_.Get(
 		j,
 		"crossClusterReplicationConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleRedisCluster) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
 		&returns,
 	)
 	return returns
@@ -343,6 +366,16 @@ func (j *jsiiProxy_DataGoogleRedisCluster) IdInput() *string {
 	_jsii_.Get(
 		j,
 		"idInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleRedisCluster) IsAclPolicyInSync() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"isAclPolicyInSync",
 		&returns,
 	)
 	return returns
@@ -729,7 +762,7 @@ func (j *jsiiProxy_DataGoogleRedisCluster) ZoneDistributionConfig() DataGoogleRe
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/redis_cluster google_redis_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/redis_cluster google_redis_cluster} Data Source.
 func NewDataGoogleRedisCluster(scope constructs.Construct, id *string, config *DataGoogleRedisClusterConfig) DataGoogleRedisCluster {
 	_init_.Initialize()
 
@@ -747,7 +780,7 @@ func NewDataGoogleRedisCluster(scope constructs.Construct, id *string, config *D
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/data-sources/redis_cluster google_redis_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/redis_cluster google_redis_cluster} Data Source.
 func NewDataGoogleRedisCluster_Override(d DataGoogleRedisCluster, scope constructs.Construct, id *string, config *DataGoogleRedisClusterConfig) {
 	_init_.Initialize()
 

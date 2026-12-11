@@ -26,7 +26,7 @@ type ComputeInterconnectConfig struct {
 	//   - PARTNER: A partner-managed interconnection shared between customers though a partner.
 	//   - DEDICATED: A dedicated physical interconnection with the customer. Possible values: ["DEDICATED", "PARTNER", "IT_PRIVATE"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#interconnect_type ComputeInterconnect#interconnect_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#interconnect_type ComputeInterconnect#interconnect_type}
 	InterconnectType *string `field:"required" json:"interconnectType" yaml:"interconnectType"`
 	// Type of link requested.
 	//
@@ -36,11 +36,13 @@ type ComputeInterconnectConfig struct {
 	//   - LINK_TYPE_ETHERNET_100G_LR: A 100G Ethernet with LR optics.
 	//   - LINK_TYPE_ETHERNET_400G_LR4: A 400G Ethernet with LR4 optics Possible values: ["LINK_TYPE_ETHERNET_10G_LR", "LINK_TYPE_ETHERNET_100G_LR", "LINK_TYPE_ETHERNET_400G_LR4"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#link_type ComputeInterconnect#link_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#link_type ComputeInterconnect#link_type}
 	LinkType *string `field:"required" json:"linkType" yaml:"linkType"`
-	// URL of the InterconnectLocation object that represents where this connection is to be provisioned. Specifies the location inside Google's Networks.
+	// URL of the InterconnectLocation object that represents where this connection is requested to be provisioned.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#location ComputeInterconnect#location}
+	// Specifies the location inside Google's Networks.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#location ComputeInterconnect#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
 	// Name of the resource.
 	//
@@ -50,32 +52,52 @@ type ComputeInterconnectConfig struct {
 	// character must be a lowercase letter, and all following characters must be a dash,
 	// lowercase letter, or digit, except the last character, which cannot be a dash.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#name ComputeInterconnect#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#name ComputeInterconnect#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Target number of physical links in the link bundle, as requested by the customer.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#requested_link_count ComputeInterconnect#requested_link_count}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#requested_link_count ComputeInterconnect#requested_link_count}
 	RequestedLinkCount *float64 `field:"required" json:"requestedLinkCount" yaml:"requestedLinkCount"`
+	// Enable or disable the Application Aware Interconnect(AAI) feature on this interconnect.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#aai_enabled ComputeInterconnect#aai_enabled}
+	AaiEnabled interface{} `field:"optional" json:"aaiEnabled" yaml:"aaiEnabled"`
 	// Administrative status of the interconnect.
 	//
 	// When this is set to true, the Interconnect is
 	// functional and can carry traffic. When set to false, no packets can be carried over the
 	// interconnect and no BGP routes are exchanged over it. By default, the status is set to true.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#admin_enabled ComputeInterconnect#admin_enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#admin_enabled ComputeInterconnect#admin_enabled}
 	AdminEnabled interface{} `field:"optional" json:"adminEnabled" yaml:"adminEnabled"`
+	// application_aware_interconnect block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#application_aware_interconnect ComputeInterconnect#application_aware_interconnect}
+	ApplicationAwareInterconnect *ComputeInterconnectApplicationAwareInterconnect `field:"optional" json:"applicationAwareInterconnect" yaml:"applicationAwareInterconnect"`
 	// Customer name, to put in the Letter of Authorization as the party authorized to request a crossconnect.
 	//
 	// This field is required for Dedicated and Partner Interconnect, should not be specified
 	// for cross-cloud interconnect.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#customer_name ComputeInterconnect#customer_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#customer_name ComputeInterconnect#customer_name}
 	CustomerName *string `field:"optional" json:"customerName" yaml:"customerName"`
+	// Whether Terraform will be prevented from destroying the instance.
+	//
+	// Defaults to "DELETE".
+	// When a 'terraform destroy' or 'terraform apply' would delete the instance,
+	// the command will fail if this field is set to "PREVENT" in Terraform state.
+	// When set to "ABANDON", the command will remove the resource from Terraform
+	// management without updating or deleting the resource in the API.
+	// When set to "DELETE", deleting the resource is allowed.
+	//
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#deletion_policy ComputeInterconnect#deletion_policy}
+	DeletionPolicy *string `field:"optional" json:"deletionPolicy" yaml:"deletionPolicy"`
 	// An optional description of this resource. Provide this property when you create the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#description ComputeInterconnect#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#description ComputeInterconnect#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#id ComputeInterconnect#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#id ComputeInterconnect#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -89,15 +111,15 @@ type ComputeInterconnectConfig struct {
 	// **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 	// Please refer to the field 'effective_labels' for all of the labels present on the resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#labels ComputeInterconnect#labels}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#labels ComputeInterconnect#labels}
 	Labels *map[string]*string `field:"optional" json:"labels" yaml:"labels"`
 	// macsec block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#macsec ComputeInterconnect#macsec}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#macsec ComputeInterconnect#macsec}
 	Macsec *ComputeInterconnectMacsec `field:"optional" json:"macsec" yaml:"macsec"`
 	// Enable or disable MACsec on this Interconnect connection. MACsec enablement fails if the MACsec object is not specified.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#macsec_enabled ComputeInterconnect#macsec_enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#macsec_enabled ComputeInterconnect#macsec_enabled}
 	MacsecEnabled interface{} `field:"optional" json:"macsecEnabled" yaml:"macsecEnabled"`
 	// Email address to contact the customer NOC for operations and maintenance notifications regarding this Interconnect.
 	//
@@ -106,20 +128,20 @@ type ComputeInterconnectConfig struct {
 	// This field is required for users who sign up for Cloud Interconnect using workforce identity
 	// federation.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#noc_contact_email ComputeInterconnect#noc_contact_email}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#noc_contact_email ComputeInterconnect#noc_contact_email}
 	NocContactEmail *string `field:"optional" json:"nocContactEmail" yaml:"nocContactEmail"`
 	// params block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#params ComputeInterconnect#params}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#params ComputeInterconnect#params}
 	Params *ComputeInterconnectParams `field:"optional" json:"params" yaml:"params"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#project ComputeInterconnect#project}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#project ComputeInterconnect#project}.
 	Project *string `field:"optional" json:"project" yaml:"project"`
 	// Indicates that this is a Cross-Cloud Interconnect.
 	//
 	// This field specifies the location outside
 	// of Google's network that the interconnect is connected to.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#remote_location ComputeInterconnect#remote_location}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#remote_location ComputeInterconnect#remote_location}
 	RemoteLocation *string `field:"optional" json:"remoteLocation" yaml:"remoteLocation"`
 	// List of features to request for this Interconnect connection.
 	//
@@ -128,13 +150,13 @@ type ComputeInterconnectConfig struct {
 	// - 'IF_MACSEC': Provisions the connection on hardware ports that support MACsec (Media Access Control Security). If not specified, the system may allocate non-MACsec capable ports if available.
 	// - 'IF_L2_FORWARDING': Provisions the connection for Layer 2 (L2) traffic forwarding. If not specified, the connection defaults to Layer 3 (L3) traffic forwarding.
 	// - 'IF_CROSS_SITE_NETWORK': Provisions the connection exclusively for Cross-Site Networking.
-	// Note: 'MACSEC' is a legacy value for compatibility reasons and has the same effect as 'IF_MACSEC'. 'IF_MACSEC' is preferred. Possible values: ["MACSEC", "CROSS_SITE_NETWORK", "IF_MACSEC", "IF_L2_FORWARDING"]
+	//       Note: 'MACSEC' is a legacy value for compatibility reasons. 'IF_MACSEC' should be used. Choosing 'MACSEC' can result in allocation of non-MACsec capable ports, if available. Possible values: ["MACSEC", "CROSS_SITE_NETWORK", "IF_MACSEC", "IF_L2_FORWARDING"]
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#requested_features ComputeInterconnect#requested_features}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#requested_features ComputeInterconnect#requested_features}
 	RequestedFeatures *[]*string `field:"optional" json:"requestedFeatures" yaml:"requestedFeatures"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_interconnect#timeouts ComputeInterconnect#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_interconnect#timeouts ComputeInterconnect#timeouts}
 	Timeouts *ComputeInterconnectTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

@@ -9,7 +9,7 @@ import (
 	"github.com/sourcegraph/managed-services-platform-cdktf/gen/google/computenetworkendpoint/internal"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_network_endpoint google_compute_network_endpoint}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_endpoint google_compute_network_endpoint}.
 type ComputeNetworkEndpoint interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -24,6 +24,9 @@ type ComputeNetworkEndpoint interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	DeletionPolicy() *string
+	SetDeletionPolicy(val *string)
+	DeletionPolicyInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -45,6 +48,9 @@ type ComputeNetworkEndpoint interface {
 	IpAddress() *string
 	SetIpAddress(val *string)
 	IpAddressInput() *string
+	Ipv6Address() *string
+	SetIpv6Address(val *string)
+	Ipv6AddressInput() *string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -125,8 +131,11 @@ type ComputeNetworkEndpoint interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutTimeouts(value *ComputeNetworkEndpointTimeouts)
+	ResetDeletionPolicy()
 	ResetId()
 	ResetInstance()
+	ResetIpAddress()
+	ResetIpv6Address()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -187,6 +196,26 @@ func (j *jsiiProxy_ComputeNetworkEndpoint) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint) DeletionPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint) DeletionPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deletionPolicyInput",
 		&returns,
 	)
 	return returns
@@ -287,6 +316,26 @@ func (j *jsiiProxy_ComputeNetworkEndpoint) IpAddressInput() *string {
 	_jsii_.Get(
 		j,
 		"ipAddressInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint) Ipv6Address() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"ipv6Address",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint) Ipv6AddressInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"ipv6AddressInput",
 		&returns,
 	)
 	return returns
@@ -473,7 +522,7 @@ func (j *jsiiProxy_ComputeNetworkEndpoint) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_network_endpoint google_compute_network_endpoint} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_endpoint google_compute_network_endpoint} Resource.
 func NewComputeNetworkEndpoint(scope constructs.Construct, id *string, config *ComputeNetworkEndpointConfig) ComputeNetworkEndpoint {
 	_init_.Initialize()
 
@@ -491,7 +540,7 @@ func NewComputeNetworkEndpoint(scope constructs.Construct, id *string, config *C
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/compute_network_endpoint google_compute_network_endpoint} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_endpoint google_compute_network_endpoint} Resource.
 func NewComputeNetworkEndpoint_Override(c ComputeNetworkEndpoint, scope constructs.Construct, id *string, config *ComputeNetworkEndpointConfig) {
 	_init_.Initialize()
 
@@ -520,6 +569,17 @@ func (j *jsiiProxy_ComputeNetworkEndpoint)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint)SetDeletionPolicy(val *string) {
+	if err := j.validateSetDeletionPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deletionPolicy",
 		val,
 	)
 }
@@ -569,6 +629,17 @@ func (j *jsiiProxy_ComputeNetworkEndpoint)SetIpAddress(val *string) {
 	_jsii_.Set(
 		j,
 		"ipAddress",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeNetworkEndpoint)SetIpv6Address(val *string) {
+	if err := j.validateSetIpv6AddressParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ipv6Address",
 		val,
 	)
 }
@@ -1011,6 +1082,14 @@ func (c *jsiiProxy_ComputeNetworkEndpoint) PutTimeouts(value *ComputeNetworkEndp
 	)
 }
 
+func (c *jsiiProxy_ComputeNetworkEndpoint) ResetDeletionPolicy() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetDeletionPolicy",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeNetworkEndpoint) ResetId() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1023,6 +1102,22 @@ func (c *jsiiProxy_ComputeNetworkEndpoint) ResetInstance() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetInstance",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeNetworkEndpoint) ResetIpAddress() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetIpAddress",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeNetworkEndpoint) ResetIpv6Address() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetIpv6Address",
 		nil, // no parameters
 	)
 }

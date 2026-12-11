@@ -39,6 +39,7 @@ type DataGoogleCloudRunV2ServiceTemplateOutputReference interface {
 	MaxInstanceRequestConcurrency() *float64
 	NodeSelector() DataGoogleCloudRunV2ServiceTemplateNodeSelectorList
 	Revision() *string
+	Sandboxes() DataGoogleCloudRunV2ServiceTemplateSandboxesList
 	Scaling() DataGoogleCloudRunV2ServiceTemplateScalingList
 	ServiceAccount() *string
 	SessionAffinity() cdktf.IResolvable
@@ -53,6 +54,7 @@ type DataGoogleCloudRunV2ServiceTemplateOutputReference interface {
 	Timeout() *string
 	Volumes() DataGoogleCloudRunV2ServiceTemplateVolumesList
 	VpcAccess() DataGoogleCloudRunV2ServiceTemplateVpcAccessList
+	WorkloadIdentityConfig() DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -242,6 +244,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateOutputReference) Revision(
 	return returns
 }
 
+func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateOutputReference) Sandboxes() DataGoogleCloudRunV2ServiceTemplateSandboxesList {
+	var returns DataGoogleCloudRunV2ServiceTemplateSandboxesList
+	_jsii_.Get(
+		j,
+		"sandboxes",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateOutputReference) Scaling() DataGoogleCloudRunV2ServiceTemplateScalingList {
 	var returns DataGoogleCloudRunV2ServiceTemplateScalingList
 	_jsii_.Get(
@@ -317,6 +329,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateOutputReference) VpcAccess
 	_jsii_.Get(
 		j,
 		"vpcAccess",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2ServiceTemplateOutputReference) WorkloadIdentityConfig() DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList {
+	var returns DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList
+	_jsii_.Get(
+		j,
+		"workloadIdentityConfig",
 		&returns,
 	)
 	return returns

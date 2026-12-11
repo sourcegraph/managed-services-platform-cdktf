@@ -10,6 +10,9 @@ import (
 
 type CesExampleMessagesChunksImageOutputReference interface {
 	cdktf.ComplexObject
+	AltText() *string
+	SetAltText(val *string)
+	AltTextInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -67,6 +70,7 @@ type CesExampleMessagesChunksImageOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	ResetAltText()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(_context cdktf.IResolveContext) interface{}
@@ -80,6 +84,26 @@ type CesExampleMessagesChunksImageOutputReference interface {
 // The jsii proxy struct for CesExampleMessagesChunksImageOutputReference
 type jsiiProxy_CesExampleMessagesChunksImageOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_CesExampleMessagesChunksImageOutputReference) AltText() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"altText",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesExampleMessagesChunksImageOutputReference) AltTextInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"altTextInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_CesExampleMessagesChunksImageOutputReference) ComplexObjectIndex() interface{} {
@@ -217,6 +241,17 @@ func NewCesExampleMessagesChunksImageOutputReference_Override(c CesExampleMessag
 		"@cdktf/provider-google.cesExample.CesExampleMessagesChunksImageOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CesExampleMessagesChunksImageOutputReference)SetAltText(val *string) {
+	if err := j.validateSetAltTextParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"altText",
+		val,
 	)
 }
 
@@ -481,6 +516,14 @@ func (c *jsiiProxy_CesExampleMessagesChunksImageOutputReference) InterpolationFo
 	)
 
 	return returns
+}
+
+func (c *jsiiProxy_CesExampleMessagesChunksImageOutputReference) ResetAltText() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetAltText",
+		nil, // no parameters
+	)
 }
 
 func (c *jsiiProxy_CesExampleMessagesChunksImageOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {

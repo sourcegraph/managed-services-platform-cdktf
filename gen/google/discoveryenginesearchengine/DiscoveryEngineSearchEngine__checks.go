@@ -402,6 +402,14 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetDataStoreIdsParameter
 	return nil
 }
 
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetDeletionPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetDisableAnalyticsParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -479,6 +487,22 @@ func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetLifecycleParameters(v
 }
 
 func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetLocationParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetModelConfigsParameters(val *map[string]*string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DiscoveryEngineSearchEngine) validateSetProcurementContactEmailsParameters(val *[]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

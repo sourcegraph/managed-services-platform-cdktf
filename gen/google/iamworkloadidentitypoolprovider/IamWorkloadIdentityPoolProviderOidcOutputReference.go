@@ -28,6 +28,9 @@ type IamWorkloadIdentityPoolProviderOidcOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DiscoveryUri() *string
+	SetDiscoveryUri(val *string)
+	DiscoveryUriInput() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() *IamWorkloadIdentityPoolProviderOidc
@@ -71,6 +74,7 @@ type IamWorkloadIdentityPoolProviderOidcOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	ResetAllowedAudiences()
+	ResetDiscoveryUri()
 	ResetJwksJson()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -132,6 +136,26 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) CreationS
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) DiscoveryUri() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"discoveryUri",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) DiscoveryUriInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"discoveryUriInput",
 		&returns,
 	)
 	return returns
@@ -274,6 +298,17 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference)SetComplex
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference)SetDiscoveryUri(val *string) {
+	if err := j.validateSetDiscoveryUriParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"discoveryUri",
 		val,
 	)
 }
@@ -523,6 +558,14 @@ func (i *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) ResetAllo
 	_jsii_.InvokeVoid(
 		i,
 		"resetAllowedAudiences",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) ResetDiscoveryUri() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetDiscoveryUri",
 		nil, // no parameters
 	)
 }

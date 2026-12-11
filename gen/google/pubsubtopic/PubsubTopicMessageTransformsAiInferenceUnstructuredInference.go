@@ -7,7 +7,7 @@ type PubsubTopicMessageTransformsAiInferenceUnstructuredInference struct {
 	// The parameters object is combined with the data field of the Pub/Sub
 	// message to form the inference request.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/7.31.0/docs/resources/pubsub_topic#parameters PubsubTopic#parameters}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_topic#parameters PubsubTopic#parameters}
 	Parameters *map[string]*string `field:"optional" json:"parameters" yaml:"parameters"`
 }
 

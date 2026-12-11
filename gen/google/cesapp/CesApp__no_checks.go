@@ -88,6 +88,10 @@ func (c *jsiiProxy_CesApp) validatePutDefaultChannelProfileParameters(value *Ces
 	return nil
 }
 
+func (c *jsiiProxy_CesApp) validatePutErrorHandlingSettingsParameters(value *CesAppErrorHandlingSettings) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesApp) validatePutEvaluationMetricsThresholdsParameters(value *CesAppEvaluationMetricsThresholds) error {
 	return nil
 }
@@ -113,6 +117,10 @@ func (c *jsiiProxy_CesApp) validatePutTimeZoneSettingsParameters(value *CesAppTi
 }
 
 func (c *jsiiProxy_CesApp) validatePutVariableDeclarationsParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesApp) validatePutVpcScSettingsParameters(value *CesAppVpcScSettings) error {
 	return nil
 }
 
@@ -144,6 +152,10 @@ func (j *jsiiProxy_CesApp) validateSetCountParameters(val interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_CesApp) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_CesApp) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -172,6 +184,10 @@ func (j *jsiiProxy_CesApp) validateSetLocationParameters(val *string) error {
 	return nil
 }
 
+func (j *jsiiProxy_CesApp) validateSetLockedParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CesApp) validateSetMetadataParameters(val *map[string]*string) error {
 	return nil
 }
@@ -189,6 +205,10 @@ func (j *jsiiProxy_CesApp) validateSetProvisionersParameters(val *[]interface{})
 }
 
 func (j *jsiiProxy_CesApp) validateSetRootAgentParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CesApp) validateSetToolExecutionModeParameters(val *string) error {
 	return nil
 }
 

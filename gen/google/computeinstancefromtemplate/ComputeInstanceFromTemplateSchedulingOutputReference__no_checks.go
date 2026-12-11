@@ -60,6 +60,10 @@ func (c *jsiiProxy_ComputeInstanceFromTemplateSchedulingOutputReference) validat
 	return nil
 }
 
+func (c *jsiiProxy_ComputeInstanceFromTemplateSchedulingOutputReference) validatePutPreemptionNoticeDurationParameters(value *ComputeInstanceFromTemplateSchedulingPreemptionNoticeDuration) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceFromTemplateSchedulingOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	return nil
 }
@@ -77,6 +81,10 @@ func (j *jsiiProxy_ComputeInstanceFromTemplateSchedulingOutputReference) validat
 }
 
 func (j *jsiiProxy_ComputeInstanceFromTemplateSchedulingOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeInstanceFromTemplateSchedulingOutputReference) validateSetHostErrorTimeoutSecondsParameters(val *float64) error {
 	return nil
 }
 
