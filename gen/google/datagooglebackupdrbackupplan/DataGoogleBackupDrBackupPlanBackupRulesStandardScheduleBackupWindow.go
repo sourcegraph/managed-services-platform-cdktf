@@ -1,6 +1,0 @@
-package datagooglebackupdrbackupplan
-
-
-type DataGoogleBackupDrBackupPlanBackupRulesStandardScheduleBackupWindow struct {
-}
-

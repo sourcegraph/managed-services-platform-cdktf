@@ -1,6 +1,0 @@
-package datacloudflareaisearchinstances
-
-
-type DataCloudflareAiSearchInstancesResultMetadataSearchForAgents struct {
-}
-

@@ -1,6 +1,0 @@
-package googledeveloperconnectinsightsconfig
-
-
-type GoogleDeveloperConnectInsightsConfigRuntimeConfigsAppHubWorkload struct {
-}
-

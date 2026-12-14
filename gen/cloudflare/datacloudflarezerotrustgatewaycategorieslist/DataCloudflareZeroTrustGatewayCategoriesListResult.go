@@ -1,6 +1,0 @@
-package datacloudflarezerotrustgatewaycategorieslist
-
-
-type DataCloudflareZeroTrustGatewayCategoriesListResult struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarezerotrustdexrules
-
-
-type DataCloudflareZeroTrustDexRulesResultRulesTargetedTestsData struct {
-}
-

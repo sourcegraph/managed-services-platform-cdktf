@@ -1,6 +1,0 @@
-package dataformrepositoryreleaseconfig
-
-
-type DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatus struct {
-}
-

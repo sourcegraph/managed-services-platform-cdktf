@@ -5,6 +5,76 @@ provider:
   source: registry.terraform.io/hashicorp/google
   version: 8.12.0
 
+# Only these resources are generated, to keep the module under Go's 500 MiB
+# module size limit. Each entry is a Go package name that sourcegraph/sourcegraph
+# imports. See AGENTS.md for how to add one.
+resources:
+  - bigquerydataset
+  - bigquerydatasetiammember
+  - bigquerytable
+  - clouddeployautomation
+  - clouddeploycustomtargettype
+  - clouddeploydeliverypipeline
+  - clouddeploytarget
+  - cloudrunv2job
+  - cloudrunv2jobiammember
+  - cloudrunv2service
+  - cloudrunv2serviceiammember
+  - cloudschedulerjob
+  - computebackendservice
+  - computefirewall
+  - computeglobaladdress
+  - computeglobalforwardingrule
+  - computeinstance
+  - computemanagedsslcertificate
+  - computenetwork
+  - computeregionnetworkendpointgroup
+  - computerouter
+  - computerouternat
+  - computesecuritypolicy
+  - computesslcertificate
+  - computesslpolicy
+  - computesubnetwork
+  - computetargethttpproxy
+  - computetargethttpsproxy
+  - computeurlmap
+  - containercluster
+  - containernodepool
+  - datagoogleproject
+  - datagooglesecretmanagersecretversion
+  - datastreamconnectionprofile
+  - datastreamprivateconnection
+  - iapsettings
+  - iapwebbackendserviceiammember
+  - loggingmetric
+  - loggingprojectsink
+  - monitoringalertpolicy
+  - monitoringdashboard
+  - monitoringnotificationchannel
+  - monitoringuptimecheckconfig
+  - privilegedaccessmanagerentitlement
+  - project
+  - projectiamcustomrole
+  - projectiammember
+  - projectservice
+  - pubsubsubscription
+  - pubsubsubscriptioniammember
+  - pubsubtopic
+  - pubsubtopiciammember
+  - redisinstance
+  - secretmanagersecret
+  - secretmanagersecretiammember
+  - secretmanagersecretversion
+  - serviceaccount
+  - serviceaccountiammember
+  - servicenetworkingconnection
+  - sqldatabase
+  - sqldatabaseinstance
+  - sqluser
+  - storagebucket
+  - storagebucketiammember
+  - storagebucketobject
+
 target:
   language: go
   moduleName: github.com/sourcegraph/managed-services-platform-cdktf/gen

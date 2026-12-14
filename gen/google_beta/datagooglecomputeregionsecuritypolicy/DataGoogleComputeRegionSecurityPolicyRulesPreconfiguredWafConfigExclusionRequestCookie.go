@@ -1,6 +1,0 @@
-package datagooglecomputeregionsecuritypolicy
-
-
-type DataGoogleComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie struct {
-}
-

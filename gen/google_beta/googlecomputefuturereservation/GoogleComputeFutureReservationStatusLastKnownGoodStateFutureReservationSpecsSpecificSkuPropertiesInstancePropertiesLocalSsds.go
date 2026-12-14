@@ -1,6 +1,0 @@
-package googlecomputefuturereservation
-
-
-type GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsds struct {
-}
-

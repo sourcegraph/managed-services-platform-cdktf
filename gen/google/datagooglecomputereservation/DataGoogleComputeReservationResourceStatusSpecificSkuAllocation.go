@@ -1,6 +1,0 @@
-package datagooglecomputereservation
-
-
-type DataGoogleComputeReservationResourceStatusSpecificSkuAllocation struct {
-}
-

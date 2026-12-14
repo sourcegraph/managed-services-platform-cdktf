@@ -1,6 +1,0 @@
-package datagooglestoragecontrolorganizationintelligenceconfig
-
-
-type DataGoogleStorageControlOrganizationIntelligenceConfigFilterIncludedCloudStorageBuckets struct {
-}
-

@@ -1,6 +1,0 @@
-package datalosspreventioncontentpolicy
-
-
-type DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType struct {
-}
-

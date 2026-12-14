@@ -1,6 +1,0 @@
-package datacloudflareapishieldoperations
-
-
-type DataCloudflareApiShieldOperationsResultFeaturesSchemaInfoActiveSchema struct {
-}
-

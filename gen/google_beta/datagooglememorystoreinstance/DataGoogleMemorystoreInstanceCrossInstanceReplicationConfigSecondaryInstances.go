@@ -1,6 +1,0 @@
-package datagooglememorystoreinstance
-
-
-type DataGoogleMemorystoreInstanceCrossInstanceReplicationConfigSecondaryInstances struct {
-}
-

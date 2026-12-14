@@ -1,6 +1,0 @@
-package datagooglealloydbsupporteddatabaseflags
-
-
-type DataGoogleAlloydbSupportedDatabaseFlagsSupportedDatabaseFlagsStringRestrictions struct {
-}
-

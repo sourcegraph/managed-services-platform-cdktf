@@ -1,6 +1,0 @@
-package datacloudflareconnectivitydirectoryservice
-
-
-type DataCloudflareConnectivityDirectoryServiceHostNetwork struct {
-}
-

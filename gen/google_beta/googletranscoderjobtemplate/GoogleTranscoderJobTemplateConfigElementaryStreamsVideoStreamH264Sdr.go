@@ -1,6 +1,0 @@
-package googletranscoderjobtemplate
-
-
-type GoogleTranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr struct {
-}
-

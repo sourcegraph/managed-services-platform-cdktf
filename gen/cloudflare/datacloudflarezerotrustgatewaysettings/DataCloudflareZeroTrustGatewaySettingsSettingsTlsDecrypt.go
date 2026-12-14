@@ -1,6 +1,0 @@
-package datacloudflarezerotrustgatewaysettings
-
-
-type DataCloudflareZeroTrustGatewaySettingsSettingsTlsDecrypt struct {
-}
-

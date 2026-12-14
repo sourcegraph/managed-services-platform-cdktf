@@ -1,6 +1,0 @@
-package googlegkeonprembaremetaladmincluster
-
-
-type GoogleGkeonpremBareMetalAdminClusterValidationCheckStatusResult struct {
-}
-

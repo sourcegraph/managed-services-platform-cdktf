@@ -1,6 +1,0 @@
-package googlecomputereservation
-
-
-type GoogleComputeReservationResourceStatusReservationMaintenanceUpcomingGroupMaintenance struct {
-}
-

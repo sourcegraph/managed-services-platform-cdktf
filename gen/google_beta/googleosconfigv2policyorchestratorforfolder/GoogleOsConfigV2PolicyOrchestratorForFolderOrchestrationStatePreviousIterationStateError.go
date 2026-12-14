@@ -1,6 +1,0 @@
-package googleosconfigv2policyorchestratorforfolder
-
-
-type GoogleOsConfigV2PolicyOrchestratorForFolderOrchestrationStatePreviousIterationStateError struct {
-}
-

@@ -1,6 +1,0 @@
-package dataproccluster
-
-
-type DataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessidentityprovider
-
-
-type DataCloudflareZeroTrustAccessIdentityProviderConfigA struct {
-}
-

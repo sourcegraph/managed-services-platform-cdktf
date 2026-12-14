@@ -1,6 +1,0 @@
-package datalosspreventioninspecttemplate
-
-
-type DataLossPreventionInspectTemplateInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside struct {
-}
-

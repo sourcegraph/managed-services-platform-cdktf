@@ -1,6 +1,0 @@
-package datagooglestoragebucket
-
-
-type DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig struct {
-}
-

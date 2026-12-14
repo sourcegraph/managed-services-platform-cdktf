@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessgroups
-
-
-type DataCloudflareZeroTrustAccessGroupsResultRequireEmailListStruct struct {
-}
-

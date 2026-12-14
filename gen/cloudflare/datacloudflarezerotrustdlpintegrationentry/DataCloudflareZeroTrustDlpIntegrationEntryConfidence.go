@@ -1,6 +1,0 @@
-package datacloudflarezerotrustdlpintegrationentry
-
-
-type DataCloudflareZeroTrustDlpIntegrationEntryConfidence struct {
-}
-

@@ -1,6 +1,0 @@
-package datagoogleoracledatabasecloudvmcluster
-
-
-type DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptions struct {
-}
-

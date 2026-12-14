@@ -1,6 +1,0 @@
-package googlecomputeinstancefrommachineimage
-
-
-type GoogleComputeInstanceFromMachineImageBootDiskInitializeParamsSourceImageEncryptionKey struct {
-}
-

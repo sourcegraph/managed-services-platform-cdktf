@@ -1,6 +1,0 @@
-package googlefirebaseapphostingdomain
-
-
-type GoogleFirebaseAppHostingDomainCustomDomainStatusRequiredDnsUpdatesDesiredCheckError struct {
-}
-

@@ -1,6 +1,0 @@
-package datagooglecomputeregionbackendservice
-
-
-type DataGoogleComputeRegionBackendServiceTlsSettingsSubjectAltNames struct {
-}
-

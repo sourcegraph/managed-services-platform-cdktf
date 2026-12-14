@@ -1,6 +1,0 @@
-package designcenterapplication
-
-
-type DesignCenterApplicationDeploymentMetadataComponentOutputParametersParameters struct {
-}
-

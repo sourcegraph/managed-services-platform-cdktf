@@ -1,6 +1,0 @@
-package datalosspreventiondeidentifytemplate
-
-
-type DataLossPreventionDeidentifyTemplateDeidentifyConfigRecordTransformationsFieldTransformationsInfoTypeTransformationsTransformationsPrimitiveTransformationRedactConfig struct {
-}
-

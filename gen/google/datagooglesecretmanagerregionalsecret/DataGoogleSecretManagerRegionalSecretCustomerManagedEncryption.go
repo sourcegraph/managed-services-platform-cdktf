@@ -1,6 +1,0 @@
-package datagooglesecretmanagerregionalsecret
-
-
-type DataGoogleSecretManagerRegionalSecretCustomerManagedEncryption struct {
-}
-

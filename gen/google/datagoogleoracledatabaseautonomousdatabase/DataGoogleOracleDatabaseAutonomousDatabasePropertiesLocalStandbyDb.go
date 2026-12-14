@@ -1,6 +1,0 @@
-package datagoogleoracledatabaseautonomousdatabase
-
-
-type DataGoogleOracleDatabaseAutonomousDatabasePropertiesLocalStandbyDb struct {
-}
-

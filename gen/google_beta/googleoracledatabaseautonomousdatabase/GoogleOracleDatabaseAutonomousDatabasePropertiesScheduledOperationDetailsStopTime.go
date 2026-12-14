@@ -1,6 +1,0 @@
-package googleoracledatabaseautonomousdatabase
-
-
-type GoogleOracleDatabaseAutonomousDatabasePropertiesScheduledOperationDetailsStopTime struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarecertificatepacks
-
-
-type DataCloudflareCertificatePacksResultCertificatesGeoRestrictions struct {
-}
-

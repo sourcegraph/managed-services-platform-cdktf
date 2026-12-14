@@ -1,6 +1,0 @@
-package dialogflowcxtestcase
-
-
-type DialogflowCxTestCaseLastTestResultConversationTurnsVirtualAgentOutputStatus struct {
-}
-

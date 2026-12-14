@@ -1,6 +1,0 @@
-package migrationcenterreport
-
-
-type MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsSoleTenantFindingNodeAllocationsNode struct {
-}
-

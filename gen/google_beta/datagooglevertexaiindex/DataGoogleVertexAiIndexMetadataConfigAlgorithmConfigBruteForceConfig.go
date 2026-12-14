@@ -1,6 +1,0 @@
-package datagooglevertexaiindex
-
-
-type DataGoogleVertexAiIndexMetadataConfigAlgorithmConfigBruteForceConfig struct {
-}
-

@@ -17,3 +17,5 @@ mise install
 make install
 make $module_name # e.g. 'make nobl9' or 'make google google_beta'
 ```
+
+`google`, `google_beta`, and `cloudflare` generate only the resources listed under `resources` in their config, because the full providers exceed Go's 500 MiB module size limit. [AGENTS.md](./AGENTS.md) describes how to add a resource, upgrade a provider, and pin the result in sourcegraph/sourcegraph.

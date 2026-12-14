@@ -1,6 +1,0 @@
-package oracledatabasegoldengatedeployment
-
-
-type OracleDatabaseGoldengateDeploymentPropertiesOggDataGroupRolesMapping struct {
-}
-

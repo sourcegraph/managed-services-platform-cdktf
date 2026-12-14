@@ -1,6 +1,0 @@
-package googlecontainercluster
-
-
-type GoogleContainerClusterClusterAutoscalingAutoProvisioningDefaultsManagementUpgradeOptions struct {
-}
-

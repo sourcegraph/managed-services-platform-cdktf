@@ -1,6 +1,0 @@
-package datagooglecontainercluster
-
-
-type DataGoogleContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod struct {
-}
-

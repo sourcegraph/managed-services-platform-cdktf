@@ -1,6 +1,0 @@
-package computeglobalvmextensionpolicy
-
-
-type ComputeGlobalVmExtensionPolicyRolloutOperationRolloutStatusCurrentRolloutsLocationRolloutStatus struct {
-}
-

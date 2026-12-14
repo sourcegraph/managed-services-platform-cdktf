@@ -1,6 +1,0 @@
-package datagooglecomputeregioninstancegroupmanager
-
-
-type DataGoogleComputeRegionInstanceGroupManagerStatusVersionTarget struct {
-}
-

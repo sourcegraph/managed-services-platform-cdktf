@@ -1,6 +1,0 @@
-package datacloudflarezerotrustdevicecustomprofile
-
-
-type DataCloudflareZeroTrustDeviceCustomProfileTargetTests struct {
-}
-

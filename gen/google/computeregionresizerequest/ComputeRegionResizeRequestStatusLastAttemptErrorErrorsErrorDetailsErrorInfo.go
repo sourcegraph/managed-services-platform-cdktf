@@ -1,6 +1,0 @@
-package computeregionresizerequest
-
-
-type ComputeRegionResizeRequestStatusLastAttemptErrorErrorsErrorDetailsErrorInfo struct {
-}
-

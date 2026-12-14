@@ -1,6 +1,0 @@
-package datacloudflarepagesproject
-
-
-type DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindings struct {
-}
-

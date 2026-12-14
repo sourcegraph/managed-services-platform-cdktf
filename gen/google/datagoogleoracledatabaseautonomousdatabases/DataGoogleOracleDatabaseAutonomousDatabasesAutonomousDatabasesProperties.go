@@ -1,6 +1,0 @@
-package datagoogleoracledatabaseautonomousdatabases
-
-
-type DataGoogleOracleDatabaseAutonomousDatabasesAutonomousDatabasesProperties struct {
-}
-

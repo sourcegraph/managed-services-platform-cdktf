@@ -1,6 +1,0 @@
-package datagooglecomputebackendservice
-
-
-type DataGoogleComputeBackendServiceDynamicForwardingIpPortSelection struct {
-}
-

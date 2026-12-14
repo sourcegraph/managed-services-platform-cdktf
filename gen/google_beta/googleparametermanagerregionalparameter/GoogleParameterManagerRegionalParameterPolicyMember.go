@@ -1,6 +1,0 @@
-package googleparametermanagerregionalparameter
-
-
-type GoogleParameterManagerRegionalParameterPolicyMember struct {
-}
-

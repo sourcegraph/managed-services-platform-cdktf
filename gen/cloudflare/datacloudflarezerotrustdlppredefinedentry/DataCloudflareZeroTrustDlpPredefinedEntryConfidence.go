@@ -1,6 +1,0 @@
-package datacloudflarezerotrustdlppredefinedentry
-
-
-type DataCloudflareZeroTrustDlpPredefinedEntryConfidence struct {
-}
-

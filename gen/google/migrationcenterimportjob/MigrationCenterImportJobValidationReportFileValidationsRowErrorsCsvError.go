@@ -1,6 +1,0 @@
-package migrationcenterimportjob
-
-
-type MigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvError struct {
-}
-

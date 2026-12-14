@@ -1,6 +1,0 @@
-package googledialogflowcxpage
-
-
-type GoogleDialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesEndInteraction struct {
-}
-

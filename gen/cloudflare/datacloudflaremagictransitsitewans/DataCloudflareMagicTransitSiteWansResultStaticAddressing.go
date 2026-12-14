@@ -1,6 +1,0 @@
-package datacloudflaremagictransitsitewans
-
-
-type DataCloudflareMagicTransitSiteWansResultStaticAddressing struct {
-}
-

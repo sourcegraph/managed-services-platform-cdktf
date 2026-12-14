@@ -1,6 +1,0 @@
-package googlecesappversion
-
-
-type GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPoints struct {
-}
-

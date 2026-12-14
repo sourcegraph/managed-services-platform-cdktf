@@ -1,6 +1,0 @@
-package googlecomputeinstancefrommachineimage
-
-
-type GoogleComputeInstanceFromMachineImageBootDiskInitializeParams struct {
-}
-

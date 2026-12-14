@@ -1,6 +1,0 @@
-package datagooglegkehubfeature
-
-
-type DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContent struct {
-}
-

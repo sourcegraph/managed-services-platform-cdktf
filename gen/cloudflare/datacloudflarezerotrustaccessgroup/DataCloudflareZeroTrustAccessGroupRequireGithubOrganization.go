@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessgroup
-
-
-type DataCloudflareZeroTrustAccessGroupRequireGithubOrganization struct {
-}
-

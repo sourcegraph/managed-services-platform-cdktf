@@ -1,6 +1,0 @@
-package datagooglediscoveryenginedatastore
-
-
-type DataGoogleDiscoveryEngineDataStoreDocumentProcessingConfigChunkingConfig struct {
-}
-

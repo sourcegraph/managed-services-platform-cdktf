@@ -1,6 +1,0 @@
-package googlecomputefirewallpolicywithrules
-
-
-type GoogleComputeFirewallPolicyWithRulesPredefinedRulesTargetSecureTag struct {
-}
-

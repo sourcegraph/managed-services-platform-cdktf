@@ -1,6 +1,0 @@
-package datagooglestoragecontrolfolderintelligencefindingssummary
-
-
-type DataGoogleStorageControlFolderIntelligenceFindingsSummaryFindingSummariesSummaryDetails struct {
-}
-

@@ -1,3 +1,0 @@
-# `google_service_directory_namespace_iam_member`
-
-Refer to the Terraform Registry for docs: [`google_service_directory_namespace_iam_member`](https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_namespace_iam_member).

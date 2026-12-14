@@ -1,6 +1,0 @@
-package datacloudflareclientcertificates
-
-
-type DataCloudflareClientCertificatesResultCertificateAuthority struct {
-}
-

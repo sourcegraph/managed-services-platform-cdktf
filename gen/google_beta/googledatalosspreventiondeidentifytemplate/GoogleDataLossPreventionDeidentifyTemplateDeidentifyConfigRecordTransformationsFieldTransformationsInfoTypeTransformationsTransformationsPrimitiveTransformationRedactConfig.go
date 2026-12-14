@@ -1,6 +1,0 @@
-package googledatalosspreventiondeidentifytemplate
-
-
-type GoogleDataLossPreventionDeidentifyTemplateDeidentifyConfigRecordTransformationsFieldTransformationsInfoTypeTransformationsTransformationsPrimitiveTransformationRedactConfig struct {
-}
-

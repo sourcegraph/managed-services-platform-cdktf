@@ -1,6 +1,0 @@
-package osconfigv2policyorchestratorfororganization
-
-
-type OsConfigV2PolicyOrchestratorForOrganizationOrchestrationStateCurrentIterationStateError struct {
-}
-

@@ -1,6 +1,0 @@
-package datalosspreventiondiscoveryconfig
-
-
-type DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled struct {
-}
-

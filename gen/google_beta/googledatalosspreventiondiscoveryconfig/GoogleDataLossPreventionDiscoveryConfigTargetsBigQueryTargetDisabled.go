@@ -1,6 +1,0 @@
-package googledatalosspreventiondiscoveryconfig
-
-
-type GoogleDataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled struct {
-}
-

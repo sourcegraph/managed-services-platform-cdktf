@@ -1,6 +1,0 @@
-package googleosconfigv2policyorchestrator
-
-
-type GoogleOsConfigV2PolicyOrchestratorOrchestrationStateCurrentIterationStateErrorDetails struct {
-}
-

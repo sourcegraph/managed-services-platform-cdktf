@@ -1,6 +1,0 @@
-package computeregionresizerequest
-
-
-type ComputeRegionResizeRequestStatusErrorErrorsErrorDetailsQuotaInfo struct {
-}
-
