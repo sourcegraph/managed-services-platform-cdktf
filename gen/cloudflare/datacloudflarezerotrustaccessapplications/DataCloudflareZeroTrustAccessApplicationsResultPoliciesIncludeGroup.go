@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessapplications
-
-
-type DataCloudflareZeroTrustAccessApplicationsResultPoliciesIncludeGroup struct {
-}
-

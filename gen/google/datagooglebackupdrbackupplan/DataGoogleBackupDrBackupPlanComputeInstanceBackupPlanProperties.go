@@ -1,6 +1,0 @@
-package datagooglebackupdrbackupplan
-
-
-type DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanProperties struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccesspolicies
-
-
-type DataCloudflareZeroTrustAccessPoliciesResultIncludeOkta struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccesspolicies
-
-
-type DataCloudflareZeroTrustAccessPoliciesResultIncludeAzureAd struct {
-}
-

@@ -1,6 +1,0 @@
-package datagooglecomputesecuritypolicy
-
-
-type DataGoogleComputeSecurityPolicyRuleHeaderActionRequestHeadersToAdds struct {
-}
-

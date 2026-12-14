@@ -1,6 +1,0 @@
-package memorystoreinstance
-
-
-type MemorystoreInstanceCrossInstanceReplicationConfigMembershipPrimaryInstance struct {
-}
-

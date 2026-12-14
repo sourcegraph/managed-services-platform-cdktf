@@ -1,6 +1,0 @@
-package datacloudflareaccountmembers
-
-
-type DataCloudflareAccountMembersResultRolesPermissionsZoneSettings struct {
-}
-

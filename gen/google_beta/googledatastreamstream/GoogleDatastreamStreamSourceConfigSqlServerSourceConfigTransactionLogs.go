@@ -1,6 +1,0 @@
-package googledatastreamstream
-
-
-type GoogleDatastreamStreamSourceConfigSqlServerSourceConfigTransactionLogs struct {
-}
-

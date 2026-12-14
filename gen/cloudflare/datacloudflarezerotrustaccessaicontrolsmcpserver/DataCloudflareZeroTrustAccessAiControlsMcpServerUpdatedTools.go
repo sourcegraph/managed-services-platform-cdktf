@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessaicontrolsmcpserver
-
-
-type DataCloudflareZeroTrustAccessAiControlsMcpServerUpdatedTools struct {
-}
-

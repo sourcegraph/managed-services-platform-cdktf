@@ -1,6 +1,0 @@
-package googledialogflowcxtestcase
-
-
-type GoogleDialogflowCxTestCaseLastTestResultConversationTurnsVirtualAgentOutputCurrentPage struct {
-}
-

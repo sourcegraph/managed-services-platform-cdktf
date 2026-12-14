@@ -1,6 +1,0 @@
-package datacloudflarezerotrustgatewaypolicy
-
-
-type DataCloudflareZeroTrustGatewayPolicyRuleSettingsPayloadLog struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarezerotrustgatewaypolicies
-
-
-type DataCloudflareZeroTrustGatewayPoliciesResultRuleSettingsForensicCopy struct {
-}
-

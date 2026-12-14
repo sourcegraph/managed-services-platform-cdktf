@@ -1,6 +1,0 @@
-package googlecomputeresizerequest
-
-
-type GoogleComputeResizeRequestStatusErrorErrorsErrorDetailsQuotaInfo struct {
-}
-

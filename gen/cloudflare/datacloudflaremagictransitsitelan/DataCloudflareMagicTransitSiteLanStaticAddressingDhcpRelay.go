@@ -1,6 +1,0 @@
-package datacloudflaremagictransitsitelan
-
-
-type DataCloudflareMagicTransitSiteLanStaticAddressingDhcpRelay struct {
-}
-

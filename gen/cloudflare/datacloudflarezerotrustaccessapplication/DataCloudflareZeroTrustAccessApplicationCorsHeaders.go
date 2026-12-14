@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessapplication
-
-
-type DataCloudflareZeroTrustAccessApplicationCorsHeaders struct {
-}
-

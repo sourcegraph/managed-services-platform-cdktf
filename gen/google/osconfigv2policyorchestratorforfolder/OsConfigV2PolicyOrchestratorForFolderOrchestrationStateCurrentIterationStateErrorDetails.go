@@ -1,6 +1,0 @@
-package osconfigv2policyorchestratorforfolder
-
-
-type OsConfigV2PolicyOrchestratorForFolderOrchestrationStateCurrentIterationStateErrorDetails struct {
-}
-

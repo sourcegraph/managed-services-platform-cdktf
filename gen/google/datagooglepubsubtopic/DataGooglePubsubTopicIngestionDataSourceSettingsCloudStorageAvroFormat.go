@@ -1,6 +1,0 @@
-package datagooglepubsubtopic
-
-
-type DataGooglePubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormat struct {
-}
-

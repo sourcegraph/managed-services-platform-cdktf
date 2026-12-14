@@ -1,6 +1,0 @@
-package datagooglestoragecontrolprojectintelligencefindings
-
-
-type DataGoogleStorageControlProjectIntelligenceFindingsFindingsCrossRegionEgressSpike struct {
-}
-

@@ -1,6 +1,0 @@
-package computenetworkfirewallpolicywithrules
-
-
-type ComputeNetworkFirewallPolicyWithRulesPredefinedRulesMatch struct {
-}
-

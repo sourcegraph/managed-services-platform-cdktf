@@ -1,6 +1,0 @@
-package datacloudflareaisearchinstances
-
-
-type DataCloudflareAiSearchInstancesResultPublicEndpointParamsRateLimit struct {
-}
-

@@ -1,6 +1,0 @@
-package colabschedule
-
-
-type ColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobWorkbenchRuntime struct {
-}
-

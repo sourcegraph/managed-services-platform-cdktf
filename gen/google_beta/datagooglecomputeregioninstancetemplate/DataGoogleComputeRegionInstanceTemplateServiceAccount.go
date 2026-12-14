@@ -1,6 +1,0 @@
-package datagooglecomputeregioninstancetemplate
-
-
-type DataGoogleComputeRegionInstanceTemplateServiceAccount struct {
-}
-

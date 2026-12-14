@@ -1,6 +1,0 @@
-package dialogflowcxflow
-
-
-type DialogflowCxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessagesMixedAudio struct {
-}
-

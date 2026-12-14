@@ -1,6 +1,0 @@
-package datagooglevmwareengineprivatecloud
-
-
-type DataGoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds struct {
-}
-

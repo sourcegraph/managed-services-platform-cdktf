@@ -1,6 +1,0 @@
-package datacloudflarezerotrustgatewaypolicies
-
-
-type DataCloudflareZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversIpv6 struct {
-}
-

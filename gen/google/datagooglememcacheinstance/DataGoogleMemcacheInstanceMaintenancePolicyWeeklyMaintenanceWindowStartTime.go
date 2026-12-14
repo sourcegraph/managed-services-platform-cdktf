@@ -1,6 +1,0 @@
-package datagooglememcacheinstance
-
-
-type DataGoogleMemcacheInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTime struct {
-}
-

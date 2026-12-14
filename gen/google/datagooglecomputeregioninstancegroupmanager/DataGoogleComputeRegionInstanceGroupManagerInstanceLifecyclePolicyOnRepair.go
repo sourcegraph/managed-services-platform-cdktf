@@ -1,6 +1,0 @@
-package datagooglecomputeregioninstancegroupmanager
-
-
-type DataGoogleComputeRegionInstanceGroupManagerInstanceLifecyclePolicyOnRepair struct {
-}
-

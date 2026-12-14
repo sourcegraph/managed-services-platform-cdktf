@@ -1,6 +1,0 @@
-package datagooglegkehubfeature
-
-
-type DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig struct {
-}
-

@@ -1,6 +1,0 @@
-package datagooglelustreinstance
-
-
-type DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflareaisearchinstance
-
-
-type DataCloudflareAiSearchInstancePublicEndpointParamsSearchEndpoint struct {
-}
-

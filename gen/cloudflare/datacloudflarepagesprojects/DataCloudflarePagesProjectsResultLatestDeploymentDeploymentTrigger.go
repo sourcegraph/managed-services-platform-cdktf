@@ -1,6 +1,0 @@
-package datacloudflarepagesprojects
-
-
-type DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTrigger struct {
-}
-

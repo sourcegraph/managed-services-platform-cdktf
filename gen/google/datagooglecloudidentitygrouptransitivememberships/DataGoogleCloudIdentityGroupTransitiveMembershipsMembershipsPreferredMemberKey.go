@@ -1,6 +1,0 @@
-package datagooglecloudidentitygrouptransitivememberships
-
-
-type DataGoogleCloudIdentityGroupTransitiveMembershipsMembershipsPreferredMemberKey struct {
-}
-

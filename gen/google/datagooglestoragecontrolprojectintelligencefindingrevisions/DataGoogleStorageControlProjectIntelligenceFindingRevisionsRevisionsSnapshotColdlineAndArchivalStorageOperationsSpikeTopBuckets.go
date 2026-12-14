@@ -1,6 +1,0 @@
-package datagooglestoragecontrolprojectintelligencefindingrevisions
-
-
-type DataGoogleStorageControlProjectIntelligenceFindingRevisionsRevisionsSnapshotColdlineAndArchivalStorageOperationsSpikeTopBuckets struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflaretokenvalidationconfigs
-
-
-type DataCloudflareTokenValidationConfigsResultCredentialsKeys struct {
-}
-

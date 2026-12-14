@@ -1,6 +1,0 @@
-package datacloudflareaisearchinstances
-
-
-type DataCloudflareAiSearchInstancesResultPublicEndpointParamsMcp struct {
-}
-

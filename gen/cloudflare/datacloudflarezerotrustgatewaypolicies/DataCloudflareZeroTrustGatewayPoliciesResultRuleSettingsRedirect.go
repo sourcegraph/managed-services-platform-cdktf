@@ -1,6 +1,0 @@
-package datacloudflarezerotrustgatewaypolicies
-
-
-type DataCloudflareZeroTrustGatewayPoliciesResultRuleSettingsRedirect struct {
-}
-

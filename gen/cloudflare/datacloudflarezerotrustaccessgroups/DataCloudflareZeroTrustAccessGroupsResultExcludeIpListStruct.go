@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessgroups
-
-
-type DataCloudflareZeroTrustAccessGroupsResultExcludeIpListStruct struct {
-}
-

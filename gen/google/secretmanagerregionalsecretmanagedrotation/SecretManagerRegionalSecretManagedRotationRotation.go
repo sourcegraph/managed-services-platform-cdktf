@@ -1,6 +1,0 @@
-package secretmanagerregionalsecretmanagedrotation
-
-
-type SecretManagerRegionalSecretManagedRotationRotation struct {
-}
-

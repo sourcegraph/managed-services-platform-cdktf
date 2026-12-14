@@ -1,6 +1,0 @@
-package googlecomputeinterconnectattachmentgroup
-
-
-type GoogleComputeInterconnectAttachmentGroupConfigured struct {
-}
-

@@ -1,6 +1,0 @@
-package datacloudflarezerotrustaccessgroups
-
-
-type DataCloudflareZeroTrustAccessGroupsResultIsDefaultAnyValidServiceToken struct {
-}
-

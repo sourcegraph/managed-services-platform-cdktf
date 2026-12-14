@@ -1,3 +1,0 @@
-# `google_compute_rollout_plan`
-
-Refer to the Terraform Registry for docs: [`google_compute_rollout_plan`](https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_rollout_plan).

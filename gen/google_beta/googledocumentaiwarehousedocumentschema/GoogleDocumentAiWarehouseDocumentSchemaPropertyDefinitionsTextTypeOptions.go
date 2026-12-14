@@ -1,6 +1,0 @@
-package googledocumentaiwarehousedocumentschema
-
-
-type GoogleDocumentAiWarehouseDocumentSchemaPropertyDefinitionsTextTypeOptions struct {
-}
-

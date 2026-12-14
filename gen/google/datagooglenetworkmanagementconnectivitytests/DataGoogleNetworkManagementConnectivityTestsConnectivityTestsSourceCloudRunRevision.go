@@ -1,6 +1,0 @@
-package datagooglenetworkmanagementconnectivitytests
-
-
-type DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevision struct {
-}
-

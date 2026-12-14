@@ -1,6 +1,0 @@
-package datagooglevmwareengineupgrades
-
-
-type DataGoogleVmwareengineUpgradesUpgradesScheduleWeeklyWindowsStartTime struct {
-}
-

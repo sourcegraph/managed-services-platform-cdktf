@@ -1,6 +1,0 @@
-package googleidentityplatformtenantinboundsamlconfig
-
-
-type GoogleIdentityPlatformTenantInboundSamlConfigSpConfigSpCertificates struct {
-}
-

@@ -1,6 +1,0 @@
-package googlediscoveryenginedatastore
-
-
-type GoogleDiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig struct {
-}
-

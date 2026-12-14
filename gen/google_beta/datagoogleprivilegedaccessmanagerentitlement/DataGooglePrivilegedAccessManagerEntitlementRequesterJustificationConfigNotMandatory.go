@@ -1,6 +1,0 @@
-package datagoogleprivilegedaccessmanagerentitlement
-
-
-type DataGooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatory struct {
-}
-

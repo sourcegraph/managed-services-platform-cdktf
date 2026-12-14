@@ -1,6 +1,0 @@
-package migrationcenterreport
-
-
-type MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostCompute struct {
-}
-

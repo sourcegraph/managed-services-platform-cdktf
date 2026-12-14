@@ -1,6 +1,0 @@
-package datagooglecontainercluster
-
-
-type DataGoogleContainerClusterNodePoolNodeConfigKubeletConfigEvictionSoft struct {
-}
-

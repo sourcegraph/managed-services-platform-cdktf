@@ -1,6 +1,0 @@
-package datacloudflarezerotrustdlpcustomprofile
-
-
-type DataCloudflareZeroTrustDlpCustomProfileSharedEntriesPattern struct {
-}
-

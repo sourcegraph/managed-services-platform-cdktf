@@ -1,6 +1,0 @@
-package googlecomputeinterconnectgroup
-
-
-type GoogleComputeInterconnectGroupPhysicalStructureMetrosFacilities struct {
-}
-

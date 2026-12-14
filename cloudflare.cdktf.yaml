@@ -5,6 +5,14 @@ provider:
   source: registry.terraform.io/cloudflare/cloudflare
   version: "5.19.0"
 
+# Only these resources are generated, to keep the module under Go's 500 MiB
+# module size limit. Each entry is a Go package name that sourcegraph/sourcegraph
+# imports. See AGENTS.md for how to add one.
+resources:
+  - datacloudflareipranges
+  - datacloudflarezones
+  - dnsrecord
+
 target:
   language: go
   moduleName: github.com/sourcegraph/managed-services-platform-cdktf/gen

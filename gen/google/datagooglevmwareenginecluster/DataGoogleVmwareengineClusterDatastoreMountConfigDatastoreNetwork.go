@@ -1,6 +1,0 @@
-package datagooglevmwareenginecluster
-
-
-type DataGoogleVmwareengineClusterDatastoreMountConfigDatastoreNetwork struct {
-}
-

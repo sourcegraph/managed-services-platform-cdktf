@@ -1,6 +1,0 @@
-package datagooglecomputereservationsubblock
-
-
-type DataGoogleComputeReservationSubBlockReservationSubBlockMaintenance struct {
-}
-

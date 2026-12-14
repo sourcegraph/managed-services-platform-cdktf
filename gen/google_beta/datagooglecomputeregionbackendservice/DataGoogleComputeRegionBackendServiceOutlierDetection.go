@@ -1,6 +1,0 @@
-package datagooglecomputeregionbackendservice
-
-
-type DataGoogleComputeRegionBackendServiceOutlierDetection struct {
-}
-

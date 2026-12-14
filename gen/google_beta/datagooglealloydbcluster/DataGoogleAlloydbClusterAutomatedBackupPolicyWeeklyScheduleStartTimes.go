@@ -1,6 +1,0 @@
-package datagooglealloydbcluster
-
-
-type DataGoogleAlloydbClusterAutomatedBackupPolicyWeeklyScheduleStartTimes struct {
-}
-

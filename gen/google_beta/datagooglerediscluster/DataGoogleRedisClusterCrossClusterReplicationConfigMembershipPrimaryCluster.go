@@ -1,6 +1,0 @@
-package datagooglerediscluster
-
-
-type DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryCluster struct {
-}
-

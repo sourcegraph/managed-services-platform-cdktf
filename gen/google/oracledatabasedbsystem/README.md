@@ -1,3 +1,0 @@
-# `google_oracle_database_db_system`
-
-Refer to the Terraform Registry for docs: [`google_oracle_database_db_system`](https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_db_system).

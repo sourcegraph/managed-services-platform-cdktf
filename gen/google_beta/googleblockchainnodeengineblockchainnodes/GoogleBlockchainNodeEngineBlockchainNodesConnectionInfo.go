@@ -1,6 +1,0 @@
-package googleblockchainnodeengineblockchainnodes
-
-
-type GoogleBlockchainNodeEngineBlockchainNodesConnectionInfo struct {
-}
-

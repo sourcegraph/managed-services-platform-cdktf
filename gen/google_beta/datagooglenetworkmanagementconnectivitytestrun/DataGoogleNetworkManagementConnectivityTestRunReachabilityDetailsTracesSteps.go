@@ -1,6 +1,0 @@
-package datagooglenetworkmanagementconnectivitytestrun
-
-
-type DataGoogleNetworkManagementConnectivityTestRunReachabilityDetailsTracesSteps struct {
-}
-

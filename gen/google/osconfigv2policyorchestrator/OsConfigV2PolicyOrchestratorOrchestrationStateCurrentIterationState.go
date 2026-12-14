@@ -1,6 +1,0 @@
-package osconfigv2policyorchestrator
-
-
-type OsConfigV2PolicyOrchestratorOrchestrationStateCurrentIterationState struct {
-}
-

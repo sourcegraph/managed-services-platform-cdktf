@@ -1,6 +1,0 @@
-package datagooglestorageinsightsdatasetconfig
-
-
-type DataGoogleStorageInsightsDatasetConfigExcludeCloudStorageLocations struct {
-}
-

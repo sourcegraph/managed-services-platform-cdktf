@@ -1,6 +1,0 @@
-package dataplexdatascan
-
-
-type DataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger struct {
-}
-

@@ -1,6 +1,0 @@
-package oracledatabasedbsystem
-
-
-type OracleDatabaseDbSystemPropertiesDbHomeDatabasePropertiesDatabaseManagementConfig struct {
-}
-

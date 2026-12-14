@@ -1,6 +1,0 @@
-package googlenetworkconnectivityserviceconnectionpolicy
-
-
-type GoogleNetworkConnectivityServiceConnectionPolicyPscConnections struct {
-}
-

@@ -1,6 +1,0 @@
-package datagooglepubsubsubscription
-
-
-type DataGooglePubsubSubscriptionMessageTransformsAiInferenceUnstructuredInference struct {
-}
-

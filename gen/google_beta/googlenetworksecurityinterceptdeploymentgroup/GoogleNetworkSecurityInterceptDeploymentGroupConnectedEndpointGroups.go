@@ -1,6 +1,0 @@
-package googlenetworksecurityinterceptdeploymentgroup
-
-
-type GoogleNetworkSecurityInterceptDeploymentGroupConnectedEndpointGroups struct {
-}
-

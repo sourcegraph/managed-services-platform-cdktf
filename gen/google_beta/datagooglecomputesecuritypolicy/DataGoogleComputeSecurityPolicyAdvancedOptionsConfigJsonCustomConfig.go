@@ -1,6 +1,0 @@
-package datagooglecomputesecuritypolicy
-
-
-type DataGoogleComputeSecurityPolicyAdvancedOptionsConfigJsonCustomConfig struct {
-}
-

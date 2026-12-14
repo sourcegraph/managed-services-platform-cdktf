@@ -1,6 +1,0 @@
-package datagoogleiamworkloadidentitypool
-
-
-type DataGoogleIamWorkloadIdentityPoolInlineTrustConfigAdditionalTrustBundlesTrustAnchors struct {
-}
-

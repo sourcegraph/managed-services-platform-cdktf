@@ -1,6 +1,0 @@
-package datagooglebigquerytable
-
-
-type DataGoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptor struct {
-}
-

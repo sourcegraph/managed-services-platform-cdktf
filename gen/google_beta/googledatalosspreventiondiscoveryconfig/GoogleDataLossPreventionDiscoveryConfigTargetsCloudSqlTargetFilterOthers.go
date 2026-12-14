@@ -1,6 +1,0 @@
-package googledatalosspreventiondiscoveryconfig
-
-
-type GoogleDataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers struct {
-}
-

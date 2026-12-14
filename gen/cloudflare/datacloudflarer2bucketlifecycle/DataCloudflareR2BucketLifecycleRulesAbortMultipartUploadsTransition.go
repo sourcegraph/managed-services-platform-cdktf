@@ -1,6 +1,0 @@
-package datacloudflarer2bucketlifecycle
-
-
-type DataCloudflareR2BucketLifecycleRulesAbortMultipartUploadsTransition struct {
-}
-

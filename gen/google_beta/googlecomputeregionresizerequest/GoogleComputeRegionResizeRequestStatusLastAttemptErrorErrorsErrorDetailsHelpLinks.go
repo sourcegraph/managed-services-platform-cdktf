@@ -1,6 +1,0 @@
-package googlecomputeregionresizerequest
-
-
-type GoogleComputeRegionResizeRequestStatusLastAttemptErrorErrorsErrorDetailsHelpLinks struct {
-}
-

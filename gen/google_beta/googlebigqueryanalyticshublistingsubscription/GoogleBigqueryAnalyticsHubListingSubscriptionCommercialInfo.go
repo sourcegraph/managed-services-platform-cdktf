@@ -1,6 +1,0 @@
-package googlebigqueryanalyticshublistingsubscription
-
-
-type GoogleBigqueryAnalyticsHubListingSubscriptionCommercialInfo struct {
-}
-

@@ -1,6 +1,0 @@
-package oracledatabaseautonomousdatabase
-
-
-type OracleDatabaseAutonomousDatabasePropertiesScheduledOperationDetailsStartTime struct {
-}
-

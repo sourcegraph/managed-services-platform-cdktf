@@ -1,6 +1,0 @@
-package oracledatabaseautonomousdatabase
-
-
-type OracleDatabaseAutonomousDatabasePropertiesConnectionStringsAllConnectionStrings struct {
-}
-

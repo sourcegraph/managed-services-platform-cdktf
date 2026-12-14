@@ -1,6 +1,0 @@
-package googlecomputeregionnetworkfirewallpolicywithrules
-
-
-type GoogleComputeRegionNetworkFirewallPolicyWithRulesPredefinedRules struct {
-}
-

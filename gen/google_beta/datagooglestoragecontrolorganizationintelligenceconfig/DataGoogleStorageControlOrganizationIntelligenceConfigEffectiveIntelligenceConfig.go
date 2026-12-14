@@ -1,6 +1,0 @@
-package datagooglestoragecontrolorganizationintelligenceconfig
-
-
-type DataGoogleStorageControlOrganizationIntelligenceConfigEffectiveIntelligenceConfig struct {
-}
-

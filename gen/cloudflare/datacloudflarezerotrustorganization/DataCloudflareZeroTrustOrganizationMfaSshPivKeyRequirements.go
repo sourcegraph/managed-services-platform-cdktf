@@ -1,6 +1,0 @@
-package datacloudflarezerotrustorganization
-
-
-type DataCloudflareZeroTrustOrganizationMfaSshPivKeyRequirements struct {
-}
-

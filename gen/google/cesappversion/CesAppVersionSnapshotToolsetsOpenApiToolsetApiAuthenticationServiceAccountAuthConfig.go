@@ -1,6 +1,0 @@
-package cesappversion
-
-
-type CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationServiceAccountAuthConfig struct {
-}
-

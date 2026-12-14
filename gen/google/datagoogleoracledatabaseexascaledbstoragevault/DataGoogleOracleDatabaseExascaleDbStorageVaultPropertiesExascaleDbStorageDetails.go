@@ -1,6 +1,0 @@
-package datagoogleoracledatabaseexascaledbstoragevault
-
-
-type DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetails struct {
-}
-

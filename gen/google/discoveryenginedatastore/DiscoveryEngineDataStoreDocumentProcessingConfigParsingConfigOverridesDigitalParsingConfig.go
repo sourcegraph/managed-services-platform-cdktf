@@ -1,6 +1,0 @@
-package discoveryenginedatastore
-
-
-type DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig struct {
-}
-
